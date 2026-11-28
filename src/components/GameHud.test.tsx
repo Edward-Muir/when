@@ -34,6 +34,15 @@ describe('GameHud', () => {
     expect(onHome).toHaveBeenCalledTimes(1);
   });
 
+  it('shows the counters it is handed, under the wordmark and the theme', () => {
+    render(
+      <GameHud onHome={() => {}} theme="Before Us" counters={<span data-testid="counters" />} />
+    );
+    const counters = screen.getByTestId('counters');
+    const theme = screen.getByText('Before Us');
+    expect(theme.compareDocumentPosition(counters) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it('switches between light and dark, and persists the choice', () => {
     render(<GameHud onHome={() => {}} />);
     fireEvent.click(screen.getByRole('button', { name: 'Switch to dark mode' }));

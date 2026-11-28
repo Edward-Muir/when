@@ -9,8 +9,8 @@ Full-width vertical stack:
 ```
 (no top bar: the root is `pt-safe` and the board starts under the status bar)
 Timeline (flex-1) — spine 96px from the board column's left edge, cards aligned to it
-  └ GameHud (floating, z-[34]): the wordmark with the theme under it top-left, Home top-right, light/dark under Home
-Bottom bar (`hand-bar`: 174px, which the 174px hand card stands 8px over, pb-safe) — counter, hand card, swap button
+  └ GameHud (floating, z-[34]): the wordmark, the theme and the counters top-left, Home top-right, light/dark under Home
+Bottom bar (`hand-bar`: 174px, which the 174px hand card stands 8px over, pb-safe) — pass button, hand card, swap button
 ```
 
 - **A game has no top bar and no menu.** The bar cost the timeline 56px plus the inset, so it
@@ -61,63 +61,64 @@ Bottom bar (`hand-bar`: 174px, which the 174px hand card stands 8px over, pb-saf
   sliver shows above the edge. The
   card leaves 73px a side at 320px wide, so below 360px the hand buttons give up 8px
   of clearance and sit on the fan's outer corner (`.hand-swap` in `index.css`).
-- **The hand bar's left panel is two counters and the deck.** One row holds the timeline
-  length and, beside it, the streak, always shown and starting at 0 (it was hidden at zero
-  briefly, and put back: a counter that comes and goes shifts the row and is one more moving
-  thing in the bar); under it is the deck pile and
-  its "Deck" caption. The row is the button that opens the stats and takes the `stats` hint's
-  glow. The panel used to lead with a gold fan icon carrying the number of cards in hand and
-  a "cards left" label, and the counter led a miss by dropping that number at the red flash.
-  The maintainer removed all of it once the hand card grew to 184px: the fanned hand beside
-  the panel already shows the cards, and five things in a 100px column read as clutter. The
-  number came back on 2026-11-27, at the maintainer's request, as a badge on the hand's top
-  right corner (`HandBadge.tsx`, rendered by `ActiveCardDisplay`): the same gold pill as the deck's
-  count and the pass count, so the three read as one set, and it gives a hand of more than
-  five (Custom only) its true count. It is not in the left panel; don't put it back there.
+- **The hand bar holds the hand and one button each side of it**: Pass on the left, Cycle on
+  the right, level with each other (`ActiveCardDisplay` renders all three cells of
+  `.hand-grid`). It got there by shedding things, each time because the bar read as
+  cluttered:
+  - A gold fan icon with the number of cards in hand and a "cards left" label, on the left,
+    removed when the hand card grew. The number came back on 2026-11-27 as a badge on the
+    hand's top right corner (`HandBadge.tsx`), the same gold pill as the pass count; it gives
+    a hand of more than five (Custom only) its true count.
+  - The timeline and streak counters, also on the left, which went to the top-left corner on
+    2026-11-28 (next bullet).
+  - A deck pile under those counters, from #158: the art of the next three cards, a count
+    pill and a "Deck" caption, with Pass and Cycle one above the other on the right. Removed
+    on 2026-11-28, when the maintainer asked what it was for
+    ([gameplay-feel](../gameplay-feel/index.md#the-pass) has the account).
+
+  Don't put any of them back beside the hand.
+
+- **The counters are in the top-left corner, under the theme** (`GameCounters`, handed to
+  `GameHud` as a slot): the timeline length and, beside it, the streak, always shown and
+  starting at 0 (it was hidden at zero briefly, and put back: a counter that comes and goes
+  shifts the row). The row is one button that opens the stats and takes the `stats` hint's
+  glow; it is the one part of the wordmark's patch that takes the pointer. Up here they cost
+  the board nothing: the patch lies over the year gutter and grows by one short row, and the
+  row is narrower than the patch, so it stays clear of "↑ Earlier" at 320px. In multiplayer
+  the row is the current player's name instead, and at game over there is nothing.
+- **Pass is on the left and Cycle on the right.** Pass cannot be undone, so it is on the side
+  away from a right thumb; Cycle, which can, is under it. When both were on the right Pass
+  was the upper of the two for the same reason (Pass below was tried and the maintainer
+  preferred it above), and at 44px and 12px apart the maintainer was tapping between them or
+  hitting the wrong one. With the hand between them that cannot happen.
 - **The buttons are centred in the bar, not on the hand card.** The grid's row is the card's
-  height and the card stands 8px over the bar's top edge, so a column centred on the card sat
-  8px high in the bar: the pass count nearly touched the line while space went spare under
-  "Cycle". `.hand-swap` is moved down by `--hand-overlap`, which leaves 9px above the Pass
-  button and 9px below the "Cycle" name. The left panel was left alone: its top is a 44px tap
-  area with small text in the middle of it, so it already reads as balanced.
-- **Each hand control is named under it**: "Pass", "Cycle" and, opposite, "Deck", capitalised,
-  in one type. The maintainer asked for the names because a returning player has already
-  been through the hints and had no way to tell what the new Pass button did; the one-shot
-  hint only comes after their next placement. "Cycle" is the maintainer's word for the
-  button, and matches `cycleHand` and its `aria-label`. It was "Swap" before, and the hint
-  strip and How to Play now say "cycle" too; only the hint's storage key is still `swap`, so
-  nobody who has seen it is shown it again. The names are `aria-hidden`: each
-  control has its own label. With them the buttons are 12px apart as groups, which leaves 36px
-  from the bottom of Pass to the top of Cycle.
-- **The hand bar's controls are sized for a thumb and spaced so nothing crowds.** Pass and
-  Swap are 48px with 20px between them (`--hand-button`); at 44px and 12px, which meets the
-  minimum on paper, the maintainer was tapping between them or hitting the wrong one. The
-  pile's cards are 56px (`--pile-card`), which makes the pile about as wide as the counter row
-  above it, with 16px between the counters and the pile and 6px between the pile and its
-  caption. Under 360px wide the columns beside the hand card are 68px, so both variables fall
-  back to 44px and 40px there. That override sits after the `:root` block in `index.css`,
-  because the two have the same specificity and the later one wins; placed before it, the
-  narrow sizes silently never applied.
+  height and the card stands 8px over the bar's top edge, so a button centred on the card sat
+  8px high in the bar. `.hand-pass` and `.hand-swap` are moved down by `--hand-overlap`.
+- **Each button is named under it**: "Pass" and "Cycle", capitalised, in one muted type
+  (`HAND_LABEL_CLASS`; they were in the full text colour until 2026-11-28, where they stood
+  as loud as the title on the hand card). The maintainer asked for the names because a
+  returning player has already been through the hints and had no way to tell what the new
+  Pass button did; the one-shot hint only comes after their next placement. "Cycle" is the
+  maintainer's word for the button, and matches `cycleHand` and its `aria-label`. It was
+  "Swap" before, and the hint strip and How to Play now say "cycle" too; only the hint's
+  storage key is still `swap`, so nobody who has seen it is shown it again. The names are
+  `aria-hidden`: each button has its own label.
+- **The buttons are 48px** (`--hand-button`), and 44px under 360px wide, where the columns
+  beside the hand card are 73px and the right one also has to clear the fan. That override
+  sits after the `:root` block in `index.css`, because the two have the same specificity and
+  the later one wins; placed before it, the narrow size silently never applied.
 - **The hand bar is laid out on the screen, not on the board column** (`.hand-grid` in
-  `index.css`): the hand card is centred on the screen, the counter is centred in the space on
-  its left and the swap button, with the pass button above it, sits in the space on its right,
-  at every width. Under the counter, in the same column, is the deck pile (62px square: the art of the
-  deck's next three cards as 56px tiles, each stepping 3px down and left of the one above,
-  with the count on a gold badge at the pile's top right corner, the same accent as the pass
-  count; an ink badge was tried and read as black, outside the theme): about 148px of the
-  card's 174 with the counter row above it and the "Deck" caption below. The count was first a plate over the top tile, on a 30px
-  tile straight below one another; it hid most of the art, and the maintainer asked for the
-  corner badge, the larger tiles and the down-left step. The counter used
-  to sit in a 96px box matching the year gutter, with the hand card on the timeline cards' left
-  edge and the swap button 40px beside it. The middle column is the card's width whether or not
-  there is a card, so the counter does not move between turns. The swap button is centred in
-  what the fan leaves of the right column (`.hand-swap`), not in the whole column: centred in
-  the column it sat on the fanned cards at 360px wide. Pass is the upper of the two, 20px above
-  Swap: it cannot be undone, so it sits further from a resting thumb. Pass below Swap was
-  tried and the maintainer preferred this. The pass count is a badge on the
-  button's top corner, flush with its right edge: one pixel further out and it clips at 320px
-  wide. `.hand-swap` is z-7, above the hand's cards, so a card dealt in or thrown out passes
-  under the buttons.
+  `index.css`): the hand card is centred on the screen, at every width, with Pass centred in
+  the space on its left and Cycle in the space on its right. It used to sit in a 96px box
+  matching the year gutter, with the hand card on the timeline cards' left edge. The middle
+  column is the card's width whether or not there is a card, so the buttons do not move
+  between turns. Cycle is centred in what the fan leaves of the right column (`.hand-swap`),
+  not in the whole column: centred in the column it sat on the fanned cards at 360px wide.
+  Pass has no fan on its side and is centred in all of its column, so it stands a little
+  further from its screen edge than Cycle does from the other; each is in the middle of the
+  space it can see. The pass count is a badge on the button's top corner, flush with its
+  right edge. Both buttons are z-7, above the hand's cards, so a card rising in or thrown out
+  passes under them.
 - The bottom bar's drop zone id is **`bottom-bar-zone`** — the Playwright selectors depend
   on it.
 - Cards are fixed-width and aligned to the spine, not stretched.
@@ -576,7 +577,7 @@ and do not improve performance, while hints of this shape do.
 - **The nudge animations** are `animate-hint-lift` (card bob, for `drag`) and one shared
   `animate-hint-glow` (a gentle swell plus brightness) with five homes, in `index.css`: the
   swap and pass buttons, each also filled gold for its own hint; the Daily Play button while the start-screen strip
-  is up; the top hand card's wrapper for `tapCard`; and the bottom-left counter for `stats`.
+  is up; the top hand card's wrapper for `tapCard`; and the top-left counters for `stats`.
   The counter also takes `bg-border` while it glows — it is transparent otherwise, and the
   animation is transform and filter only, so without a surface to swell there is nothing to
   see. Every hint is stored in `when-hints-seen`; don't add one outside it.

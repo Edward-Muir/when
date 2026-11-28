@@ -104,8 +104,8 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   lines) and must stay so after the shard loads and after scrolling to the end.
 - **Drop zones (dnd-kit droppables, ids not in the DOM):** `timeline-zone`
   (the timeline) and `bottom-bar-zone` (the hand — a drop here returns the card).
-- **Hand buttons:** Swap is `button[aria-label="Cycle to next card"]` and Pass, above it, is
-  `button[aria-label="Pass this card"]`. The passes left are `[data-testid="pass-count"]`, and
+- **Hand buttons:** Pass, on the hand's left, is `button[aria-label="Pass this card"]` and
+  Swap, on its right, is `button[aria-label="Cycle to next card"]`. The passes left are `[data-testid="pass-count"]`, and
   a passed card on its way out is `[data-testid="passed-card"]` for about 0.4 s. Both buttons
   are disabled during a drag and while a placement animates. The cards fanned behind the top
   one are `[data-hand-fan]`.
@@ -114,14 +114,14 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   card is the next one but locked: its handle is `div.cursor-not-allowed`, not
   `div.cursor-grab`, and a tap on it does nothing. Wait for `div.cursor-grab` before the next
   drag, and read the card's name before the drop if the script needs the one just played.
-- **The deck pile** is `[data-testid="deck-pile"]`, under the bottom-left counter. Its text is
-  the cards left to draw, or `30+` above thirty, and a drawn card's first frame sits on it.
-  Its tiles are `[data-testid="deck-card"]`, the next card first.
+- **There is no deck on screen.** A drawn card's first frame is off the bottom of the screen,
+  240px under its place, and it is in place about a third of a second later. The cards left
+  to draw are in the stats popup, `[data-testid="deck-count"]` ("30+" above thirty).
 - **The dev server pauses for about a third of a second whenever the deck changes** (a pass,
   a correct placement). That is React's development build diffing the `state` prop for its
   performance track (`addObjectDiffToProperties` in a CPU profile), not the app. Time
   animations against `npm run build` served statically, never against `npm start`.
-- **Bottom-left counters:** 📏 = timeline length, including the starting card (so one more
+- **Top-left counters**, under the theme label: 📏 = timeline length, including the starting card (so one more
   than the score), `[data-testid="timeline-counter"]`; ⚡ = current streak,
   `[data-testid="streak-counter"]`, shown from 0. The row is one button,
   `aria-label` starting "Game stats", and tapping it opens the "Timeline Stats" popup. The
@@ -149,7 +149,7 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   `animate-hint-glow` (infinite scale) and `animate-hint-lift` (infinite bob) never let
   Playwright's actionability check call the element "stable", so the click times out after 30 s.
   This looks like a broken selector and is not: a real tap works fine. It bites the swap and pass buttons,
-  the Play button, the bottom-left counter and the top hand card, each while its hint is up.
+  the Play button, the top-left counters and the top hand card, each while its hint is up.
   On a fresh install **"Play Daily Challenge" carries `animate-hint-glow`**, so click it with
   `{ force: true }`.
   The Daily card's eye is **not** affected: `animate-hint-halo` animates box-shadow only, so the
@@ -160,7 +160,7 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   Do **not** pause between drags to "let a hint appear": a test that waits never sees the
   pills race each other, which is where bugs hide. Each pill lands ~500-700 ms after `mouse.up`, and three of them glow a control at
   the same time (`[class*="animate-hint-"]`): the top hand card's wrapper for `tapCard`, the
-  bottom-left counter button for `stats`, the cycle button for `swap`.
+  top-left counter button for `stats`, the cycle button for `swap`.
 - **The menu drawer** (Home and the info pages only, never in a game): opened by
   `[aria-label="Open menu"]`. It does **not** close on
   Escape, and while open it swallows later clicks, so close it with

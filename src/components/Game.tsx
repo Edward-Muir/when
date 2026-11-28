@@ -25,7 +25,7 @@ import StatsPopup from './StatsPopup';
 import Modal from './ui/Modal';
 import HandDragOverlay, { dropAnimationFor } from './HandDragOverlay';
 import { Toast } from './Toast';
-import { GameInfoCompact } from './PlayerInfo';
+import { GameCounters } from './PlayerInfo';
 import GameHud from './GameHud';
 import HintStrip from './HintStrip';
 import HandBar from './HandBar';
@@ -407,8 +407,12 @@ const Game: React.FC<GameProps> = ({
         onDragCancel={dragHandlers.handleDragCancel}
         measuring={{ droppable: { strategy: MeasuringStrategy.Always } }}
       >
+        {/* `overflow: clip`, not `hidden`, wherever it exists: a hidden box can still be scrolled
+            by script, and dnd-kit does exactly that when a drop ends with the draggable off
+            screen (`scrollIntoViewIfNeeded`), which is where a drawn card starts its rise. The
+            whole game jumped up 200px and slid back on every correct placement. */}
         <div
-          className={`h-dvh min-h-screen-safe flex flex-col bg-bg overflow-hidden pt-safe transition-colors ${shakeClassName}`}
+          className={`h-dvh min-h-screen-safe flex flex-col bg-bg overflow-hidden supports-[overflow:clip]:overflow-clip pt-safe transition-colors ${shakeClassName}`}
         >
           {showConfetti && (
             <div className="fixed top-1/4 left-1/2 -translate-x-1/2 z-50">
@@ -428,6 +432,17 @@ const Game: React.FC<GameProps> = ({
               // being re-read, so a review leaves straight away.
               onHome={() => (state.isReview ? onNewGame() : setShowHomeConfirm(true))}
               theme={dailyThemeDisplay}
+              counters={
+                <GameCounters
+                  hidden={state.phase === 'gameOver'}
+                  players={state.players}
+                  currentPlayerIndex={state.currentPlayerIndex}
+                  timelineLength={state.timeline.length}
+                  currentStreak={state.currentStreak}
+                  onStatsClick={() => setShowStatsPopup(true)}
+                  nudge={hints.active}
+                />
+              }
             />
             <Timeline
               events={state.timeline}
@@ -467,20 +482,7 @@ const Game: React.FC<GameProps> = ({
               />
             ) : (
               <div className="hand-grid">
-                {/* Left: game info, centred in the space beside the hand card (see .hand-grid) */}
-                <div className="flex items-center justify-center">
-                  <GameInfoCompact
-                    currentPlayer={currentPlayer}
-                    isMultiplayer={state.players.length > 1}
-                    timelineLength={state.timeline.length}
-                    deck={shown.deck}
-                    onStatsClick={() => setShowStatsPopup(true)}
-                    currentStreak={state.currentStreak}
-                    nudge={hints.active}
-                  />
-                </div>
-
-                {/* The hand card in the middle of the screen, and the buttons on its right */}
+                {/* Pass, the hand card in the middle of the screen, and Cycle */}
                 {activeCard && (
                   <ActiveCardDisplay
                     activeCard={shown.player.hand[0]}
@@ -525,6 +527,7 @@ const Game: React.FC<GameProps> = ({
           <StatsPopup
             isOpen={showStatsPopup}
             cardsInHand={currentPlayer?.hand.length ?? 0}
+            cardsInDeck={state.deck.length}
             timelineLength={state.timeline.length}
             currentStreak={state.currentStreak}
             onDismiss={() => setShowStatsPopup(false)}
