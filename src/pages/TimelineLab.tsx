@@ -3,7 +3,6 @@ import { useSearchParams } from 'react-router-dom';
 import { Moon, Sun } from 'lucide-react';
 import GameHud from '../components/GameHud';
 import ActiveCardDisplay from '../components/ActiveCardDisplay';
-import { GameInfoCompact } from '../components/PlayerInfo';
 import Timeline from '../components/Timeline/Timeline';
 import { useTheme } from '../hooks/useTheme';
 import { loadAllEvents } from '../utils/eventLoader';
@@ -145,15 +144,6 @@ const TimelineLab: React.FC = () => {
         </div>
         <div className="hand-bar z-40 flex shrink-0 items-center border-t border-border bg-bg">
           <div className="hand-grid">
-            <div className="flex items-center justify-center">
-              <GameInfoCompact
-                currentPlayer={player}
-                isMultiplayer={false}
-                timelineLength={board.events.length}
-                deck={hand}
-                currentStreak={3}
-              />
-            </div>
             {hand[0] && (
               <ActiveCardDisplay
                 activeCard={hand[0]}

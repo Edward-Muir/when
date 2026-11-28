@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { useReducedMotion } from 'framer-motion';
-import ActiveCardDisplay, { deckOrigin } from './ActiveCardDisplay';
+import ActiveCardDisplay, { RISE_PX, arrivalPose } from './ActiveCardDisplay';
 import { HistoricalEvent, Player } from '../types';
 import { STARTING_PASSES } from '../utils/gameLogic';
 
@@ -161,26 +161,35 @@ describe('the pass button', () => {
     const cycleName = screen.getByText('Cycle');
     const after = (a: Element, b: Element) =>
       Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-    // Pass button, its name, the Cycle button, its name: in that order down the column.
+    // Pass button, its name, the Cycle button, its name: in that order across the bar.
     expect(after(passButton(), passName)).toBe(true);
     expect(after(passName, swapButton())).toBe(true);
     expect(after(swapButton(), cycleName)).toBe(true);
+    // Muted, so the names do not stand as loud as the title on the card between them.
+    [passName, cycleName].forEach((name) => expect(name).toHaveClass('text-text-muted'));
     // The buttons carry their own labels for a screen reader.
     [passName, cycleName].forEach((name) => expect(name).toHaveAttribute('aria-hidden', 'true'));
     expect(passButton()).not.toContainElement(passName);
   });
 
-  it('sits above swap', () => {
+  // One each side: Pass in the bar's left cell, the hand in the middle, Cycle in the right.
+  it('sits on the hand’s left, and swap on its right', () => {
     setup();
-    const position = passButton().compareDocumentPosition(swapButton());
-    expect(position & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const after = (a: Element, b: Element) =>
+      Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const hand = screen.getByTestId('hand-count');
+    expect(after(passButton(), hand)).toBe(true);
+    expect(after(hand, swapButton())).toBe(true);
+    expect(screen.getByTestId('hand-pass')).toContainElement(passButton());
+    expect(screen.getByTestId('hand-swap')).toContainElement(swapButton());
+    expect(screen.getByTestId('hand-swap')).not.toContainElement(passButton());
   });
 });
 
 describe('the hand count', () => {
   const handCount = () => screen.getByTestId('hand-count');
 
-  it('shows the cards in hand, in the gold of the deck and pass counts', () => {
+  it('shows the cards in hand, in the gold of the pass count', () => {
     setup();
     expect(handCount()).toHaveTextContent('3');
     expect(handCount()).toHaveClass('bg-accent', 'text-white');
@@ -370,20 +379,24 @@ describe('the passed card', () => {
   });
 });
 
-describe('where a drawn card is dealt from', () => {
-  // The bar at 402px wide: the pile's 40px top card in the left panel, the 184px hand card
-  // in the middle.
-  const pile = { left: 38, top: 930, width: 40, height: 40 };
-  const hand = { left: 109, top: 808, width: 184, height: 184 };
+describe('where a drawn card comes from', () => {
+  // The hand card is 174px with 8px under it, and a phone's home indicator takes 34px more.
+  const BELOW_THE_SCREEN = 174 + 8 + 34;
 
-  it('is the pile, centre to centre, at the pile’s size', () => {
-    expect(deckOrigin(pile, hand)).toEqual({ x: 58 - 201, y: 950 - 900, scale: 40 / 184 });
+  it('is straight below its place, off the bottom of the screen', () => {
+    expect(RISE_PX).toBeGreaterThan(BELOW_THE_SCREEN);
+    expect(arrivalPose(0)).toMatchObject({ x: 0, y: RISE_PX, rotate: 0 });
   });
 
-  it('is nowhere when the pile or the hand cannot be measured', () => {
-    expect(deckOrigin(null, hand)).toBeNull();
-    expect(deckOrigin(pile, null)).toBeNull();
-    expect(deckOrigin({ ...pile, width: 0 }, hand)).toBeNull();
-    expect(deckOrigin(pile, { ...hand, width: 0 })).toBeNull();
+  // Opaque and full size from the first frame: no fade (the Android WebView flickers on one)
+  // and nothing to measure, now that there is no deck pile to be dealt from.
+  it.each([0, 1, 2])('is opaque and full size, %i places behind the top card', (depth) => {
+    expect(arrivalPose(depth)).toMatchObject({ opacity: 1, scale: 1, y: RISE_PX });
+  });
+
+  it('needs no deck on screen', () => {
+    setup();
+    expect(screen.queryByTestId('deck-pile')).toBeNull();
+    expect(screen.queryByText(/^Deck/)).toBeNull();
   });
 });

@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { useDndContext } from '@dnd-kit/core';
 import { RefreshCw, SkipForward } from 'lucide-react';
@@ -7,7 +7,7 @@ import { GameHintKey } from '../utils/playerStorage';
 import { PASS_STREAK, passProgress, passesAwarded, passesLeft } from '../utils/gameLogic';
 import { useHaptics } from '../hooks/useHaptics';
 import DraggableCard from './DraggableCard';
-import HandBadge, { COUNT_PILL } from './HandBadge';
+import HandBadge, { COUNT_PILL, HAND_LABEL_CLASS } from './HandBadge';
 import Card from './Card';
 
 /** `drag` bobs the top card; `tapCard` glows it. Same wrapper either way. */
@@ -43,96 +43,29 @@ function fanPose(depth: number) {
   };
 }
 
-/** Where the deck pile is, as a hand card would have to be moved and shrunk to sit on it. */
-export interface DeckOrigin {
-  x: number;
-  y: number;
-  scale: number;
-}
-
-interface Box {
-  left: number;
-  top: number;
-  width: number;
-  height: number;
-}
-
 /**
- * The move from the hand card's resting place to the deck pile: centre to centre, and scaled
- * to the pile's width. Null when either cannot be measured, which sends the draw down the
- * short fallback slide.
+ * How far below its place a drawn card starts: more than the hand card's height, the 8px under
+ * it and a phone's home-indicator inset together, so its first frame is off the bottom of the
+ * screen at every size.
  */
-export function deckOrigin(pile: Box | null, hand: Box | null): DeckOrigin | null {
-  if (!pile || !hand || pile.width <= 0 || hand.width <= 0) return null;
-  return {
-    x: pile.left + pile.width / 2 - (hand.left + hand.width / 2),
-    y: pile.top + pile.height / 2 - (hand.top + hand.height / 2),
-    scale: pile.width / hand.width,
-  };
-}
+export const RISE_PX = 240;
 
 /**
- * Where a drawn card starts, on its way to `depth` places behind the top card: on the top card
- * of the deck pile in the bar's left panel, at that card's size, so it is seen to be dealt
- * from the deck. No
- * fade. The card is opaque from its first frame, which keeps this clear of the framer opacity
- * flicker in the Android WebView (docs/mobile-ios).
+ * Where a drawn card starts, on its way to `depth` places behind the top card: straight below
+ * its place, off the bottom of the screen, at full size. No fade. The card is opaque from its
+ * first frame, which keeps this clear of the framer opacity flicker in the Android WebView
+ * (docs/mobile-ios).
  *
- * With no pile to measure it falls back to a short slide from the right of its slot, with a
- * fade, which is what a draw looked like before the deck was on screen.
+ * For two days it was dealt from a deck pile in the bar's left panel. The maintainer took the
+ * pile off the screen (it filled a column and did nothing) and kept the deal, from below: the
+ * edge a passed card leaves by.
  */
-function arrivalPose(depth: number, origin: DeckOrigin | null) {
-  const rest = fanPose(depth);
-  if (!origin) {
-    return { ...rest, x: rest.x + 34, rotate: rest.rotate + 7, scale: 0.94, opacity: 0 };
-  }
-  return { ...rest, x: origin.x, y: origin.y, rotate: 0, scale: origin.scale };
+export function arrivalPose(depth: number) {
+  return { ...fanPose(depth), y: RISE_PX };
 }
 
-/** How a drawn card travels from the deck: a soft spring, about a third of a second. */
+/** How a drawn card travels up into the hand: a soft spring, about a third of a second. */
 const ARRIVE = { type: 'spring' as const, stiffness: 260, damping: 28 };
-
-/**
- * The deck pile `GameInfoCompact` renders in the same bar: its top card, which is the first in
- * the pile, or the pile itself once the deck is empty.
- */
-const DECK_TOP_SELECTOR = '[data-testid="deck-pile"] [data-testid="deck-card"]';
-const DECK_PILE_SELECTOR = '[data-testid="deck-pile"]';
-
-/**
- * Keeps the deck pile's position relative to the hand measured, for the next draw to start
- * from. Measured after every commit, so the value a newly drawn card reads at mount is the
- * last commit's; that is always there, because nothing is drawn on a hand's first paint. The
- * pile is in a sibling cell of the bar's grid, so it is found in the document, not by a ref.
- * `offsetWidth`, not the rect's width: the pile dips as a card leaves it, and a rect would
- * measure it mid-dip.
- */
-function useDeckOrigin(handRef: React.RefObject<HTMLDivElement | null>) {
-  const origin = useRef<DeckOrigin | null>(null);
-  useLayoutEffect(() => {
-    const hand = handRef.current?.getBoundingClientRect() ?? null;
-    const pileEl =
-      document.querySelector<HTMLElement>(DECK_TOP_SELECTOR) ??
-      document.querySelector<HTMLElement>(DECK_PILE_SELECTOR);
-    if (!pileEl || !hand) {
-      origin.current = null;
-      return;
-    }
-    const rect = pileEl.getBoundingClientRect();
-    const width = pileEl.offsetWidth;
-    const height = pileEl.offsetHeight;
-    origin.current = deckOrigin(
-      {
-        left: rect.left + rect.width / 2 - width / 2,
-        top: rect.top + rect.height / 2 - height / 2,
-        width,
-        height,
-      },
-      hand
-    );
-  });
-  return origin;
-}
 
 /** A passed card's way out: a small hop, then off the bottom of the screen, turning. */
 const THROW = {
@@ -167,9 +100,6 @@ function useDrawnCards(player: Player): ReadonlySet<string> {
 }
 
 const ignoreTap = () => {};
-
-/** The name under each hand button: the same type as the deck pile's "Deck" caption. */
-const HAND_LABEL_CLASS = 'text-sm text-text font-body';
 
 /** The shared look of the two round buttons beside the hand. */
 function handButtonClass(nudged: boolean): string {
@@ -482,9 +412,6 @@ const ActiveCardDisplay: React.FC<ActiveCardDisplayProps> = ({
   const { haptics } = useHaptics();
   const passesId = useId();
   const drawn = useDrawnCards(currentPlayer);
-  // The top card's box: the hand's resting place, which the deal from the deck is measured to.
-  const topRef = useRef<HTMLDivElement | null>(null);
-  const origin = useDeckOrigin(topRef);
   // The card just passed, shown falling away. Presentation only: the engine has already
   // discarded it, in one commit, so the daily save never sees a pass in flight.
   const [thrown, setThrown] = useState<HistoricalEvent | null>(null);
@@ -509,26 +436,59 @@ const ActiveCardDisplay: React.FC<ActiveCardDisplayProps> = ({
     haptics.medium();
     onPass();
   };
-  /** A drawn card deals in; any other card new to a slot fades in or steps up, as on a swap. */
+  /** A drawn card rises in; any other card new to a slot fades in or steps up, as on a swap. */
   const fanInitial = (name: string, depth: number) => {
     if (!settled.current) return false;
     return drawn.has(name) && !reduceMotion
-      ? arrivalPose(depth, origin.current)
+      ? arrivalPose(depth)
       : { ...fanPose(depth), opacity: 0 };
   };
   const topDrawn = drawn.has(activeCard.name) && !reduceMotion;
-  const topInitial = topDrawn
-    ? arrivalPose(0, origin.current)
-    : { x: FAN_STEP_PX, rotate: FAN_STEP_DEG };
+  const topInitial = topDrawn ? arrivalPose(0) : { x: FAN_STEP_PX, rotate: FAN_STEP_DEG };
   const cardNudgeClass = topCardNudgeClass(nudge);
   const fanned = currentPlayer.hand.slice(1, MAX_FAN_CARDS);
 
   return (
-    // Two cells of the bar's `hand-grid` (index.css): the square stack in the middle of the
-    // screen, and the swap and pass buttons in the space to its right, opposite the counter. The fan
+    // The three cells of the bar's `hand-grid` (index.css): Pass in the space on the left,
+    // the square stack in the middle of the screen, Cycle in the space on the right. The fan
     // spills out of the middle cell: its deepest card reaches 24px right, which `.hand-swap`
     // keeps the button clear of.
     <>
+      {/* Pass, on the hand's left, and Cycle, on its right: beside the card, never on it, so
+          they cover neither art nor title. They were one above the other on the right, opposite
+          a deck pile; the maintainer took the pile out and put one button each side. Pass is the
+          one on the left: it cannot be undone, and the left is the side away from a right
+          thumb. 48px each. Each is named under it, in one muted type (`HAND_LABEL_CLASS`): a
+          returning player had no way to tell what the new button did. The names are hidden
+          from a screen reader, which has each button's own label. */}
+      <div
+        data-testid="hand-pass"
+        className="hand-pass flex flex-col items-center gap-1 pointer-events-auto"
+      >
+        {/* The ring and the badge are siblings of the button, not children, so a disabled
+            button's dimming does not take them with it. */}
+        <div className="relative flex">
+          <button
+            onClick={pass}
+            disabled={!canPass}
+            className={handButtonClass(passNudge)}
+            aria-label="Pass this card"
+            aria-describedby={passesId}
+          >
+            <SkipForward
+              className={`w-[22px] h-[22px] ${passNudge ? 'text-white' : 'text-text'}`}
+            />
+          </button>
+          <PassStatus player={currentPlayer} nudged={passNudge} still={reduceMotion === true} />
+          <span id={passesId} className="sr-only">
+            {passStatus(passes, PASS_STREAK - passProgress(currentPlayer.placementHistory))}
+          </span>
+        </div>
+        <span aria-hidden className={HAND_LABEL_CLASS}>
+          Pass
+        </span>
+      </div>
+
       <div className="relative flex items-center pointer-events-auto">
         {/* The rest of the hand, peeking out behind the top card. Keyed by card, so on a swap
               each one glides forward a place; the card that was on top fades in at the back. */}
@@ -550,7 +510,7 @@ const ActiveCardDisplay: React.FC<ActiveCardDisplayProps> = ({
         {/* Top card (active, draggable). The hint's bob goes on this wrapper, not the drag
               handle: dnd-kit measures the activator node. The shuffle goes on a wrapper of its
               own inside it, because the hint animates this one's transform in CSS. */}
-        <div ref={topRef} className={`relative z-[5] ${cardNudgeClass}`}>
+        <div className={`relative z-[5] ${cardNudgeClass}`}>
           <motion.div
             key={activeCard.name}
             initial={settled.current ? topInitial : false}
@@ -591,59 +551,27 @@ const ActiveCardDisplay: React.FC<ActiveCardDisplayProps> = ({
         <HandBadge count={currentPlayer.hand.length} />
       </div>
 
-      {/* Pass and, below it, Cycle: beside the card, never on it, so they cover neither art nor
-          title. 48px each: at 44px and 12px apart a thumb landed between them, or on the wrong
-          one. Pass is the upper one: it cannot be undone, so it sits further from a resting
-          thumb than Cycle, which can. Each is named under it, in the type of the "Deck"
-          caption opposite: a returning player had no way to tell what the new button did. The
-          names are hidden from a screen reader, which has each button's own label. */}
-      <div className="hand-swap flex flex-col items-center justify-center gap-3 pointer-events-auto">
-        <div className="flex flex-col items-center gap-1">
-          {/* The ring and the badge are siblings of the button, not children, so a disabled
-              button's dimming does not take them with it. */}
-          <div className="relative flex">
-            <button
-              onClick={pass}
-              disabled={!canPass}
-              className={handButtonClass(passNudge)}
-              aria-label="Pass this card"
-              aria-describedby={passesId}
-            >
-              <SkipForward
-                className={`w-[22px] h-[22px] ${passNudge ? 'text-white' : 'text-text'}`}
-              />
-            </button>
-            <PassStatus player={currentPlayer} nudged={passNudge} still={reduceMotion === true} />
-            <span id={passesId} className="sr-only">
-              {passStatus(passes, PASS_STREAK - passProgress(currentPlayer.placementHistory))}
-            </span>
-          </div>
-          <span aria-hidden className={HAND_LABEL_CLASS}>
-            Pass
-          </span>
-        </div>
-
-        <div className="flex flex-col items-center gap-1">
-          <button
-            onClick={cycle}
-            disabled={!canCycle}
-            className={handButtonClass(cycleNudge)}
-            aria-label="Cycle to next card"
+      <div
+        data-testid="hand-swap"
+        className="hand-swap flex flex-col items-center gap-1 pointer-events-auto"
+      >
+        <button
+          onClick={cycle}
+          disabled={!canCycle}
+          className={handButtonClass(cycleNudge)}
+          aria-label="Cycle to next card"
+        >
+          <motion.span
+            className="flex"
+            animate={{ rotate: turns * 180 }}
+            transition={{ type: 'spring', stiffness: 400, damping: 30 }}
           >
-            <motion.span
-              className="flex"
-              animate={{ rotate: turns * 180 }}
-              transition={{ type: 'spring', stiffness: 400, damping: 30 }}
-            >
-              <RefreshCw
-                className={`w-[22px] h-[22px] ${cycleNudge ? 'text-white' : 'text-text'}`}
-              />
-            </motion.span>
-          </button>
-          <span aria-hidden className={HAND_LABEL_CLASS}>
-            Cycle
-          </span>
-        </div>
+            <RefreshCw className={`w-[22px] h-[22px] ${cycleNudge ? 'text-white' : 'text-text'}`} />
+          </motion.span>
+        </button>
+        <span aria-hidden className={HAND_LABEL_CLASS}>
+          Cycle
+        </span>
       </div>
     </>
   );

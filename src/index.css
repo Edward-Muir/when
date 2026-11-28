@@ -94,9 +94,8 @@ body {
   .hand-bar {
     height: calc(var(--hand-card) + 8px - var(--hand-overlap) + env(safe-area-inset-bottom));
   }
-  /* What sits in the hand bar: the hand card in the middle of the screen, the counter centred
-     in the space on its left and the swap button in the space on its right. The middle column
-     is the card's width whether or not there is a card, so the counter never moves. Capped at
+  /* What sits in the hand bar: the hand card in the middle of the screen, the pass button
+     centred in the space on its left and the swap button in the space on its right. Capped at
      a phone's width so that on a wide screen the three stay a group; the bar around it stays
      full width because the bar is the `bottom-bar-zone` drop target. */
   .hand-grid {
@@ -119,14 +118,17 @@ body {
   .hand-grid .hand-swap {
     justify-self: stretch;
     padding-left: 30px;
+  }
+  /* Pass, in the left column, is centred in all of it: there is no fan on that side. */
+  .hand-grid .hand-pass,
+  .hand-grid .hand-swap {
     /* Above the hand's cards (the top one is z-5, a passed one in flight z-6), so a card
-       dealt in or thrown out passes under the buttons and never over the pass count. */
+       rising in or thrown out passes under the buttons and never over the pass count. */
     position: relative;
     z-index: 7;
     /* Down by the hand card's overlap. The grid's row is the card's height and the card stands
        `--hand-overlap` over the bar's top edge, so a column centred on the card sat that much
-       too high in the bar: the pass count nearly touched the line while the space under
-       "Cycle" went spare. This centres the buttons in the bar itself. */
+       too high in the bar. This centres the buttons in the bar itself. */
     top: var(--hand-overlap);
   }
   /* Below 360px the column is narrower than the padding plus a 44px button (73px at 320), so
@@ -431,11 +433,9 @@ body {
   --hand-card: 174px;
   /* How far the hand card stands above the hand bar's top edge (see `.hand-bar`). */
   --hand-overlap: 8px;
-  /* The Pass and Swap buttons beside the hand, and a card of the deck pile opposite them. Both
-     are a size up from the 44px and 40px they began at: the buttons were close enough to tap
-     the wrong one, and the pile is meant to be about as wide as the counters above it. */
+  /* The Pass and Swap buttons either side of the hand. A size up from the 44px they began
+     at, when they were one above the other and close enough to tap the wrong one. */
   --hand-button: 48px;
-  --pile-card: 56px;
   --board-card: 280px; /* Card.tsx, size="landscape", sm: */
   --board-col: calc(var(--board-gutter) + var(--board-gap) + var(--board-card)); /* 388px */
   --board-inset: calc(50% - var(--board-col) / 2);
@@ -447,7 +447,6 @@ body {
 @media (max-width: 359px) {
   :root {
     --hand-button: 44px;
-    --pile-card: 40px;
   }
 }
 

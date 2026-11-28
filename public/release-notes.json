@@ -1,6 +1,9 @@
 {
   "documentedFrom": "1.24.0",
-  "unreleased": ["The hand now shows how many cards it holds on a small badge."],
+  "unreleased": [
+    "The hand now shows how many cards it holds on a small badge.",
+    "The hand bar is simpler, with Pass on the left, Cycle on the right and the counters up top."
+  ],
   "releases": [
     {
       "version": "1.42.0",
