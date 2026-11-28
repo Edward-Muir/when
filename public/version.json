@@ -1,8 +1,8 @@
 {
-  "version": "1.42.0",
-  "date": "2026-11-27",
+  "version": "1.43.0",
+  "date": "2026-11-28",
   "notes": [
-    "The next card now arrives while a placed card is still landing.",
-    "The cards in hand are slightly smaller, to give the buttons beside them more room."
+    "The hand now shows how many cards it holds on a small badge.",
+    "The hand bar is simpler, with Pass on the left, Cycle on the right and the counters up top."
   ]
 }

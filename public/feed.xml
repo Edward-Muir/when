@@ -5,8 +5,15 @@
     <link>https://play-when.com</link>
     <description>Version releases and updates for When? - The Timeline Game</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 16:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:18:49 GMT</lastBuildDate>
     <atom:link href="https://play-when.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When? v1.43.0</title>
+      <link>https://play-when.com</link>
+      <guid isPermaLink="false">when-v1.43.0</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<h3>Features</h3><br/><br/><ul><li>**hand:** take the deck pile out of the hand bar and put Pass and Cycle either side (<a href="https://github.com/Edward-Muir/when/issues/161">#161</a>) (<a href="https://github.com/Edward-Muir/when/commit/ebb359d0cb8430b63d8b8fb3b69534efefbc8926">ebb359d</a>)</li></ul>]]></description>
+    </item>
     <item>
       <title>When? v1.42.0</title>
       <link>https://play-when.com</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="false">when-v1.34.0</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<h3>Features</h3><br/><br/><ul><li>**avatars:** player portraits and an avatar picker for the daily leaderboard (<a href="https://github.com/Edward-Muir/when/issues/82">#82</a>) (<a href="https://github.com/Edward-Muir/when/commit/2de69fabc02d358f9c6a6f9312ea72ddc3b1b1a2">2de69fa</a>)</li></ul>]]></description>
-    </item>
-    <item>
-      <title>When? v1.33.2</title>
-      <link>https://play-when.com</link>
-      <guid isPermaLink="false">when-v1.33.2</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<h3>Bug Fixes</h3><br/><br/><ul><li>**art:** new artwork for 44 cards found by the art audit (<a href="https://github.com/Edward-Muir/when/issues/81">#81</a>) (<a href="https://github.com/Edward-Muir/when/commit/dcdbc5d16fb88499b7bddf349d5868a447dc0f26">dcdbc5d</a>)</li></ul>]]></description>
     </item>
   </channel>
 </rss>
