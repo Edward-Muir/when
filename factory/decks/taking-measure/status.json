@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T14:09:40.942Z",
+  "updated_at": "2026-11-29T14:13:26.525Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-11-29T13:08:12.572Z"
     },
     "mohs-hardness-scale": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "069c575c5dbb9f2ee28f7ccc0dade755201b5d9482ee4fab09a4676889837344",
+      "updated_at": "2026-11-29T14:13:26.525Z"
     },
     "clement-defines-calorie": {
       "state": "pending",
