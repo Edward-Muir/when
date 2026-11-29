@@ -105,17 +105,26 @@ function release({ token, force = false, file = LOCK_FILE } = {}) {
  * Restart the clock on a held lock, for a long stage such as authoring. `stage` renames it:
  * `start.js auto` takes the lock before it knows which stage it will run.
  */
-function refresh({ token, stage, file = LOCK_FILE, now = Date.now() } = {}) {
+function refresh({ token, stage, deck, file = LOCK_FILE, now = Date.now() } = {}) {
   const existing = read(file);
   if (!existing || existing.token !== token) return { ok: false, holder: existing };
-  const lock = { ...existing, ...(stage ? { stage } : {}), at: new Date(now).toISOString() };
+  const lock = {
+    ...existing,
+    ...(stage ? { stage } : {}),
+    ...(deck ? { deck } : {}),
+    at: new Date(now).toISOString(),
+  };
   fs.writeFileSync(file, JSON.stringify(lock, null, 2) + '\n');
   return { ok: true, lock };
 }
 
 const OUTCOMES = ['ok', 'blocked', 'failed', 'quota'];
 
-/** `{stage: {at, outcome}}`: the last run of each stage, kept outside git beside the lock. */
+/**
+ * `{stage: {at, outcome, deck?}, decks: {deck: {stage: {at, outcome}}}}`: the last run of each
+ * stage, and of each stage on each deck, kept outside git beside the lock. The per-deck record
+ * is what lets one deck's broken ship back off without holding up the next deck's.
+ */
 function readRunLog(file = RUN_LOG) {
   try {
     return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -124,10 +133,15 @@ function readRunLog(file = RUN_LOG) {
   }
 }
 
-function recordRun({ stage, outcome, file = RUN_LOG, now = Date.now() }) {
+function recordRun({ stage, outcome, deck, file = RUN_LOG, now = Date.now() }) {
   if (!OUTCOMES.includes(outcome)) throw new Error(`outcome must be one of ${OUTCOMES.join(', ')}`);
   const log = readRunLog(file);
-  log[stage] = { at: new Date(now).toISOString(), outcome };
+  const at = new Date(now).toISOString();
+  log[stage] = deck ? { at, outcome, deck } : { at, outcome };
+  if (deck) {
+    log.decks = log.decks ?? {};
+    log.decks[deck] = { ...(log.decks[deck] ?? {}), [stage]: { at, outcome } };
+  }
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, JSON.stringify(log, null, 2) + '\n');
   return log;
