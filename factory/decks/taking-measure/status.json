@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T14:13:26.525Z",
+  "updated_at": "2026-11-29T14:17:09.098Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-11-29T14:13:26.525Z"
     },
     "clement-defines-calorie": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fc3da4f06f5e49c553d415aba9aeb81128fe432a8817c7f4549037410e308838",
+      "updated_at": "2026-11-29T14:17:09.098Z"
     },
     "british-imperial-gallon": {
       "state": "pending",
