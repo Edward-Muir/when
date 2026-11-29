@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Player, PlacementResult } from '../types';
+import { Player } from '../types';
 import { Users, Ruler, Zap } from 'lucide-react';
 import { getStreakFeedback } from '../utils/streakFeedback';
 import { GameHintKey } from '../utils/playerStorage';
@@ -128,36 +128,19 @@ const PlayerInfo: React.FC<PlayerInfoProps> = ({ players, currentPlayerIndex }) 
   );
 };
 
-// Enlarged hand icon for compact game info display
-const HandCardsIconLarge: React.FC<{ count: number }> = ({ count }) => (
-  <div className="relative w-10 h-10">
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-      className="w-10 h-10 text-accent"
-    >
-      <HandCardFan count={count} />
-    </svg>
-    <span
-      className={`absolute inset-0 flex items-center justify-center text-sm font-bold ${
-        // No card behind it at zero, so match the counters alongside; the shadow only
-        // exists to lift the number off a card.
-        count === 0 ? 'text-text-muted' : 'text-white drop-shadow-md'
-      }`}
-    >
-      {count}
-    </span>
-  </div>
-);
-
-// Streak lightning bolt indicator
+/**
+ * The streak, beside the timeline counter. Always there, from 0: it was hidden at zero for a
+ * while, and the maintainer put it back, because a counter that comes and goes shifts the row
+ * each time and is one more thing moving in the bar. The pop on a new number stays.
+ */
 const StreakBolt: React.FC<{ streak: number }> = ({ streak }) => {
   const config = getStreakFeedback(streak);
 
   return (
-    <div className={`flex items-center gap-1 ${config.boltColorClass}`}>
+    <div
+      data-testid="streak-counter"
+      className={`flex items-center gap-1 ${config.boltColorClass}`}
+    >
       <motion.div
         key={streak}
         initial={{ scale: 1.3 }}
@@ -165,86 +148,71 @@ const StreakBolt: React.FC<{ streak: number }> = ({ streak }) => {
         transition={{ type: 'spring', stiffness: 400, damping: 15 }}
         className={`flex items-center gap-0.5 ${config.boltAnimationClass}`}
       >
-        <Zap className={`w-3.5 h-3.5 ${config.boltFilled ? 'fill-current' : ''}`} />
-        <span className="font-mono text-xs font-bold">{streak}</span>
+        <Zap className={`w-4 h-4 ${config.boltFilled ? 'fill-current' : ''}`} />
+        <span className="font-mono text-sm font-bold">{streak}</span>
       </motion.div>
     </div>
   );
 };
 
-// Compact game info for the bottom bar
-interface GameInfoCompactProps {
-  currentPlayer: Player;
-  isMultiplayer: boolean;
+interface GameCountersProps {
   timelineLength: number;
-  onStatsClick?: () => void;
   currentStreak?: number;
-  /** The onboarding hint on screen: `stats` glows this counter. */
+  onStatsClick?: () => void;
+  /** The onboarding hint on screen: `stats` glows the counters. */
   nudge?: GameHintKey | null;
-  /** The placement currently animating, or null once it has settled. Lets a miss lead. */
-  placementInFlight?: PlacementResult | null;
+  /** Game over shows nothing here. A prop, so `Game` needs no branch for it. */
+  hidden?: boolean;
+  /** With more than one player there are no counters, only whose turn it is. */
+  players?: Player[];
+  currentPlayerIndex?: number;
 }
 
-export const GameInfoCompact: React.FC<GameInfoCompactProps> = ({
-  currentPlayer,
-  isMultiplayer,
+/**
+ * The timeline length and the streak, on one line: the button that opens the stats. It sits
+ * in the top-left corner under the theme (`GameHud`). It was in the hand bar, left of the
+ * hand, until the pass joined the bar and the maintainer found the bar busy; up here it is
+ * still one glance away and the bar holds only the hand and its two buttons.
+ *
+ * In multiplayer it is the current player's name instead, as it was in the bar.
+ */
+export const GameCounters: React.FC<GameCountersProps> = ({
   timelineLength,
-  onStatsClick,
   currentStreak = 0,
+  onStatsClick,
   nudge = null,
-  placementInFlight = null,
+  hidden = false,
+  players = [],
+  currentPlayerIndex = 0,
 }) => {
-  const showTimelineStats = !isMultiplayer;
-
-  // A miss is decided at the red flash, but the hand does not actually shrink until the
-  // tombstone has finished travelling to its true slot, 1.3-2.1s later (the stage-3
-  // timeout in useWhenGame's placeCard). Lead the state so the card leaves this counter
-  // with the flash, like the streak bolt beside it already does. The caller nulls this
-  // prop in the same setState that commits the shrunken hand, so the lead is withdrawn on
-  // the exact tick it stops being one — the number never double-counts or flickers.
-  const missInFlight = placementInFlight !== null && !placementInFlight.success;
-  const cardsLeft = Math.max(0, currentPlayer.hand.length - (missInFlight ? 1 : 0));
+  if (hidden) return null;
+  if (players.length > 1) {
+    return (
+      <span data-testid="turn-name" className="font-body text-sm font-medium text-text">
+        {players.at(currentPlayerIndex)?.name}
+      </span>
+    );
+  }
   // `bg-border` is not decoration: the button is transparent, and `animate-hint-glow` is
   // transform and filter only, so without a surface to swell there is nothing to see.
   const nudgeClass = nudge === 'stats' ? 'animate-hint-glow bg-border' : '';
 
-  const content = (
-    <>
-      {/* Player name (if multiplayer) */}
-      {isMultiplayer && (
-        <span className="text-sm font-medium text-text font-body">{currentPlayer.name}</span>
-      )}
-
-      {/* Hand count with enlarged icon */}
-      <HandCardsIconLarge count={cardsLeft} />
-      <span className="text-sm text-text font-body">cards left</span>
-
-      {/* Timeline stats + streak for single-player */}
-      {showTimelineStats && (
-        <div className="flex items-center gap-2 text-xs text-text-muted font-body">
-          <div className="flex items-center gap-1">
-            <Ruler className="w-3.5 h-3.5" />
-            <span className="font-mono">{timelineLength}</span>
-          </div>
-          <StreakBolt streak={currentStreak} />
-        </div>
-      )}
-    </>
+  // Every `button` is at least 44px tall (index.css), which is what makes one short row a
+  // fair touch target; the negative margins give that height back to the layout around it.
+  // `pointer-events-auto` because the HUD it sits in ignores the pointer.
+  return (
+    <button
+      onClick={onStatsClick}
+      aria-label={`Game stats: ${timelineLength} in the timeline, streak ${currentStreak}`}
+      className={`pointer-events-auto -mx-2 -my-2.5 flex items-center justify-center gap-2.5 rounded-md px-2 font-body text-sm text-text-muted transition-colors active:bg-border cursor-pointer ${nudgeClass}`}
+    >
+      <span data-testid="timeline-counter" className="flex items-center gap-1">
+        <Ruler className="w-4 h-4" />
+        <span className="font-mono">{timelineLength}</span>
+      </span>
+      <StreakBolt streak={currentStreak} />
+    </button>
   );
-
-  // Wrap in tappable button for single-player
-  if (showTimelineStats) {
-    return (
-      <button
-        onClick={onStatsClick}
-        className={`flex flex-col items-center gap-0.5 px-2 py-1 -mx-2 rounded-md hover:bg-border/50 active:bg-border transition-colors cursor-pointer ${nudgeClass}`}
-      >
-        {content}
-      </button>
-    );
-  }
-
-  return <div className="flex flex-col items-center gap-0.5">{content}</div>;
 };
 
 export default PlayerInfo;

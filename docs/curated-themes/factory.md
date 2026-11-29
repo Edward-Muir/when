@@ -73,7 +73,9 @@ Today each curated theme is built by hand across several sessions:
 
 Each run ends with `status.js unlock --outcome ok|blocked|failed|quota`. The outcome goes to a run log, `../when-images/factory-runs.json`, outside git.
 
-- A stage whose last run ended `blocked` or `failed` is skipped for 6 hours, so one broken stage can't take every run. Chrome signed out is one example; a merge conflict is another, and `start.js` logs that one itself.
+- A run that ended `blocked` or `failed` backs off for 6 hours, so one broken stage can't take every run. Chrome signed out is one example; a merge conflict is another, and `start.js` logs that one itself.
+- **The backoff belongs to the deck, not the stage** (2026-11-29). From 23 to 29 November Material World failed ship on one test every 6 hours, ship always took the oldest deck, so Civil Rights sat ready behind it for six days, and the two filled the in-flight cap, so nothing was authored either. The lock now names its deck, `unlock` records the outcome against it (`decks` in the run log), and `pickDeck` passes over a deck in backoff to the next one with work. Health and schedule have no deck and still back off as a whole.
+- **Work left in the clone is stashed, never wiped** (2026-11-29). On 2026-11-28 a fix built by hand in the clone was destroyed by the next hourly run's reset. `start.js` now stashes uncommitted changes and branches unpushed commits first (`rescueWork`), and reports it as `rescued`. Factory changes belong in another checkout all the same.
 - **Except the art batch** (`NO_BACKOFF` in `config.js`; Edward, 2026-10-21). Gemini's outages pass within the hour, so a blocked art batch is tried again on the next run. On 2026-10-21 Gemini stopped answering for an afternoon: the 6-hour wait cost more than retrying would have. The cost is that during a long outage every run goes to art, and author waits.
 - An art batch that hit Gemini's daily cap is skipped until the next local day.
 - Naming a stage forces it and ignores the backoff: "Run the deck-factory skill, stage: qc" in an ordinary session in the clone. That is for debugging and manual runs.
@@ -325,7 +327,7 @@ Takes the first `queued` theme in `backlog.json` that has no branch on origin, s
 2. **Reconcile.** New agent `.claude/agents/deck-reconciler.md` (Sonnet, full read access).
    - Matches beats by year and name, the `english-civil-war-aftermath` trap.
    - **Reuses an existing card only when it names essentially the same event**: the same thing, in the same year. Everything else is written new per the `add-events` skill. The reconcile never adds a beat the spine didn't write, and never swaps a beat for a catalogue card because one is handy.
-   - Cuts the deck to **exactly 30 cards** against the gates in `scripts/theme-gap.js`: size 30, at least 5 band-0 footholds, no two cards in the same year, and no bunching (below). A failed gate is fixed from the spine's own spares, never from the catalogue.
+   - Cuts the deck to **exactly 30 cards** against the gates in `scripts/theme-gap.js`: size 30, at least 7 band-0 footholds (publish needs 5; the headroom absorbs later decks moving the band line), no two cards in the same year, and no bunching (below). A failed gate is fixed from the spine's own spares, never from the catalogue.
    - **Overlap gate:** at most 4 cards shared with any single earlier theme, checked by `theme-gap.js --overlap <id>`. The earlier themes are `publish-inputs.md`, merged factory decks (`factory/decks/*/deck.json`), decks still on their branches, and the live calendar, 42 themes today.
    - Writes `deck.json` (the 30), `new-events.json` (the new records) and `reconcile.json` (every beat's decision, and why for each reuse and cut). If the gates can't be met, it writes `skip.json` instead: the theme is marked `skipped`, and a small PR carries that to main.
 3. **Fact check.** New agent `.claude/agents/deck-fact-checker.md` (Sonnet, WebSearch).

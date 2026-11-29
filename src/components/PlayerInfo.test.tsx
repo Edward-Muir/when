@@ -1,9 +1,7 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
-import { GameInfoCompact } from './PlayerInfo';
-import { HistoricalEvent, PlacementResult, Player } from '../types';
-
-type InFlight = { placementInFlight: PlacementResult | null };
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import PlayerInfo, { GameCounters } from './PlayerInfo';
+import { HistoricalEvent, Player } from '../types';
 
 // jsdom has no matchMedia; framer's useReducedMotion reads it.
 beforeEach(() => {
@@ -29,6 +27,7 @@ const card = (i: number): HistoricalEvent => ({
   category: 'science',
   description: 'A thing that happened',
   difficulty: 'medium',
+  image_url: `https://res.cloudinary.com/dscb8inz1/image/upload/v1/events/event-${i}.png`,
 });
 
 const playerWithHand = (size: number): Player => ({
@@ -39,63 +38,103 @@ const playerWithHand = (size: number): Player => ({
   placementHistory: [],
 });
 
-const placement = (success: boolean): PlacementResult => ({
-  success,
-  event: card(0),
-  correctPosition: 0,
-  attemptedPosition: 1,
+const renderCounters = (props: Partial<React.ComponentProps<typeof GameCounters>> = {}) =>
+  render(<GameCounters timelineLength={99} currentStreak={42} {...props} />);
+
+describe('the game counters', () => {
+  it('show the timeline length and the streak on one line', () => {
+    renderCounters();
+    const row = screen.getByRole('button');
+    expect(within(row).getByTestId('timeline-counter')).toHaveTextContent('99');
+    expect(within(row).getByTestId('streak-counter')).toHaveTextContent('42');
+    expect(row).toHaveClass('flex', 'items-center');
+    expect(row).not.toHaveClass('flex-col');
+  });
+
+  // It was hidden at zero once; a counter that comes and goes moves the row about.
+  it('show the streak from the start, at zero', () => {
+    renderCounters({ currentStreak: 0 });
+    expect(screen.getByTestId('streak-counter')).toHaveTextContent('0');
+    expect(screen.getByTestId('timeline-counter')).toBeInTheDocument();
+  });
+
+  it('show the streak as it grows', () => {
+    renderCounters({ currentStreak: 1 });
+    expect(screen.getByTestId('streak-counter')).toHaveTextContent('1');
+  });
+
+  it('open the stats, and say what they hold to a screen reader', () => {
+    const onStatsClick = jest.fn();
+    renderCounters({ onStatsClick });
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Game stats: 99 in the timeline, streak 42' })
+    );
+    expect(onStatsClick).toHaveBeenCalledTimes(1);
+  });
+
+  it('glow for the stats hint', () => {
+    renderCounters({ nudge: 'stats' });
+    expect(screen.getByRole('button')).toHaveClass('animate-hint-glow', 'bg-border');
+  });
+
+  // They sit in the HUD, which ignores the pointer everywhere else.
+  it('take the pointer themselves', () => {
+    renderCounters();
+    expect(screen.getByRole('button')).toHaveClass('pointer-events-auto');
+  });
+
+  it('render nothing at game over', () => {
+    const { container } = renderCounters({ hidden: true });
+    expect(container).toBeEmptyDOMElement();
+  });
+
+  it('give way to the name of whoever’s turn it is in multiplayer', () => {
+    const second = { ...playerWithHand(5), id: 1, name: 'Player 2' };
+    renderCounters({ players: [playerWithHand(5), second], currentPlayerIndex: 1 });
+    expect(screen.queryByRole('button')).toBeNull();
+    expect(screen.getByTestId('turn-name')).toHaveTextContent('Player 2');
+  });
+
+  it('name nobody in a single-player game', () => {
+    renderCounters({ players: [playerWithHand(5)], currentPlayerIndex: 0 });
+    expect(screen.queryByTestId('turn-name')).toBeNull();
+    expect(screen.getByRole('button')).toBeInTheDocument();
+  });
 });
 
-const renderWithHand = (size: number, animation: Partial<InFlight> = {}) =>
-  render(
-    <GameInfoCompact
-      currentPlayer={playerWithHand(size)}
-      isMultiplayer={false}
-      // Distinct from any hand size under test, and from each other: the hand count, the
-      // timeline length and the streak all render as bare text in this widget.
-      timelineLength={99}
-      currentStreak={42}
-      {...animation}
-    />
-  );
+// The fan is still drawn by the players list (the default export), one small icon a player.
+describe('the hand fan icon', () => {
+  const renderList = (size: number) =>
+    render(
+      <PlayerInfo
+        players={[playerWithHand(size)]}
+        currentPlayerIndex={0}
+        turnNumber={1}
+        roundNumber={1}
+      />
+    );
+  const fannedCards = () => screen.getAllByTestId('hand-card');
 
-const fannedCards = () => screen.getAllByTestId('hand-card');
-
-describe('GameInfoCompact hand counter', () => {
   it.each([1, 2, 3, 4, 5])('draws one card per card in hand (%i)', (size) => {
-    renderWithHand(size);
+    renderList(size);
     expect(fannedCards()).toHaveLength(size);
     expect(screen.getByText(String(size))).toBeInTheDocument();
   });
 
   it('caps the fan at five cards but still shows the true count', () => {
-    renderWithHand(7);
+    renderList(7);
     expect(fannedCards()).toHaveLength(5);
     expect(screen.getByText('7')).toBeInTheDocument();
   });
 
   it('draws no cards when the hand empties', () => {
-    renderWithHand(0);
+    renderList(0);
     // queryAllByTestId, not the getAllByTestId helper: that one throws on zero matches.
     expect(screen.queryAllByTestId('hand-card')).toHaveLength(0);
   });
 
-  it('mutes the number when there is no card behind it', () => {
-    renderWithHand(0);
-    const zero = screen.getByText('0');
-    expect(zero).toHaveClass('text-text-muted');
-    expect(zero).not.toHaveClass('text-white');
-  });
-
-  it('keeps the number light while it sits on a card', () => {
-    renderWithHand(3);
-    const three = screen.getByText('3');
-    expect(three).toHaveClass('text-white');
-    expect(three).not.toHaveClass('text-text-muted');
-  });
-
   it('keeps the whole fan inside the 24x24 viewBox', () => {
-    renderWithHand(5);
+    renderList(5);
     const halfStroke = 0.75;
 
     fannedCards().forEach((rect) => {
@@ -113,31 +152,5 @@ describe('GameInfoCompact hand counter', () => {
       expect(12 - halfHeight).toBeGreaterThanOrEqual(0);
       expect(12 + halfHeight).toBeLessThanOrEqual(24);
     });
-  });
-});
-
-describe('GameInfoCompact leads a miss', () => {
-  it('drops a card as soon as the miss animation starts', () => {
-    renderWithHand(5, { placementInFlight: placement(false) });
-    expect(fannedCards()).toHaveLength(4);
-    expect(screen.getByText('4')).toBeInTheDocument();
-  });
-
-  it('does not lead a correct placement', () => {
-    renderWithHand(5, { placementInFlight: placement(true) });
-    expect(fannedCards()).toHaveLength(5);
-    expect(screen.getByText('5')).toBeInTheDocument();
-  });
-
-  it('stops leading once the animation settles and the hand has really shrunk', () => {
-    renderWithHand(4, { placementInFlight: null });
-    expect(fannedCards()).toHaveLength(4);
-    expect(screen.getByText('4')).toBeInTheDocument();
-  });
-
-  it('shows the empty-hand state while the last card is still travelling', () => {
-    renderWithHand(1, { placementInFlight: placement(false) });
-    expect(screen.queryAllByTestId('hand-card')).toHaveLength(0);
-    expect(screen.getByText('0')).toHaveClass('text-text-muted');
   });
 });

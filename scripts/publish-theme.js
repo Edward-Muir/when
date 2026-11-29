@@ -32,6 +32,7 @@ const { introProblems } = require('./themes/intro');
 
 /** Below this a theme is reported as clustered. Advisory: narrow-range themes are allowed. */
 const MIN_OCCUPIED_BINS = 6;
+/** scripts/theme-gap.js authors two above this, so catalogue growth doesn't sink a deck. */
 const MIN_BAND_ZERO = 5;
 
 function fail(message) {
