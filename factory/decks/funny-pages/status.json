@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:12:52.992Z",
+  "updated_at": "2026-11-29T20:15:58.201Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-11-29T20:12:52.992Z"
     },
     "max-and-moritz-published": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "467c6acdfc952ca017fba48ca1687ec82aadfae1b6747422b7ad2585376d69e9",
+      "updated_at": "2026-11-29T20:15:58.201Z"
     },
     "ally-sloper-debuts-in-judy": {
       "state": "pending",
