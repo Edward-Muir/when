@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:31:19.138Z",
+  "updated_at": "2026-11-29T20:37:41.629Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-11-29T20:31:19.138Z"
     },
     "a-mutt-daily-strip-debut": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fdf078bbc6667248f46db95389e41956a430a3cdb742d31f0515c5d7b6412368",
+      "updated_at": "2026-11-29T20:37:41.629Z"
     },
     "krazy-kat-own-daily-strip": {
       "state": "pending",
