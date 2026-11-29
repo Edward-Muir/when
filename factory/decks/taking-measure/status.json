@@ -1,9 +1,9 @@
 {
   "deck": "taking-measure",
   "name": "Taking Measure",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T17:07:06.742Z",
+  "updated_at": "2026-11-29T18:07:09.922Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-11-29T17:07:06.742Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-11-29T18:07:09.922Z"
     }
   ],
   "slugs": {
