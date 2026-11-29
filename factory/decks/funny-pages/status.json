@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:30:09.114Z",
+  "updated_at": "2026-11-29T22:33:27.150Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-11-29T22:30:09.114Z"
     },
     "fantastic-four-first-issue": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4cb3174caa4138b583217507bee09deb27579113092da38e798184a10545e64c",
+      "updated_at": "2026-11-29T22:33:27.150Z"
     },
     "spider-man-debuts-amazing-fantasy": {
       "state": "pending",
