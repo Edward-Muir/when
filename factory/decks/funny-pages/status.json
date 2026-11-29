@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:43:05.687Z",
+  "updated_at": "2026-11-29T20:55:55.921Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-11-29T20:43:05.687Z"
     },
     "rupert-bear-first-adventure": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5a365331333000855ab887d9c5b69a2830617a896f306994eee6c6204d161a3a",
+      "updated_at": "2026-11-29T20:55:55.921Z"
     },
     "little-orphan-annie-strip-debut": {
       "state": "pending",
