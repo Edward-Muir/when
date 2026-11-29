@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T14:45:11.948Z",
+  "updated_at": "2026-11-29T14:49:13.109Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-11-29T14:45:11.948Z"
     },
     "sorensen-ph-scale": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3fc18acdd39a06c83ba937d28ca873dedb4380674d3f4cb220522eeb077dfd9e",
+      "updated_at": "2026-11-29T14:49:13.109Z"
     },
     "decibel-unit-named": {
       "state": "pending",
