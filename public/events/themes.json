@@ -27387,7 +27387,10 @@
     "year": -2100,
     "category": "law",
     "description": "A Sumerian king declared that he had made a bronze grain measure and standardised the weights used for paying in silver.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iraq"
+    ]
   },
   {
     "name": "assyrian-bronze-lion-weights",
@@ -27395,7 +27398,10 @@
     "year": -726,
     "category": "commerce",
     "description": "Crouching bronze lions inscribed with the names of Assyrian kings served as official standards for weighing goods.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iraq"
+    ]
   },
   {
     "name": "hipparchus-star-magnitudes",
@@ -27403,7 +27409,10 @@
     "year": -129,
     "category": "science",
     "description": "A Greek astronomer is credited with sorting the visible stars into six classes, from the most brilliant to the faintest.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ]
   },
   {
     "name": "wang-mang-bronze-measure",
@@ -27411,7 +27420,10 @@
     "year": 9,
     "category": "invention",
     "description": "A Chinese usurper had an inscribed bronze vessel cast that combined five official units of volume in one master reference.",
-    "difficulty": "very-hard"
+    "difficulty": "very-hard",
+    "regions": [
+      "China"
+    ]
   },
   {
     "name": "charlemagne-new-pound",
@@ -27419,7 +27431,11 @@
     "year": 793,
     "category": "commerce",
     "description": "The Frankish ruler set a heavier pound for weighing silver, from which two hundred and forty pennies were to be reckoned.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Germany"
+    ]
   },
   {
     "name": "king-edgar-one-measure",
@@ -27427,7 +27443,10 @@
     "year": 959,
     "category": "law",
     "description": "An English royal law demanded a single coinage and one set of weights and measures, matching those observed at Winchester.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "inch-three-barleycorns",
@@ -27435,7 +27454,10 @@
     "year": 1324,
     "category": "law",
     "description": "English royal rules defined a small unit of length as three round, dry grains of barley laid end to end.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "england-statute-mile",
@@ -27443,7 +27465,10 @@
     "year": 1593,
     "category": "law",
     "description": "An Act of Parliament laid down that this English unit of distance should contain eight furlongs.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "watt-defines-horsepower",
@@ -27451,7 +27476,10 @@
     "year": 1782,
     "category": "science",
     "description": "To show what his steam engines could do, a Scottish engineer worked out how much work a draught horse manages each minute.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "beaufort-wind-scale",
@@ -27459,7 +27487,10 @@
     "year": 1805,
     "category": "science",
     "description": "A British naval officer graded the strength of the wind by its effect on the sails of a warship.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "mohs-hardness-scale",
@@ -27467,7 +27498,10 @@
     "year": 1812,
     "category": "science",
     "description": "A German mineralogist ordered ten minerals, from talc to diamond, according to which of them could scratch which.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Austria"
+    ]
   },
   {
     "name": "clement-defines-calorie",
@@ -27475,7 +27509,10 @@
     "year": 1819,
     "category": "science",
     "description": "A French chemist lecturing on heat engines named a unit for the energy needed to warm a kilogram of water by one degree.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "british-imperial-gallon",
@@ -27483,7 +27520,10 @@
     "year": 1824,
     "category": "law",
     "description": "Parliament swept away rival wine, ale and corn measures in favour of one gallon, defined by the weight of water it holds.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "quetelet-body-mass-formula",
@@ -27491,7 +27531,10 @@
     "year": 1832,
     "category": "science",
     "description": "A Belgian statistician studying the average man linked weight to height squared, the basis of what became the body mass index.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Belgium"
+    ]
   },
   {
     "name": "kelvin-absolute-scale",
@@ -27499,7 +27542,10 @@
     "year": 1848,
     "category": "science",
     "description": "William Thomson argued for a temperature scale that would not depend on the behaviour of any particular substance.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "metre-convention-signed",
@@ -27507,7 +27553,10 @@
     "year": 1875,
     "category": "diplomacy",
     "description": "Delegates meeting in Paris agreed to fund a permanent international bureau to look after standards of weights and measures.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "volt-and-ohm-made-official",
@@ -27515,7 +27564,10 @@
     "year": 1881,
     "category": "science",
     "description": "An international congress of electricians in Paris agreed on common units for electrical pressure, resistance and current.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "sorensen-ph-scale",
@@ -27523,7 +27575,10 @@
     "year": 1909,
     "category": "science",
     "description": "A chemist at the Carlsberg brewery laboratory in Denmark devised a simple number for stating how acidic a liquid is.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Denmark"
+    ]
   },
   {
     "name": "decibel-unit-named",
@@ -27531,7 +27586,10 @@
     "year": 1928,
     "category": "science",
     "description": "A telephone company's engineers renamed their unit of signal loss in honour of Alexander Graham Bell.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "si-units-named",
@@ -27539,7 +27597,10 @@
     "year": 1960,
     "category": "science",
     "description": "A general conference in Paris gave the modern metric system its official title, the International System of Units.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "fujita-tornado-scale",
@@ -27547,7 +27608,10 @@
     "year": 1971,
     "category": "science",
     "description": "A Japanese-born researcher in Chicago proposed rating tornadoes by the damage they leave behind, in steps starting at zero.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "metre-defined-by-light",
@@ -27555,7 +27619,10 @@
     "year": 1983,
     "category": "science",
     "description": "Metrologists redefined the basic unit of length as the distance light travels through a vacuum in a tiny fraction of a second.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "kilogram-redefined-by-constant",
@@ -27563,6 +27630,9 @@
     "year": 2019,
     "category": "science",
     "description": "A fixed constant of physics replaced a platinum alloy cylinder, kept in a vault near Paris, as the standard of mass.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   }
 ]
