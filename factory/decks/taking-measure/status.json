@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T14:53:14.473Z",
+  "updated_at": "2026-11-29T15:07:43.131Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,11 +51,11 @@
       "updated_at": "2026-11-29T13:08:12.419Z"
     },
     "king-edgar-one-measure": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 2,
-      "reason": "The background has a large Gothic church with a tall pointed traceried window, a style from centuries after 959, along with later medieval half-timbered buildings. Replace them with Anglo-Saxon architecture: timber and thatch buildings, and at most a small stone church with narrow round-headed windows.",
+      "reason": "The buildings are centuries too late for Anglo-Saxon England in 959: jettied Tudor-style timber-framed houses with red brick chimneys and a stone church tower with battlements. Replace them with low single-storey timber or wattle-and-daub halls with thatched roofs and no chimneys, and any church with a plain, unbattlemented Anglo-Saxon one. Keep the market table, scales, coins and measures.",
       "sha256": "14ecce072b907f59c02ff42389575dc9ac0c010bd5ed020fee171996d60a5066",
-      "updated_at": "2026-11-29T14:09:40.942Z"
+      "updated_at": "2026-11-29T15:07:42.856Z"
     },
     "inch-three-barleycorns": {
       "state": "qc-pass",
@@ -86,67 +86,67 @@
       "updated_at": "2026-11-29T13:08:12.572Z"
     },
     "mohs-hardness-scale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "069c575c5dbb9f2ee28f7ccc0dade755201b5d9482ee4fab09a4676889837344",
-      "updated_at": "2026-11-29T14:13:26.525Z"
+      "updated_at": "2026-11-29T15:07:42.890Z"
     },
     "clement-defines-calorie": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fc3da4f06f5e49c553d415aba9aeb81128fe432a8817c7f4549037410e308838",
-      "updated_at": "2026-11-29T14:17:09.098Z"
+      "updated_at": "2026-11-29T15:07:42.921Z"
     },
     "british-imperial-gallon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "329a8225f85cc23dd47095a93fa23d140651ef98d0a01da4eac11a5ee8826b92",
-      "updated_at": "2026-11-29T14:20:48.392Z"
+      "updated_at": "2026-11-29T15:07:42.951Z"
     },
     "quetelet-body-mass-formula": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a747ea33d7280de0db66cbcdc01aff5b3dd32258891d401cc6fad40a52f82543",
-      "updated_at": "2026-11-29T14:24:27.788Z"
+      "updated_at": "2026-11-29T15:07:42.980Z"
     },
     "kelvin-absolute-scale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3e362c38aafcc38bcaf1ae14ddae8763eac141b9b525803477ef5e3c68f48739",
-      "updated_at": "2026-11-29T14:37:07.515Z"
+      "updated_at": "2026-11-29T15:07:43.010Z"
     },
     "metre-convention-signed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a84d5718a9037e5f2d8fb9519bc0bc8d01cd2e68b97295570ecbb38e0149281a",
-      "updated_at": "2026-11-29T14:41:10.662Z"
+      "updated_at": "2026-11-29T15:07:43.040Z"
     },
     "volt-and-ohm-made-official": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f6116e6b069776bc67c20f2cebc0e4ed607d2464996eff8ba44a6fddbd4c7390",
-      "updated_at": "2026-11-29T14:45:11.948Z"
+      "updated_at": "2026-11-29T15:07:43.070Z"
     },
     "sorensen-ph-scale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3fc18acdd39a06c83ba937d28ca873dedb4380674d3f4cb220522eeb077dfd9e",
-      "updated_at": "2026-11-29T14:49:13.109Z"
+      "updated_at": "2026-11-29T15:07:43.100Z"
     },
     "decibel-unit-named": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "da181daebad674699389eba9e118d1cbafc51d1597ad5558b710519484bea8eb",
-      "updated_at": "2026-11-29T14:53:14.473Z"
+      "updated_at": "2026-11-29T15:07:43.131Z"
     },
     "si-units-named": {
       "state": "pending",

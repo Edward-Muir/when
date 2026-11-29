@@ -36,10 +36,10 @@
   },
   "king-edgar-one-measure": {
     "state": "qc-fail",
-    "reason": "The background has a large Gothic church with a tall pointed traceried window, a style from centuries after 959, along with later medieval half-timbered buildings. Replace them with Anglo-Saxon architecture: timber and thatch buildings, and at most a small stone church with narrow round-headed windows.",
+    "reason": "The buildings are centuries too late for Anglo-Saxon England in 959: jettied Tudor-style timber-framed houses with red brick chimneys and a stone church tower with battlements. Replace them with low single-storey timber or wattle-and-daub halls with thatched roofs and no chimneys, and any church with a plain, unbattlemented Anglo-Saxon one. Keep the market table, scales, coins and measures.",
     "by": "recheck",
-    "attempts": 1,
-    "description": "A bearded man in a green cloak with embroidered trim holds a small balance scale in one hand and a brass tankard-like measure of grain in the other over a wooden market table, facing a poorer-dressed man in dark clothes. Silver coins, spilled grain, a wooden bucket and sacks lie around. Behind are timber-framed buildings, market stalls, a crowd with some in metal helmets, and a large stone church with a tall pointed Gothic window filled with stone tracery. No text, frame or graphic content."
+    "attempts": 2,
+    "description": "In a medieval market square an older man in a dark cloak and banded cap handles a small hooped wooden cask lying on its side on a trestle table, while a younger man in a belted tunic watches. The table holds a brass balance scale, silver coins, spilled grain, a brass mug and a lit candle. Behind are jettied timber-framed houses with red brick chimneys, a stone church with a battlemented tower, a canvas awning, a crowd and men in helmets and mail. No legible text, no frame, nothing violent or nude."
   },
   "inch-three-barleycorns": {
     "state": "qc-pass",
@@ -68,5 +68,68 @@
     "by": "review",
     "attempts": 1,
     "description": "A man in a dark navy naval-style coat with a gold epaulette and a dark tricorn-style hat stands on a wooden ship deck, holding a closed leather-bound book under one arm and gazing upward. Behind him, full canvas sails strain on a mast, and rough grey sea with white spray breaks against the hull under a stormy sky. The painting fills the frame edge to edge in an oil-painting style, with no visible text, signature or border."
+  },
+  "mohs-hardness-scale": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "Dim, candlelit interior. Two weathered hands, one in a dark sleeve with a white ruffled cuff, hold a glassy crystal against a dark blue crystal. A wooden tray of rough mineral specimens runs across the foreground, white, blue, clear and brown stones with a tiny clear crystal at the end. Behind are stacked old leather books, glass bottles with corks, a lit candle in a brass holder and a wooden drawer chest with small label plates. Painted in an oil-painting style, filling the frame edge to edge."
+  },
+  "clement-defines-calorie": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man with wild dark hair and a long coat gestures at a large glass globe of water standing over a small lit furnace, with a thermometer in the water and steam rising. Tiered wooden benches behind hold listeners in 19th-century dress. A table in the foreground holds brass fittings, glass flasks, a lantern and a small metal steam-engine model. Dark oil-painting style, no visible text or frame."
+  },
+  "british-imperial-gallon": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a dark tailcoat, waistcoat and bow tie leans over a wooden table in a dim room, reaching toward a large polished brass vessel with two handles that sits on a brass balance scale. Water is visible in the vessel. On the opposite pan are heavy dark iron weights. Scattered around the table are old mismatched stoneware jugs and pewter tankards. The lighting is warm and dramatic, in an oil-painting style, with no visible text."
+  },
+  "quetelet-body-mass-formula": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A shirtless man stands barefoot on a wooden platform beside a tall wooden upright, facing right, while a balance scale with two hanging weights stands beside him. Behind him a row of men in 19th-century work clothes and waistcoats stands in a line in a dim, brick-walled room with timber beams. A seated man in a dark frock coat and bow tie, wearing spectacles, writes with a quill in an open ledger lit by a single candle on the right. There is no visible text, frame or border."
+  },
+  "kelvin-absolute-scale": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a 19th-century waistcoat and cravat, with brown hair and sideburns, studies a long glass tube held up in his right hand. He is in a dim vaulted stone cellar lab. Brass stands and glass apparatus surround him. A glass flask on the left is covered in frost and icicles, and a small flame burns under a second glass flask on a brass burner in front. The painting fills the frame edge to edge, with no visible text."
+  },
+  "metre-convention-signed": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dark, oil-painted formal interior with gilt-framed portraits on the walls. Bearded men in dark 19th-century suits crowd around a long table lit by a candelabra. A seated man in a dark suit writes with a pen on a paper. A standing man leans over the table on the left. Papers and inkwells sit on the table. In the foreground an open wooden case lined with green felt holds a long silver bar. No legible text is visible."
+  },
+  "volt-and-ohm-made-official": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A group of bearded men in dark 19th-century suits crowd around a wooden table covered in brass instruments, a wire coil spool, glass jars with electrodes, and loose copper wire. Glowing incandescent bulbs hang above, and a large glass-roofed hall with arched galleries and display cases stretches behind them. No visible text, frame, or wounds."
+  },
+  "sorensen-ph-scale": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a dark suit with a white collar, seen from behind and partly from the side, holds a dropper above a row of six test tubes on a wooden rack. The tubes shade from red through orange and yellow to blue and purple. Behind him are amber bottles, Erlenmeyer flasks, a burette on a clamp stand, a large copper vessel, and a glass-fronted cabinet, with a window letting in light. A bowl of barley and hop cones sits on the bench, with bundles of dried plant material hanging from the upper left. The painting is warm and painterly, fills the frame edge to edge, and shows no visible text."
+  },
+  "decibel-unit-named": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a dim workshop wears a headset and leans over a desk, sketching on a paper pad with a pen. Beside him sit a black candlestick telephone, a wooden-cased analog meter with a dial face, glass vacuum tubes and coiled wire. The painting is an oil-style scene that fills the frame edge to edge. I see no legible text, numbers or frame."
   }
 }
