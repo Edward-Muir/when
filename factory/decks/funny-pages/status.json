@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:10:12.247Z",
+  "updated_at": "2026-11-29T22:13:30.667Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-11-29T22:10:12.247Z"
     },
     "superman-debuts-action-comics": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "48730b008f3781c723c6cb58da9eb7e25eba6deb8fca140bf1255f64845401ac",
+      "updated_at": "2026-11-29T22:13:30.667Z"
     },
     "batman-debuts-detective-comics": {
       "state": "pending",
