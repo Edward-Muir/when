@@ -1,0 +1,26 @@
+{
+  "id": "funny-pages",
+  "name": "Funny Pages",
+  "scope": "Yes if it is a comic strip, comic book or comics hero",
+  "boundary": "Funny Pages: comics; manga share a few with Cool Japan, animated cartoons go to Drawn to Life.",
+  "neighbours": ["cool-japan", "drawn-to-life"],
+  "grid": {
+    "categories": ["media", "art", "writing"],
+    "eras": ["industrial", "worldWars", "coldWar"],
+    "regions": ["North America", "Europe"]
+  },
+  "example_beats": [
+    "The Yellow Kid (1895)",
+    "Tintin debuts (1929)",
+    "Superman in Action Comics (1938)",
+    "Wonder Woman debuts (1941)",
+    "Peanuts debuts (1950)",
+    "Asterix debuts (1959)",
+    "Spider-Man debuts (1962)",
+    "Garfield debuts (1978)",
+    "Calvin and Hobbes (1985)",
+    "Watchmen (1986)"
+  ],
+  "appeal": 2,
+  "status": "queued"
+}
