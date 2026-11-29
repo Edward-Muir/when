@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T12:46:27.950Z",
+  "updated_at": "2026-11-29T13:08:12.572Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "ur-nammu-standard-weights": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2998ca314f887b647a80acfd17c7a8f7bab6c5a65ac5f69596c5bfa6a59116fb",
-      "updated_at": "2026-11-29T12:10:41.295Z"
+      "updated_at": "2026-11-29T13:08:12.294Z"
     },
     "assyrian-bronze-lion-weights": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bfb69b75ff82070e3105731878826c7cee6e6136567c53c8749328b88c6eb096",
-      "updated_at": "2026-11-29T12:13:35.941Z"
+      "updated_at": "2026-11-29T13:08:12.326Z"
     },
     "hipparchus-star-magnitudes": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a61b053cd89b7ab094945d09e7893082cb44b795855ffee74dea28b3729d67de",
-      "updated_at": "2026-11-29T12:19:03.634Z"
+      "updated_at": "2026-11-29T13:08:12.357Z"
     },
     "wang-mang-bronze-measure": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2aa14e91bae1738f91f756896dad9bf88672a00949338e17242a0063124d3f25",
-      "updated_at": "2026-11-29T12:22:22.363Z"
+      "updated_at": "2026-11-29T13:08:12.388Z"
     },
     "charlemagne-new-pound": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "27b3590085133af0477a36a5467e58fd58c0cdc2e54aa77881ea795ca618140e",
-      "updated_at": "2026-11-29T12:27:16.963Z"
+      "updated_at": "2026-11-29T13:08:12.419Z"
     },
     "king-edgar-one-measure": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The background has a large Gothic church with a tall pointed traceried window, a style from centuries after 959, along with later medieval half-timbered buildings. Replace them with Anglo-Saxon architecture: timber and thatch buildings, and at most a small stone church with narrow round-headed windows.",
       "sha256": "78c44f3c7fa60d00b429c849bdc9a0556708178aa53c9807f31db81e19f8625f",
-      "updated_at": "2026-11-29T12:30:33.191Z"
+      "updated_at": "2026-11-29T13:08:12.450Z"
     },
     "inch-three-barleycorns": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ce83c35f9513c4673d3b5248e9a6a63b8ba465d10ed1ee85c1dbc49b22ec3154",
-      "updated_at": "2026-11-29T12:34:21.828Z"
+      "updated_at": "2026-11-29T13:08:12.480Z"
     },
     "england-statute-mile": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "32d4c8f9f90055c83bc4ff4110521bcdd34010adb1bce9b3ab9fd51609816a7d",
-      "updated_at": "2026-11-29T12:37:47.743Z"
+      "updated_at": "2026-11-29T13:08:12.511Z"
     },
     "watt-defines-horsepower": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "65dc26ce155522559194d9053ec8632caaa67432c99230b09e9180c947827b1d",
-      "updated_at": "2026-11-29T12:41:18.865Z"
+      "updated_at": "2026-11-29T13:08:12.541Z"
     },
     "beaufort-wind-scale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4005de9b483e9e97ef5feb7da6d7f782749329ffa94faa2b6acb90f119d33aec",
-      "updated_at": "2026-11-29T12:46:27.950Z"
+      "updated_at": "2026-11-29T13:08:12.572Z"
     },
     "mohs-hardness-scale": {
       "state": "pending",
