@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T12:34:21.828Z",
+  "updated_at": "2026-11-29T12:37:47.743Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-11-29T12:34:21.828Z"
     },
     "england-statute-mile": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "32d4c8f9f90055c83bc4ff4110521bcdd34010adb1bce9b3ab9fd51609816a7d",
+      "updated_at": "2026-11-29T12:37:47.743Z"
     },
     "watt-defines-horsepower": {
       "state": "pending",
