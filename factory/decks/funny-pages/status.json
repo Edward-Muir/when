@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:23:30.224Z",
+  "updated_at": "2026-11-29T22:26:49.326Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-11-29T22:23:30.224Z"
     },
     "dennis-the-menace-twin-debuts": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b44f9310e1e8ee5fc83f3b9484ba7668ed153b519c3402c808dc46c0ccac29cd",
+      "updated_at": "2026-11-29T22:26:49.326Z"
     },
     "asterix-debuts-in-pilote": {
       "state": "pending",
