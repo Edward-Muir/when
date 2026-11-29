@@ -713,6 +713,42 @@ describe('auto: one task, the state machine picks the stage', () => {
     assert.equal(pickStage({ decks, next, now, runLog: yesterday }).stage, 'art-batch');
   });
 
+  it("one deck's failing ship never holds up the deck behind it", () => {
+    // 2026-11-23 to 29: material-world failed ship on one test every 6 hours, and civil-rights,
+    // ready to ship behind it, never got a turn.
+    const decks = [deck('mw', 'uploaded', ['qc-pass']), deck('cr', 'ready-to-ship', ['qc-pass'])];
+    const mwBlocked = {
+      ...healthy,
+      ship: { ...ran('blocked'), deck: 'mw' },
+      decks: { mw: { ship: ran('blocked') } },
+    };
+    assert.deepEqual(
+      [pickStage({ decks, next, now, runLog: mwBlocked })].map((p) => [p.stage, p.deck]),
+      [['ship', 'cr']]
+    );
+    const bothBlocked = {
+      ...mwBlocked,
+      decks: { mw: { ship: ran('blocked') }, cr: { ship: ran('failed') } },
+    };
+    assert.match(
+      pickStage({ decks, next, now, runLog: bothBlocked }).exit,
+      /waiting: ship mw \(blocked at .*ship cr \(failed at /
+    );
+    const mwLater = { ...healthy, decks: { mw: { ship: ran('blocked', BACKOFF_MS + 60000) } } };
+    assert.equal(pickStage({ decks, next, now, runLog: mwLater }).deck, 'mw', 'mw retries later');
+    assert.equal(pickDeck('ship', decks, next).deck, 'mw', 'forcing a stage ignores backoff');
+  });
+
+  it('records a run against its deck as well as its stage', () => {
+    const file = path.join(tmp(), 'runs.json');
+    lock.recordRun({ stage: 'ship', outcome: 'blocked', deck: 'mw', file, now });
+    lock.recordRun({ stage: 'health', outcome: 'ok', file, now });
+    const log = lock.readRunLog(file);
+    assert.equal(log.ship.deck, 'mw');
+    assert.equal(log.decks.mw.ship.outcome, 'blocked');
+    assert.equal(log.health.deck, undefined);
+  });
+
   it('tries a blocked or failed art batch again on the very next run', () => {
     const decks = [deck('a', 'art-in-progress', ['pending'])];
     for (const outcome of ['blocked', 'failed']) {
@@ -755,11 +791,61 @@ describe('auto: one task, the state machine picks the stage', () => {
     const token = run('lock', '--stage', 'auto').trim().split(' ').pop();
     run('refresh', '--token', token);
     lock.refresh({ token, stage: 'qc', file: env.FACTORY_LOCK_FILE });
+    lock.refresh({ token, deck: 'mw', file: env.FACTORY_LOCK_FILE });
     assert.throws(() => run('unlock', '--token', token, '--outcome', 'meh'), /must be one of/);
     assert.ok(fs.existsSync(env.FACTORY_LOCK_FILE), 'a bad outcome leaves the lock held');
     assert.match(run('unlock', '--token', token, '--outcome', 'blocked'), /qc recorded as blocked/);
     const log = JSON.parse(fs.readFileSync(env.FACTORY_RUN_LOG, 'utf8'));
     assert.equal(log.qc.outcome, 'blocked');
+    assert.equal(log.decks.mw.qc.outcome, 'blocked', 'and against the deck the lock names');
+  });
+});
+
+describe('rescuing work before the reset', () => {
+  const { rescueWork } = require('./start');
+  const sh = (cwd, ...args) =>
+    execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+
+  function setup() {
+    const root = tmp();
+    const origin = path.join(root, 'origin.git');
+    const clone = path.join(root, 'clone');
+    sh(root, 'init', '-q', '--bare', '-b', 'main', origin);
+    sh(root, 'clone', '-q', origin, clone);
+    sh(clone, 'config', 'user.email', 't@t');
+    sh(clone, 'config', 'user.name', 't');
+    fs.writeFileSync(path.join(clone, 'a.txt'), 'a\n');
+    sh(clone, 'add', '-A');
+    sh(clone, 'commit', '-qm', 'base');
+    sh(clone, 'push', '-q', 'origin', 'main');
+    return clone;
+  }
+
+  it('does nothing to a clean clone, or to scratch a stage leaves behind', () => {
+    const clone = setup();
+    assert.equal(rescueWork(clone), null);
+    fs.mkdirSync(path.join(clone, 'factory', 'dispatch'), { recursive: true });
+    fs.writeFileSync(path.join(clone, 'factory', 'dispatch', 'x.json'), '{}\n');
+    assert.equal(rescueWork(clone), null);
+  });
+
+  it('stashes uncommitted changes and branches unpushed commits', () => {
+    // 2026-11-28: a fix built by hand in the factory clone was wiped by the next hourly run.
+    const clone = setup();
+    fs.writeFileSync(path.join(clone, 'b.txt'), 'b\n');
+    sh(clone, 'add', '-A');
+    sh(clone, 'commit', '-qm', 'local only');
+    fs.writeFileSync(path.join(clone, 'a.txt'), 'edited\n');
+    fs.writeFileSync(path.join(clone, 'new.txt'), 'new\n');
+    const note = rescueWork(clone, new Date('2026-11-29T10:00:00Z'));
+    assert.match(note, /branch factory-rescue\/2026-11-29T10-00-00-000Z/);
+    assert.match(note, /stashed/);
+    assert.equal(sh(clone, 'status', '--porcelain').trim(), '', 'the tree is clean for the reset');
+    assert.match(sh(clone, 'stash', 'list'), /factory-rescue 2026-11-29/);
+    assert.match(
+      sh(clone, 'log', '-1', '--format=%s', 'factory-rescue/2026-11-29T10-00-00-000Z'),
+      /local only/
+    );
   });
 });
 

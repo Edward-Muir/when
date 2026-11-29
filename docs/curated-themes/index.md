@@ -112,9 +112,16 @@ cards: South Korea has 56 cards and 1 in band 0, Sports in France 43 and 1, Gree
 The ramp's opening takes about 4 from band 0, so 8 leaves room for an overlapping theme earlier
 in the week (Italy, then Art in Italy) having used some. The first epoch holds 10 regions
 (Global is a footprint, not a theme), 28 countries and 78 pairings; the script prints
-what it rejected and what sits near a gate. `dailyThemeMenu.test.ts` re-checks the latest
-epoch against the live catalogue, so catalogue work that pushes an entry under a gate fails
-CI; the fix is a new epoch.
+what it rejected and what sits near a gate.
+
+**Admitted on 8, kept down to 5.** Band 0 is the easiest quarter of the whole catalogue, so
+every card added anywhere moves the line, and an entry loses easy cards with nothing about it
+changing: Material World's 19 cards took Commerce in the United Kingdom from 8 to 7 and stalled
+the factory for six days (2026-11-23 to 29). `dailyThemeMenu.test.ts` therefore checks the
+latest epoch against a drift floor of 5, one above the 4 the opening keeps by `footholdFloor`,
+not against the admission gate. Below 5, `npm run daily-menu -- --repair` appends a new epoch
+from 30 days out, and otherwise writes nothing; the factory's ship stage runs it before its
+tests, so drift never stops a deck.
 
 **Place and pairing days get the curated escape hatches below, plus `footholdFloor`.**
 Measured over 240 days, pairings on the default options dealt the hardest quartile into the

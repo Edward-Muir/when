@@ -136,7 +136,7 @@ function main() {
       const result = lock.release({ token: args.token, force: args.force });
       if (!result.ok) throw new Error(result.note);
       if (args.outcome && held && held.stage) {
-        lock.recordRun({ stage: held.stage, outcome: args.outcome });
+        lock.recordRun({ stage: held.stage, outcome: args.outcome, deck: held.deck });
         console.log(`unlocked; ${held.stage} recorded as ${args.outcome}`);
       } else console.log(result.note || 'unlocked');
       return;
