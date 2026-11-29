@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:26:49.326Z",
+  "updated_at": "2026-11-29T22:30:09.114Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,10 +128,11 @@
       "updated_at": "2026-11-29T22:26:49.326Z"
     },
     "asterix-debuts-in-pilote": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5d69701ef604c06c589f7710c04ebac8511d0193c0a00f1e58ca6158faca897e",
+      "updated_at": "2026-11-29T22:30:09.114Z"
     },
     "fantastic-four-first-issue": {
       "state": "pending",
