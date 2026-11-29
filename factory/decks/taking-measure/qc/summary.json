@@ -35,11 +35,11 @@
     "description": "A bearded man in a gold crown and a fur-collared dark cloak leans over a brass balance scale on a wooden table. One pan holds a dark iron weight, the other a heap of small silver coins, with more coins scattered on the table. Behind him a blurred smith works by a fire, and tools hang on a stone wall in a dim workshop."
   },
   "king-edgar-one-measure": {
-    "state": "qc-fail",
-    "reason": "The buildings are centuries too late for Anglo-Saxon England in 959: jettied Tudor-style timber-framed houses with red brick chimneys and a stone church tower with battlements. Replace them with low single-storey timber or wattle-and-daub halls with thatched roofs and no chimneys, and any church with a plain, unbattlemented Anglo-Saxon one. Keep the market table, scales, coins and measures.",
-    "by": "recheck",
-    "attempts": 2,
-    "description": "In a medieval market square an older man in a dark cloak and banded cap handles a small hooped wooden cask lying on its side on a trestle table, while a younger man in a belted tunic watches. The table holds a brass balance scale, silver coins, spilled grain, a brass mug and a lit candle. Behind are jettied timber-framed houses with red brick chimneys, a stone church with a battlemented tower, a canvas awning, a crowd and men in helmets and mail. No legible text, no frame, nothing violent or nude."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 3,
+    "description": "A muddy medieval village market under a dark storm sky. A man in a dark hooded cloak and chainmail holds a polished brass measure cup while a ragged trader in a linen tunic holds a wooden bucket-shaped measure. Between them is a rough wooden trestle table with a small hand balance scale, a pile of silver coins, scattered grain and a knife. Onlookers in hoods stand behind, with thatched houses and a stone church in the background, and sacks and clay jars sit in the foreground."
   },
   "inch-three-barleycorns": {
     "state": "qc-pass",
@@ -131,5 +131,33 @@
     "by": "review",
     "attempts": 1,
     "description": "A man in a dim workshop wears a headset and leans over a desk, sketching on a paper pad with a pen. Beside him sit a black candlestick telephone, a wooden-cased analog meter with a dial face, glass vacuum tubes and coiled wire. The painting is an oil-style scene that fills the frame edge to edge. I see no legible text, numbers or frame."
+  },
+  "si-units-named": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dim, painterly interior with a dark wooden table. In the centre, a glass bell jar holds a smaller glass dome over a metal cylinder. In front sits a long silver bar with an X-shaped cross-section, a brass-rimmed thermometer, and a brass balance scale with two pans. Papers, an ink pot and a fountain pen lie on the table. Behind, a green-topped table and tall curtained windows fill an empty room with panelled walls. No people, no legible text, no frame."
+  },
+  "fujita-tornado-scale": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dark, dramatic painting of a large tornado funnel descending from a bruised storm sky over flat open land. In the foreground a concrete foundation slab lies surrounded by splintered wood and debris. To the right a half-wrecked white house with a torn roof stands beside a sedan and a lone figure on a dirt road; bare, snapped trees frame the left and right edges. No visible text, frame or border."
+  },
+  "metre-defined-by-light": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A red laser beam runs straight across a dark metal optical bench, passing through several adjustable mounts with lens holders and a clear glass tube in the middle. Metal X-shaped supports sit under the rail, and a small red spot glows at the far end. The background is near-black, with no people, no visible text, and no frame."
+  },
+  "kilogram-redefined-by-constant": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dim, riveted vault interior. On the left, a small polished metal cylinder sits on a brass base under two nested glass bell jars, with an open arched vault door behind it. On the right, a tall brass-and-steel apparatus with a large spoked flywheel, copper-wound coils and hanging wires over a scale pan stands brightly lit, with more copper coil spools on a bench at the far right. The style is an oil-painting look with warm lamplight and no visible text."
   }
 }
