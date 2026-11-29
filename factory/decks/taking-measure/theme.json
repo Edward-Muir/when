@@ -1,0 +1,26 @@
+{
+  "id": "taking-measure",
+  "name": "Taking Measure",
+  "scope": "Yes if it is a unit, scale or standard of measurement",
+  "boundary": "Taking Measure owns units and scales, the Richter scale included; clocks, calendars and Greenwich time go to Clockwork, weather instruments to Weather Eye, maps to Mapmakers.",
+  "neighbours": ["clockwork", "weather-eye", "reading-the-rocks"],
+  "grid": {
+    "categories": ["science", "invention"],
+    "eras": ["earlyModern", "industrial", "modern"],
+    "regions": ["Global"]
+  },
+  "example_beats": [
+    "Fahrenheit's thermometer scale (1724)",
+    "Celsius scale (1742)",
+    "Metric system adopted in France (1795)",
+    "Beaufort wind scale (1805)",
+    "Mohs hardness scale (1812)",
+    "Imperial units standardised (1824)",
+    "pH scale (1909)",
+    "Richter scale (1935)",
+    "SI system adopted (1960)",
+    "Kilogram redefined by a constant (2019)"
+  ],
+  "appeal": 1,
+  "status": "queued"
+}
