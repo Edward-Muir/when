@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T12:30:33.191Z",
+  "updated_at": "2026-11-29T12:34:21.828Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-11-29T12:30:33.191Z"
     },
     "inch-three-barleycorns": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ce83c35f9513c4673d3b5248e9a6a63b8ba465d10ed1ee85c1dbc49b22ec3154",
+      "updated_at": "2026-11-29T12:34:21.828Z"
     },
     "england-statute-mile": {
       "state": "pending",
