@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:13:30.667Z",
+  "updated_at": "2026-11-29T22:16:40.552Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-11-29T22:13:30.667Z"
     },
     "batman-debuts-detective-comics": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c9d78c5cd7cd9ba195968893108492d759b5635872354fbd1a8ee73091d4d657",
+      "updated_at": "2026-11-29T22:16:40.552Z"
     },
     "wonder-woman-debuts-all-star": {
       "state": "pending",
