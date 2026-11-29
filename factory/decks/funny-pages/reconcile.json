@@ -1,0 +1,221 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "glasgow-looking-glass-first-issue"
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "obadiah-oldbuck-american-edition"
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "max-and-moritz-published"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "ally-sloper-debuts-in-judy"
+    },
+    {
+      "beat": 4,
+      "decision": "cut",
+      "slug": "funny-folks-first-issue",
+      "why": "Weakest on the scope rule: the spine notes its early issues may not have been picture-led enough to count as a comic; also fame 1."
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "slug": "ally-sloper-half-holiday-paper",
+      "why": "A second card about Ally Sloper, whose debut (beat 3) is already in; fame 1, and two cards on one character add little."
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "slug": "comic-cuts-first-issue",
+      "why": "Fame 1, in a decade already holding the Yellow Kid and the Katzenjammer Kids."
+    },
+    {
+      "beat": 7,
+      "decision": "reuse",
+      "slug": "comic-strip-debuts",
+      "why": "Same event in the same year: the existing card (First Newspaper Comic Strip, 1895) is described as the Yellow Kid popularizing the newspaper comic strip."
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "katzenjammer-kids-debut"
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "slug": "buster-brown-debut",
+      "why": "Crowds the stretch with the Yellow Kid, Katzenjammer Kids and Little Nemo; the character is now known more as a shoe brand than a strip."
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "little-nemo-in-slumberland-debut"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "a-mutt-daily-strip-debut"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "krazy-kat-own-daily-strip"
+    },
+    {
+      "beat": 13,
+      "decision": "cut",
+      "slug": "gasoline-alley-debut",
+      "why": "Fame 1, in the dense run of strips around Rupert Bear, Annie and Tintin."
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "rupert-bear-first-adventure"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "little-orphan-annie-strip-debut"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "tintin-debuts-land-of-soviets"
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "slug": "dick-tracy-debut",
+      "why": "From one of the densest stretches (Tintin to Wonder Woman); fame 2 against fame 3 neighbours."
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "superman-debuts-action-comics"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "batman-debuts-detective-comics"
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "wonder-woman-debuts-all-star"
+    },
+    {
+      "beat": 21,
+      "decision": "cut",
+      "slug": "tex-willer-debut",
+      "why": "Fame 1, beside the Peanuts and Dennis the Menace cluster."
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "peanuts-strip-debuts"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "dennis-the-menace-twin-debuts"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "asterix-debuts-in-pilote"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "fantastic-four-first-issue"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "spider-man-debuts-amazing-fantasy"
+    },
+    {
+      "beat": 27,
+      "decision": "cut",
+      "slug": "doonesbury-national-syndication",
+      "why": "From a three-card decade; fame 2 against Wolverine and Garfield, and its year is a syndication date with an older campus forerunner."
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "wolverine-first-full-appearance"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "garfield-strip-national-debut"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "calvin-and-hobbes-debut"
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "watchmen-first-issue"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "death-of-superman-issue"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "one-piece-manga-debut"
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "persepolis-first-volume"
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "walking-dead-comic-launches"
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "miles-morales-debut"
+    },
+    {
+      "beat": 37,
+      "decision": "cut",
+      "slug": "kamala-khan-solo-series",
+      "why": "Fame 1, in a decade that already has Miles Morales and Dog Man."
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "dog-man-first-graphic-novel"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 4/8               (advisory, 6+ is spread)\n  PASS  band 0 8               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1905-1913 (want 3 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 95 earlier themes:\n  no card is shared with any earlier theme",
+  "footholds": [
+    "tintin-debuts-land-of-soviets",
+    "superman-debuts-action-comics",
+    "batman-debuts-detective-comics",
+    "wonder-woman-debuts-all-star",
+    "peanuts-strip-debuts",
+    "asterix-debuts-in-pilote",
+    "fantastic-four-first-issue",
+    "spider-man-debuts-amazing-fantasy"
+  ]
+}
