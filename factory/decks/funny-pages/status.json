@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:23:03.566Z",
+  "updated_at": "2026-11-29T20:26:11.963Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-11-29T20:23:03.566Z"
     },
     "katzenjammer-kids-debut": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "2519bb56ce1c6ecdb769e4efcda1740c4486953293c7d320d6528ba4a7b5914f",
+      "updated_at": "2026-11-29T20:26:11.963Z"
     },
     "little-nemo-in-slumberland-debut": {
       "state": "pending",
