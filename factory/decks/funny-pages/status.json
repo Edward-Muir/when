@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T21:03:51.045Z",
+  "updated_at": "2026-11-29T22:10:12.247Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-11-29T21:03:51.045Z"
     },
     "tintin-debuts-land-of-soviets": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "19dc5e41b10775eb8f36109f01bb6b6262bfe849630ee7b2adc13ae3b84a4a55",
+      "updated_at": "2026-11-29T22:10:12.247Z"
     },
     "superman-debuts-action-comics": {
       "state": "pending",
