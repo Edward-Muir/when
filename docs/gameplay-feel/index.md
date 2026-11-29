@@ -223,7 +223,7 @@ decision**: there is no UI cue, nothing on How to Play, and nothing in share tex
   reason.
 - **Every drawn card goes on top of the hand, as the active card** (`DRAW_SLOT = 0` in
   `gameLogic.ts`), eased or not, so where a card lands never gives away that it was eased. It
-  is played at once, on the board it was picked for. It was slot 2 until the deck pile went on
+  is played at once, on the board it was picked for. It was slot 2 until the deal was shown on
   screen; see the slot table below for why it moved.
 
 **Measured against a player model that never sees room.** 60 Dailies × 20 runs. The simulated
@@ -266,7 +266,7 @@ at struggle > 0.
   and measured it changed scores by under 0.05 anyway. Slot 2 was the first choice, on this
   table: slot 1 adds more blanket easing but less catch-up (+0.34 against +0.46 at σ 0.3), and
   it changes the card the player is looking at. The maintainer moved every draw to slot 1
-  once the deck pile and the deal from it were on screen. A card seen leaving the deck and
+  once the deal was shown on screen. A card seen arriving and
   tucking in behind another reads as wrong, and "the card you drew is the card you play" is
   now the intent rather than a cost. The two rows are 0.04 events a game apart, so nothing was
   re-measured. Don't move it back for the score.
@@ -274,7 +274,7 @@ at struggle > 0.
 ## The pass
 
 A player holding a card they cannot place had no move but to guess. The pass gives them one:
-the button above Swap discards the top card unplayed and draws another in its place. Every player starts a
+the button on the hand's left discards the top card unplayed and draws another in its place. Every player starts a
 game with one (`STARTING_PASSES`; it was three until 2026-11-27, when the maintainer cut it) and earns one more each time a run of correct placements
 reaches a multiple of three (`PASS_STREAK`), with no cap. It runs in every mode, the Daily
 included. The rules are `processPass` in `placementLogic.ts` and the helpers beside
@@ -323,7 +323,7 @@ included. The rules are `processPass` in `placementLogic.ts` and the helpers bes
   placement read as flash, pause, then draw, and the maintainer asked for one movement. Now
   `placeCard` works out the settled state the moment the card is dropped
   (`settleDailyPlacement`, the function the daily save already used for exactly that) and the
-  bar shows its hand and deck at once: the new card is on its way from the pile 44 ms after
+  bar shows its hand at once: the new card is on its way up from below the screen 44 ms after
   the drop and in place by about 330 ms, inside the green flash. A miss shows the next card
   straight away. Three things to keep:
   - **It is display only.** `players` and `deck` hold the real state until the commit, and
@@ -337,30 +337,37 @@ included. The rules are `processPass` in `placementLogic.ts` and the helpers bes
     The lock itself is the next thing a player waits on, most of all after a miss. Lifting it
     means letting a second placement start while the first is still animating, which is an
     engine change and was not attempted.
-- **A drawn card is dealt from the deck pile**, on a pass and on a correct placement alike. The
-  pile is `DeckPile` in the hand bar's left panel (`PlayerInfo.tsx`); the card starts on it,
-  the pile's size, and springs to its place in the hand in about a third of a second.
-  `useDrawnCards` finds the card by comparing the hand's names with the last render for the
-  same player, so a swap, a miss, the first paint, a resumed daily and a multiplayer hand-off
-  animate nothing. `useDeckOrigin` measures the pile after every commit and the drawn card
-  reads the last commit's value at mount; it uses `offsetWidth`, because the pile dips as a
-  card leaves and a rect would measure it mid-dip. The card is opaque throughout, which
-  replaced an opacity fade and keeps it clear of the Android WebView flicker. The first
-  version slid in 34px from the right of its slot with a fade; that survives only as the
-  fallback for a page with no pile to measure.
-- **The pile shows the cards left to draw, capped at "30+"** (`DECK_COUNT_CAP`). An ordinary
-  day's deck is thousands deep, so the true number would be noise; a small deck counts down,
-  which is the case the number is for (a curated theme starts at 24). Empty, it is a dashed
-  outline with a muted 0, and Pass is disabled. It is captioned "Deck" (it had no caption at first, and the maintainer asked for
-  one), and it is not a button: the counters above it still open the stats.
-- **The pile is the real art of the deck's next three cards**, `deck[0]` on top, at 40px. It
-  was first an ink card back with a frame; the maintainer asked for the art, on the grounds
-  that it makes plain what the pile is and that nobody can read a card at that size. It uses
-  the `thumbnail` rung, which `useImagePrefetch` has already warmed for the next five deck
-  cards, so it adds no request and no transformation. Don't give it a rung of its own.
-- **The pile can show a card that is not the one dealt.** After a miss a catch-up draw may
-  take a card from further down, and the top painting stays where it was. That is accepted:
-  catch-up stays silent in every way a player could act on.
+- **A drawn card rises from below the screen**, on a pass and on a correct placement alike
+  (`arrivalPose`, `RISE_PX` in `ActiveCardDisplay.tsx`): it starts straight under its place,
+  off the bottom, and springs up in about a third of a second, passing under the two
+  buttons. `useDrawnCards` finds the card by comparing the hand's names with the last render
+  for the same player, so a swap, a miss, the first paint, a resumed daily and a multiplayer
+  hand-off animate nothing. The card is opaque and full size throughout, which keeps it clear
+  of the Android WebView flicker. The bottom is the edge a passed card leaves by, so cards
+  come and go the same way.
+- **The game's root is `overflow: clip`, and the rise depends on it.** When a drop ends,
+  dnd-kit scrolls the draggable into view if it is wholly off screen
+  (`scrollIntoViewIfNeeded`), and a drawn card's first frame is exactly that. An
+  `overflow-hidden` box can still be scrolled by script, so the whole game jumped up 200px
+  and slid back as the card rose, on every correct placement and only then: a pass ends no
+  drag. `clip` cannot be scrolled at all (`supports-[overflow:clip]:overflow-clip` on the
+  root in `Game.tsx`, with `overflow-hidden` under it for a browser without it). It does not
+  show in the dev server, which stalls through the animation; a frame sequence of
+  `npm run build` does. Anything else that starts off screen inside a draggable needs the
+  same care.
+- **There is no deck on screen, and there was one for two days.** #158 put a pile in the hand
+  bar's left panel: the paintings of the deck's next three cards with the count on a gold
+  pill, captioned "Deck", and a drawn card was dealt from it. With the pass button, three
+  count pills and three captions, the bar read as busy. Turning the pile face down and moving
+  its count into the caption was built and looked at on 2026-11-28, and the maintainer's
+  answer was to ask why the deck was there at all: it filled a column and did nothing. It
+  went, and Pass took its side of the hand. Don't bring a pile back to explain where cards
+  come from; the rise does that.
+- **The cards left to draw are shown in the stats popup only** (`StatsPopup.tsx`, the row
+  "Cards left in the deck"), capped at "30+" (`DECK_COUNT_CAP`): an ordinary day's deck is
+  thousands deep, so the true number would be noise, and a small deck counts down, which is
+  the case the number is for (a curated theme starts at 24). On an empty deck Pass is simply
+  disabled.
 - **A ring on the Pass button shows progress to the next pass** (`PassRing`,
   `passProgress`): three segments on the button's own border, one lit for each correct
   placement in a row. It exists because the button looked plain and the earning rule was

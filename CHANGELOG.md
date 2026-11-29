@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.43.0](https://github.com/Edward-Muir/when/compare/v1.42.0...v1.43.0) (2026-11-28)
+
+
+### Features
+
+* **hand:** take the deck pile out of the hand bar and put Pass and Cycle either side ([#161](https://github.com/Edward-Muir/when/issues/161)) ([ebb359d](https://github.com/Edward-Muir/when/commit/ebb359d0cb8430b63d8b8fb3b69534efefbc8926))
+
 ## [1.42.0](https://github.com/Edward-Muir/when/compare/v1.41.0...v1.42.0) (2026-11-27)
 
 

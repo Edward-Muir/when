@@ -1,7 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { motion, useAnimationControls, useReducedMotion } from 'framer-motion';
-import { HistoricalEvent, Player } from '../types';
-import { getImageUrl } from '../utils/cloudinaryImage';
+import React from 'react';
+import { motion } from 'framer-motion';
+import { Player } from '../types';
 import { Users, Ruler, Zap } from 'lucide-react';
 import { getStreakFeedback } from '../utils/streakFeedback';
 import { GameHintKey } from '../utils/playerStorage';
@@ -156,179 +155,56 @@ const StreakBolt: React.FC<{ streak: number }> = ({ streak }) => {
   );
 };
 
-/** The deck's count stops here: an ordinary day's deck is thousands of cards deep. */
-export const DECK_COUNT_CAP = 30;
-
-/** What the pile says: the true count up to the cap, then "30+". */
-export function deckCountLabel(count: number): string {
-  return count > DECK_COUNT_CAP ? `${DECK_COUNT_CAP}+` : String(Math.max(0, count));
-}
-
-function deckAriaLabel(count: number): string {
-  if (count <= 0) return 'The deck is empty';
-  if (count > DECK_COUNT_CAP) return `More than ${DECK_COUNT_CAP} cards in the deck`;
-  return count === 1 ? '1 card in the deck' : `${count} cards in the deck`;
-}
-
-/** How many of the deck's next cards show their art in the pile. */
-const PILE_ART_CARDS = 3;
-/**
- * A pile card's side: `--pile-card` in index.css, 56px, or 40px on a screen under 360px wide.
- * At 56px the pile is about as wide as the counters above it.
- */
-const PILE_CARD = 'var(--pile-card)';
-/** How far each card under the top one peeks out, down and left. */
-const PILE_STEP_PX = 3;
-/** The pile's box: the top card plus the two steps the deepest card sits out by. */
-const PILE_BOX = `calc(${PILE_CARD} + ${(PILE_ART_CARDS - 1) * PILE_STEP_PX}px)`;
-
-/**
- * One card of the pile: its painting, or a blank tile if it has none or it fails to load.
- * The `thumbnail` rung, the same URL the hand and the board ask for, and one
- * `useImagePrefetch` has already warmed for the next five deck cards, so the pile costs no
- * request of its own. Never add a rung for it (docs/cloudinary-cost-controls.md).
- */
-const PileArt: React.FC<{ event: HistoricalEvent; depth: number }> = ({ event, depth }) => {
-  const [failed, setFailed] = useState(false);
-  const src = failed ? undefined : getImageUrl(event.image_url, 'thumbnail');
-  return (
-    <div
-      data-testid="deck-card"
-      className="absolute overflow-hidden rounded-[5px] border border-border bg-surface"
-      // The top card sits at the pile's top right, under the count; each card below it steps
-      // down and to the left, and is dimmer, never more transparent, as the hand's fan is.
-      style={{
-        width: PILE_CARD,
-        height: PILE_CARD,
-        top: depth * PILE_STEP_PX,
-        left: (PILE_ART_CARDS - 1 - depth) * PILE_STEP_PX,
-        zIndex: PILE_ART_CARDS - depth,
-        filter: depth ? `brightness(${1 - depth * 0.2})` : undefined,
-      }}
-    >
-      {src && (
-        <img
-          src={src}
-          alt=""
-          draggable={false}
-          className="h-full w-full object-cover"
-          onError={() => setFailed(true)}
-        />
-      )}
-    </div>
-  );
-};
-
-/**
- * The deck: the paintings of its next few cards, stacked, with the cards left to draw on a
- * badge at its top right corner, clear of the art. It is where a drawn card comes from
- * (`ActiveCardDisplay` finds the top card by its test id and deals from its centre). Real art
- * rather than a card back, at the maintainer's request: at this size nobody can read a card
- * from it, and it makes plain what the pile is. It dips as a card leaves; transform only,
- * like `StreakBolt`. Not a button: the counter above opens the stats. `GameInfoCompact`
- * captions it "Deck".
- *
- * The top painting is `deck[0]`. After a miss a catch-up draw can deal a card from further
- * down (`catchUp.ts`), so now and then the card dealt is not the one that was showing. That
- * is accepted; at this size it does not read as anything.
- */
-export const DeckPile: React.FC<{ deck: HistoricalEvent[] }> = ({ deck }) => {
-  const count = deck.length;
-  const reduceMotion = useReducedMotion();
-  const dip = useAnimationControls();
-  const previous = useRef<number | null>(null);
-  useEffect(() => {
-    const fell = previous.current !== null && count < previous.current;
-    previous.current = count;
-    if (fell && !reduceMotion) {
-      void dip.start({
-        scale: [0.86, 1],
-        transition: { type: 'spring', stiffness: 400, damping: 15 },
-      });
-    }
-  }, [count, reduceMotion, dip]);
-  const empty = count <= 0;
-
-  return (
-    <motion.div
-      data-testid="deck-pile"
-      role="img"
-      aria-label={deckAriaLabel(count)}
-      animate={dip}
-      className="relative"
-      style={{ width: PILE_BOX, height: PILE_BOX }}
-    >
-      {empty ? (
-        <div
-          data-testid="deck-outline"
-          className="absolute right-0 top-0 rounded-[5px] border-[1.5px] border-dashed border-text-muted opacity-50"
-          style={{ width: PILE_CARD, height: PILE_CARD }}
-        />
-      ) : (
-        deck
-          .slice(0, PILE_ART_CARDS)
-          .map((event, depth) => <PileArt key={event.name} event={event} depth={depth} />)
-      )}
-      {/* The count, on the pile's top right corner like the pass count on its button, so the
-          art under it stays visible, and in the same gold: the app's accent, as the hand icon
-          above it is. It was ink at first, which read as plain black and outside the theme. */}
-      <span
-        className={`absolute -right-2 -top-1.5 z-[4] flex h-4 min-w-4 items-center justify-center rounded-full px-1 font-body text-[10px] font-semibold leading-none ring-2 ring-bg ${
-          empty ? 'bg-border text-text-muted' : 'bg-accent text-white'
-        }`}
-      >
-        {deckCountLabel(count)}
-      </span>
-    </motion.div>
-  );
-};
-
-// Compact game info for the bottom bar
-interface GameInfoCompactProps {
-  currentPlayer: Player;
-  isMultiplayer: boolean;
+interface GameCountersProps {
   timelineLength: number;
-  /** The cards left to draw, next first: the deck pile under the counters shows them. */
-  deck: HistoricalEvent[];
-  onStatsClick?: () => void;
   currentStreak?: number;
+  onStatsClick?: () => void;
   /** The onboarding hint on screen: `stats` glows the counters. */
   nudge?: GameHintKey | null;
+  /** Game over shows nothing here. A prop, so `Game` needs no branch for it. */
+  hidden?: boolean;
+  /** With more than one player there are no counters, only whose turn it is. */
+  players?: Player[];
+  currentPlayerIndex?: number;
 }
 
 /**
- * The hand bar's left panel: the timeline length and the streak on one line, and the deck
- * under them.
+ * The timeline length and the streak, on one line: the button that opens the stats. It sits
+ * in the top-left corner under the theme (`GameHud`). It was in the hand bar, left of the
+ * hand, until the pass joined the bar and the maintainer found the bar busy; up here it is
+ * still one glance away and the bar holds only the hand and its two buttons.
  *
- * It used to lead with a fan icon carrying the number of cards in hand and a "cards left"
- * label. The maintainer removed both once the hand card grew: the fanned hand beside this
- * panel already shows the cards, and the panel had become crowded. The number is now a badge
- * on the hand itself (`HandBadge`, rendered by `ActiveCardDisplay`), and in the stats popup these
- * counters open.
+ * In multiplayer it is the current player's name instead, as it was in the bar.
  */
-export const GameInfoCompact: React.FC<GameInfoCompactProps> = ({
-  currentPlayer,
-  isMultiplayer,
+export const GameCounters: React.FC<GameCountersProps> = ({
   timelineLength,
-  deck,
-  onStatsClick,
   currentStreak = 0,
+  onStatsClick,
   nudge = null,
+  hidden = false,
+  players = [],
+  currentPlayerIndex = 0,
 }) => {
+  if (hidden) return null;
+  if (players.length > 1) {
+    return (
+      <span data-testid="turn-name" className="font-body text-sm font-medium text-text">
+        {players.at(currentPlayerIndex)?.name}
+      </span>
+    );
+  }
   // `bg-border` is not decoration: the button is transparent, and `animate-hint-glow` is
   // transform and filter only, so without a surface to swell there is nothing to see.
   const nudgeClass = nudge === 'stats' ? 'animate-hint-glow bg-border' : '';
 
-  // Single player: the two counters, as the button that opens the stats. Every `button` is
-  // at least 44px tall (index.css), which is what makes one short row a fair touch target.
-  // Multiplayer has no counters, only whose turn it is.
-  const counters = isMultiplayer ? (
-    <span className="text-sm font-medium text-text font-body">{currentPlayer.name}</span>
-  ) : (
+  // Every `button` is at least 44px tall (index.css), which is what makes one short row a
+  // fair touch target; the negative margins give that height back to the layout around it.
+  // `pointer-events-auto` because the HUD it sits in ignores the pointer.
+  return (
     <button
       onClick={onStatsClick}
       aria-label={`Game stats: ${timelineLength} in the timeline, streak ${currentStreak}`}
-      className={`flex items-center justify-center gap-2.5 px-2 -mx-2 rounded-md text-sm text-text-muted font-body active:bg-border transition-colors cursor-pointer ${nudgeClass}`}
+      className={`pointer-events-auto -mx-2 -my-2.5 flex items-center justify-center gap-2.5 rounded-md px-2 font-body text-sm text-text-muted transition-colors active:bg-border cursor-pointer ${nudgeClass}`}
     >
       <span data-testid="timeline-counter" className="flex items-center gap-1">
         <Ruler className="w-4 h-4" />
@@ -336,21 +212,6 @@ export const GameInfoCompact: React.FC<GameInfoCompactProps> = ({
       </span>
       <StreakBolt streak={currentStreak} />
     </button>
-  );
-
-  return (
-    <div className="flex flex-col items-center gap-4">
-      {counters}
-      {/* The pile and its name. The caption is outside the pile so it neither dips with it
-          nor moves the point a card is dealt from, and it is hidden from a screen reader,
-          which has the pile's own label. */}
-      <div className="flex flex-col items-center gap-1.5">
-        <DeckPile deck={deck} />
-        <span aria-hidden className="text-sm text-text font-body">
-          Deck
-        </span>
-      </div>
-    </div>
   );
 };
 
