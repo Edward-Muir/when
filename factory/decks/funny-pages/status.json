@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:26:11.963Z",
+  "updated_at": "2026-11-29T20:31:19.138Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-11-29T20:26:11.963Z"
     },
     "little-nemo-in-slumberland-debut": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "aba6b7a4ad9c914794a3a9e4efc9a3341adb33ec09bb2422c5b682c9ff251212",
+      "updated_at": "2026-11-29T20:31:19.138Z"
     },
     "a-mutt-daily-strip-debut": {
       "state": "pending",
