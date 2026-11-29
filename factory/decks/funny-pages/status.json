@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T21:00:58.686Z",
+  "updated_at": "2026-11-29T21:03:51.045Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "glasgow-looking-glass-first-issue": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4883810151172b84e4603dc8a5d3c0e55f1f8b177fdcfec476f80ff0f932fef3",
-      "updated_at": "2026-11-29T20:09:41.334Z"
+      "updated_at": "2026-11-29T21:03:50.724Z"
     },
     "obadiah-oldbuck-american-edition": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d0d5eb833cc7f40a364a655ea9dee2e60dcdbe880a0fa6a8178ed01da8240a5f",
-      "updated_at": "2026-11-29T20:12:52.992Z"
+      "updated_at": "2026-11-29T21:03:50.761Z"
     },
     "max-and-moritz-published": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "467c6acdfc952ca017fba48ca1687ec82aadfae1b6747422b7ad2585376d69e9",
-      "updated_at": "2026-11-29T20:15:58.201Z"
+      "updated_at": "2026-11-29T21:03:50.799Z"
     },
     "ally-sloper-debuts-in-judy": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "689719a6ada6101332f74a386efbde44f85b8afee9ead02cbf82bdba2a647380",
-      "updated_at": "2026-11-29T20:23:03.566Z"
+      "updated_at": "2026-11-29T21:03:50.836Z"
     },
     "katzenjammer-kids-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2519bb56ce1c6ecdb769e4efcda1740c4486953293c7d320d6528ba4a7b5914f",
-      "updated_at": "2026-11-29T20:26:11.963Z"
+      "updated_at": "2026-11-29T21:03:50.869Z"
     },
     "little-nemo-in-slumberland-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "aba6b7a4ad9c914794a3a9e4efc9a3341adb33ec09bb2422c5b682c9ff251212",
-      "updated_at": "2026-11-29T20:31:19.138Z"
+      "updated_at": "2026-11-29T21:03:50.904Z"
     },
     "a-mutt-daily-strip-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fdf078bbc6667248f46db95389e41956a430a3cdb742d31f0515c5d7b6412368",
-      "updated_at": "2026-11-29T20:37:41.629Z"
+      "updated_at": "2026-11-29T21:03:50.939Z"
     },
     "krazy-kat-own-daily-strip": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cfe5adaf5c85f42bf5125f59d8f4296f862d444ef01a1bf1e85ebe03ba880a50",
-      "updated_at": "2026-11-29T20:43:05.687Z"
+      "updated_at": "2026-11-29T21:03:50.973Z"
     },
     "rupert-bear-first-adventure": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5a365331333000855ab887d9c5b69a2830617a896f306994eee6c6204d161a3a",
-      "updated_at": "2026-11-29T20:55:55.921Z"
+      "updated_at": "2026-11-29T21:03:51.009Z"
     },
     "little-orphan-annie-strip-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6fa2110c04358c51b6df04802e7dd8b07e47d96be4f8c7d043f13302fc877c42",
-      "updated_at": "2026-11-29T21:00:58.686Z"
+      "updated_at": "2026-11-29T21:03:51.045Z"
     },
     "tintin-debuts-land-of-soviets": {
       "state": "pending",

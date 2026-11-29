@@ -1,0 +1,15 @@
+{
+  "slug": "krazy-kat-own-daily-strip",
+  "description": "A cartoon cat with large starry-eyed gaze and a bow tie sits in the foreground, smiling, in a desert of mesas and cacti under a night sky with a crescent moon. Behind and to the right, a small cartoon mouse raises a large brick overhead, scowling. The painting is an oil-style illustration with dark brown tones and no visible text or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
