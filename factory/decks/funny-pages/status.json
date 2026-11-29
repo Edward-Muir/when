@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:20:12.427Z",
+  "updated_at": "2026-11-29T22:23:30.224Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-11-29T22:20:12.427Z"
     },
     "peanuts-strip-debuts": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3d381f4160918e3201f13a5fbb6efd89f974410043df09c78bdaafab3b58b917",
+      "updated_at": "2026-11-29T22:23:30.224Z"
     },
     "dennis-the-menace-twin-debuts": {
       "state": "pending",
