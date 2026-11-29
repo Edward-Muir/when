@@ -1,0 +1,176 @@
+{
+  "glasgow-looking-glass-first-issue": {
+    "recognition": "very-low",
+    "inferability": "low",
+    "anchors": ["satirical picture stories", "earliest comic magazine"],
+    "why": "satirical fortnightly and 'earliest comic magazine' hint at the age of print, but could be 18th or 19th century"
+  },
+  "obadiah-oldbuck-american-edition": {
+    "recognition": "very-low",
+    "inferability": "medium",
+    "anchors": ["America's first comic book", "printed in New York"],
+    "why": "'America's first comic book' and New York printing narrow it to roughly the 19th century"
+  },
+  "max-and-moritz-published": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Wilhelm Busch", "illustrated verse tale"],
+    "why": "an illustrated verse tale of naughty boys suggests the 19th century; the author is mainly known in German-speaking regions"
+  },
+  "ally-sloper-debuts-in-judy": {
+    "recognition": "very-low",
+    "inferability": "medium",
+    "anchors": ["London humour magazine", "rent collector"],
+    "why": "a London humour magazine and rent-dodging character evoke the Victorian-to-early-20th-century period"
+  },
+  "katzenjammer-kids-debut": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Sunday newspaper supplement"],
+    "why": "Sunday newspaper comics point to the late 19th or 20th century"
+  },
+  "little-nemo-in-slumberland-debut": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["newspaper strip", "Winsor McCay"],
+    "why": "newspaper strip places it in the era of mass-market comics, around the 20th century"
+  },
+  "a-mutt-daily-strip-debut": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["daily strip", "San Francisco sports page", "Jeff"],
+    "why": "a daily strip on a newspaper sports page indicates the late 19th or 20th century"
+  },
+  "krazy-kat-own-daily-strip": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["daily newspaper comic strip"],
+    "why": "daily newspaper strips narrow it to the 20th century"
+  },
+  "rupert-bear-first-adventure": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Daily Express"],
+    "why": "a children's character in the Daily Express places it in the 20th century"
+  },
+  "little-orphan-annie-strip-debut": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["comics page", "New York paper"],
+    "why": "a newspaper comics page points to the 20th century"
+  },
+  "tintin-debuts-land-of-soviets": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Soviet Union", "Hergé", "Tintin"],
+    "why": "the Soviet Union and a newspaper children's page anchor it to the 20th century Soviet era"
+  },
+  "superman-debuts-action-comics": {
+    "recognition": "high",
+    "inferability": "high",
+    "anchors": ["Superman", "Action Comics"],
+    "why": "Superman's debut is widely known as the dawn of superhero comics in the mid 20th century"
+  },
+  "batman-debuts-detective-comics": {
+    "recognition": "high",
+    "inferability": "high",
+    "anchors": ["Batman", "Detective Comics"],
+    "why": "Batman's first appearance is firmly tied to the early superhero comic era"
+  },
+  "wonder-woman-debuts-all-star": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Wonder Woman", "All Star Comics"],
+    "why": "a famous superheroine's debut sits clearly in the golden age of 20th century comics"
+  },
+  "peanuts-strip-debuts": {
+    "recognition": "high",
+    "inferability": "high",
+    "anchors": ["Charles Schulz", "Charlie Brown"],
+    "why": "famous strip that readers place in the mid 20th century"
+  },
+  "dennis-the-menace-twin-debuts": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Dennis the Menace", "cartoonists"],
+    "why": "a well-known character name and British and American cartoonists suggest the 20th century"
+  },
+  "asterix-debuts-in-pilote": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Asterix", "French comics magazine"],
+    "why": "a French comics magazine puts it in the 20th century; the Roman setting is the story's, not the publication's"
+  },
+  "fantastic-four-first-issue": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Stan Lee and Jack Kirby", "space", "cosmic rays"],
+    "why": "Stan Lee and a space-race premise anchor it to the mid 20th century"
+  },
+  "spider-man-debuts-amazing-fantasy": {
+    "recognition": "high",
+    "inferability": "high",
+    "anchors": ["Spider-Man", "radioactive spider"],
+    "why": "famous hero with an atomic-age origin, clearly mid 20th century"
+  },
+  "wolverine-first-full-appearance": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Hulk", "comic book"],
+    "why": "a Hulk crossover places it in the later 20th century comics era"
+  },
+  "garfield-strip-national-debut": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Garfield", "Jim Davis"],
+    "why": "a very familiar modern strip that players place in the late 20th century"
+  },
+  "calvin-and-hobbes-debut": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Bill Watterson", "comic strip"],
+    "why": "known newspaper strip; the text mainly indicates the 20th century"
+  },
+  "watchmen-first-issue": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Alan Moore", "comic shops", "retired heroes"],
+    "why": "comic shops and a dark take on retired heroes suggest the later 20th century"
+  },
+  "death-of-superman-issue": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Superman", "comic shops"],
+    "why": "queues at comic shops point to the modern collector era"
+  },
+  "one-piece-manga-debut": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Shonen Jump", "manga"],
+    "why": "a weekly manga magazine places it in the late 20th century or later"
+  },
+  "persepolis-first-volume": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["revolutionary Iran", "comic memoir"],
+    "why": "a memoir of revolutionary Iran must follow the Iranian Revolution, placing it in the modern era"
+  },
+  "walking-dead-comic-launches": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["comic", "zombies"],
+    "why": "a zombie comic by modern creators suggests the late 20th or early 21st century"
+  },
+  "miles-morales-debut": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Spider-Man", "alternate Marvel universe"],
+    "why": "a successor Spider-Man in an alternate Marvel universe is clearly recent"
+  },
+  "dog-man-first-graphic-novel": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Dav Pilkey", "graphic novel"],
+    "why": "'graphic novel' and a current children's author point to recent decades"
+  }
+}
