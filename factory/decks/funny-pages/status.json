@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T22:16:40.552Z",
+  "updated_at": "2026-11-29T22:20:12.427Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,10 +107,11 @@
       "updated_at": "2026-11-29T22:16:40.552Z"
     },
     "wonder-woman-debuts-all-star": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "31c166b8a46704947a3a9f27e96be564db3b8df22a22626cfd1ba2178a8a1abf",
+      "updated_at": "2026-11-29T22:20:12.427Z"
     },
     "peanuts-strip-debuts": {
       "state": "pending",
