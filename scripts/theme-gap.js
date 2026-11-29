@@ -49,7 +49,16 @@ const {
 const MIN_THEME_EVENTS = 16;
 /** Advisory: a narrow-range theme is allowed, so this is reported but never gates. */
 const MIN_OCCUPIED_BINS = 6;
-const MIN_BAND_ZERO = 5;
+/**
+ * Band-0 cards a new theme is authored with. Two above the publish gate (MIN_BAND_ZERO in
+ * scripts/publish-theme.js, 5), because band 0 is the easiest quarter of the whole catalogue
+ * and every deck added after this one moves that line: Sweet Tooth was reconciled on 7 and
+ * stood at 4 by its publish date, three weeks and a thousand cards later. The headroom is what
+ * keeps a finished deck publishable without a second pass.
+ */
+const PUBLISH_MIN_BAND_ZERO = 5;
+const BAND_ZERO_HEADROOM = 2;
+const MIN_BAND_ZERO = PUBLISH_MIN_BAND_ZERO + BAND_ZERO_HEADROOM;
 
 /**
  * The authoring target, which is not the API minimum.
@@ -178,7 +187,11 @@ async function main() {
         null,
         `advisory, ${MIN_OCCUPIED_BINS}+ is spread`,
       ],
-      [`band 0 ${bandCounts[0]}`, bandCounts[0] >= MIN_BAND_ZERO, `want ${MIN_BAND_ZERO}+`],
+      [
+        `band 0 ${bandCounts[0]}`,
+        bandCounts[0] >= MIN_BAND_ZERO,
+        `want ${MIN_BAND_ZERO}+, publish needs ${PUBLISH_MIN_BAND_ZERO}`,
+      ],
       [`same-year pairs ${sameYear.length}`, sameYear.length === 0, 'want 0'],
     ];
     const bunch = bunchingReport(matched.map((e) => e.year));

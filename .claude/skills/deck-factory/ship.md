@@ -47,6 +47,21 @@ Commit `factory/decks/<deck>/uploads.json` and `status.json`, then push.
 This reads the local downsampled JPEGs, so it needs no network and mints no Cloudinary asset.
 Commit `public/events/`: "chore(events): colours for the <Name> deck".
 
+## 3b. Keep the daily menu above its drift floor
+
+`node scripts/factory/menu-repair.js` (the same as `npm run daily-menu -- --repair`)
+
+A deck's new cards move the catalogue's easiest-quarter line, so a seeded daily theme can lose an
+easy card it never changed (Material World did this to Commerce in the United Kingdom). The menu
+admits a theme on 8 easy cards and keeps it down to 5; below that this command appends a new
+epoch starting 30 days out, built from today's catalogue, and otherwise writes nothing. A new
+epoch only changes dailies nobody has played, which is why the factory may write one itself.
+
+If `git status --porcelain src/data/dailyThemeMenu.json` shows a change, commit it:
+"chore(themes): a new daily menu epoch for the <Name> deck", and say so in the report. The
+`pr-body.js` output doesn't mention it, so add one line to `pr-body.md` naming the epoch's
+`from` date and the entries that fell under the floor.
+
 ## 4. Verify, all through npm
 
 0. `node scripts/factory/check-playable.js --deck <deck>`: every card in `deck.json` has its art.
@@ -58,7 +73,8 @@ Commit `public/events/`: "chore(events): colours for the <Name> deck".
 4. `CI=true npm run build`
 
 On a failure, stop and report. Don't open the PR. The deck stays at `uploaded`, and the next
-ship run retries from here.
+ship run retries from here. Unlock `blocked`: the backoff is recorded against this deck only, so
+the next run ships any other deck that is ready, and the factory keeps authoring.
 
 ## 5. Open the PR
 

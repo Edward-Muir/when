@@ -57,9 +57,13 @@ function loadCatalogue(): HistoricalEvent[] {
 const catalogue = loadCatalogue();
 const index = buildDifficultyIndex(catalogue);
 
-/** Mirrors the gates in scripts/daily-theme-menu.js. */
+/**
+ * Mirrors scripts/daily-theme-menu.js. An entry is admitted on 8 easy cards and may drift to
+ * 5: "easy" is the easiest quarter of the whole catalogue, so every new card moves the line.
+ * 5 is one above FOOTHOLD_FLOOR, the band-0 cards a place day keeps for its opening.
+ */
 const MIN_POOL = 30;
-const MIN_BAND_ZERO_DAILY = 8;
+const MIN_BAND_ZERO_DRIFT = 5;
 
 const FIRST_EPOCH = MENU_EPOCHS[0].from;
 const LATEST_EPOCH = MENU_EPOCHS[MENU_EPOCHS.length - 1];
@@ -157,13 +161,14 @@ describe('the menu', () => {
   });
 
   /**
-   * The drift gate. The menu was admitted on these numbers; catalogue work (a retirement, a
-   * re-tag, a re-dated card changing the bands) can push an entry under them. The fix is a new
-   * epoch from a future date (`npm run daily-menu -- --from YYYY-MM-DD`), never an edit to a
-   * live one. Only the latest epoch is checked: an earlier one has either ended or has its
-   * replacement scheduled.
+   * The drift gate. Catalogue work (new decks, a retirement, a re-tag, a re-dated card) moves
+   * the bands and can push an entry under the floor. The fix is a new epoch from a future date,
+   * never an edit to a live one: `npm run daily-menu -- --repair` writes one only when this
+   * test would fail, and the factory runs it before shipping a deck. Only the latest epoch is
+   * checked: an earlier one has either ended or has its replacement scheduled.
    */
-  it('keeps every entry of the latest epoch above both gates', () => {
+  it('keeps every entry of the latest epoch above the drift floor', () => {
+    expect(MIN_BAND_ZERO_DRIFT).toBeGreaterThan(FOOTHOLD_FLOOR);
     const themes: DailyTheme[] = [
       ...LATEST_EPOCH.regions.map((place): DailyTheme => ({ type: 'place', value: null, place })),
       ...LATEST_EPOCH.countries.map((place): DailyTheme => ({ type: 'place', value: null, place })),
@@ -180,7 +185,7 @@ describe('the menu', () => {
         eras: getThemedEras(theme),
       }).filter((e) => eventInPlace(e, place));
       const easy = pool.filter((e) => index.bandOf(e) === 0).length;
-      if (pool.length < MIN_POOL || easy < MIN_BAND_ZERO_DAILY) {
+      if (pool.length < MIN_POOL || easy < MIN_BAND_ZERO_DRIFT) {
         failures.push(`${getThemeDisplayName(theme)}: ${pool.length} cards, ${easy} easy`);
       }
     }

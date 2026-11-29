@@ -22,8 +22,19 @@
  *                        themed day opens on hard cards. 8 leaves room for an overlapping theme
  *                        earlier in the week having used some.
  *
- * src/utils/dailyThemeMenu.test.ts re-checks every live epoch against the current catalogue.
- * When catalogue work pushes an entry below a gate, run this with a future --from.
+ * Admission and drift are two numbers on purpose. "Easy" is the easiest quarter of the whole
+ * catalogue, so every new card moves the line and an admitted entry slowly loses easy cards
+ * with nothing about it changing. An entry admitted on 8 stays on the menu down to
+ * MIN_BAND_ZERO_DRIFT (5): one above the 4 the opening keeps however many the week used
+ * (FOOTHOLD_FLOOR in src/utils/dailyPool.ts), so a player is never dealt a hard opening.
+ * src/utils/dailyThemeMenu.test.ts checks the latest epoch against the drift floor.
+ *
+ *   npm run daily-menu -- --repair          # below the drift floor? append a fresh epoch
+ *
+ * `--repair` is what keeps drift from stopping anything: when an entry of the latest epoch has
+ * fallen under the drift floor it appends an epoch built from today's catalogue, starting
+ * REPAIR_LEAD_DAYS out (or the day after the latest epoch, if that is later), and otherwise
+ * writes nothing. The factory's ship stage runs it before its tests.
  */
 
 const fs = require('fs');
@@ -37,6 +48,10 @@ const TYPES_PATH = path.join(__dirname, '..', 'src', 'types', 'index.ts');
 
 const MIN_POOL = 30;
 const MIN_BAND_ZERO_DAILY = 8;
+/** Where an admitted entry may drift to before the menu needs a new epoch. */
+const MIN_BAND_ZERO_DRIFT = 5;
+/** How far out a repair epoch starts: past any deck PR's merge, so it never touches a live day. */
+const REPAIR_LEAD_DAYS = 30;
 /** An entry this close to a gate is flagged, since the next catalogue change may cross it. */
 const NEAR_GATE = 1.2;
 
@@ -145,8 +160,93 @@ function printReport({ epoch, report, eligible }) {
   );
 }
 
+function readMenu() {
+  return fs.existsSync(MENU_PATH) ? JSON.parse(fs.readFileSync(MENU_PATH, 'utf8')) : { epochs: [] };
+}
+
+/**
+ * The latest epoch's entries that have drifted under the drift floor (or under MIN_POOL),
+ * measured the way src/utils/dailyThemeMenu.test.ts measures them.
+ */
+function driftFailures(epoch) {
+  if (!epoch) return [];
+  const events = loadEligibleEvents();
+  const { bandOf } = buildIndex(events);
+  const isCountry = (place) => Object.prototype.hasOwnProperty.call(taxonomy.countries, place);
+  const regionsOf = new Map(events.map((e) => [e.name, regionSetOf(e.regions ?? [])]));
+  const inPlace = (place) =>
+    isCountry(place)
+      ? (e) => (e.regions ?? []).includes(place)
+      : (e) => regionsOf.get(e.name).has(place);
+
+  const entries = [
+    ...epoch.regions.map((place) => [place, events.filter(inPlace(place))]),
+    ...epoch.countries.map((place) => [place, events.filter(inPlace(place))]),
+    ...epoch.mixes.map(([category, place]) => [
+      `${category} / ${place}`,
+      events.filter((e) => e.category === category).filter(inPlace(place)),
+    ]),
+  ];
+  const failures = [];
+  for (const [label, pool] of entries) {
+    const m = measure(pool, bandOf);
+    if (m.n < MIN_POOL || m.bands[0] < MIN_BAND_ZERO_DRIFT) {
+      failures.push(`${label}: ${m.n} cards, ${m.bands[0]} easy`);
+    }
+  }
+  return failures;
+}
+
+const DAY_MS = 86400000;
+const isoDay = (ms) => new Date(ms).toISOString().slice(0, 10);
+
+function appendEpoch(menu, from, epoch) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(from)) throw new Error(`--from wants YYYY-MM-DD, got ${from}`);
+  if (opensAtMs(from) <= Date.now()) {
+    throw new Error(
+      `${from} has already opened (at ${new Date(opensAtMs(from)).toISOString()}). ` +
+        'An epoch must start on a date nobody has played yet.'
+    );
+  }
+  const last = menu.epochs.at(-1);
+  if (last && from <= last.from) {
+    throw new Error(`--from ${from} must be after the last epoch's ${last.from}`);
+  }
+  menu.epochs.push({ from, ...epoch });
+  fs.writeFileSync(MENU_PATH, `${JSON.stringify(menu, null, 2)}\n`);
+  console.log(`\nAppended the epoch from ${from} to ${path.relative(process.cwd(), MENU_PATH)}.`);
+}
+
+/** `--repair`: a new epoch only when the latest one has drifted under the floor. */
+function repair() {
+  const menu = readMenu();
+  const last = menu.epochs.at(-1);
+  const failures = driftFailures(last);
+  if (failures.length === 0) {
+    console.log(
+      `The latest epoch is above the drift floor (${MIN_BAND_ZERO_DRIFT}+ easy). Nothing written.`
+    );
+    return;
+  }
+  console.log(`Under the drift floor (${MIN_BAND_ZERO_DRIFT}+ easy, ${MIN_POOL}+ cards):`);
+  for (const failure of failures) console.log(`  ${failure}`);
+  const lead = Date.now() + REPAIR_LEAD_DAYS * DAY_MS;
+  const afterLast = last ? Date.parse(last.from) + DAY_MS : 0;
+  const built = buildEpoch();
+  printReport(built);
+  appendEpoch(menu, isoDay(Math.max(lead, afterLast)), built.epoch);
+}
+
 function main() {
   const args = process.argv.slice(2);
+  if (args.includes('--repair')) {
+    repair();
+    return;
+  }
+  appendFromArgs(args);
+}
+
+function appendFromArgs(args) {
   const fromIndex = args.indexOf('--from');
   const from = fromIndex === -1 ? null : args[fromIndex + 1];
 
@@ -156,24 +256,9 @@ function main() {
     console.log('\nDry run. Pass --from YYYY-MM-DD to append this epoch.');
     return;
   }
-
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(from)) throw new Error(`--from wants YYYY-MM-DD, got ${from}`);
-  if (opensAtMs(from) <= Date.now()) {
-    throw new Error(
-      `${from} has already opened (at ${new Date(opensAtMs(from)).toISOString()}). ` +
-        'An epoch must start on a date nobody has played yet.'
-    );
-  }
-  const menu = fs.existsSync(MENU_PATH)
-    ? JSON.parse(fs.readFileSync(MENU_PATH, 'utf8'))
-    : { epochs: [] };
-  const last = menu.epochs.at(-1);
-  if (last && from <= last.from) {
-    throw new Error(`--from ${from} must be after the last epoch's ${last.from}`);
-  }
-  menu.epochs.push({ from, ...built.epoch });
-  fs.writeFileSync(MENU_PATH, `${JSON.stringify(menu, null, 2)}\n`);
-  console.log(`\nAppended the epoch from ${from} to ${path.relative(process.cwd(), MENU_PATH)}.`);
+  appendEpoch(readMenu(), from, built.epoch);
 }
 
-main();
+if (require.main === module) main();
+
+module.exports = { MIN_BAND_ZERO_DAILY, MIN_BAND_ZERO_DRIFT, driftFailures, repair };

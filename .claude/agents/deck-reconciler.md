@@ -54,7 +54,7 @@ beat, the catalogue cards within a year of it, or whose evidence window covers i
    ```
 
    - size 30;
-   - band 0 at least 5 (the easy footholds that open the deck);
+   - band 0 at least 7 (the easy footholds that open the deck; publish needs 5, and the two spare absorb later decks moving the line);
    - no two cards in the same year, reused cards included;
    - **no bunching:** no 10-year window holds more than the limit theme-gap prints. It is 1.5 times the deck's average per decade, and at least 3;
    - at most 4 cards shared with any single earlier theme.

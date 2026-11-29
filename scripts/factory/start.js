@@ -19,7 +19,8 @@
  *   1. The guard: refuse unless the repo folder is `when-factory` and a full clone (not a
  *      worktree). Everything after this resets the working tree.
  *   2. Take the global lock, or exit at once if another stage holds it.
- *   3. `git fetch origin`, then check out origin/main detached and clean the tree, keeping only
+ *   3. Rescue anything the reset would destroy (rescueWork: a stash, a branch), then
+ *      `git fetch origin`, check out origin/main detached and clean the tree, keeping only
  *      node_modules, .env and settings.local.json.
  *   4. Re-run this script from the fresh checkout, so phase 2 is always main's version.
  * Phase 2:
@@ -175,9 +176,14 @@ const IN_FLIGHT_STAGES = new Set(['authored', 'art-in-progress', 'ready-to-ship'
 
 /**
  * Which deck a stage takes. `decks` is decks.js's list, oldest first; `next` is the backlog's
- * next theme. Returns {deck, isNew} or {exit: reason}.
+ * next theme. Returns {deck, isNew} or {exit: reason, waiting?: [reasons]}.
+ *
+ * With a run log (auto), a deck whose last run of this stage ended blocked or failed is passed
+ * over until its backoff ends, and the next deck with work goes instead: one deck's failing
+ * check must never hold up the decks behind it. Forcing a stage passes no log and takes the
+ * oldest deck, as before.
  */
-function pickDeck(stage, decks, next) {
+function pickDeck(stage, decks, next, { runLog, now = Date.now() } = {}) {
   if (stage === 'author') {
     // A deck whose authoring crashed has a branch but no status.json yet: finish it first.
     const resume = decks.find((d) => !d.status && d.backlogStatus === 'authoring');
@@ -197,8 +203,16 @@ function pickDeck(stage, decks, next) {
     if (!next) return { exit: 'no queued theme left in backlog.json' };
     return { deck: next.id, isNew: true, theme: next };
   }
-  const deck = decks.find((d) => hasWork(stage, d.status));
-  return deck ? { deck: deck.id, isNew: false } : { exit: `no deck has work for ${stage}` };
+  const waiting = [];
+  for (const d of decks) {
+    if (!hasWork(stage, d.status)) continue;
+    const why = runLog && outcomeBackoff(stage, runLog.decks?.[d.id]?.[stage], now);
+    if (!why) return { deck: d.id, isNew: false };
+    waiting.push(`${stage} ${d.id} (${why})`);
+  }
+  return waiting.length
+    ? { exit: `every deck with work for ${stage} is backing off`, waiting }
+    : { exit: `no deck has work for ${stage}` };
 }
 
 /** The local calendar day, for "once a day" and "until tomorrow". */
@@ -224,6 +238,15 @@ function waitingOnEdward(decks) {
  */
 function backoffReason(stage, runLog, now) {
   const last = runLog[stage];
+  if (!last) return null;
+  if (last.outcome === 'quota') return outcomeBackoff(stage, last, now);
+  // A run that names its deck backs off only that deck (pickDeck), not the whole stage.
+  if (last.deck) return null;
+  return outcomeBackoff(stage, last, now);
+}
+
+/** Why one recorded run (a stage's, or a stage's on one deck) still holds it off, or null. */
+function outcomeBackoff(stage, last, now) {
   if (!last) return null;
   const at = Date.parse(last.at);
   if (last.outcome === 'quota' && localDay(at) === localDay(now))
@@ -251,8 +274,9 @@ function pickStage({ decks, next, runLog = {}, now = Date.now(), pending = 0 }) 
       if (pending > 0 && (!last || localDay(Date.parse(last.at)) !== localDay(now)))
         pick = { deck: null };
     } else {
-      const p = pickDeck(stage, decks, next);
+      const p = pickDeck(stage, decks, next, { runLog, now });
       if (!p.exit) pick = p;
+      else if (p.waiting) waiting.push(...p.waiting);
     }
     if (!pick) continue;
     if (why) {
@@ -298,6 +322,53 @@ function npmCiIfNeeded() {
   return true;
 }
 
+/** Scratch a stage writes and never commits; it has a lasting copy elsewhere (schedule.md). */
+const SCRATCH = [':(exclude)factory/dispatch'];
+
+/**
+ * Never lose work to the reset in phase 1. The clone belongs to the factory, but a person or a
+ * crashed run can leave changes in it: on 2026-11-28 a fix built by hand in this folder was
+ * wiped by the next hourly run. Any uncommitted change is stashed and any local commit that no
+ * remote has gets a branch, so the reset destroys nothing and the run still goes ahead.
+ * Returns a one-line note for the report, or null when there was nothing to keep.
+ */
+function rescueWork(cwd = REPO_ROOT, now = new Date()) {
+  const g = (args) =>
+    execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+  const stamp = now.toISOString().replace(/[:.]/g, '-');
+  const notes = [];
+  let unpushed = '';
+  try {
+    unpushed = g(['rev-list', '--max-count=1', 'HEAD', '--not', '--remotes']);
+  } catch {
+    // no HEAD yet, or no remotes: nothing to compare against
+  }
+  if (unpushed) {
+    const name = `factory-rescue/${stamp}`;
+    g(['branch', name, 'HEAD']);
+    notes.push(`local commits kept on branch ${name}`);
+  }
+  if (g(['status', '--porcelain', '--', '.', ...SCRATCH])) {
+    try {
+      g([
+        'stash',
+        'push',
+        '--include-untracked',
+        '-m',
+        `factory-rescue ${stamp}`,
+        '--',
+        '.',
+        ...SCRATCH,
+      ]);
+      notes.push(`uncommitted changes stashed as "factory-rescue ${stamp}"`);
+    } catch (error) {
+      // A run that died mid-merge can't be stashed; that half-merge is the factory's own.
+      notes.push(`could not stash uncommitted changes (${error.message.split('\n')[0]})`);
+    }
+  }
+  return notes.length ? notes.join('; ') : null;
+}
+
 function phase1(stage) {
   const problem = guardProblem();
   if (problem) {
@@ -311,7 +382,9 @@ function phase1(stage) {
     return;
   }
   const { token } = taken.lock;
+  let rescued = null;
   try {
+    rescued = rescueWork();
     git(['fetch', '--prune', 'origin'], { stdio: ['ignore', 'ignore', 'inherit'] });
     // A run that died mid-merge leaves MERGE_HEAD behind; a hard reset clears it.
     git(['reset', '--hard', '--quiet'], { stdio: 'ignore' });
@@ -325,6 +398,7 @@ function phase1(stage) {
   const result = spawnSync(process.execPath, [__filename, stage, '--phase2', token], {
     cwd: REPO_ROOT,
     stdio: 'inherit',
+    env: { ...process.env, FACTORY_RESCUED: rescued || '' },
   });
   process.exit(result.status ?? 1);
 }
@@ -332,14 +406,17 @@ function phase1(stage) {
 async function phase2(requested, token) {
   let stage = requested;
   let refresh = { refreshed: [], blocked: [] };
+  let pickedDeck;
+  const rescued = process.env.FACTORY_RESCUED || null;
   const finish = (result) => {
     if (refresh.refreshed.length) result.refreshed_prs = refresh.refreshed;
     if (refresh.blocked.length) result.refresh_blocked = refresh.blocked;
+    if (rescued) result.rescued = rescued;
     if (result.action !== 'run') lock.release({ token });
     // A stage that can't even start is backed off like one that failed, or every auto run
-    // would pick it again.
+    // would pick it again. Against its deck, when it has one, so the next deck still goes.
     if (result.action === 'blocked' && stage !== 'auto') {
-      lock.recordRun({ stage, outcome: 'blocked' });
+      lock.recordRun({ stage, outcome: 'blocked', deck: pickedDeck });
     }
     emit(result);
   };
@@ -389,6 +466,9 @@ async function phase2(requested, token) {
       return;
     }
 
+    pickedDeck = pick.deck;
+    // The lock names the deck, so unlock records the outcome against it (per-deck backoff).
+    lock.refresh({ token, deck: pick.deck });
     const branch = `${DECK_BRANCH_PREFIX}${pick.deck}`;
     if (pick.isNew) {
       git(['checkout', '-B', branch, BASE], { stdio: 'ignore' });
@@ -443,5 +523,6 @@ module.exports = {
   pickDeck,
   pickStage,
   refreshOpenDecks,
+  rescueWork,
   STAGES,
 };

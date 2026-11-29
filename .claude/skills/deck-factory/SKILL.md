@@ -24,8 +24,11 @@ What `auto` takes, first match wins:
 3. ship, then QC, then an art batch, so the deck in flight finishes first;
 4. author, while fewer than 2 decks are in flight.
 
-A stage that last ended `blocked` or `failed` is skipped for 6 hours, except an art batch, which
-is simply tried again next run. An art batch that hit Gemini's daily cap is skipped until tomorrow.
+A run that ended `blocked` or `failed` backs off for 6 hours, except an art batch, which is
+simply tried again next run. The backoff belongs to the **deck** the run was on, so the next deck
+with work for that stage goes instead: one deck's failing check never holds up the rest. A
+stage with no deck (health, schedule) backs off as a whole. An art batch that hit Gemini's daily
+cap is skipped until tomorrow.
 
 | Stage        | Was | File            | Does                                                     |
 | ------------ | --- | --------------- | -------------------------------------------------------- |
@@ -54,6 +57,9 @@ preamble below.
      brought up to date with main) and `refresh_blocked` (ones whose update conflicts, with the
      files). Mention both in the report. A `refresh_blocked` needs Edward. Never merge a PR or push
      to main to resolve it.
+   - It may also carry `rescued`: work found in the clone before the reset (uncommitted changes
+     stashed as `factory-rescue <time>`, or unpushed commits kept on a `factory-rescue/<time>`
+     branch). Put it in the report, so whoever left it can find it.
    - `"action": "run"`: carry on. Keep its `stage`, `token`, `deck` and `branch` for the rest
      of the run.
 3. Follow the file for that `stage`.
@@ -76,10 +82,14 @@ steps, so the lock doesn't go stale under you.
 - **Run one command per Bash call.** Don't chain with `&&`, `;` or pipes: unattended runs are
   allowed by narrow per-command rules, and a chained command won't match them, so the run
   stalls on a permission prompt nobody is there to answer.
-- **Commit and push only to the deck's own branch**, `claude/deck-<id>`. Use
-  `git add <paths>`, then `git commit -m "<message>"`, then `git push origin claude/deck-<id>`.
-  Commit messages are Conventional Commits with the `chore(factory):` prefix, unless a stage
-  says otherwise.
+- **Commit and push only to the deck's own branch**, `claude/deck-<id>` (or the schedule
+  stage's repair branch, `claude/deck-<id>-easy`). Use `git add <paths>`, then
+  `git commit -m "<message>"`, then `git push origin claude/deck-<id>`. Commit messages are
+  Conventional Commits with the `chore(factory):` prefix, unless a stage says otherwise.
+- **Never fix the factory inside its own clone.** Every run resets this folder. A change to the
+  factory itself (a script, a test, these files) is made in a separate checkout or worktree and
+  lands on main by PR; the next run picks it up from there. If a run finds work left here anyway,
+  `start.js` stashes it rather than losing it (`rescued`).
 - **Never** push to `main`, force-push, merge a PR, publish a theme (validate only), or delete
   anything from Cloudinary. All of those are Edward's, and the settings deny most of them.
 - `scripts/factory/status.js` is the only thing that changes `status.json`, and
