@@ -29,7 +29,7 @@
     "year": 9,
     "category": "invention",
     "description": "A Chinese usurper had an inscribed bronze vessel cast that combined five official units of volume in one master reference.",
-    "difficulty": "medium"
+    "difficulty": "very-hard"
   },
   {
     "name": "charlemagne-new-pound",
@@ -60,8 +60,8 @@
     "friendly_name": "England Fixes the Statute Mile",
     "year": 1593,
     "category": "law",
-    "description": "An Act of Parliament under Elizabeth I laid down that this English unit of distance should contain eight furlongs.",
-    "difficulty": "easy"
+    "description": "An Act of Parliament laid down that this English unit of distance should contain eight furlongs.",
+    "difficulty": "medium"
   },
   {
     "name": "watt-defines-horsepower",
@@ -77,7 +77,7 @@
     "year": 1805,
     "category": "science",
     "description": "A British naval officer graded the strength of the wind by its effect on the sails of a warship.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "name": "mohs-hardness-scale",
@@ -93,7 +93,7 @@
     "year": 1819,
     "category": "science",
     "description": "A French chemist lecturing on heat engines named a unit for the energy needed to warm a kilogram of water by one degree.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "british-imperial-gallon",
@@ -117,7 +117,7 @@
     "year": 1848,
     "category": "science",
     "description": "William Thomson argued for a temperature scale that would not depend on the behaviour of any particular substance.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "metre-convention-signed",
@@ -149,7 +149,7 @@
     "year": 1928,
     "category": "science",
     "description": "A telephone company's engineers renamed their unit of signal loss in honour of Alexander Graham Bell.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "si-units-named",
@@ -157,7 +157,7 @@
     "year": 1960,
     "category": "science",
     "description": "A general conference in Paris gave the modern metric system its official title, the International System of Units.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "fujita-tornado-scale",
@@ -173,7 +173,7 @@
     "year": 1983,
     "category": "science",
     "description": "Metrologists redefined the basic unit of length as the distance light travels through a vacuum in a tiny fraction of a second.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "kilogram-redefined-by-constant",
@@ -181,6 +181,6 @@
     "year": 2019,
     "category": "science",
     "description": "A fixed constant of physics replaced a platinum alloy cylinder, kept in a vault near Paris, as the standard of mass.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   }
 ]
