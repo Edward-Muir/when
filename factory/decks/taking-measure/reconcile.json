@@ -1,0 +1,235 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "cut",
+      "why": "The existing card measuring-rod-ruler already covers Egyptian cubit rods but is dated 350 years later, so it is not a same-year reuse, and a new record would be a twin of it."
+    },
+    {
+      "beat": 1,
+      "decision": "cut",
+      "why": "Shares its year with measuring-rod-ruler, which describes an Egyptian rod rather than the Nippur one, so it is not a reuse and a new record would read as its twin; also fame 1."
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "ur-nammu-standard-weights"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "assyrian-bronze-lion-weights"
+    },
+    {
+      "beat": 4,
+      "decision": "reuse",
+      "slug": "qin-standardization",
+      "why": "Same act: the First Emperor imposing one system of weights and measures after unification, in the same year."
+    },
+    {
+      "beat": 5,
+      "decision": "new",
+      "slug": "hipparchus-star-magnitudes"
+    },
+    {
+      "beat": 6,
+      "decision": "new",
+      "slug": "wang-mang-bronze-measure"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "charlemagne-new-pound"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "king-edgar-one-measure"
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "why": "The only same-year card, magna-carta, is the signing of the charter and not a unit or standard; a separate measures-clause card would twin it, and the beat is the weakest here on scope."
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "inch-three-barleycorns"
+    },
+    {
+      "beat": 11,
+      "decision": "cut",
+      "why": "Fame 1; cut in favour of fame-1 beats that fill much emptier stretches of the timeline."
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "england-statute-mile"
+    },
+    {
+      "beat": 13,
+      "decision": "cut",
+      "why": "Fame 1; sits in the comparatively well-covered run between the statute mile and Fahrenheit."
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "why": "Fame 1 and only a proposal, in the same run between the statute mile and Fahrenheit."
+    },
+    {
+      "beat": 15,
+      "decision": "cut",
+      "why": "Fame 1 and a third temperature scale shortly before Fahrenheit and Celsius."
+    },
+    {
+      "beat": 16,
+      "decision": "reuse",
+      "slug": "fahrenheit-temperature-scale",
+      "why": "Same event: Fahrenheit setting out his temperature scale in the same year."
+    },
+    {
+      "beat": 17,
+      "decision": "reuse",
+      "slug": "celsius-temperature-scale",
+      "why": "Same event: Celsius proposing his hundred-degree scale in the same year."
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "watt-defines-horsepower"
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "metric-system-france",
+      "why": "Same event: France's law adopting the metric system in the same year."
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "beaufort-wind-scale"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "mohs-hardness-scale"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "clement-defines-calorie"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "british-imperial-gallon"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "quetelet-body-mass-formula"
+    },
+    {
+      "beat": 25,
+      "decision": "cut",
+      "why": "Weak on scope (a manufacturing standard rather than a unit or scale), fame 1, in a crowded stretch."
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "kelvin-absolute-scale"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "metre-convention-signed"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "volt-and-ohm-made-official"
+    },
+    {
+      "beat": 29,
+      "decision": "reuse",
+      "slug": "binet-simon-intelligence-test",
+      "why": "Same event: the first Binet intelligence scale of graded tasks for schoolchildren, in the same year."
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "sorensen-ph-scale"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "why": "The 1905 to 1912 window is the most crowded; this is the least famous of its three beats."
+    },
+    {
+      "beat": 32,
+      "decision": "cut",
+      "why": "Weak on scope (a paper format rather than a unit or scale of measurement), in a crowded stretch."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "decibel-unit-named"
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "richter-scale-developed",
+      "why": "Same event: Richter's earthquake magnitude scale in the same year."
+    },
+    {
+      "beat": 35,
+      "decision": "reuse",
+      "slug": "apgar-score-newborns",
+      "why": "Same event under a different date convention: the Apgar score was presented in 1952 and published in 1953; the spine's note records both."
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "si-units-named"
+    },
+    {
+      "beat": 37,
+      "decision": "cut",
+      "why": "Weak on scope: a commercial colour reference system rather than a unit or scale of measurement."
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "fujita-tornado-scale"
+    },
+    {
+      "beat": 39,
+      "decision": "new",
+      "slug": "metre-defined-by-light"
+    },
+    {
+      "beat": 40,
+      "decision": "cut",
+      "why": "Fame 1, and the stretch around it is already well covered."
+    },
+    {
+      "beat": 41,
+      "decision": "new",
+      "slug": "kilogram-redefined-by-constant"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 8/8               (advisory, 6+ is spread)\n  PASS  band 0 10              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 2 in 1805-1812 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (money)       (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 94 earlier themes:\n        1  money                  qin-standardization\n        1  inside-the-mind        binet-simon-intelligence-test\n        1  seeing-inside          apgar-score-newborns",
+  "footholds": [
+    "ur-nammu-standard-weights",
+    "assyrian-bronze-lion-weights",
+    "hipparchus-star-magnitudes",
+    "wang-mang-bronze-measure",
+    "charlemagne-new-pound",
+    "king-edgar-one-measure",
+    "england-statute-mile",
+    "watt-defines-horsepower",
+    "beaufort-wind-scale",
+    "volt-and-ohm-made-official"
+  ]
+}

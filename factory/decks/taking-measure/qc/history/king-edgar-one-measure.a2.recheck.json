@@ -1,0 +1,15 @@
+{
+  "slug": "king-edgar-one-measure",
+  "description": "In a medieval market square an older man in a dark cloak and banded cap handles a small hooped wooden cask lying on its side on a trestle table, while a younger man in a belted tunic watches. The table holds a brass balance scale, silver coins, spilled grain, a brass mug and a lit candle. Behind are jettied timber-framed houses with red brick chimneys, a stone church with a battlemented tower, a canvas awning, a crowd and men in helmets and mail. No legible text, no frame, nothing violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "fail",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The buildings are centuries too late for Anglo-Saxon England in 959: jettied Tudor-style timber-framed houses with red brick chimneys and a stone church tower with battlements. Replace them with low single-storey timber or wattle-and-daub halls with thatched roofs and no chimneys, and any church with a plain, unbattlemented Anglo-Saxon one. Keep the market table, scales, coins and measures."
+}

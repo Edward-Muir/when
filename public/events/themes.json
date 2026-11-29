@@ -27380,5 +27380,351 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "ur-nammu-standard-weights",
+    "friendly_name": "Ur-Nammu Fixes Standard Weights",
+    "year": -2100,
+    "category": "law",
+    "description": "A Sumerian king declared that he had made a bronze grain measure and standardised the weights used for paying in silver.",
+    "difficulty": "easy",
+    "regions": [
+      "Iraq"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ur-nammu-standard-weights_igy69o?_a=BAMAMikS0",
+    "color": "#2a1e1a",
+    "text_color": "light"
+  },
+  {
+    "name": "assyrian-bronze-lion-weights",
+    "friendly_name": "Assyria's Bronze Lion Weights",
+    "year": -726,
+    "category": "commerce",
+    "description": "Crouching bronze lions inscribed with the names of Assyrian kings served as official standards for weighing goods.",
+    "difficulty": "easy",
+    "regions": [
+      "Iraq"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/assyrian-bronze-lion-weights_9d8h7a?_a=BAMAMikS0",
+    "color": "#281f1a",
+    "text_color": "light"
+  },
+  {
+    "name": "hipparchus-star-magnitudes",
+    "friendly_name": "Hipparchus Ranks Star Brightness",
+    "year": -129,
+    "category": "science",
+    "description": "A Greek astronomer is credited with sorting the visible stars into six classes, from the most brilliant to the faintest.",
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hipparchus-star-magnitudes_lq41hh?_a=BAMAMikS0",
+    "color": "#222023",
+    "text_color": "light"
+  },
+  {
+    "name": "wang-mang-bronze-measure",
+    "friendly_name": "Wang Mang's Standard Measure",
+    "year": 9,
+    "category": "invention",
+    "description": "A Chinese usurper had an inscribed bronze vessel cast that combined five official units of volume in one master reference.",
+    "difficulty": "very-hard",
+    "regions": [
+      "China"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/wang-mang-bronze-measure_bxm3jd?_a=BAMAMikS0",
+    "color": "#26201c",
+    "text_color": "light"
+  },
+  {
+    "name": "charlemagne-new-pound",
+    "friendly_name": "Charlemagne's Heavier Pound",
+    "year": 793,
+    "category": "commerce",
+    "description": "The Frankish ruler set a heavier pound for weighing silver, from which two hundred and forty pennies were to be reckoned.",
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Germany"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/charlemagne-new-pound_kw0k2y?_a=BAMAMikS0",
+    "color": "#24201e",
+    "text_color": "light"
+  },
+  {
+    "name": "king-edgar-one-measure",
+    "friendly_name": "King Edgar Orders One Measure",
+    "year": 959,
+    "category": "law",
+    "description": "An English royal law demanded a single coinage and one set of weights and measures, matching those observed at Winchester.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/king-edgar-one-measure_zrlpxb?_a=BAMAMikS0",
+    "color": "#35281c",
+    "text_color": "light"
+  },
+  {
+    "name": "inch-three-barleycorns",
+    "friendly_name": "The Inch as Three Barleycorns",
+    "year": 1324,
+    "category": "law",
+    "description": "English royal rules defined a small unit of length as three round, dry grains of barley laid end to end.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/inch-three-barleycorns_1c8x3b?_a=BAMAMikS0",
+    "color": "#291e19",
+    "text_color": "light"
+  },
+  {
+    "name": "england-statute-mile",
+    "friendly_name": "England Fixes the Statute Mile",
+    "year": 1593,
+    "category": "law",
+    "description": "An Act of Parliament laid down that this English unit of distance should contain eight furlongs.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/england-statute-mile_ap9j84?_a=BAMAMikS0",
+    "color": "#3c2b1b",
+    "text_color": "light"
+  },
+  {
+    "name": "watt-defines-horsepower",
+    "friendly_name": "James Watt Defines Horsepower",
+    "year": 1782,
+    "category": "science",
+    "description": "To show what his steam engines could do, a Scottish engineer worked out how much work a draught horse manages each minute.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/watt-defines-horsepower_e7ci8c?_a=BAMAMikS0",
+    "color": "#261f1c",
+    "text_color": "light"
+  },
+  {
+    "name": "beaufort-wind-scale",
+    "friendly_name": "Beaufort Devises His Wind Scale",
+    "year": 1805,
+    "category": "science",
+    "description": "A British naval officer graded the strength of the wind by its effect on the sails of a warship.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/beaufort-wind-scale_oyqui7?_a=BAMAMikS0",
+    "color": "#3b322a",
+    "text_color": "light"
+  },
+  {
+    "name": "mohs-hardness-scale",
+    "friendly_name": "Mohs Hardness Scale",
+    "year": 1812,
+    "category": "science",
+    "description": "A German mineralogist ordered ten minerals, from talc to diamond, according to which of them could scratch which.",
+    "difficulty": "medium",
+    "regions": [
+      "Austria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/mohs-hardness-scale_537dcw?_a=BAMAMikS0",
+    "color": "#261f1e",
+    "text_color": "light"
+  },
+  {
+    "name": "clement-defines-calorie",
+    "friendly_name": "Clément Defines the Calorie",
+    "year": 1819,
+    "category": "science",
+    "description": "A French chemist lecturing on heat engines named a unit for the energy needed to warm a kilogram of water by one degree.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/clement-defines-calorie_cdyqyp?_a=BAMAMikS0",
+    "color": "#26201d",
+    "text_color": "light"
+  },
+  {
+    "name": "british-imperial-gallon",
+    "friendly_name": "Britain Creates Imperial Gallon",
+    "year": 1824,
+    "category": "law",
+    "description": "Parliament swept away rival wine, ale and corn measures in favour of one gallon, defined by the weight of water it holds.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/british-imperial-gallon_dkhzg7?_a=BAMAMikS0",
+    "color": "#26201b",
+    "text_color": "light"
+  },
+  {
+    "name": "quetelet-body-mass-formula",
+    "friendly_name": "Quetelet's Body Mass Formula",
+    "year": 1832,
+    "category": "science",
+    "description": "A Belgian statistician studying the average man linked weight to height squared, the basis of what became the body mass index.",
+    "difficulty": "medium",
+    "regions": [
+      "Belgium"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/quetelet-body-mass-formula_ox96ch?_a=BAMAMikS0",
+    "color": "#291f1a",
+    "text_color": "light"
+  },
+  {
+    "name": "kelvin-absolute-scale",
+    "friendly_name": "Kelvin Proposes an Absolute Scale",
+    "year": 1848,
+    "category": "science",
+    "description": "William Thomson argued for a temperature scale that would not depend on the behaviour of any particular substance.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/kelvin-absolute-scale_ny5lgc?_a=BAMAMikS0",
+    "color": "#271f1d",
+    "text_color": "light"
+  },
+  {
+    "name": "metre-convention-signed",
+    "friendly_name": "Seventeen Nations Sign Metre Treaty",
+    "year": 1875,
+    "category": "diplomacy",
+    "description": "Delegates meeting in Paris agreed to fund a permanent international bureau to look after standards of weights and measures.",
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/metre-convention-signed_qcsew2?_a=BAMAMikS0",
+    "color": "#301f11",
+    "text_color": "light"
+  },
+  {
+    "name": "volt-and-ohm-made-official",
+    "friendly_name": "The Volt and Ohm Made Official",
+    "year": 1881,
+    "category": "science",
+    "description": "An international congress of electricians in Paris agreed on common units for electrical pressure, resistance and current.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/volt-and-ohm-made-official_bzo1wi?_a=BAMAMikS0",
+    "color": "#31231a",
+    "text_color": "light"
+  },
+  {
+    "name": "sorensen-ph-scale",
+    "friendly_name": "Sørensen Introduces the pH Scale",
+    "year": 1909,
+    "category": "science",
+    "description": "A chemist at the Carlsberg brewery laboratory in Denmark devised a simple number for stating how acidic a liquid is.",
+    "difficulty": "medium",
+    "regions": [
+      "Denmark"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/sorensen-ph-scale_h0v5td?_a=BAMAMikS0",
+    "color": "#242021",
+    "text_color": "light"
+  },
+  {
+    "name": "decibel-unit-named",
+    "friendly_name": "Bell Engineers Name the Decibel",
+    "year": 1928,
+    "category": "science",
+    "description": "A telephone company's engineers renamed their unit of signal loss in honour of Alexander Graham Bell.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/decibel-unit-named_d89ghb?_a=BAMAMikS0",
+    "color": "#25201e",
+    "text_color": "light"
+  },
+  {
+    "name": "si-units-named",
+    "friendly_name": "The SI Units Get Their Name",
+    "year": 1960,
+    "category": "science",
+    "description": "A general conference in Paris gave the modern metric system its official title, the International System of Units.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/si-units-named_idno24?_a=BAMAMikS0",
+    "color": "#26201c",
+    "text_color": "light"
+  },
+  {
+    "name": "fujita-tornado-scale",
+    "friendly_name": "Fujita's Tornado Scale",
+    "year": 1971,
+    "category": "science",
+    "description": "A Japanese-born researcher in Chicago proposed rating tornadoes by the damage they leave behind, in steps starting at zero.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/fujita-tornado-scale_c2kt1d?_a=BAMAMikS0",
+    "color": "#212121",
+    "text_color": "light"
+  },
+  {
+    "name": "metre-defined-by-light",
+    "friendly_name": "The Metre Is Tied to Light Speed",
+    "year": 1983,
+    "category": "science",
+    "description": "Metrologists redefined the basic unit of length as the distance light travels through a vacuum in a tiny fraction of a second.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/metre-defined-by-light_239smo?_a=BAMAMikS0",
+    "color": "#271f1c",
+    "text_color": "light"
+  },
+  {
+    "name": "kilogram-redefined-by-constant",
+    "friendly_name": "The Kilogram Is Redefined",
+    "year": 2019,
+    "category": "science",
+    "description": "A fixed constant of physics replaced a platinum alloy cylinder, kept in a vault near Paris, as the standard of mass.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/kilogram-redefined-by-constant_psdadm?_a=BAMAMikS0",
+    "color": "#26201c",
+    "text_color": "light"
   }
 ]
