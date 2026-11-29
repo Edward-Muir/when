@@ -3,7 +3,7 @@
   "name": "Taking Measure",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T11:23:13.407Z",
-  "updated_at": "2026-11-29T14:41:10.662Z",
+  "updated_at": "2026-11-29T14:45:11.948Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,10 +128,11 @@
       "updated_at": "2026-11-29T14:41:10.662Z"
     },
     "volt-and-ohm-made-official": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f6116e6b069776bc67c20f2cebc0e4ed607d2464996eff8ba44a6fddbd4c7390",
+      "updated_at": "2026-11-29T14:45:11.948Z"
     },
     "sorensen-ph-scale": {
       "state": "pending",
