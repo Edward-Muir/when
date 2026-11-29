@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-11-29T20:15:58.201Z",
+  "updated_at": "2026-11-29T20:23:03.566Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-11-29T20:15:58.201Z"
     },
     "ally-sloper-debuts-in-judy": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "689719a6ada6101332f74a386efbde44f85b8afee9ead02cbf82bdba2a647380",
+      "updated_at": "2026-11-29T20:23:03.566Z"
     },
     "katzenjammer-kids-debut": {
       "state": "pending",
