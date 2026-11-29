@@ -1,0 +1,164 @@
+{
+  "deck": "material-world",
+  "name": "Material World",
+  "stage": "pr-open",
+  "created_at": "2026-11-22T20:19:59.670Z",
+  "updated_at": "2026-11-29T10:42:00.780Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-11-22T20:19:59.670Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-11-22T21:08:50.058Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-11-23T03:07:12.010Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-11-23T04:07:02.629Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-11-29T10:42:00.780Z"
+    }
+  ],
+  "slugs": {
+    "fired-clay-figurines-venus": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "db621a1b53979892525989bc04566d81a08c300091522123c12188503f844a4a",
+      "updated_at": "2026-11-22T22:07:43.824Z"
+    },
+    "lime-plaster-burning": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "033648e3740a4fb20b281f7fda7c5e3545540fba56b3ab6b952cfc029f524cef",
+      "updated_at": "2026-11-22T22:07:43.943Z"
+    },
+    "first-copper-smelting-balkans": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "29d67940390f01aca6c92da73fdb34462aa565539e03740430f31a4e22c9c79c",
+      "updated_at": "2026-11-22T22:07:44.025Z"
+    },
+    "varna-gold-grave-treasure": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d2df776698bb4061f93b62c240b01b7ee0d6f7b370becca62808b75b070d203c",
+      "updated_at": "2026-11-22T22:07:44.102Z"
+    },
+    "mesopotamian-kiln-fired-bricks": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8cb0219628393bdf4c6569b61f054a5b72bb5ee408e3f75385e1451530609790",
+      "updated_at": "2026-11-22T22:07:44.183Z"
+    },
+    "bronze-alloyed-sumer": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d6820ee980fafda05763c2ee53b375b63710de052d202cdbc6b697ee9c9a36ca",
+      "updated_at": "2026-11-22T22:07:44.302Z"
+    },
+    "glass-made-mesopotamia": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7f4e01fdac9f53094bed995a23bede9753959cd54fa2b7de4a3fc8e4fc131584",
+      "updated_at": "2026-11-22T22:07:44.388Z"
+    },
+    "mesoamerican-rubber-curing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3a826080bcdaca7788b624b5ac252c5fcddf0d6327cd2190a1c4ecd2827c8291",
+      "updated_at": "2026-11-22T22:07:44.478Z"
+    },
+    "hittite-iron-mastery": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "56407535947b2aac26d42a4ee8c9ec0f8d5f06dd75d610a303fe1e84ffee34a1",
+      "updated_at": "2026-11-22T22:07:44.577Z"
+    },
+    "roman-concrete-perfected": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6aea380ebf8426d6fa9932643a800351b641ba4a7db9cbcf0fe2c2e1de8593ce",
+      "updated_at": "2026-11-22T22:07:44.667Z"
+    },
+    "glassblowing-invented-syria": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "33f105375ec0e129fe7b2a8b14d5b6238184f90bba8a55effa98a6f17f680597",
+      "updated_at": "2026-11-23T03:07:11.754Z"
+    },
+    "tang-true-porcelain": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ea51c98e39949a1da092904da0d23e9b88662f4c202f8e412369168ef33367a8",
+      "updated_at": "2026-11-23T03:07:11.794Z"
+    },
+    "murano-cristallo-glass": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "81eeaea165201618a5b822a97dcf88e25daaababf592b9005083e91f2f6e213a",
+      "updated_at": "2026-11-23T03:07:11.825Z"
+    },
+    "bottger-european-porcelain": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7127d4db9f905c389f03bebef4ef4f212cf279f0641fe107d23348c209519b5c",
+      "updated_at": "2026-11-23T03:07:11.857Z"
+    },
+    "darby-coke-smelting": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9df43fefd4a766ba304fbd6c6f4934dc6538eed60e93674d345ef08b2acb83da",
+      "updated_at": "2026-11-23T03:07:11.888Z"
+    },
+    "parkesine-first-plastic": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "efb8150c192f12333d35f46617451c572cee3dec90136f57180d1014b2addf21",
+      "updated_at": "2026-11-23T03:07:11.919Z"
+    },
+    "polyethylene-discovered-icl": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "926cfde98b64c81b836d2fdcb62bc7f493605722387ea00c46232ee5897b35d6",
+      "updated_at": "2026-11-23T03:07:11.951Z"
+    },
+    "synthetic-diamonds-ge": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e0cbab5ba89b31ed3288f1487e31e78712b057c1122401eb8fb994fc55ebfd84",
+      "updated_at": "2026-11-23T03:07:11.981Z"
+    },
+    "pilkington-float-glass": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c24eb2c88179d82e4e05f3ed9aafe557249b6be17e66ec9244358ae9247ca854",
+      "updated_at": "2026-11-23T03:07:12.010Z"
+    }
+  }
+}
