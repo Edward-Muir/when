@@ -68,5 +68,61 @@
     "by": "review",
     "attempts": 1,
     "description": "A curly-haired young girl in a dark short-sleeved dress stands with fists on hips on a worn brownstone stoop in a dim brick alley with iron fire escapes. A battered brown leather suitcase sits at her feet, and a scruffy tan terrier sits beside her on the right. The painting is a dark, thick-brushed oil style with warm lamplight on the steps, and it fills the canvas edge to edge. No visible text."
+  },
+  "tintin-debuts-land-of-soviets": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A tousle-haired boy in a brown sweater lies on a patterned rug reading a large open paper with small line drawings and columns of tiny marks, while a white dog sleeps beside him. Above, the room gives way to a snowy night where a black steam locomotive with lit lamps pulls carriages past onion-domed towers. The clothing, furnishings and train suggest the early twentieth century. There are no legible letters, only a tiny corner mark at bottom right, and no frame or anything violent or nude."
+  },
+  "superman-debuts-action-comics": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dark oil-style painted city street. A dark green 1930s sedan hangs tilted in the air above the road, with debris falling beneath it. A small boy in a cap and knickers stands on the left, gaping up beside a newsstand stacked with magazines. Men in fedoras and overcoats run and scatter across the street, and an elevated railway and smoky buildings fill the background."
+  },
+  "batman-debuts-detective-comics": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a fedora and trench coat kneels on a rooftop beside a shattered glass pyramid skylight, looking up at a large swarm of bats against a full moon. Behind him is a night city skyline with art-deco skyscrapers, water towers, smokestacks and lit windows. It is a painted, moody style with no visible text, no frame, and no gore."
+  },
+  "wonder-woman-debuts-all-star": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painted coastal scene seen through classical marble columns. A dark, propeller-driven aircraft, resembling a 1940s fighter or seaplane, sits on a sandy beach at the water's edge. In the foreground, on a stone ledge, lie a coil of golden rope and two metal bracelets. There is no visible text, and the painting runs edge to edge."
+  },
+  "peanuts-strip-debuts": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A boy lies on his stomach on a dark wooden floor by an open doorway, kicking his feet up, grinning over a open comic-style spread of small panels with illegible marks. Through the door, a boy on a bicycle with a satchel and a folded paper rides down a sunny suburban street lined with trees, parked 1950s-style cars and small houses."
+  },
+  "dennis-the-menace-twin-debuts": {
+    "state": "qc-fail",
+    "reason": "Both boys copy the cartoon designs the card rules out: the left one has dark messy hair and a striped jumper with shorts (British Dennis), and the right one has blond tufted hair, a striped shirt, dungarees and a back-pocket slingshot (American Dennis). Repaint with plain unstriped tops on both, neat non-blond hair without a tuft on the right boy and different hair on the left, keeping the garden fence, short trousers, dungarees and catapults.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "Two grinning boys stand on either side of a weathered, ivy-covered wooden fence in an overgrown garden, with brick houses behind. The dark, tousle-haired boy on the left wears a dark striped jumper, short trousers, socks and leather shoes and draws a wooden catapult. The blond boy on the right, with tufted hair, wears a striped T-shirt and rolled denim dungarees with a slingshot in the back pocket and leans on the fence. Oil painting filling the frame, with no text, border or anything violent beyond the aimed catapult."
+  },
+  "asterix-debuts-in-pilote": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A young boy in a flat cap and scarf reads a magazine at a warmly lit newsstand on a dim, wet-looking street at night. Above and behind him, through a wooden palisade with a thatched gate, Roman-style soldiers in red tunics and crested helmets fight, and one falls backward. The scene is an oil painting with dark, moody tones; the magazine covers and kiosk show no legible lettering."
+  },
+  "fantastic-four-first-issue": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A silver, pointed rocket with fins climbs diagonally over a curved blue Earth limb, trailing orange and yellow exhaust at lower left. Streaks of white and grey light, with bright yellow sparks on the hull, fill a black sky. Four small figures in dark helmets sit behind a lit cockpit window near the nose. The brushwork is thick oil-paint style."
   }
 }

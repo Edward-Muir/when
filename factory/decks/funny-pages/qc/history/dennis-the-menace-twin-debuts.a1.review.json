@@ -1,0 +1,15 @@
+{
+  "slug": "dennis-the-menace-twin-debuts",
+  "description": "Two boys face each other across a weathered wooden garden gate in overgrown ivy and bushes, under a dark, leafy background with a house behind. The boy on the left wears a dark striped jumper and short trousers and aims a wooden catapult; the boy on the right leans on the gate with a blond tousled cowlick, a striped shirt and denim dungarees, with a slingshot tucked in a back pocket. Both are grinning. Painterly oil style, no visible text, no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "The right-hand boy has a blond cowlick, a striped shirt and denim dungarees, which copies the familiar American Dennis the Menace cartoon design; the card's warning rules that out. The left boy's striped jumper also echoes it. Repaint both as ordinary mischievous boys with different hair and clothing, while keeping the catapult and slingshot and the garden fence."
+}

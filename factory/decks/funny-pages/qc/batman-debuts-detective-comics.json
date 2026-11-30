@@ -1,0 +1,15 @@
+{
+  "slug": "batman-debuts-detective-comics",
+  "description": "A man in a fedora and trench coat kneels on a rooftop beside a shattered glass pyramid skylight, looking up at a large swarm of bats against a full moon. Behind him is a night city skyline with art-deco skyscrapers, water towers, smokestacks and lit windows. It is a painted, moody style with no visible text, no frame, and no gore.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

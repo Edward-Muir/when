@@ -1,0 +1,15 @@
+{
+  "slug": "tintin-debuts-land-of-soviets",
+  "description": "A boy lies on a patterned rug in a dim room, reading an open illustrated book or newspaper pages with comic-style drawings. A white dog sleeps beside him. Above, in a dark snowy scene, a black steam locomotive with a glowing headlamp races along tracks, with steam billowing. Onion-domed towers stand on the left horizon.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "unsure",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "unsure",
+  "reason": "The open book on the rug has small block-like printed lines on its left page that could read as text. Check whether they are legible lettering; the scene brief says the newspaper must carry no lettering."
+}

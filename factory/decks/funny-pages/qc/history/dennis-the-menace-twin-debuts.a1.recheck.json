@@ -1,0 +1,15 @@
+{
+  "slug": "dennis-the-menace-twin-debuts",
+  "description": "Two grinning boys stand on either side of a weathered, ivy-covered wooden fence in an overgrown garden, with brick houses behind. The dark, tousle-haired boy on the left wears a dark striped jumper, short trousers, socks and leather shoes and draws a wooden catapult. The blond boy on the right, with tufted hair, wears a striped T-shirt and rolled denim dungarees with a slingshot in the back pocket and leans on the fence. Oil painting filling the frame, with no text, border or anything violent beyond the aimed catapult.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "Both boys copy the cartoon designs the card rules out: the left one has dark messy hair and a striped jumper with shorts (British Dennis), and the right one has blond tufted hair, a striped shirt, dungarees and a back-pocket slingshot (American Dennis). Repaint with plain unstriped tops on both, neat non-blond hair without a tuft on the right boy and different hair on the left, keeping the garden fence, short trousers, dungarees and catapults."
+}

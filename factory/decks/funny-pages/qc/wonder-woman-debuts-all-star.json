@@ -1,0 +1,15 @@
+{
+  "slug": "wonder-woman-debuts-all-star",
+  "description": "A painted coastal scene seen through classical marble columns. A dark, propeller-driven aircraft, resembling a 1940s fighter or seaplane, sits on a sandy beach at the water's edge. In the foreground, on a stone ledge, lie a coil of golden rope and two metal bracelets. There is no visible text, and the painting runs edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

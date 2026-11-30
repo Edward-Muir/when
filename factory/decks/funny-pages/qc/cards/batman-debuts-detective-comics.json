@@ -1,0 +1,11 @@
+{
+  "slug": "batman-debuts-detective-comics",
+  "friendly_name": "Batman Appears in Detective Comics",
+  "description": "A masked crime-fighter in a bat-like cape took on his first comic book case, a mystery involving a chemical syndicate.",
+  "year": 1939,
+  "scene": "A detective in a trench coat and fedora on a late 1930s city rooftop, kneeling beside a broken skylight and staring up as a swarm of bats wheels across a full moon; no masked figure anywhere",
+  "is_birth_card": false,
+  "warnings": [
+    "The comic's hero is deliberately not drawn: fail if a masked or caped figure or a bat emblem appears. The detective and bats are the correct subject."
+  ]
+}
