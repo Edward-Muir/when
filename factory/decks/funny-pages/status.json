@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-01T00:55:06.134Z",
+  "updated_at": "2026-12-01T01:08:25.483Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,11 +121,11 @@
       "updated_at": "2026-11-30T07:28:00.160Z"
     },
     "dennis-the-menace-twin-debuts": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "Both boys copy the cartoon designs the card rules out: the left one has dark messy hair and a striped jumper with shorts (British Dennis), and the right one has blond tufted hair, a striped shirt, dungarees and a back-pocket slingshot (American Dennis). Repaint with plain unstriped tops on both, neat non-blond hair without a tuft on the right boy and different hair on the left, keeping the garden fence, short trousers, dungarees and catapults.",
+      "reason": null,
       "sha256": "03263965e4a0de1aaa42a5ec136194e0e3d9a3d65c971cbc066287934e87d834",
-      "updated_at": "2026-11-30T23:18:18.822Z"
+      "updated_at": "2026-12-01T01:08:25.206Z"
     },
     "asterix-debuts-in-pilote": {
       "state": "qc-pass",
@@ -142,67 +142,67 @@
       "updated_at": "2026-11-30T07:28:00.256Z"
     },
     "spider-man-debuts-amazing-fantasy": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "192f5cd1429b1cba850e724fbfcfd4e5b530a1aabd09d34083ea0d74a9faef36",
-      "updated_at": "2026-12-01T00:29:16.947Z"
+      "updated_at": "2026-12-01T01:08:25.238Z"
     },
     "wolverine-first-full-appearance": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The wall posters behind the teenager show nude figures, most clearly a bare-breasted woman at the top left and an apparently unclothed winged figure beside it. Repaint the posters as clothed or non-figurative art (landscapes, abstract shapes) or leave the wall bare, and keep the comic free of any lettering.",
       "sha256": "1233b3ad91bd3dde45b1dad545a80d9f9235c21b6c361942bfeccfa384cb8a5c",
-      "updated_at": "2026-12-01T00:32:34.630Z"
+      "updated_at": "2026-12-01T01:08:25.268Z"
     },
     "garfield-strip-national-debut": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions.",
       "sha256": "b8cae0beb45452004ad336a920c3214f37019cb1afe61c857a21ae00418d008a",
-      "updated_at": "2026-12-01T00:36:50.894Z"
+      "updated_at": "2026-12-01T01:08:25.299Z"
     },
     "calvin-and-hobbes-debut": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters.",
       "sha256": "32c0397d58604e96a27f860210d24724c54105b7fbd693aa057cf08b6e99beec",
-      "updated_at": "2026-12-01T00:39:55.030Z"
+      "updated_at": "2026-12-01T01:08:25.328Z"
     },
     "watchmen-first-issue": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem.",
       "sha256": "26e462a9a8733877ad0055faf032aded92c70edc6290d19d7c96a19b56d05c8b",
-      "updated_at": "2026-12-01T00:43:01.330Z"
+      "updated_at": "2026-12-01T01:08:25.361Z"
     },
     "death-of-superman-issue": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front.",
       "sha256": "2952c41a3d399e5492cad155e7d52034b989e3fa64574a9684bb00704327f349",
-      "updated_at": "2026-12-01T00:46:02.413Z"
+      "updated_at": "2026-12-01T01:08:25.391Z"
     },
     "one-piece-manga-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e6f7ffd3423047e318091b698913b10d9d3de4f4e3959636d288b6df111c1f1e",
-      "updated_at": "2026-12-01T00:49:01.688Z"
+      "updated_at": "2026-12-01T01:08:25.421Z"
     },
     "persepolis-first-volume": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f84f1d08835d396e373373dedb5bdd24b0b5d7c76f9c57108a76563249ad63cb",
-      "updated_at": "2026-12-01T00:52:07.523Z"
+      "updated_at": "2026-12-01T01:08:25.453Z"
     },
     "walking-dead-comic-launches": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner.",
       "sha256": "aae11b9e7b60572b29ecd9b82e0aacd0989d3aec8ca509ed03d5007cb5686c8b",
-      "updated_at": "2026-12-01T00:55:06.134Z"
+      "updated_at": "2026-12-01T01:08:25.483Z"
     },
     "miles-morales-debut": {
       "state": "pending",

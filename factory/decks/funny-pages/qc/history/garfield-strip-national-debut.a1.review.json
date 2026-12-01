@@ -1,0 +1,15 @@
+{
+  "slug": "garfield-strip-national-debut",
+  "description": "A painted scene in warm lamplight: a sleeping orange tabby cat sprawls across a desk covered in comic strip pages with pen-sketched panels. A plate of lasagna sits beside one paw. Around it are ink bottles, a jar of brushes, crumpled paper, rulers, a jointed desk lamp, and an empty office chair in the dim background. The image fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "unsure"
+  },
+  "verdict": "fail",
+  "reason": "The ink bottle in the lower left carries a label with small printed lettering, which breaks the no-text rule. The comic pages on the desk have pen-sketched panels that could be read as lettering at card size, so check them too; the card's warning says drawing paper must carry no lettering. The cat is realistic, which matches the scene. Remove or blur the bottle label, and keep the panels free of any written words."
+}

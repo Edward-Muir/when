@@ -1,0 +1,15 @@
+{
+  "slug": "calvin-and-hobbes-debut",
+  "description": "A dim bedroom with a lit table lamp and floral wallpaper. A striped orange-and-white stuffed tiger sits on the floor by a patchwork-quilted bed. A large dark tiger looms over the bed, its shadow or form reaching across the wall. A pair of red sneakers sits on the floor, and a comic book lies in the bottom-left corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "unsure",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "unsure",
+  "reason": "The comic book in the bottom-left corner shows painted lettering that looks like a masthead or title fragment. Check whether it is legible text and, if so, repaint that corner without words. The stuffed tiger, the looming tiger shadow and the sneakers match the scene, and no spiky-haired boy appears."
+}

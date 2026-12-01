@@ -1,0 +1,15 @@
+{
+  "slug": "death-of-superman-issue",
+  "description": "A man in a dark puffy jacket, snow on his shoulders, stands in a snowy city street with a downcast face, hugging a clear sealed plastic bag with a red object inside. Behind him a long queue of bundled people in winter coats and beanies stands along a shop front whose window is filled with framed posters and comic-like art. Brick buildings, fire escapes and parked older cars suggest an earlier decades-old urban setting. The painting is edge to edge with no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "The warnings say no hero, emblem or cover may be drawn, but the sealed bag held to the chest shows a red comic cover with a red-and-yellow emblem visible on it. Repaint the bag so its contents are blank or out of view."
+}

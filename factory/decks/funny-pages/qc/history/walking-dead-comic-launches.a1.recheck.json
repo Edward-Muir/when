@@ -1,0 +1,15 @@
+{
+  "slug": "walking-dead-comic-launches",
+  "description": "A dusk painting of a black-and-white police cruiser with its front door hanging open on a cracked, weedy road, with large lettering reading 'ERIFF' and a star badge on the door. A broad-brimmed officer's hat lies on the asphalt, dark shambling figures approach through mist, and small-town buildings stand behind, with a modern sedan and light bar suggesting the 1990s or 2000s. There is no frame, a small solid green square sits at the bottom-right edge, and nothing is bloody or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner."
+}

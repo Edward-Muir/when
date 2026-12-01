@@ -1,0 +1,15 @@
+{
+  "slug": "watchmen-first-issue",
+  "description": "A dim painted room with an open trunk on a wooden floor holding a grey scowling cowl mask with pointed bat-like ears, a dark cape with a scalloped hem, goggles, a belt with pouches and brown gloves. Behind it a smashed sash window shows rain and a city street with tall buildings and orange and red lights; a radiator, peeling wallpaper and loose papers surround it. No people, readable letters or outer frame, and nothing bloody.",
+  "checks": {
+    "subject": "fail",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem."
+}

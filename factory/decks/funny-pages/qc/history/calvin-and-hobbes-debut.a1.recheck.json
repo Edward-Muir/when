@@ -1,0 +1,15 @@
+{
+  "slug": "calvin-and-hobbes-debut",
+  "description": "A lamplit child's bedroom with floral wallpaper, wood panelling and a patchwork quilt on a bed; an orange stuffed toy tiger sits on the floor against the bed while the dark shape of a large prowling tiger fills the wall above. Red canvas sneakers lie on the floor at right, and a comic book at bottom left has red lettering on a yellow cover banner that reads as 'COMICS' with a smaller word above it. The painting fills the square, with no frame, and nothing violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters."
+}

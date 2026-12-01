@@ -1,0 +1,15 @@
+{
+  "slug": "watchmen-first-issue",
+  "description": "A dark painted interior: an open battered trunk on a wooden floor holds a folded dark blue cape, a cowl mask with pointed ears, a pair of goggles, gloves and belt pouches. Beside it a smashed window lets in rain and a blurred night city of red and orange lights. Loose papers lie on the floor and an old radiator stands at left, with no people visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "unsure"
+  },
+  "verdict": "unsure",
+  "reason": "The card warns against drawing a costumed figure or the comic's characters. The cowl mask with pointed ears, cape and utility belt reads as a specific superhero costume (closer to Batman than to anything from Watchmen), even though no body is shown. Artist should confirm the mask is an unidentifiable generic cloth mask or remove the pointed-ear cowl, and make the trunk and window the clear focus."
+}

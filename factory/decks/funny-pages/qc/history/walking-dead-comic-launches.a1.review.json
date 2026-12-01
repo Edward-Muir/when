@@ -1,0 +1,15 @@
+{
+  "slug": "walking-dead-comic-launches",
+  "description": "A painted dusk scene. An open-doored police cruiser with a light bar and 'SHERIFF' style lettering on the door sits on a cracked, weed-grown road. A wide-brimmed hat lies on the asphalt in the foreground. Abandoned small-town houses stand behind, and several dark human silhouettes shamble in the misty background. The painting fills the frame edge to edge, with a small green mark in the bottom-right corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Painted text is visible on the cruiser door: the word 'SHERIFF' is partly shown as 'ERIFF'. The card needs the lettering removed or the door turned away from the viewer. The rest of the image matches the scene: a sheriff's cruiser, a hat on the road and distant walkers, with nothing gory and no frame."
+}

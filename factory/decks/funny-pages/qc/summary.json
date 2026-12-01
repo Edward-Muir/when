@@ -105,11 +105,11 @@
     "description": "A boy lies on his stomach on a dark wooden floor by an open doorway, kicking his feet up, grinning over a open comic-style spread of small panels with illegible marks. Through the door, a boy on a bicycle with a satchel and a folded paper rides down a sunny suburban street lined with trees, parked 1950s-style cars and small houses."
   },
   "dennis-the-menace-twin-debuts": {
-    "state": "qc-fail",
-    "reason": "Both boys copy the cartoon designs the card rules out: the left one has dark messy hair and a striped jumper with shorts (British Dennis), and the right one has blond tufted hair, a striped shirt, dungarees and a back-pocket slingshot (American Dennis). Repaint with plain unstriped tops on both, neat non-blond hair without a tuft on the right boy and different hair on the left, keeping the garden fence, short trousers, dungarees and catapults.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "Two grinning boys stand on either side of a weathered, ivy-covered wooden fence in an overgrown garden, with brick houses behind. The dark, tousle-haired boy on the left wears a dark striped jumper, short trousers, socks and leather shoes and draws a wooden catapult. The blond boy on the right, with tufted hair, wears a striped T-shirt and rolled denim dungarees with a slingshot in the back pocket and leans on the fence. Oil painting filling the frame, with no text, border or anything violent beyond the aimed catapult."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "Two boys stand on either side of a weathered wooden fence overgrown with ivy. The boy on the left wears a dark green sweater, suspenders and grey shorts, and aims a wooden slingshot across the fence top, grinning. The boy on the right wears a red t-shirt and blue denim overalls, with a slingshot tucked in a back pocket, and smiles back. The style is a painterly oil look with dark foliage and no visible text or border."
   },
   "asterix-debuts-in-pilote": {
     "state": "qc-pass",
@@ -124,5 +124,68 @@
     "by": "review",
     "attempts": 1,
     "description": "A silver, pointed rocket with fins climbs diagonally over a curved blue Earth limb, trailing orange and yellow exhaust at lower left. Streaks of white and grey light, with bright yellow sparks on the hull, fill a black sky. Four small figures in dark helmets sit behind a lit cockpit window near the nose. The brushwork is thick oil-paint style."
+  },
+  "spider-man-debuts-amazing-fantasy": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in dark-rimmed glasses, a brown knit cardigan and a tie sits at a dark lab bench, looking down. A small spider hangs on a thread just above the back of his hand. Behind him are vacuum tubes, a metal sphere on a stand, a black instrument panel with analog meter dials, a round glass flask on a stand and glassware. The lighting is dim and warm, in an oil-painting style. No text, frame or costume is visible."
+  },
+  "wolverine-first-full-appearance": {
+    "state": "qc-fail",
+    "reason": "The wall posters behind the teenager show nude figures, most clearly a bare-breasted woman at the top left and an apparently unclothed winged figure beside it. Repaint the posters as clothed or non-figurative art (landscapes, abstract shapes) or leave the wall bare, and keep the comic free of any lettering.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A shaggy-haired teenager in a printed t-shirt, blue jeans and sneakers sits on a shag carpet against a bed, reading a comic in a wood-panelled bedroom with a lamp, a lava lamp, vinyl records and a portable record player. The right side of the room opens onto a snowy pine forest at night, with long slash marks on a large trunk and a huge print in the snow. Posters on the wall show painted figures that look unclothed, most clearly a pale bare-torsoed woman with a drape at the top left. No readable lettering or frame around the painting; the comic's panels carry only tiny indistinct marks."
+  },
+  "garfield-strip-national-debut": {
+    "state": "qc-fail",
+    "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A plump orange tabby cat sleeps across a wooden drawing desk, one paw on the rim of a dish of lasagna, lying on sheets of sketched comic panels whose speech balloons hold small lettering-like writing. Around it are ink bottles, one labelled \"INDIA INK\", jars of brushes, crumpled paper, a jointed desk lamp, rulers, a T-square and a swivel office chair. The painting fills the image with no frame, and nothing is violent or nude."
+  },
+  "calvin-and-hobbes-debut": {
+    "state": "qc-fail",
+    "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A lamplit child's bedroom with floral wallpaper, wood panelling and a patchwork quilt on a bed; an orange stuffed toy tiger sits on the floor against the bed while the dark shape of a large prowling tiger fills the wall above. Red canvas sneakers lie on the floor at right, and a comic book at bottom left has red lettering on a yellow cover banner that reads as 'COMICS' with a smaller word above it. The painting fills the square, with no frame, and nothing violent or nude."
+  },
+  "watchmen-first-issue": {
+    "state": "qc-fail",
+    "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A dim painted room with an open trunk on a wooden floor holding a grey scowling cowl mask with pointed bat-like ears, a dark cape with a scalloped hem, goggles, a belt with pouches and brown gloves. Behind it a smashed sash window shows rain and a city street with tall buildings and orange and red lights; a radiator, peeling wallpaper and loose papers surround it. No people, readable letters or outer frame, and nothing bloody."
+  },
+  "death-of-superman-issue": {
+    "state": "qc-fail",
+    "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A young man in a snow-dusted puffer jacket and hoodie, eyes downcast, hugs a sealed dark plastic bag to his chest, with a red-and-yellow shield emblem showing through it. Behind him a long queue in winter coats and beanies stretches from a lit shop whose windows are full of comic-style covers and posters, on a snowy city street with brick buildings, fire escapes and late twentieth century sedans. One queuer's sleeve carries a white patch that reads as a letter S. The painting runs edge to edge with no frame and nothing graphic; a tiny green mark sits in the bottom right corner."
+  },
+  "one-piece-manga-debut": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A schoolboy in a dark navy uniform with a high collar sits on a train seat, head bowed over a thick, open magazine filled with colourful comic panels. Through the train window behind him, a wooden sailing ship with white sails and a skull flag crests a churning, foamy wave under a stormy sky. The interior has dark green walls, hanging straps and a small framed picture on the left wall, and the whole scene is painted in a loose, dark oil style."
+  },
+  "persepolis-first-volume": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A wooden desk in a studio with a glass ink pot, a jar of black ink, brushes and pen nibs. Several sheets of black-and-white ink panels lie on the desk. The largest sheet shows a city of blocky flat-roofed buildings under a row of snowy mountains. Smaller panels on other sheets show buildings and rooftops. Shelves of books and framed pictures sit in the dim background."
+  },
+  "walking-dead-comic-launches": {
+    "state": "qc-fail",
+    "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A dusk painting of a black-and-white police cruiser with its front door hanging open on a cracked, weedy road, with large lettering reading 'ERIFF' and a star badge on the door. A broad-brimmed officer's hat lies on the asphalt, dark shambling figures approach through mist, and small-town buildings stand behind, with a modern sedan and light bar suggesting the 1990s or 2000s. There is no frame, a small solid green square sits at the bottom-right edge, and nothing is bloody or nude."
   }
 }

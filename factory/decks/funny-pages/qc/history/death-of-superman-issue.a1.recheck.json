@@ -1,0 +1,15 @@
+{
+  "slug": "death-of-superman-issue",
+  "description": "A young man in a snow-dusted puffer jacket and hoodie, eyes downcast, hugs a sealed dark plastic bag to his chest, with a red-and-yellow shield emblem showing through it. Behind him a long queue in winter coats and beanies stretches from a lit shop whose windows are full of comic-style covers and posters, on a snowy city street with brick buildings, fire escapes and late twentieth century sedans. One queuer's sleeve carries a white patch that reads as a letter S. The painting runs edge to edge with no frame and nothing graphic; a tiny green mark sits in the bottom right corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front."
+}

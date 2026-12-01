@@ -1,0 +1,15 @@
+{
+  "slug": "garfield-strip-national-debut",
+  "description": "A plump orange tabby cat sleeps across a wooden drawing desk, one paw on the rim of a dish of lasagna, lying on sheets of sketched comic panels whose speech balloons hold small lettering-like writing. Around it are ink bottles, one labelled \"INDIA INK\", jars of brushes, crumpled paper, a jointed desk lamp, rulers, a T-square and a swivel office chair. The painting fills the image with no frame, and nothing is violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions."
+}
