@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-01T00:43:01.330Z",
+  "updated_at": "2026-12-01T00:46:02.413Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -177,10 +177,11 @@
       "updated_at": "2026-12-01T00:43:01.330Z"
     },
     "death-of-superman-issue": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "2952c41a3d399e5492cad155e7d52034b989e3fa64574a9684bb00704327f349",
+      "updated_at": "2026-12-01T00:46:02.413Z"
     },
     "one-piece-manga-debut": {
       "state": "pending",
