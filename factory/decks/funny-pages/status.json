@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-01T00:49:01.688Z",
+  "updated_at": "2026-12-01T00:52:07.523Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -191,10 +191,11 @@
       "updated_at": "2026-12-01T00:49:01.688Z"
     },
     "persepolis-first-volume": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f84f1d08835d396e373373dedb5bdd24b0b5d7c76f9c57108a76563249ad63cb",
+      "updated_at": "2026-12-01T00:52:07.523Z"
     },
     "walking-dead-comic-launches": {
       "state": "pending",
