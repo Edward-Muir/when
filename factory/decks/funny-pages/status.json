@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-01T00:36:50.894Z",
+  "updated_at": "2026-12-01T00:39:55.030Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -163,10 +163,11 @@
       "updated_at": "2026-12-01T00:36:50.894Z"
     },
     "calvin-and-hobbes-debut": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "32c0397d58604e96a27f860210d24724c54105b7fbd693aa057cf08b6e99beec",
+      "updated_at": "2026-12-01T00:39:55.030Z"
     },
     "watchmen-first-issue": {
       "state": "pending",
