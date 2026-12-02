@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-01T01:08:25.483Z",
+  "updated_at": "2026-12-02T04:33:05.813Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,11 +149,11 @@
       "updated_at": "2026-12-01T01:08:25.238Z"
     },
     "wolverine-first-full-appearance": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The wall posters behind the teenager show nude figures, most clearly a bare-breasted woman at the top left and an apparently unclothed winged figure beside it. Repaint the posters as clothed or non-figurative art (landscapes, abstract shapes) or leave the wall bare, and keep the comic free of any lettering.",
-      "sha256": "1233b3ad91bd3dde45b1dad545a80d9f9235c21b6c361942bfeccfa384cb8a5c",
-      "updated_at": "2026-12-01T01:08:25.268Z"
+      "sha256": "28d30b5157faaa942f93f81d6c63ba4b7659ac37cdf95b4b12735454ed6f84e0",
+      "updated_at": "2026-12-02T04:33:05.813Z"
     },
     "garfield-strip-national-debut": {
       "state": "qc-fail",
