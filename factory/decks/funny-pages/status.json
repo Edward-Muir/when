@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:23:02.489Z",
+  "updated_at": "2026-12-06T10:25:26.700Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -212,10 +212,11 @@
       "updated_at": "2026-12-06T10:23:02.489Z"
     },
     "dog-man-first-graphic-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fa671f11a0169dd67330450471a2eced28736a5b28154abd4458c73c2ffd97ae",
+      "updated_at": "2026-12-06T10:25:26.700Z"
     }
   }
 }
