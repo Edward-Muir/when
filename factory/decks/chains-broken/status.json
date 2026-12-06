@@ -1,9 +1,9 @@
 {
   "deck": "chains-broken",
   "name": "Chains Broken",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T22:06:45.298Z",
+  "updated_at": "2026-12-06T23:06:52.473Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-12-06T22:06:45.298Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-06T23:06:52.473Z"
     }
   ],
   "slugs": {
