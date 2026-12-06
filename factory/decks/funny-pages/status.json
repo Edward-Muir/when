@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:15:01.649Z",
+  "updated_at": "2026-12-06T10:17:07.156Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -177,11 +177,11 @@
       "updated_at": "2026-12-06T10:15:01.649Z"
     },
     "death-of-superman-issue": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front.",
-      "sha256": "2952c41a3d399e5492cad155e7d52034b989e3fa64574a9684bb00704327f349",
-      "updated_at": "2026-12-01T01:08:25.391Z"
+      "sha256": "9a689db7c0c9d0e7846dc7b99115eadd901ea36e48134319ea9ee70166efb71b",
+      "updated_at": "2026-12-06T10:17:07.156Z"
     },
     "one-piece-manga-debut": {
       "state": "qc-pass",
