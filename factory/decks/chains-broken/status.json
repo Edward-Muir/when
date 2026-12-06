@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T15:32:18.589Z",
+  "updated_at": "2026-12-06T16:07:06.556Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "council-westminster-slave-trade-ban": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e62adaa46a1c2b931c0e4219c4f6e2fd1062b9555eaac845cbfefea6423742f7",
-      "updated_at": "2026-12-06T15:09:06.901Z"
+      "updated_at": "2026-12-06T16:07:06.222Z"
     },
     "edict-mantes-serf-freedom": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f3febbb6743ee37b2ec2f1be8cb3ff006abee67249e34eaf1f376f0fea67b25c",
-      "updated_at": "2026-12-06T15:11:24.818Z"
+      "updated_at": "2026-12-06T16:07:06.266Z"
     },
     "pope-eugene-sicut-dudum": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The scroll held by the cleric has legible-looking lettering painted on it, including a title line and body text. Repaint the scroll blank or with only abstract marks.",
       "sha256": "7b30276251d504babcc522a94bb7e777ba44c60fa41822910093245f7200105c",
-      "updated_at": "2026-12-06T15:13:42.966Z"
+      "updated_at": "2026-12-06T16:07:06.301Z"
     },
     "spain-new-laws-indigenous-slavery": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "89de0718991fb6755d5faf195f79eadf684ed03eb7af99e7e6616d1542e4358c",
-      "updated_at": "2026-12-06T15:15:57.124Z"
+      "updated_at": "2026-12-06T16:07:06.341Z"
     },
     "germantown-quaker-antislavery-petition": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "32934e23bee71648c2f955230847ae5fba8eaf439600c26412b755f35be9e3f8",
-      "updated_at": "2026-12-06T15:18:15.615Z"
+      "updated_at": "2026-12-06T16:07:06.379Z"
     },
     "vermont-constitution-bans-slavery": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2fd13fcc6ad8cc1f1c01d1275a3c13c1046449a295637df45f23620eaace3fe6",
-      "updated_at": "2026-12-06T15:20:33.073Z"
+      "updated_at": "2026-12-06T16:07:06.413Z"
     },
     "joseph-ii-serfdom-patent": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "79448c69a60ef54e8dfa49ed46a3f3fb3c355c514ae7a41d5c5bd94280096df1",
-      "updated_at": "2026-12-06T15:23:21.979Z"
+      "updated_at": "2026-12-06T16:07:06.449Z"
     },
     "society-abolition-slave-trade-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b64b522e67a991f9edfbd1b90bd912bc7032e3ab61338bb2f29e7ba400336ab7",
-      "updated_at": "2026-12-06T15:25:49.860Z"
+      "updated_at": "2026-12-06T16:07:06.484Z"
     },
     "equiano-interesting-narrative": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d81447c3a54db0c72476243135776314b715f316e367262f34f12e71f8c74374",
-      "updated_at": "2026-12-06T15:29:49.972Z"
+      "updated_at": "2026-12-06T16:07:06.520Z"
     },
     "french-convention-abolishes-slavery": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5a0f5de59cd98adb2e9333b2315763d9e9256286295f6ec3480367c6283f22c2",
-      "updated_at": "2026-12-06T15:32:18.589Z"
+      "updated_at": "2026-12-06T16:07:06.556Z"
     },
     "mexico-abolishes-slavery-guerrero": {
       "state": "pending",
