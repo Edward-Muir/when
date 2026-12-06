@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T15:20:33.073Z",
+  "updated_at": "2026-12-06T15:23:21.979Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-12-06T15:20:33.073Z"
     },
     "joseph-ii-serfdom-patent": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "79448c69a60ef54e8dfa49ed46a3f3fb3c355c514ae7a41d5c5bd94280096df1",
+      "updated_at": "2026-12-06T15:23:21.979Z"
     },
     "society-abolition-slave-trade-founded": {
       "state": "pending",
