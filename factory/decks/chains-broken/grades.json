@@ -1,0 +1,21 @@
+{
+  "council-westminster-slave-trade-ban": {"recognition": "very-low", "inferability": "low", "anchors": ["English church council"], "why": "obscure; church council and slave dealing fit medieval but also other eras"},
+  "edict-mantes-serf-freedom": {"recognition": "very-low", "inferability": "medium", "anchors": ["serfs", "French royal edict"], "why": "serfs and a French king point to medieval era"},
+  "pope-eugene-sicut-dudum": {"recognition": "low", "inferability": "high", "anchors": ["papal bull", "Canary Islanders"], "why": "papal bull plus newly enslaved Canary Islanders places it in 15th-century exploration"},
+  "spain-new-laws-indigenous-slavery": {"recognition": "medium", "inferability": "high", "anchors": ["Spanish colonies", "Indigenous peoples", "forced-labour grants"], "why": "Spanish colonial encomienda era, 16th century"},
+  "germantown-quaker-antislavery-petition": {"recognition": "low", "inferability": "high", "anchors": ["colonial Pennsylvania", "Quakers", "first colonial protest"], "why": "colonial America places it in 17th-18th century"},
+  "vermont-constitution-bans-slavery": {"recognition": "low", "inferability": "high", "anchors": ["breakaway republic", "North America constitution"], "why": "revolutionary-era America clues; first ban in North America"},
+  "joseph-ii-serfdom-patent": {"recognition": "low", "inferability": "high", "anchors": ["Habsburg emperor", "Bohemia", "serfdom"], "why": "Habsburg emperor Joseph II places it in 18th-century enlightened absolutism"},
+  "society-abolition-slave-trade-founded": {"recognition": "medium", "inferability": "high", "anchors": ["slave trade", "Quakers", "London", "abolition movement"], "why": "organised abolition campaign in London is late 18th century"},
+  "equiano-interesting-narrative": {"recognition": "medium", "inferability": "high", "anchors": ["slave trade", "autobiography", "Equiano"], "why": "slave-trade era memoir, 18th century"},
+  "french-convention-abolishes-slavery": {"recognition": "medium", "inferability": "high", "anchors": ["Revolutionary France", "Convention", "colonies"], "why": "Revolutionary France anchors 1790s"},
+  "mexico-abolishes-slavery-guerrero": {"recognition": "low", "inferability": "high", "anchors": ["young republic", "Mexican president", "northern neighbour"], "why": "young Mexican republic implies 1820s"},
+  "douglass-narrative-published": {"recognition": "high", "inferability": "high", "anchors": ["Douglass", "escaped bondage", "antislavery"], "why": "famous figure, antebellum America"},
+  "france-abolishes-slavery-schoelcher": {"recognition": "low", "inferability": "high", "anchors": ["republican government", "French colonies", "Schoelcher"], "why": "19th-century French republic and colonial slavery"},
+  "brazil-law-of-free-birth": {"recognition": "low", "inferability": "high", "anchors": ["Brazil", "parliament", "gradual abolition"], "why": "gradual abolition in Brazil implies 19th century"},
+  "cuba-abolishes-slavery-decree": {"recognition": "low", "inferability": "high", "anchors": ["Spanish royal decree", "Cuba", "last in Americas"], "why": "Spanish Cuba, last in the Americas implies late 19th century"},
+  "league-slavery-convention": {"recognition": "low", "inferability": "high", "anchors": ["League of Nations", "international treaty"], "why": "League implies interwar 1920s"},
+  "saudi-arabia-abolishes-slavery": {"recognition": "low", "inferability": "medium", "anchors": ["kingdom", "royal decree", "oil-era state"], "why": "modern Saudi kingdom implies 20th century, but decade is unclear"},
+  "mauritania-abolishes-slavery": {"recognition": "low", "inferability": "medium", "anchors": ["last country to abolish", "modern state"], "why": "last country to abolish implies late 20th century or later"},
+  "un-trafficking-protocol-palermo": {"recognition": "low", "inferability": "high", "anchors": ["UN", "human trafficking protocol"], "why": "UN and trafficking treaty imply post-1945, late 20th century or after"}
+}
