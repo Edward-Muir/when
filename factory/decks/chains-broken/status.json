@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T17:12:20.636Z",
+  "updated_at": "2026-12-06T17:14:14.015Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-06T17:12:20.636Z"
     },
     "france-abolishes-slavery-schoelcher": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0a9e19403a016cddc61f49a47ecfd43340312e1c09205c34e53d1f18fa7f0a8a",
+      "updated_at": "2026-12-06T17:14:14.015Z"
     },
     "brazil-law-of-free-birth": {
       "state": "pending",
