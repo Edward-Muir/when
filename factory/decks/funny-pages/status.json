@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-02T12:28:55.327Z",
+  "updated_at": "2026-12-06T10:09:10.818Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,11 +156,11 @@
       "updated_at": "2026-12-02T12:28:55.327Z"
     },
     "garfield-strip-national-debut": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions.",
-      "sha256": "b8cae0beb45452004ad336a920c3214f37019cb1afe61c857a21ae00418d008a",
-      "updated_at": "2026-12-01T01:08:25.299Z"
+      "sha256": "ec7396c5a21dfb29e47869d785ea0eba1e64f0c96627309ff72ee2bd3973a6c8",
+      "updated_at": "2026-12-06T10:09:10.818Z"
     },
     "calvin-and-hobbes-debut": {
       "state": "qc-fail",
