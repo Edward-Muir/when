@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:09:10.818Z",
+  "updated_at": "2026-12-06T10:12:51.390Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -163,11 +163,11 @@
       "updated_at": "2026-12-06T10:09:10.818Z"
     },
     "calvin-and-hobbes-debut": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters.",
-      "sha256": "32c0397d58604e96a27f860210d24724c54105b7fbd693aa057cf08b6e99beec",
-      "updated_at": "2026-12-01T01:08:25.328Z"
+      "sha256": "3066caac8ef324656fb26e5d0fd2ba5ff7b74594877f1f6a87b804cbc3ee573a",
+      "updated_at": "2026-12-06T10:12:51.390Z"
     },
     "watchmen-first-issue": {
       "state": "qc-fail",
