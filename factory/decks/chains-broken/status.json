@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T15:11:24.818Z",
+  "updated_at": "2026-12-06T15:13:42.966Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-06T15:11:24.818Z"
     },
     "pope-eugene-sicut-dudum": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7b30276251d504babcc522a94bb7e777ba44c60fa41822910093245f7200105c",
+      "updated_at": "2026-12-06T15:13:42.966Z"
     },
     "spain-new-laws-indigenous-slavery": {
       "state": "pending",
