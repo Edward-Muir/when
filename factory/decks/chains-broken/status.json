@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T15:18:15.615Z",
+  "updated_at": "2026-12-06T15:20:33.073Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-06T15:18:15.615Z"
     },
     "vermont-constitution-bans-slavery": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "2fd13fcc6ad8cc1f1c01d1275a3c13c1046449a295637df45f23620eaace3fe6",
+      "updated_at": "2026-12-06T15:20:33.073Z"
     },
     "joseph-ii-serfdom-patent": {
       "state": "pending",
