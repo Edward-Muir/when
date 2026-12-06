@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T19:08:27.307Z",
+  "updated_at": "2026-12-06T19:10:24.118Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-06T19:08:27.307Z"
     },
     "mauritania-abolishes-slavery": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f6ac114b9c59e182bac770c4a97ba179ea2c09830d48d6e7a130ee8f0f10c560",
+      "updated_at": "2026-12-06T19:10:24.118Z"
     },
     "un-trafficking-protocol-palermo": {
       "state": "pending",
