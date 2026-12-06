@@ -110,5 +110,26 @@
     "by": "review",
     "attempts": 1,
     "description": "An older man with grey hair and a dark suit leans over a long wooden table and writes with a pen on an open document. A pair of rusted iron shackles joined by a chain lies in the foreground. Several men in dark suits sit and stand around the table behind him, beside water carafes and an inkwell, under tall arched windows in a wood-panelled room. The paper has only illegible scribbles, with no readable letters. The painting fills the frame edge to edge."
+  },
+  "saudi-arabia-abolishes-slavery": {
+    "state": "qc-fail",
+    "reason": "The scroll is covered in clearly painted lines of Arabic-style script, including a signature-like flourish, which counts as lettering. Repaint the scroll with blank or abstract marks, or hide the writing with a fold or the table edge.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "An oil painting of a dim mud-brick interior with arched openings. A door on the left opens onto a sunlit sandy courtyard with adobe buildings, and an open iron shackle lies on the sand floor. On the right, an ornately carved wooden table holds a partly unrolled parchment with several lines of Arabic-style script and a red wax seal, beside a brass dallah coffee pot. No people, no frame, no gore."
+  },
+  "mauritania-abolishes-slavery": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "Rusted, heavy iron chains lie in sand in the foreground, several links open or broken. Behind them is a dark goat-hair style tent on the right, two or three mud-brick houses on the left, and a small donkey near the tent. Dry dunes and a hazy sky fill the background. No people, no text, no frame visible; the painting is an oil-style image that runs edge to edge."
+  },
+  "un-trafficking-protocol-palermo": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a dark suit sits with his head bowed at a wooden desk, writing or signing a document with a pen. The setting is an ornate theatre or opera house, with tiered gilt balconies, red velvet boxes and warm lamps, and a small audience in the stalls at left. A large empty gilded chair with red upholstery stands at right beside a dark drape, and a small blue flag with an emblem and an Italian tricolour sit on the desk. The painting is oil-like and fills the whole image with no visible frame."
   }
 }

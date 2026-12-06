@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T19:12:19.694Z",
+  "updated_at": "2026-12-06T20:06:59.560Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,25 +128,25 @@
       "updated_at": "2026-12-06T18:06:54.230Z"
     },
     "saudi-arabia-abolishes-slavery": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The scroll is covered in clearly painted lines of Arabic-style script, including a signature-like flourish, which counts as lettering. Repaint the scroll with blank or abstract marks, or hide the writing with a fold or the table edge.",
       "sha256": "1713ae84e40e614cc1ece5b4ad5e966be0501ecb478de6b9273bf46bf005f152",
-      "updated_at": "2026-12-06T19:08:27.307Z"
+      "updated_at": "2026-12-06T20:06:59.497Z"
     },
     "mauritania-abolishes-slavery": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f6ac114b9c59e182bac770c4a97ba179ea2c09830d48d6e7a130ee8f0f10c560",
-      "updated_at": "2026-12-06T19:10:24.118Z"
+      "updated_at": "2026-12-06T20:06:59.530Z"
     },
     "un-trafficking-protocol-palermo": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d7006c0b2f75ec8a626ddd64ee95f23f9164183d7efd1299d947987f100acd2b",
-      "updated_at": "2026-12-06T19:12:19.694Z"
+      "updated_at": "2026-12-06T20:06:59.560Z"
     }
   }
 }
