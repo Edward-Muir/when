@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T16:07:06.556Z",
+  "updated_at": "2026-12-06T17:08:35.383Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,11 +30,11 @@
       "updated_at": "2026-12-06T16:07:06.266Z"
     },
     "pope-eugene-sicut-dudum": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The scroll held by the cleric has legible-looking lettering painted on it, including a title line and body text. Repaint the scroll blank or with only abstract marks.",
-      "sha256": "7b30276251d504babcc522a94bb7e777ba44c60fa41822910093245f7200105c",
-      "updated_at": "2026-12-06T16:07:06.301Z"
+      "sha256": "ab8503c993df049364642f21d6e871a5051a68b428cef0bdb0c8e8f821df24d2",
+      "updated_at": "2026-12-06T17:08:35.383Z"
     },
     "spain-new-laws-indigenous-slavery": {
       "state": "qc-pass",
