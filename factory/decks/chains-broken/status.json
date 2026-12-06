@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T17:18:00.618Z",
+  "updated_at": "2026-12-06T17:19:54.930Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-12-06T17:18:00.618Z"
     },
     "league-slavery-convention": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "799de953b4bb3b65f8ce79fb164aee2c8c42b64da35d62e6827ffa3d098270c7",
+      "updated_at": "2026-12-06T17:19:54.930Z"
     },
     "saudi-arabia-abolishes-slavery": {
       "state": "pending",
