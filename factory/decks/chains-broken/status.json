@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T15:23:21.979Z",
+  "updated_at": "2026-12-06T15:25:49.860Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-06T15:23:21.979Z"
     },
     "society-abolition-slave-trade-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b64b522e67a991f9edfbd1b90bd912bc7032e3ab61338bb2f29e7ba400336ab7",
+      "updated_at": "2026-12-06T15:25:49.860Z"
     },
     "equiano-interesting-narrative": {
       "state": "pending",
