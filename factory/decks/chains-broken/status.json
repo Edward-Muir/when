@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T17:14:14.015Z",
+  "updated_at": "2026-12-06T17:16:06.770Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,10 +107,11 @@
       "updated_at": "2026-12-06T17:14:14.015Z"
     },
     "brazil-law-of-free-birth": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "e1d53c6691b72b097557d17b2ce0718a3d4fcc5077ecfbddac484bc63ba95c42",
+      "updated_at": "2026-12-06T17:16:06.770Z"
     },
     "cuba-abolishes-slavery-decree": {
       "state": "pending",
