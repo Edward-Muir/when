@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:25:26.700Z",
+  "updated_at": "2026-12-06T11:07:33.928Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,32 +156,32 @@
       "updated_at": "2026-12-02T12:28:55.327Z"
     },
     "garfield-strip-national-debut": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 2,
-      "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions.",
+      "reason": "The drawing sheets show the comic's cartoon cat design (Garfield-style cat heads and panels with Jon), which the warning rules out. The sleeping cat itself is realistic and fine. Redo the paper with blank sheets or loose abstract pencil marks, with no cartoon cat or characters.",
       "sha256": "ec7396c5a21dfb29e47869d785ea0eba1e64f0c96627309ff72ee2bd3973a6c8",
-      "updated_at": "2026-12-06T10:09:10.818Z"
+      "updated_at": "2026-12-06T11:07:33.712Z"
     },
     "calvin-and-hobbes-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters.",
+      "reason": null,
       "sha256": "3066caac8ef324656fb26e5d0fd2ba5ff7b74594877f1f6a87b804cbc3ee573a",
-      "updated_at": "2026-12-06T10:12:51.390Z"
+      "updated_at": "2026-12-06T11:07:33.756Z"
     },
     "watchmen-first-issue": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem.",
+      "reason": null,
       "sha256": "e08625fa690ef6d71306489d6cf7bd6db38373ab397af9ccf5a4e678d828f326",
-      "updated_at": "2026-12-06T10:15:01.649Z"
+      "updated_at": "2026-12-06T11:07:33.791Z"
     },
     "death-of-superman-issue": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front.",
+      "reason": null,
       "sha256": "9a689db7c0c9d0e7846dc7b99115eadd901ea36e48134319ea9ee70166efb71b",
-      "updated_at": "2026-12-06T10:17:07.156Z"
+      "updated_at": "2026-12-06T11:07:33.826Z"
     },
     "one-piece-manga-debut": {
       "state": "qc-pass",
@@ -198,25 +198,25 @@
       "updated_at": "2026-12-01T01:08:25.453Z"
     },
     "walking-dead-comic-launches": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner.",
+      "reason": null,
       "sha256": "7f102854cc5ce25260decd9be91e48828a89bef51638650c1b4b005dd379a29c",
-      "updated_at": "2026-12-06T10:20:37.694Z"
+      "updated_at": "2026-12-06T11:07:33.858Z"
     },
     "miles-morales-debut": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7d187055666167e24c7f73ed6dab87c5b3661414eabd69ba56b9404a686a467f",
-      "updated_at": "2026-12-06T10:23:02.489Z"
+      "updated_at": "2026-12-06T11:07:33.892Z"
     },
     "dog-man-first-graphic-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fa671f11a0169dd67330450471a2eced28736a5b28154abd4458c73c2ffd97ae",
-      "updated_at": "2026-12-06T10:25:26.700Z"
+      "updated_at": "2026-12-06T11:07:33.928Z"
     }
   }
 }

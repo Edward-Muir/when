@@ -1,0 +1,15 @@
+{
+  "slug": "death-of-superman-issue",
+  "description": "A painted snowy night street. A line of hooded, bundled people stands along the sidewalk toward a shop doorway with warm light spilling out. In the foreground a dark-haired young man in a dark puffer jacket hugs a large black, flat, unmarked rectangular object to his chest. A shop window on the right shows framed images, and a street lamp glows in the background. No visible text, frame or gore.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

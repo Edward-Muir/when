@@ -141,31 +141,31 @@
   },
   "garfield-strip-national-debut": {
     "state": "qc-fail",
-    "reason": "The ink bottle at lower left has a readable \"INDIA INK\" label, and the speech balloons and captions on the comic pages contain painted lettering, which the card rules out on drawing paper. Repaint with blank bottle labels and drawing sheets that show only wordless sketches, with no speech balloons or captions.",
+    "reason": "The drawing sheets show the comic's cartoon cat design (Garfield-style cat heads and panels with Jon), which the warning rules out. The sleeping cat itself is realistic and fine. Redo the paper with blank sheets or loose abstract pencil marks, with no cartoon cat or characters.",
     "by": "recheck",
-    "attempts": 1,
-    "description": "A plump orange tabby cat sleeps across a wooden drawing desk, one paw on the rim of a dish of lasagna, lying on sheets of sketched comic panels whose speech balloons hold small lettering-like writing. Around it are ink bottles, one labelled \"INDIA INK\", jars of brushes, crumpled paper, a jointed desk lamp, rulers, a T-square and a swivel office chair. The painting fills the image with no frame, and nothing is violent or nude."
+    "attempts": 2,
+    "description": "An oil painting of a large orange tabby cat sleeping across a slanted drawing board under a jointed brass desk lamp, one paw resting by a plate of lasagna. Ink bottle, dip pen, a tray of nibs and crumpled paper surround it. The sheets under and behind the cat carry blue-line comic panels and sketches of a cartoon cat with a heavy-lidded face, plus a cartoon man. No readable lettering, no frame; the painting fills the image."
   },
   "calvin-and-hobbes-debut": {
-    "state": "qc-fail",
-    "reason": "The comic book in the bottom-left corner has readable painted lettering ('COMICS', with a smaller word above) on its cover banner. Remove the comic book or repaint its cover with no letters.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A lamplit child's bedroom with floral wallpaper, wood panelling and a patchwork quilt on a bed; an orange stuffed toy tiger sits on the floor against the bed while the dark shape of a large prowling tiger fills the wall above. Red canvas sneakers lie on the floor at right, and a comic book at bottom left has red lettering on a yellow cover banner that reads as 'COMICS' with a smaller word above it. The painting fills the square, with no frame, and nothing violent or nude."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A painted bedroom at night, lit by a table lamp. A striped plush tiger sits on a quilted bed, and a large dark tiger shadow crouches on the patterned wallpaper above a dresser. Two black high-top sneakers sit on a wooden table in front of the bed. Scattered papers and a cardboard box lie on the floor. No people are visible."
   },
   "watchmen-first-issue": {
-    "state": "qc-fail",
-    "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A dim painted room with an open trunk on a wooden floor holding a grey scowling cowl mask with pointed bat-like ears, a dark cape with a scalloped hem, goggles, a belt with pouches and brown gloves. Behind it a smashed sash window shows rain and a city street with tall buildings and orange and red lights; a radiator, peeling wallpaper and loose papers surround it. No people, readable letters or outer frame, and nothing bloody."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A dark oil-style painting of an open worn leather suitcase on a dusty floor beneath a broken window. Rain streaks the night view of a city skyline with lit windows, a fire escape and neon signs. Inside the case sit a grey hooded face mask with eye holes, black gloves, aviator-style goggles, a coiled rope and a small camera-like object, with a black cloth draped over the lid. Shattered glass lies on the sill and floor. No figure or text is visible."
   },
   "death-of-superman-issue": {
-    "state": "qc-fail",
-    "reason": "The bag held to the chest shows a red-and-yellow Superman-style shield emblem, and the shop windows are filled with comic covers showing hero figures, although the card rules out any hero, emblem or cover. A sleeve patch on the second man from the left also reads as a letter S. Repaint with a completely plain opaque bag, no covers or posters in the windows, and no patches or lettering on clothing or the shop front.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A young man in a snow-dusted puffer jacket and hoodie, eyes downcast, hugs a sealed dark plastic bag to his chest, with a red-and-yellow shield emblem showing through it. Behind him a long queue in winter coats and beanies stretches from a lit shop whose windows are full of comic-style covers and posters, on a snowy city street with brick buildings, fire escapes and late twentieth century sedans. One queuer's sleeve carries a white patch that reads as a letter S. The painting runs edge to edge with no frame and nothing graphic; a tiny green mark sits in the bottom right corner."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A painted snowy night street. A line of hooded, bundled people stands along the sidewalk toward a shop doorway with warm light spilling out. In the foreground a dark-haired young man in a dark puffer jacket hugs a large black, flat, unmarked rectangular object to his chest. A shop window on the right shows framed images, and a street lamp glows in the background. No visible text, frame or gore."
   },
   "one-piece-manga-debut": {
     "state": "qc-pass",
@@ -182,10 +182,24 @@
     "description": "A wooden desk in a studio with a glass ink pot, a jar of black ink, brushes and pen nibs. Several sheets of black-and-white ink panels lie on the desk. The largest sheet shows a city of blocky flat-roofed buildings under a row of snowy mountains. Smaller panels on other sheets show buildings and rooftops. Shelves of books and framed pictures sit in the dim background."
   },
   "walking-dead-comic-launches": {
-    "state": "qc-fail",
-    "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner.",
-    "by": "recheck",
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A black police cruiser with its driver door hanging open sits on a cracked, weedy road at dusk. A sheriff's star badge is on the door, and a wide-brimmed campaign hat lies on the asphalt in the foreground. Dark silhouettes of figures stand in misty trees on the right. Painterly, oil-like style, edge to edge, no visible text."
+  },
+  "miles-morales-debut": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
     "attempts": 1,
-    "description": "A dusk painting of a black-and-white police cruiser with its front door hanging open on a cracked, weedy road, with large lettering reading 'ERIFF' and a star badge on the door. A broad-brimmed officer's hat lies on the asphalt, dark shambling figures approach through mist, and small-town buildings stand behind, with a modern sedan and light bar suggesting the 1990s or 2000s. There is no frame, a small solid green square sits at the bottom-right edge, and nothing is bloody or nude."
+    "description": "A young Black teen with short curly hair sits on a dark metal fire escape at night, holding an open book with one hand near the face while a small spider hangs on a thread in front of him. He wears a dark hoodie with headphones around his neck and a backpack. Behind him are a lit window, brick walls, a city street with lamps and a moon in a grey sky. Painted in a dark oil style with warm window light."
+  },
+  "dog-man-first-graphic-novel": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A smiling boy in a multicolour tie-dye shirt lies on his stomach on a rug in a dim library, drawing with a crayon in an open sketchbook. Beside him a brown-and-tan puppy wears an oversized navy police officer's cap with a badge. Bookshelves fill the background, and loose drawing sheets and crayons lie scattered on the floor. Painterly, oil-like style, edge to edge."
   }
 }

@@ -1,0 +1,15 @@
+{
+  "slug": "watchmen-first-issue",
+  "description": "A dark oil-style painting of an open worn leather suitcase on a dusty floor beneath a broken window. Rain streaks the night view of a city skyline with lit windows, a fire escape and neon signs. Inside the case sit a grey hooded face mask with eye holes, black gloves, aviator-style goggles, a coiled rope and a small camera-like object, with a black cloth draped over the lid. Shattered glass lies on the sill and floor. No figure or text is visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

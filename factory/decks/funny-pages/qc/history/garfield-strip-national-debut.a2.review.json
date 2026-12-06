@@ -1,0 +1,15 @@
+{
+  "slug": "garfield-strip-national-debut",
+  "description": "An oil-painting style scene of a plump orange tabby cat sprawled asleep face-down across a drafting table, one paw resting beside a plate of lasagna with red sauce. A lit brass desk lamp, a glass ink bottle, a dip pen, a tray of pen nibs and crumpled paper sit around it. The table is covered with drawing sheets that carry faint blue-pencil comic panels and a cartoon-style cat head sketch. The painting fills the frame edge to edge with a dark background.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "fail"
+  },
+  "verdict": "fail",
+  "reason": "Breaks the card's warning: the drawing sheets show a cartoon-style cat head sketch and cartoon comic panels, which is the comic's cartoon cat design. The warning says the cat must be realistic and the cartoon design must not be drawn. Remove the cartoon cat sketch from the paper, leaving the cat itself realistic."
+}
