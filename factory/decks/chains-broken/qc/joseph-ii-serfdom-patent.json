@@ -1,0 +1,15 @@
+{
+  "slug": "joseph-ii-serfdom-patent",
+  "description": "An oil-style painting of a man in a green 18th-century coat and tricorn hat on a rearing black horse, holding up a paper scroll. A crowd of peasants in folk dress surrounds him, one figure holds a lit torch, and an elderly man in a powdered wig and embroidered coat watches from the steps of an ornate building behind an iron gate. The scene is outdoors under a stormy sky. No readable letters, frame or border are visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "mexico-abolishes-slavery-guerrero",
+  "description": "A painted street scene in a colonnaded plaza with arched, classical buildings and a dusky sky. A man in a dark uniform with gold braid and epaulettes raises a document high. Around him a crowd of people in straw hats, white shirts and shawls reach up with raised hands. Two barefoot men in white shirts grapple in the foreground, and a machete-like blade lies on the cobblestones. A tiny mark sits in the bottom-right corner, and the paper has no legible text. The painting fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
