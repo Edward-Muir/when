@@ -3,7 +3,7 @@
   "name": "Chains Broken",
   "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T17:19:54.930Z",
+  "updated_at": "2026-12-06T18:06:54.230Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,11 +30,11 @@
       "updated_at": "2026-12-06T16:07:06.266Z"
     },
     "pope-eugene-sicut-dudum": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The scroll held by the cleric has legible-looking lettering painted on it, including a title line and body text. Repaint the scroll blank or with only abstract marks.",
+      "reason": null,
       "sha256": "ab8503c993df049364642f21d6e871a5051a68b428cef0bdb0c8e8f821df24d2",
-      "updated_at": "2026-12-06T17:08:35.383Z"
+      "updated_at": "2026-12-06T18:06:54.029Z"
     },
     "spain-new-laws-indigenous-slavery": {
       "state": "qc-pass",
@@ -86,46 +86,46 @@
       "updated_at": "2026-12-06T16:07:06.556Z"
     },
     "mexico-abolishes-slavery-guerrero": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a087bc3c503cdcdc4a33938257c375037c04627982879229c8bc9bc94b6ca176",
-      "updated_at": "2026-12-06T17:10:28.134Z"
+      "updated_at": "2026-12-06T18:06:54.063Z"
     },
     "douglass-narrative-published": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "abf7830a71251608d9f671788f96ad9fff267ed4f06de37fbece83cd870eaee1",
-      "updated_at": "2026-12-06T17:12:20.636Z"
+      "updated_at": "2026-12-06T18:06:54.096Z"
     },
     "france-abolishes-slavery-schoelcher": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0a9e19403a016cddc61f49a47ecfd43340312e1c09205c34e53d1f18fa7f0a8a",
-      "updated_at": "2026-12-06T17:14:14.015Z"
+      "updated_at": "2026-12-06T18:06:54.129Z"
     },
     "brazil-law-of-free-birth": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e1d53c6691b72b097557d17b2ce0718a3d4fcc5077ecfbddac484bc63ba95c42",
-      "updated_at": "2026-12-06T17:16:06.770Z"
+      "updated_at": "2026-12-06T18:06:54.163Z"
     },
     "cuba-abolishes-slavery-decree": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ed11d3f24d052b9c97745aa6f75de195b3fd7a112a9faccb209656c96b42ac40",
-      "updated_at": "2026-12-06T17:18:00.618Z"
+      "updated_at": "2026-12-06T18:06:54.196Z"
     },
     "league-slavery-convention": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "799de953b4bb3b65f8ce79fb164aee2c8c42b64da35d62e6827ffa3d098270c7",
-      "updated_at": "2026-12-06T17:19:54.930Z"
+      "updated_at": "2026-12-06T18:06:54.230Z"
     },
     "saudi-arabia-abolishes-slavery": {
       "state": "pending",

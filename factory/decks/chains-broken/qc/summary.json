@@ -14,11 +14,11 @@
     "description": "A medieval village square with half-timbered houses and thatched roofs. A man in a dark red robe holds an unrolled parchment scroll up high, as if reading it aloud. In the foreground, a man in dark clothing holds a long wooden tool with a blade over a wooden platform. On the right, a ragged man in a torn tunic holds up a small leather purse toward the scroll reader, with a woman in a white headscarf and red dress and onlookers behind him. Era is medieval or early medieval. A tiny green mark sits in the bottom right corner. No readable text."
   },
   "pope-eugene-sicut-dudum": {
-    "state": "qc-fail",
-    "reason": "The scroll held by the cleric has legible-looking lettering painted on it, including a title line and body text. Repaint the scroll blank or with only abstract marks.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A monk in a black hooded habit points at a large parchment scroll with a hanging seal, facing a bearded man in a steel breastplate with a sword. Behind them, fur-clad islanders stand on a black volcanic beach beside a wooden sailing ship, with palm trees, a cliff and a stormy sky. The scroll has a visible title line of lettering and handwritten text."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "An oil-style painting of a sunset beach. On the left, several shackled, long-haired people in fur and cloth stand, and two more embrace on their knees in the foreground. A friar in a dark brown habit holds up a scroll with hanging seals, beside an armored man in plate with a cape and sword. Armed soldiers with spears stand at right. A three-masted sailing ship rides the surf behind them, with a rocky coast at left. There is no visible text, frame or border."
   },
   "spain-new-laws-indigenous-slavery": {
     "state": "qc-pass",
@@ -68,5 +68,47 @@
     "by": "review",
     "attempts": 1,
     "description": "A painted scene in a packed, tiered legislative hall under a domed skylight. At the centre, a Black man in a dark coat and white cravat sits on a chair, embraced by two men in brown coats wearing blue, white and red tricolour sashes. Around them deputies in dark coats and sashes cheer, raise their arms and wave hats, and spectators fill the galleries above. The dress is late eighteenth century and there is no visible text, frame or border; the painting fills the image edge to edge."
+  },
+  "mexico-abolishes-slavery-guerrero": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painted street scene in a colonnaded plaza with arched, classical buildings and a dusky sky. A man in a dark uniform with gold braid and epaulettes raises a document high. Around him a crowd of people in straw hats, white shirts and shawls reach up with raised hands. Two barefoot men in white shirts grapple in the foreground, and a machete-like blade lies on the cobblestones. A tiny mark sits in the bottom-right corner, and the paper has no legible text. The painting fills the frame edge to edge."
+  },
+  "douglass-narrative-published": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A Black man in a dark suit and bow tie stands at a wooden lectern holding a dark book, with a seated audience of men and women in a wood-panelled hall behind him. A cream banner on the wall shows a kneeling, chained figure. On the right are an old wooden printing press, stacks of books and paper, and lit candles on a table. The painting fills the whole image with no frame or visible text."
+  },
+  "france-abolishes-slavery-schoelcher": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painting of a sugarcane field at dusk with palm trees and stormy sky. A man in a black frock coat and white collar stands on a wooden cart, raising a folded paper in one hand and holding a French tricolour flag on a pole. Around the cart a crowd of Black field workers in worn period shirts and head wraps cheer, raise cutlasses and hoes, and embrace; an older man and woman hug at the centre. Machetes and hoes lie in the dirt in the foreground. The painting fills the frame edge to edge with no border or text visible."
+  },
+  "brazil-law-of-free-birth": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A Black woman in a head wrap and loose linen blouse sits on a wooden porch holding a sleeping newborn, her face sorrowful. A table beside her holds an open ledger with blank ruled pages, a quill in an inkwell and a wide-brimmed hat. Behind her, a whitewashed colonial house with a tiled roof sits on a hillside of coffee bushes, with a few workers in a dusty yard. Oil-painting style, warm earth tones, no frame visible."
+  },
+  "cuba-abolishes-slavery-decree": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A barefoot man in torn tan shirt and trousers, seen from behind, stands in the foreground holding a long curved cane knife down by his side. Around him, other workers in pale rough clothes stand in a dusty yard. On a wooden platform on the right, a man in a white suit and straw hat reads from a paper, with uniformed men with rifles behind. Behind them rise a brick chimney, wooden mill machinery and smoke. There is no visible text, frame or border, apart from a faint mark in the bottom right corner."
+  },
+  "league-slavery-convention": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An older man with grey hair and a dark suit leans over a long wooden table and writes with a pen on an open document. A pair of rusted iron shackles joined by a chain lies in the foreground. Several men in dark suits sit and stand around the table behind him, beside water carafes and an inkwell, under tall arched windows in a wood-panelled room. The paper has only illegible scribbles, with no readable letters. The painting fills the frame edge to edge."
   }
 }
