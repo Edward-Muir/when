@@ -1,21 +1,26 @@
 {
   "deck": "chains-broken",
   "name": "Chains Broken",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-06T14:17:32.688Z",
-  "updated_at": "2026-12-06T14:17:32.688Z",
+  "updated_at": "2026-12-06T15:09:06.901Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-06T14:17:32.688Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-06T15:09:06.901Z"
     }
   ],
   "slugs": {
     "council-westminster-slave-trade-ban": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "e62adaa46a1c2b931c0e4219c4f6e2fd1062b9555eaac845cbfefea6423742f7",
+      "updated_at": "2026-12-06T15:09:06.901Z"
     },
     "edict-mantes-serf-freedom": {
       "state": "pending",
