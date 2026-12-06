@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:17:07.156Z",
+  "updated_at": "2026-12-06T10:20:37.694Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -198,11 +198,11 @@
       "updated_at": "2026-12-01T01:08:25.453Z"
     },
     "walking-dead-comic-launches": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The cruiser door carries clearly legible painted lettering, 'ERIFF' (a partial 'SHERIFF'). Repaint the door with no lettering, keeping a plain door or an unlettered star badge, and leave out the small green square in the bottom-right corner.",
-      "sha256": "aae11b9e7b60572b29ecd9b82e0aacd0989d3aec8ca509ed03d5007cb5686c8b",
-      "updated_at": "2026-12-01T01:08:25.483Z"
+      "sha256": "7f102854cc5ce25260decd9be91e48828a89bef51638650c1b4b005dd379a29c",
+      "updated_at": "2026-12-06T10:20:37.694Z"
     },
     "miles-morales-debut": {
       "state": "pending",
