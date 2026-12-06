@@ -140,11 +140,11 @@
     "description": "A young person with shaggy brown hair in a dark sweater and blue jeans sits on a shaggy rug in a wood-paneled room, reading an open comic booklet. Scattered around are a vinyl record, loose comics, a small box and a framed landscape painting. Through a large window, a snowy pine forest shows a tree trunk with three long parallel claw gashes and a huge paw-like footprint in the snow. The style is a dark, painterly oil look. No legible letters or numbers are visible."
   },
   "garfield-strip-national-debut": {
-    "state": "qc-fail",
-    "reason": "The drawing sheets show the comic's cartoon cat design (Garfield-style cat heads and panels with Jon), which the warning rules out. The sleeping cat itself is realistic and fine. Redo the paper with blank sheets or loose abstract pencil marks, with no cartoon cat or characters.",
+    "state": "needs-human",
+    "reason": "The ink bottle on the left carries a readable label ('Higgins' / 'INDIA'). Repaint the bottle with a blank label.",
     "by": "recheck",
-    "attempts": 2,
-    "description": "An oil painting of a large orange tabby cat sleeping across a slanted drawing board under a jointed brass desk lamp, one paw resting by a plate of lasagna. Ink bottle, dip pen, a tray of nibs and crumpled paper surround it. The sheets under and behind the cat carry blue-line comic panels and sketches of a cartoon cat with a heavy-lidded face, plus a cartoon man. No readable lettering, no frame; the painting fills the image."
+    "attempts": 3,
+    "description": "A plump orange tabby cat sleeps sprawled across a drafting table under a jointed desk lamp, one paw by a plate of lasagna. Around it are dip pens, pencils, a rag, sheets of paper with faint sketch lines and scribbles, and a small ink bottle on the left with a legible label reading 'Higgins INDIA'. Oil-painting style, filling the frame edge to edge, no border."
   },
   "calvin-and-hobbes-debut": {
     "state": "qc-pass",

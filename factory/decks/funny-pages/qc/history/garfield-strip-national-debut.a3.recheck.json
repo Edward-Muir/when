@@ -1,0 +1,15 @@
+{
+  "slug": "garfield-strip-national-debut",
+  "description": "A plump orange tabby cat sleeps sprawled across a drafting table under a jointed desk lamp, one paw by a plate of lasagna. Around it are dip pens, pencils, a rag, sheets of paper with faint sketch lines and scribbles, and a small ink bottle on the left with a legible label reading 'Higgins INDIA'. Oil-painting style, filling the frame edge to edge, no border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The ink bottle on the left carries a readable label ('Higgins' / 'INDIA'). Repaint the bottle with a blank label."
+}
