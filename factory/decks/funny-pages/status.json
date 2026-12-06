@@ -3,7 +3,7 @@
   "name": "Funny Pages",
   "stage": "art-in-progress",
   "created_at": "2026-11-29T19:21:05.906Z",
-  "updated_at": "2026-12-06T10:12:51.390Z",
+  "updated_at": "2026-12-06T10:15:01.649Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -170,11 +170,11 @@
       "updated_at": "2026-12-06T10:12:51.390Z"
     },
     "watchmen-first-issue": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The gear in the trunk is plainly Batman's (pointed-ear cowl and scalloped cape), so the card reads as a Batman event and not Watchmen. Keep the trunk, goggles and broken window, but replace the cowl with a plain soft cloth mask with no ears or moulded face, and give the folded cape a straight hem.",
-      "sha256": "26e462a9a8733877ad0055faf032aded92c70edc6290d19d7c96a19b56d05c8b",
-      "updated_at": "2026-12-01T01:08:25.361Z"
+      "sha256": "e08625fa690ef6d71306489d6cf7bd6db38373ab397af9ccf5a4e678d828f326",
+      "updated_at": "2026-12-06T10:15:01.649Z"
     },
     "death-of-superman-issue": {
       "state": "qc-fail",
