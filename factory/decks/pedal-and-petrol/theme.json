@@ -1,0 +1,26 @@
+{
+  "id": "pedal-and-petrol",
+  "name": "Pedal & Petrol",
+  "scope": "Yes if it is a milestone of the car, motorcycle or bicycle",
+  "boundary": "Pedal & Petrol: road vehicles with wheels; company foundings go to Still Trading, roads to The Open Road, factory methods to Made by Machine.",
+  "neighbours": ["open-road", "made-by-machine"],
+  "grid": {
+    "categories": ["invention", "commerce"],
+    "eras": ["industrial", "worldWars", "coldWar"],
+    "regions": ["Europe", "North America", "Global"]
+  },
+  "example_beats": [
+    "Cugnot's steam carriage (1769)",
+    "Draisine hobby-horse (1817)",
+    "Benz Patent-Motorwagen (1886)",
+    "Daimler's Reitwagen, first motorcycle (1885)",
+    "Model T launched (1908)",
+    "Volkswagen Beetle (1938)",
+    "Vespa scooter (1946)",
+    "Mini (1959)",
+    "First mountain bikes in Marin County (1977)",
+    "Tesla Roadster delivered (2008)"
+  ],
+  "appeal": 3,
+  "status": "authoring"
+}
