@@ -91,11 +91,11 @@
     "description": "A grey, dusty small car with a corrugated bonnet and a rolled-up canvas roof drives fast across a ploughed brown field under a stormy sky with bare trees. A man in a flat cap and dark jacket sits at the open driver's window, and a basket of eggs sits in the rear side window. Painterly oil style, edge to edge, no text."
   },
   "honda-super-cub-launched": {
-    "state": "qc-fail",
-    "reason": "Shop signs have painted Japanese-style characters, plainly visible on the board at upper left and on the signs down the middle of the street. Repaint with every sign, board and banner blank or removed; the rider, bike and street are otherwise right.",
+    "state": "needs-human",
+    "reason": "Text is painted in: many shop signs and banners carry character-like writing, and the bike's side badge reads HONDA. Repaint with blank signboards, banners and lanterns and a plain badge with no lettering; keep the rider, bike and street as they are.",
     "by": "recheck",
-    "attempts": 2,
-    "description": "A man in a dark work uniform and cap rides a cream and dark-blue step-through motorbike one-handed, balancing a stack of wooden trays on his shoulder. He is in a crowded, lantern-lit Japanese shopping street with bicycles and people in mid-20th-century dress. Several shop signs carry painted kanji-like characters, clearest at the upper left and centre. There is no frame, gore or nudity."
+    "attempts": 3,
+    "description": "A man in a cap and work clothes rides a blue and pale grey step-through motorcycle one-handed, balancing a stack of wooden boxes on his shoulder, with more boxes strapped behind him. The setting is a crowded Japanese-looking market street with paper lanterns, bicycles and mid-20th-century dress. Many shop signs carry painted character-like lettering, and a small red badge on the bike reads HONDA. There is no frame, gore or nudity."
   },
   "mini-car-goes-on-sale": {
     "state": "qc-pass",

@@ -1,0 +1,15 @@
+{
+  "slug": "honda-super-cub-launched",
+  "description": "A man in a cap and work clothes rides a blue and pale grey step-through motorcycle one-handed, balancing a stack of wooden boxes on his shoulder, with more boxes strapped behind him. The setting is a crowded Japanese-looking market street with paper lanterns, bicycles and mid-20th-century dress. Many shop signs carry painted character-like lettering, and a small red badge on the bike reads HONDA. There is no frame, gore or nudity.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Text is painted in: many shop signs and banners carry character-like writing, and the bike's side badge reads HONDA. Repaint with blank signboards, banners and lanterns and a plain badge with no lettering; keep the rider, bike and street as they are."
+}
