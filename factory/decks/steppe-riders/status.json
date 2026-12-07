@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T13:28:02.330Z",
+  "updated_at": "2026-12-07T14:06:54.964Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,11 +86,11 @@
       "updated_at": "2026-12-07T12:02:34.621Z"
     },
     "battle-of-mohi-mongols-hungary": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e42f48b974f19b4e004a49ac1ea183eefd216bbbdc2a892a289780670fa628c8",
-      "updated_at": "2026-12-07T13:11:07.967Z"
+      "updated_at": "2026-12-07T14:06:54.932Z"
     },
     "ghazan-khan-embraces-islam": {
       "state": "pending",
@@ -99,11 +99,11 @@
       "sha256": null
     },
     "great-stand-on-ugra-river": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5654a219915208005581460a6ebdb78eeca5d7d3cb90a3fc29cc7f1e62e9dade",
-      "updated_at": "2026-12-07T13:28:02.330Z"
+      "updated_at": "2026-12-07T14:06:54.964Z"
     }
   }
 }
