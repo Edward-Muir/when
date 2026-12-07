@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T02:34:19.372Z",
+  "updated_at": "2026-12-07T02:37:45.518Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-07T02:34:19.372Z"
     },
     "volkswagen-beetle-factory-cornerstone": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "e54a5b14d7c12823438838a01034c57361965e71d7a3473f8794567a6e3c5c0b",
+      "updated_at": "2026-12-07T02:37:45.518Z"
     },
     "willys-jeep-mass-production": {
       "state": "pending",
