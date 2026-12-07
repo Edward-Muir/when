@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T11:49:38.561Z",
+  "updated_at": "2026-12-07T12:00:40.164Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-07T11:49:38.561Z"
     },
     "genghis-khan-takes-zhongdu": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "983483a697baa6fea9d1c61a039ff16837360720bf371043f9e95eeace16559f",
+      "updated_at": "2026-12-07T12:00:40.164Z"
     },
     "battle-of-mohi-mongols-hungary": {
       "state": "pending",
