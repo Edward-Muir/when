@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T11:28:30.954Z",
+  "updated_at": "2026-12-07T11:32:05.131Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-07T11:28:30.954Z"
     },
     "avars-besiege-constantinople": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5997bcff3e7a77bd35f0a45067ba3a155db417f2d77956e72e945a4cca3cfa1d",
+      "updated_at": "2026-12-07T11:32:05.131Z"
     },
     "orkhon-inscriptions-kul-tigin": {
       "state": "pending",
