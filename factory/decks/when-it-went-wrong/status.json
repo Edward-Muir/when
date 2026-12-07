@@ -3,7 +3,7 @@
   "name": "When It Went Wrong",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-07T23:17:15.666Z",
+  "updated_at": "2026-12-07T23:21:05.048Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-07T23:17:15.666Z"
     },
     "beauvais-choir-vault-collapse": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3077727e8cffcee256227de925069d0289ca3b102ac0e6dc7c56645a64a0f02b",
+      "updated_at": "2026-12-07T23:21:05.048Z"
     },
     "delft-thunderclap": {
       "state": "pending",
