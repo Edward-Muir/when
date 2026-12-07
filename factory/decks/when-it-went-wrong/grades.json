@@ -1,0 +1,15 @@
+{
+  "fidenae-amphitheatre-collapse": {"recognition": "very-low", "inferability": "high", "anchors": ["Rome", "wooden arena"], "why": "obscure, but a Roman arena places it in antiquity"},
+  "hagia-sophia-dome-collapse": {"recognition": "low", "inferability": "high", "anchors": ["Constantinople", "great church"], "why": "Constantinople's great church points to the Byzantine era"},
+  "pisa-tower-starts-to-lean": {"recognition": "high", "inferability": "medium", "anchors": ["Tower of Pisa", "masons"], "why": "famous tower; masons and bell tower suggest medieval Italy"},
+  "beauvais-choir-vault-collapse": {"recognition": "very-low", "inferability": "high", "anchors": ["Gothic", "cathedral"], "why": "Gothic choir anchors it to the medieval period"},
+  "delft-thunderclap": {"recognition": "very-low", "inferability": "high", "anchors": ["gunpowder", "Carel Fabritius", "Dutch painter"], "why": "gunpowder and a Dutch painter suggest the Dutch Golden Age"},
+  "leiden-gunpowder-ship-explosion": {"recognition": "very-low", "inferability": "medium", "anchors": ["black powder", "canal barge"], "why": "black powder and barges narrow it to the early modern to 19th century span"},
+  "versailles-rail-disaster": {"recognition": "very-low", "inferability": "high", "anchors": ["steam locomotive", "locked carriages"], "why": "steam railway places it in the 19th century"},
+  "sultana-steamboat-explosion": {"recognition": "low", "inferability": "high", "anchors": ["Mississippi paddle steamer", "prisoners of war"], "why": "paddle steamer carrying prisoners home points to the American Civil War"},
+  "washburn-flour-mill-explosion": {"recognition": "very-low", "inferability": "medium", "anchors": ["industrial flour mill", "Minneapolis"], "why": "huge industrial mill implies the later 19th or 20th century"},
+  "r101-airship-crash": {"recognition": "low", "inferability": "high", "anchors": ["airship", "India"], "why": "giant airships belong to the interwar era"},
+  "comet-jetliner-breakups": {"recognition": "low", "inferability": "high", "anchors": ["pioneering jet airliner"], "why": "first jet airliners means the 1950s"},
+  "flixborough-chemical-plant-blast": {"recognition": "very-low", "inferability": "medium", "anchors": ["chemical works", "bypass pipe"], "why": "modern chemical plant implies the 20th century"},
+  "sampoong-store-collapse": {"recognition": "low", "inferability": "medium", "anchors": ["South Korea", "department store"], "why": "South Korean department store implies the later 20th century or after"}
+}
