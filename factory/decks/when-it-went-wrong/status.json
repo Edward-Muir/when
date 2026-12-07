@@ -3,7 +3,7 @@
   "name": "When It Went Wrong",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-07T23:52:32.373Z",
+  "updated_at": "2026-12-07T23:56:32.206Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-07T23:52:32.373Z"
     },
     "r101-airship-crash": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5d3e6875016c5307b1faa04ed1b122d67be9e148e71472debe34ee19c982eb87",
+      "updated_at": "2026-12-07T23:56:32.206Z"
     },
     "comet-jetliner-breakups": {
       "state": "pending",
