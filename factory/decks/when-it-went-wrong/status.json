@@ -3,7 +3,7 @@
   "name": "When It Went Wrong",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-07T23:09:30.515Z",
+  "updated_at": "2026-12-07T23:13:03.435Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-07T23:09:30.515Z"
     },
     "hagia-sophia-dome-collapse": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3c2cc33b3c948e76c0b20b69b0efcbe19ca085ce3e00a02f6a7061002b130472",
+      "updated_at": "2026-12-07T23:13:03.435Z"
     },
     "pisa-tower-starts-to-lean": {
       "state": "pending",
