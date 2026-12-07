@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T11:39:26.408Z",
+  "updated_at": "2026-12-07T11:43:00.035Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-07T11:39:26.408Z"
     },
     "pechenegs-skull-cup-sviatoslav": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "855a4d97aa0a4e89fe97ae98fc846486454bd3c5a49e08273871374c5db03abe",
+      "updated_at": "2026-12-07T11:43:00.035Z"
     },
     "qara-khitai-defeat-seljuks-qatwan": {
       "state": "pending",
