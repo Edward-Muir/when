@@ -27391,7 +27391,8 @@
     "regions": [
       "Turkey",
       "Middle East & North Africa"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "cyrus-slain-by-massagetae",
@@ -27403,7 +27404,8 @@
     "regions": [
       "Iran",
       "North & Central Asia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "scythians-outride-darius",
@@ -27415,7 +27417,8 @@
     "regions": [
       "Iran",
       "Ukraine"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "attila-becomes-king-huns",
@@ -27426,7 +27429,8 @@
     "difficulty": "easy",
     "regions": [
       "Hungary"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "avars-besiege-constantinople",
@@ -27440,7 +27444,8 @@
       "Iran",
       "Turkey",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "orkhon-inscriptions-kul-tigin",
@@ -27451,7 +27456,8 @@
     "difficulty": "very-hard",
     "regions": [
       "Mongolia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "kyrgyz-overthrow-uyghur-khaganate",
@@ -27464,7 +27470,8 @@
       "Mongolia",
       "Russia",
       "North & Central Asia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "pechenegs-skull-cup-sviatoslav",
@@ -27475,7 +27482,8 @@
     "difficulty": "hard",
     "regions": [
       "Ukraine"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "qara-khitai-defeat-seljuks-qatwan",
@@ -27488,7 +27496,8 @@
       "Iran",
       "Kyrgyzstan",
       "Uzbekistan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "genghis-khan-takes-zhongdu",
@@ -27500,7 +27509,8 @@
     "regions": [
       "China",
       "Mongolia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-of-mohi-mongols-hungary",
@@ -27512,7 +27522,8 @@
     "regions": [
       "Hungary",
       "Mongolia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ghazan-khan-embraces-islam",
@@ -27523,7 +27534,8 @@
     "difficulty": "easy",
     "regions": [
       "Iran"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "great-stand-on-ugra-river",
@@ -27535,6 +27547,7 @@
     "regions": [
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   }
 ]
