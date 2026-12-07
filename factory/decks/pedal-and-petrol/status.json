@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T02:14:19.796Z",
+  "updated_at": "2026-12-07T02:19:40.153Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-07T02:14:19.796Z"
     },
     "starley-ariel-penny-farthing": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "90b7ddad451905e612f4c240d9f6ebe3b01b36f48b4fc196684db45ce898823a",
+      "updated_at": "2026-12-07T02:19:40.153Z"
     },
     "daimler-reitwagen-motorcycle": {
       "state": "pending",
