@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T06:09:43.769Z",
+  "updated_at": "2026-12-07T06:12:43.383Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,11 +128,11 @@
       "updated_at": "2026-12-07T05:07:18.458Z"
     },
     "raleigh-chopper-launched": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate.",
-      "sha256": "730d06b194c88f1e6b283cfd989f5d89c561958ff87d6d659ed537b4792f3801",
-      "updated_at": "2026-12-07T05:07:18.489Z"
+      "sha256": "5c801177ef85bf72b8a564c8f55f0b38c16b247190a23c4cc9ef2d1e529ba284",
+      "updated_at": "2026-12-07T06:12:43.383Z"
     },
     "volkswagen-golf-launched": {
       "state": "qc-pass",
