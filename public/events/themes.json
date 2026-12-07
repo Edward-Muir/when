@@ -27387,7 +27387,11 @@
     "year": -644,
     "category": "warfare",
     "description": "Horsemen from the northern steppe overran the rich capital of Lydia, and its king Gyges died fighting them.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Turkey",
+      "Middle East & North Africa"
+    ]
   },
   {
     "name": "cyrus-slain-by-massagetae",
@@ -27395,7 +27399,11 @@
     "year": -530,
     "category": "warfare",
     "description": "Persia's empire builder marched against a nomad people and, as Herodotus tells it, was slain by Queen Tomyris's army.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iran",
+      "North & Central Asia"
+    ]
   },
   {
     "name": "scythians-outride-darius",
@@ -27403,7 +27411,11 @@
     "year": -513,
     "category": "warfare",
     "description": "A vast Persian army invaded the grasslands, but the nomads kept retreating and burning forage until the Great King gave up.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iran",
+      "Ukraine"
+    ]
   },
   {
     "name": "attila-becomes-king-huns",
@@ -27411,7 +27423,10 @@
     "year": 434,
     "category": "figures",
     "description": "On their uncle's death, Attila and his brother Bleda took joint command of the Huns and began pressing Rome for more gold.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Hungary"
+    ]
   },
   {
     "name": "avars-besiege-constantinople",
@@ -27419,7 +27434,13 @@
     "year": 626,
     "category": "warfare",
     "description": "A steppe khagan joined with Persia to assault the Byzantine capital, but its great walls and fleet beat his host back.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Hungary",
+      "Iran",
+      "Turkey",
+      "Europe"
+    ]
   },
   {
     "name": "orkhon-inscriptions-kul-tigin",
@@ -27427,7 +27448,10 @@
     "year": 732,
     "category": "writing",
     "description": "A stele raised in Mongolia to honour Prince Kul Tigin told the story of his people in their own runic-looking script.",
-    "difficulty": "very-hard"
+    "difficulty": "very-hard",
+    "regions": [
+      "Mongolia"
+    ]
   },
   {
     "name": "kyrgyz-overthrow-uyghur-khaganate",
@@ -27435,7 +27459,12 @@
     "year": 840,
     "category": "empires",
     "description": "Horsemen from the Yenisei river stormed the city of Ordu-Baliq, ending Uyghur rule in Mongolia and scattering its people.",
-    "difficulty": "very-hard"
+    "difficulty": "very-hard",
+    "regions": [
+      "Mongolia",
+      "Russia",
+      "North & Central Asia"
+    ]
   },
   {
     "name": "pechenegs-skull-cup-sviatoslav",
@@ -27443,7 +27472,10 @@
     "year": 972,
     "category": "warfare",
     "description": "Nomads ambushed Sviatoslav of Kiev at the Dnieper rapids, and their khan had his skull made into a drinking cup.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Ukraine"
+    ]
   },
   {
     "name": "qara-khitai-defeat-seljuks-qatwan",
@@ -27451,7 +27483,12 @@
     "year": 1141,
     "category": "warfare",
     "description": "Nomads driven out of northern China shattered Sultan Sanjar's army near Samarkand, feeding the legend of Prester John.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iran",
+      "Kyrgyzstan",
+      "Uzbekistan"
+    ]
   },
   {
     "name": "genghis-khan-takes-zhongdu",
@@ -27459,7 +27496,11 @@
     "year": 1215,
     "category": "warfare",
     "description": "After a long blockade, Mongol horsemen captured and plundered Zhongdu, the great capital of the Jin rulers of northern China.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "China",
+      "Mongolia"
+    ]
   },
   {
     "name": "battle-of-mohi-mongols-hungary",
@@ -27467,7 +27508,11 @@
     "year": 1241,
     "category": "warfare",
     "description": "Batu and Subutai surrounded King Bela's army beside the Sajo river and left his kingdom open to devastation.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Hungary",
+      "Mongolia"
+    ]
   },
   {
     "name": "ghazan-khan-embraces-islam",
@@ -27475,7 +27520,10 @@
     "year": 1295,
     "category": "figures",
     "description": "The Mongol ruler of Persia adopted the faith of most of his subjects while still fighting to win his throne.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Iran"
+    ]
   },
   {
     "name": "great-stand-on-ugra-river",
@@ -27483,6 +27531,10 @@
     "year": 1480,
     "category": "warfare",
     "description": "Ivan III's troops faced the khan's army across the water until the horsemen withdrew, ending Moscow's days of tribute.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   }
 ]
