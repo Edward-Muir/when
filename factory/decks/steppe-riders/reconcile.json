@@ -1,0 +1,243 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "cimmerians-storm-sardis"
+    },
+    {
+      "beat": 1,
+      "decision": "cut",
+      "why": "Fame 1 and dated only to a range of years; the weakest of the ancient Scythian beats."
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "cyrus-slain-by-massagetae"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "scythians-outride-darius"
+    },
+    {
+      "beat": 4,
+      "decision": "cut",
+      "why": "A Macedonian victory more than a nomad deed; fame 1."
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "why": "A nomad defeat framed as Alexander's deed; the other Scythian beats are stronger on scope."
+    },
+    {
+      "beat": 6,
+      "decision": "reuse",
+      "slug": "arsaces-founds-parthian-empire",
+      "why": "Arsaces of the nomad Parni begins the Parthian dynasty, same year."
+    },
+    {
+      "beat": 7,
+      "decision": "reuse",
+      "slug": "modu-shanyu-xiongnu-empire",
+      "why": "Modu killing his father and uniting the Xiongnu, same year."
+    },
+    {
+      "beat": 8,
+      "decision": "cut",
+      "why": "Fame 1, nine years from the Modu card, and Xiongnu already represented."
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "why": "Marcus Aurelius's deed rather than the nomads'."
+    },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "huns-migrate-into-europe",
+      "why": "The Huns' arrival in Europe driving Germanic peoples to Rome's frontier; 370 vs 375 is only a date convention."
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "attila-becomes-king-huns"
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "battle-of-catalaunian-plains",
+      "why": "The same battle against Attila in Gaul, same year."
+    },
+    {
+      "beat": 13,
+      "decision": "reuse",
+      "slug": "pope-leo-meets-attila",
+      "why": "The same meeting in northern Italy, same year."
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "why": "Would make three cards in 451-453, the densest stretch of the deck."
+    },
+    {
+      "beat": 15,
+      "decision": "cut",
+      "why": "Fame 1, in the already crowded Hun stretch."
+    },
+    {
+      "beat": 16,
+      "decision": "reuse",
+      "slug": "turk-khaganate-establishment",
+      "why": "Founding of the first Gokturk khaganate, same year."
+    },
+    {
+      "beat": 17,
+      "decision": "new",
+      "slug": "avars-besiege-constantinople"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "orkhon-inscriptions-kul-tigin"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "kyrgyz-overthrow-uyghur-khaganate"
+    },
+    {
+      "beat": 20,
+      "decision": "cut",
+      "why": "Fame 1 second Magyar battle; Lechfeld covers them."
+    },
+    {
+      "beat": 21,
+      "decision": "reuse",
+      "slug": "battle-lechfeld",
+      "why": "The same battle ending the Magyar raids, same year."
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "pechenegs-skull-cup-sviatoslav"
+    },
+    {
+      "beat": 23,
+      "decision": "cut",
+      "why": "Fame 1 third Seljuk beat within thirty-one years."
+    },
+    {
+      "beat": 24,
+      "decision": "reuse",
+      "slug": "seljuk-turks-capture-baghdad",
+      "why": "Tughril Beg's entry into Baghdad, same year."
+    },
+    {
+      "beat": 25,
+      "decision": "reuse",
+      "slug": "battle-manzikert",
+      "why": "The same battle, same year."
+    },
+    {
+      "beat": 26,
+      "decision": "cut",
+      "why": "A calendar reform is not a steppe nomad deed."
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "qara-khitai-defeat-seljuks-qatwan"
+    },
+    {
+      "beat": 28,
+      "decision": "reuse",
+      "slug": "genghis-khan",
+      "why": "Temujin's unification and proclamation as khan of the Mongol tribes, same year."
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "genghis-khan-takes-zhongdu"
+    },
+    {
+      "beat": 30,
+      "decision": "cut",
+      "why": "Fame 1 in the crowded Mongol conquest decades."
+    },
+    {
+      "beat": 31,
+      "decision": "reuse",
+      "slug": "death-genghis-khan",
+      "why": "The same death, same year."
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "battle-of-mohi-mongols-hungary"
+    },
+    {
+      "beat": 33,
+      "decision": "reuse",
+      "slug": "golden-horde-establishment",
+      "why": "Batu founding the Golden Horde, same year."
+    },
+    {
+      "beat": 34,
+      "decision": "cut",
+      "why": "Within four years of the Baghdad and Ain Jalut cards."
+    },
+    {
+      "beat": 35,
+      "decision": "reuse",
+      "slug": "mongol-baghdad",
+      "why": "Hulagu's sack of Baghdad ending the Abbasid caliphs, same year."
+    },
+    {
+      "beat": 36,
+      "decision": "reuse",
+      "slug": "battle-of-ain-jalut",
+      "why": "The same battle, same year."
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "ghazan-khan-embraces-islam"
+    },
+    {
+      "beat": 38,
+      "decision": "reuse",
+      "slug": "battle-kulikovo",
+      "why": "The same battle, same year."
+    },
+    {
+      "beat": 39,
+      "decision": "reuse",
+      "slug": "battle-of-ankara-timur-bayezid",
+      "why": "Timur's capture of Bayezid at Ankara, same year."
+    },
+    {
+      "beat": 40,
+      "decision": "reuse",
+      "slug": "ming-emperor-captured-tumu",
+      "why": "The Tumu capture of the Ming emperor, same year."
+    },
+    {
+      "beat": 41,
+      "decision": "new",
+      "slug": "great-stand-on-ugra-river"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 3/8               (advisory, 6+ is spread)\n  PASS  band 0 8               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 2 in 451-452  (want 3 or fewer in any 10 years)\n  PASS  shared 3 (rise-of-empires) (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 98 earlier themes:\n        3  rise-of-empires        arsaces-founds-parthian-empire, modu-shanyu-xiongnu-empire, genghis-khan\n        2  caliphates             seljuk-turks-capture-baghdad, mongol-baghdad\n        1  chinese-dynasties      ming-emperor-captured-tumu\n        1  sieges                 mongol-baghdad\n        1  face-to-face           pope-leo-meets-attila\n        1  habemus-papam          pope-leo-meets-attila\n        1  ottomans               battle-of-ankara-timur-bayezid",
+  "footholds": [
+    "arsaces-founds-parthian-empire",
+    "huns-migrate-into-europe",
+    "attila-becomes-king-huns",
+    "pope-leo-meets-attila",
+    "genghis-khan",
+    "genghis-khan-takes-zhongdu",
+    "death-genghis-khan",
+    "battle-of-ankara-timur-bayezid"
+  ]
+}
