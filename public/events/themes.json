@@ -27387,7 +27387,10 @@
     "year": 27,
     "category": "disasters",
     "description": "A cheaply built wooden arena outside Rome gave way under a packed crowd, killing or maiming many thousands.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "hagia-sophia-dome-collapse",
@@ -27395,7 +27398,11 @@
     "year": 558,
     "category": "architecture",
     "description": "The vast main dome of Constantinople's great church, weakened by a series of earthquakes, came crashing down.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Turkey",
+      "Europe"
+    ]
   },
   {
     "name": "pisa-tower-starts-to-lean",
@@ -27403,7 +27410,10 @@
     "year": 1178,
     "category": "architecture",
     "description": "Soft ground sagged beneath a half-built Italian bell tower, tipping it to one side while the masons were still at work.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "beauvais-choir-vault-collapse",
@@ -27411,7 +27421,10 @@
     "year": 1284,
     "category": "architecture",
     "description": "French builders reaching for record height saw part of the soaring stone vault over their new Gothic choir tumble down.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "delft-thunderclap",
@@ -27419,7 +27432,10 @@
     "year": 1654,
     "category": "disasters",
     "description": "A hidden gunpowder store blew up, flattening much of a Dutch city and fatally injuring the painter Carel Fabritius.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Netherlands"
+    ]
   },
   {
     "name": "leiden-gunpowder-ship-explosion",
@@ -27427,7 +27443,10 @@
     "year": 1807,
     "category": "disasters",
     "description": "A barge laden with barrels of black powder blew up on a canal, levelling a large part of a Dutch university town.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Netherlands"
+    ]
   },
   {
     "name": "versailles-rail-disaster",
@@ -27435,7 +27454,10 @@
     "year": 1842,
     "category": "disasters",
     "description": "A steam locomotive's axle snapped on the line back to Paris, and passengers locked in their carriages were trapped by fire.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "sultana-steamboat-explosion",
@@ -27443,7 +27465,10 @@
     "year": 1865,
     "category": "disasters",
     "description": "A badly patched boiler burst on a grossly overloaded Mississippi paddle steamer carrying released prisoners of war home.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "washburn-flour-mill-explosion",
@@ -27451,7 +27476,10 @@
     "year": 1878,
     "category": "disasters",
     "description": "Airborne flour dust ignited inside the huge Washburn A Mill, blowing it apart and wrecking much of the riverside around it.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "r101-airship-crash",
@@ -27459,7 +27487,11 @@
     "year": 1930,
     "category": "disasters",
     "description": "Britain's giant new airship came down in flames in France on its first long-distance voyage, bound for India.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "United Kingdom"
+    ]
   },
   {
     "name": "comet-jetliner-breakups",
@@ -27467,7 +27499,11 @@
     "year": 1954,
     "category": "disasters",
     "description": "Britain's pioneering jet airliner was grounded after metal fatigue caused planes to disintegrate in mid-air.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy",
+      "United Kingdom"
+    ]
   },
   {
     "name": "flixborough-chemical-plant-blast",
@@ -27475,7 +27511,10 @@
     "year": 1974,
     "category": "disasters",
     "description": "A makeshift bypass pipe ruptured at an English chemical works, releasing a huge cloud of flammable vapour that exploded.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "sampoong-store-collapse",
@@ -27483,6 +27522,9 @@
     "year": 1995,
     "category": "disasters",
     "description": "A busy South Korean department store with an overloaded roof and weak columns fell in on shoppers and staff.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "South Korea"
+    ]
   }
 ]
