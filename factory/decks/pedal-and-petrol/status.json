@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T04:24:50.176Z",
+  "updated_at": "2026-12-07T04:27:20.649Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-07T04:24:50.176Z"
     },
     "volkswagen-golf-launched": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3f68f0f8fa9c758cfbd0d2e26d84018ef5cca0fd3e8c47e21f55a3cb11670f7d",
+      "updated_at": "2026-12-07T04:27:20.649Z"
     },
     "breeze-first-mountain-bike": {
       "state": "pending",
