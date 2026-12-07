@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T14:06:54.964Z",
+  "updated_at": "2026-12-07T19:09:39.952Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-07T14:06:54.932Z"
     },
     "ghazan-khan-embraces-islam": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8f8403486b675912d7ce16e571b403be4aea1ca31687c9efbd1df0692ac224c4",
+      "updated_at": "2026-12-07T19:09:39.952Z"
     },
     "great-stand-on-ugra-river": {
       "state": "qc-pass",
