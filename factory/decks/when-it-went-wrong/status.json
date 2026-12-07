@@ -3,7 +3,7 @@
   "name": "When It Went Wrong",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-07T23:21:05.048Z",
+  "updated_at": "2026-12-07T23:29:19.510Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-07T23:21:05.048Z"
     },
     "delft-thunderclap": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c19163e2aa7b916db2b265f0f9a8b3f4ce08c5fa49e36f4db4d478baf7794760",
+      "updated_at": "2026-12-07T23:29:19.510Z"
     },
     "leiden-gunpowder-ship-explosion": {
       "state": "pending",
