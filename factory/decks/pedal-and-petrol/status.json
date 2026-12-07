@@ -1,21 +1,26 @@
 {
   "deck": "pedal-and-petrol",
   "name": "Pedal & Petrol",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T01:14:00.858Z",
+  "updated_at": "2026-12-07T02:08:59.376Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-07T01:14:00.858Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-07T02:08:59.376Z"
     }
   ],
   "slugs": {
     "trevithick-puffing-devil": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "82aeeacb18cfd793b8deab19dc0cf655ac6058be5aaa7d4640460b7271b8f313",
+      "updated_at": "2026-12-07T02:08:59.376Z"
     },
     "thomson-air-filled-tyre-patent": {
       "state": "pending",
