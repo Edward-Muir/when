@@ -1,0 +1,122 @@
+{
+  "deck": "steppe-riders",
+  "name": "Horse Lords",
+  "stage": "pr-open",
+  "created_at": "2026-12-07T10:13:37.824Z",
+  "updated_at": "2026-12-07T21:08:20.463Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-07T10:13:37.824Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-07T11:09:36.989Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-07T20:06:49.324Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-07T21:06:51.184Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-07T21:08:20.463Z"
+    }
+  ],
+  "slugs": {
+    "cimmerians-storm-sardis": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "aa1c788b25941628330e61c8bf70a1111b220fd9d5194267b63b5fbc55500be3",
+      "updated_at": "2026-12-07T12:02:34.322Z"
+    },
+    "cyrus-slain-by-massagetae": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5f8a6839be1b9bf20cc62ef4b1217b26cc50fffc3b994173ff30523fe19cc8fb",
+      "updated_at": "2026-12-07T12:02:34.364Z"
+    },
+    "scythians-outride-darius": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "056646fab30d3da40422d666b9760debf715e64907db4cfabba72a2a353e1d05",
+      "updated_at": "2026-12-07T12:02:34.396Z"
+    },
+    "attila-becomes-king-huns": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5448a03d5677ab76b10e341817276f6a084cdc928045249979bee7ffd9847dba",
+      "updated_at": "2026-12-07T12:02:34.429Z"
+    },
+    "avars-besiege-constantinople": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5997bcff3e7a77bd35f0a45067ba3a155db417f2d77956e72e945a4cca3cfa1d",
+      "updated_at": "2026-12-07T12:02:34.462Z"
+    },
+    "orkhon-inscriptions-kul-tigin": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "112bbecd6894cd27168139e7cf2176b5b08dbc87b1c905a24d0e42bb2c51f545",
+      "updated_at": "2026-12-07T12:02:34.493Z"
+    },
+    "kyrgyz-overthrow-uyghur-khaganate": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7cd5ea803ee3a74d41adefbf1427a75d62e669d56fec370a26d6ae9ee598afd7",
+      "updated_at": "2026-12-07T12:02:34.524Z"
+    },
+    "pechenegs-skull-cup-sviatoslav": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "855a4d97aa0a4e89fe97ae98fc846486454bd3c5a49e08273871374c5db03abe",
+      "updated_at": "2026-12-07T12:02:34.556Z"
+    },
+    "qara-khitai-defeat-seljuks-qatwan": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1c123e471091bc1b2b9d32c4b713fe1ff79188086b30c028985d820ff3294c1a",
+      "updated_at": "2026-12-07T12:02:34.590Z"
+    },
+    "genghis-khan-takes-zhongdu": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "983483a697baa6fea9d1c61a039ff16837360720bf371043f9e95eeace16559f",
+      "updated_at": "2026-12-07T12:02:34.621Z"
+    },
+    "battle-of-mohi-mongols-hungary": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e42f48b974f19b4e004a49ac1ea183eefd216bbbdc2a892a289780670fa628c8",
+      "updated_at": "2026-12-07T14:06:54.932Z"
+    },
+    "ghazan-khan-embraces-islam": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8f8403486b675912d7ce16e571b403be4aea1ca31687c9efbd1df0692ac224c4",
+      "updated_at": "2026-12-07T20:06:49.324Z"
+    },
+    "great-stand-on-ugra-river": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5654a219915208005581460a6ebdb78eeca5d7d3cb90a3fc29cc7f1e62e9dade",
+      "updated_at": "2026-12-07T14:06:54.964Z"
+    }
+  }
+}
