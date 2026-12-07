@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T02:22:38.966Z",
+  "updated_at": "2026-12-07T02:25:32.826Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-07T02:22:38.966Z"
     },
     "bertha-benz-long-distance-drive": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ecae52aef36b83e66ceb9c20cc5fd0336125172d04bcc19d4d757f61bdbbeaa4",
+      "updated_at": "2026-12-07T02:25:32.826Z"
     },
     "ford-quadricycle-first-drive": {
       "state": "pending",
