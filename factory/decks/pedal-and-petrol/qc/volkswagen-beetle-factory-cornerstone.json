@@ -1,0 +1,15 @@
+{
+  "slug": "volkswagen-beetle-factory-cornerstone",
+  "description": "A dark, weathered VW Beetle sits on a muddy construction site, seen from the rear three-quarter view. Behind it are steel scaffolding towers, a crane, and an excavator under a stormy sky. A large dressed stone block and a trowel lie in the foreground. The image has no visible text, no frame, and no gore.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

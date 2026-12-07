@@ -1,0 +1,15 @@
+{
+  "slug": "first-harley-davidson-motorcycle",
+  "description": "Two men in flat caps and work shirts wheel an early motorcycle out of a weathered wooden shed. The machine has a long tank over the frame, a single-cylinder engine, a belt drive, a saddle and bicycle-style wheels. Tools lie on the dirt floor, with a wooden fence and a house roof at the left edge. The style is a dark oil painting that fills the whole square.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

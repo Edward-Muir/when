@@ -1,0 +1,15 @@
+{
+  "slug": "ford-quadricycle-first-drive",
+  "description": "An oil-painting style night scene. An older man in a flat cap and dark tweed suit sits on a small open three-wheeled vehicle with thin spoked wheels, a small engine under the seat, a lamp on the front and a tiller bar. He sits in a brick-walled alley on wet cobblestones, with an open workshop door behind him showing a lit bench and tools, and a second figure peering from a doorway. There is no visible text, frame or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
