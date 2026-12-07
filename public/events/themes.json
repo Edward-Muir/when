@@ -27390,7 +27390,8 @@
     "difficulty": "easy",
     "regions": [
       "Italy"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "hagia-sophia-dome-collapse",
@@ -27402,7 +27403,8 @@
     "regions": [
       "Turkey",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "pisa-tower-starts-to-lean",
@@ -27413,7 +27415,8 @@
     "difficulty": "easy",
     "regions": [
       "Italy"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "beauvais-choir-vault-collapse",
@@ -27424,7 +27427,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "delft-thunderclap",
@@ -27435,7 +27439,8 @@
     "difficulty": "easy",
     "regions": [
       "Netherlands"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "leiden-gunpowder-ship-explosion",
@@ -27446,7 +27451,8 @@
     "difficulty": "hard",
     "regions": [
       "Netherlands"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "versailles-rail-disaster",
@@ -27457,7 +27463,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "sultana-steamboat-explosion",
@@ -27468,7 +27475,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "washburn-flour-mill-explosion",
@@ -27479,7 +27487,8 @@
     "difficulty": "hard",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "r101-airship-crash",
@@ -27491,7 +27500,8 @@
     "regions": [
       "France",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "comet-jetliner-breakups",
@@ -27503,7 +27513,8 @@
     "regions": [
       "Italy",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "flixborough-chemical-plant-blast",
@@ -27514,7 +27525,8 @@
     "difficulty": "hard",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "sampoong-store-collapse",
@@ -27525,6 +27537,7 @@
     "difficulty": "medium",
     "regions": [
       "South Korea"
-    ]
+    ],
+    "has_detail": true
   }
 ]
