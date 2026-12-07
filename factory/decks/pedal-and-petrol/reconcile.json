@@ -1,0 +1,224 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "steam-powered-vehicle",
+      "why": "Same thing in the same year: Cugnot's steam artillery tractor."
+    },
+    {
+      "beat": 1,
+      "decision": "cut",
+      "why": "a model carriage rather than a road vehicle in use, and its date is disputed."
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "trevithick-puffing-devil"
+    },
+    {
+      "beat": 3,
+      "decision": "reuse",
+      "slug": "bicycle-invented",
+      "why": "Same event: Drais's draisine, same year."
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "thomson-air-filled-tyre-patent"
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "why": "a road-traffic law more than a milestone of a vehicle itself."
+    },
+    {
+      "beat": 6,
+      "decision": "new",
+      "slug": "michaux-velocipede-paris-craze"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "starley-ariel-penny-farthing"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "daimler-reitwagen-motorcycle"
+    },
+    {
+      "beat": 9,
+      "decision": "reuse",
+      "slug": "automobile",
+      "why": "Same event: Karl Benz patents the first practical automobile."
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "bertha-benz-long-distance-drive"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "ford-quadricycle-first-drive"
+    },
+    {
+      "beat": 12,
+      "decision": "cut",
+      "why": "crowded stretch beside the Quadricycle, Harley-Davidson and Model T."
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "first-harley-davidson-motorcycle"
+    },
+    {
+      "beat": 14,
+      "decision": "reuse",
+      "slug": "model-t-production-begins",
+      "why": "Same event: the Model T's introduction, same year."
+    },
+    {
+      "beat": 15,
+      "decision": "cut",
+      "why": "a single component feature with low fame."
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "austin-seven-goes-on-sale"
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "why": "low fame, close to the Austin Seven; motorcycles already well covered."
+    },
+    {
+      "beat": 18,
+      "decision": "cut",
+      "why": "a second Model T card, weaker than the launch."
+    },
+    {
+      "beat": 19,
+      "decision": "cut",
+      "why": "low fame."
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "volkswagen-beetle-factory-cornerstone"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "willys-jeep-mass-production"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "vespa-scooter-patented"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "citroen-2cv-unveiled"
+    },
+    {
+      "beat": 24,
+      "decision": "cut",
+      "why": "the densest stretch of the deck (mid-century), less famous than its neighbours."
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "honda-super-cub-launched"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "mini-car-goes-on-sale"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "ford-mustang-unveiled"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "raleigh-chopper-launched"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "volkswagen-golf-launched"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "breeze-first-mountain-bike"
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "delorean-enters-production"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "sinclair-c5-launched"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "mazda-mx5-unveiled"
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "toyota-prius-launched",
+      "why": "Same event: Prius goes on sale."
+    },
+    {
+      "beat": 35,
+      "decision": "cut",
+      "why": "a niche supercar, less of a milestone, close to Vélib' and the Tesla."
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "velib-paris-bike-hire"
+    },
+    {
+      "beat": 37,
+      "decision": "reuse",
+      "slug": "tesla-roadster-deliveries",
+      "why": "Same event: first Tesla Roadsters delivered."
+    },
+    {
+      "beat": 38,
+      "decision": "reuse",
+      "slug": "waymo-self-driving",
+      "why": "Same event: Waymo's commercial ride-hail launch in Phoenix."
+    },
+    {
+      "beat": 39,
+      "decision": "cut",
+      "why": "a second Beetle card, weaker than the Beetle's origin."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 5/8               (advisory, 6+ is spread)\n  PASS  band 0 9               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1885-1888 (want 3 or fewer in any 10 years)\n  PASS  shared 2 (live-wire)   (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 97 earlier themes:\n        2  live-wire              toyota-prius-launched, tesla-roadster-deliveries",
+  "footholds": [
+    "starley-ariel-penny-farthing",
+    "automobile",
+    "model-t-production-begins",
+    "volkswagen-beetle-factory-cornerstone",
+    "willys-jeep-mass-production",
+    "vespa-scooter-patented",
+    "mini-car-goes-on-sale",
+    "toyota-prius-launched",
+    "tesla-roadster-deliveries"
+  ]
+}
