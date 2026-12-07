@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T04:27:20.649Z",
+  "updated_at": "2026-12-07T04:29:51.993Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2026-12-07T04:27:20.649Z"
     },
     "breeze-first-mountain-bike": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4009ef4f766459bdf030b4da63450956b0be4265297ebfbf50d108e085bf01ee",
+      "updated_at": "2026-12-07T04:29:51.993Z"
     },
     "delorean-enters-production": {
       "state": "pending",
