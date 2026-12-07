@@ -1,0 +1,15 @@
+{
+  "slug": "raleigh-chopper-launched",
+  "description": "A boy in a patterned knit sweater and brown corduroy trousers rides an orange bike with high chrome handlebars and a tall black high-backed saddle along a wet British-looking street of red-brick semi-detached houses. Two boys in dark jackets watch from the left, a grey saloon car is parked on the right, and fallen leaves lie on the pavement under a heavy grey sky. The word CHOPPER is painted in black on the bike's down tube, and the car has a visible number plate.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The word CHOPPER is painted in black on the orange frame's down tube, and the parked car shows a readable number plate. Both are text in the painting. Remove the lettering from the bike and the plate, or regenerate the image."
+}

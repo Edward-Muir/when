@@ -1,0 +1,15 @@
+{
+  "slug": "honda-super-cub-launched",
+  "description": "A man in a black cap and dark work clothes rides a grey-blue step-through motorbike with leg shields, holding a stack of wooden boxes at shoulder height. He is on a wet, lantern-lit Japanese shopping street with bicycles, pedestrians and 1940s-50s black cars. Large Japanese characters are clearly legible on several shop signs and a lantern, and there is a script badge on the leg shield. No frame, and nothing violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Text is painted in: large, legible Japanese lettering on the shop signs and the hanging lantern, plus a script badge on the bike's leg shield. Repaint with blank signs, a plain lantern and no badge."
+}

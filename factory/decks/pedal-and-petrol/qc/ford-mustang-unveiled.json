@@ -1,0 +1,15 @@
+{
+  "slug": "ford-mustang-unveiled",
+  "description": "A cream-white convertible car with chrome trim sits on a circular raised platform at night. Behind it rises a huge steel wireframe globe, with fountains and lights glowing beyond. A dense crowd of men in fedoras and overcoats and women in headscarves and coats stands around the platform, watching. The scene is painted in a warm, dark oil style with spotlight beams from above. No text, frame or border is visible, and the painting fills the image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

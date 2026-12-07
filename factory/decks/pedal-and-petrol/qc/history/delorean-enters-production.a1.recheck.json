@@ -1,0 +1,15 @@
+{
+  "slug": "delorean-enters-production",
+  "description": "A silver stainless-steel sports car with both gull-wing doors raised stands in a dim factory workshop while men in dark overalls work on it, with more of the same cars behind. Hanging chains, hoses and fluorescent tubes, plus the car's angular styling, suggest the late twentieth century. White letters reading as DMC are clearly painted on the front grille, with the first letter malformed. There is no frame or border and nothing violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge."
+}

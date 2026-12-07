@@ -1,0 +1,15 @@
+{
+  "slug": "citroen-2cv-unveiled",
+  "description": "A grey, dusty small car with a corrugated bonnet and a rolled-up canvas roof drives fast across a ploughed brown field under a stormy sky with bare trees. A man in a flat cap and dark jacket sits at the open driver's window, and a basket of eggs sits in the rear side window. Painterly oil style, edge to edge, no text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "volkswagen-golf-launched",
+  "description": "A dim, painterly industrial assembly hall with smoke and overhead lights. In the foreground a bronze-brown hatchback with glowing headlights and a VW badge on its grille sits on the floor. Behind it a dark blue-grey hatchback is lifted by an overhead hoist, with workers in overalls around it. A rounded Beetle sits at the right edge. The image fills the canvas edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

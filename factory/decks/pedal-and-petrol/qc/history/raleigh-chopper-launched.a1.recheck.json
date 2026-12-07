@@ -1,0 +1,15 @@
+{
+  "slug": "raleigh-chopper-launched",
+  "description": "A boy in a patterned jumper and brown trousers rides an orange bicycle with tall chrome handlebars, a long high-backed saddle and a smaller front wheel along a wet pavement, watched by two other boys. Behind are red-brick British semi-detached houses and a parked 1960s saloon under a grey sky. Large lettering reading CHOOPER is on the bike frame, and the car has a number plate with characters. There is no frame or border, and nothing violent or nude.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate."
+}

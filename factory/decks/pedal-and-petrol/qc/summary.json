@@ -68,5 +68,75 @@
     "by": "review",
     "attempts": 1,
     "description": "A dark, weathered VW Beetle sits on a muddy construction site, seen from the rear three-quarter view. Behind it are steel scaffolding towers, a crane, and an excavator under a stormy sky. A large dressed stone block and a trowel lie in the foreground. The image has no visible text, no frame, and no gore."
+  },
+  "willys-jeep-mass-production": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An interior of a large industrial hall with dark steel beams, an overhead crane hook and smoky light. In the foreground a man in an olive military cap and uniform drives an open olive-green military jeep toward the viewer, with mud churned on the ground. A second jeep sits behind it in a row, and several workers in overalls and two uniformed men in caps stand at the edges. No visible text, numbers or markings readable. The painting fills the frame edge to edge."
+  },
+  "vespa-scooter-patented": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A woman with brown hair pulled back, wearing a patterned short-sleeved dress, rides a grey-green vintage scooter with a rounded front mudguard and headlamp along a sunlit cobbled street. Behind her are arched stone buildings on the left and a large open-fronted hangar with corrugated doors on the right, with a few people standing and seated at a café table. The style is loose, painterly oil with heavy brushwork. There is no visible lettering, apart from a tiny blue emblem on the scooter's side panel, and the painting runs edge to edge with no frame."
+  },
+  "citroen-2cv-unveiled": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A grey, dusty small car with a corrugated bonnet and a rolled-up canvas roof drives fast across a ploughed brown field under a stormy sky with bare trees. A man in a flat cap and dark jacket sits at the open driver's window, and a basket of eggs sits in the rear side window. Painterly oil style, edge to edge, no text."
+  },
+  "honda-super-cub-launched": {
+    "state": "qc-fail",
+    "reason": "Text is painted in: large, legible Japanese lettering on the shop signs and the hanging lantern, plus a script badge on the bike's leg shield. Repaint with blank signs, a plain lantern and no badge.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A man in a black cap and dark work clothes rides a grey-blue step-through motorbike with leg shields, holding a stack of wooden boxes at shoulder height. He is on a wet, lantern-lit Japanese shopping street with bicycles, pedestrians and 1940s-50s black cars. Large Japanese characters are clearly legible on several shop signs and a lantern, and there is a script badge on the leg shield. No frame, and nothing violent or nude."
+  },
+  "mini-car-goes-on-sale": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painted dusk street of brick terraced houses with lit shopfronts and wet cobbles. A man in a long coat leans over the open bonnet of a small beige car, with an engine visible. A woman in a headscarf sits in the driver's seat, and another woman in a belted coat stands beside the car. Men in trilby hats and overcoats watch, with a crowd behind them and older cars in the background. Shop signs are blurred and illegible."
+  },
+  "ford-mustang-unveiled": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A cream-white convertible car with chrome trim sits on a circular raised platform at night. Behind it rises a huge steel wireframe globe, with fountains and lights glowing beyond. A dense crowd of men in fedoras and overcoats and women in headscarves and coats stands around the platform, watching. The scene is painted in a warm, dark oil style with spotlight beams from above. No text, frame or border is visible, and the painting fills the image edge to edge."
+  },
+  "raleigh-chopper-launched": {
+    "state": "qc-fail",
+    "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A boy in a patterned jumper and brown trousers rides an orange bicycle with tall chrome handlebars, a long high-backed saddle and a smaller front wheel along a wet pavement, watched by two other boys. Behind are red-brick British semi-detached houses and a parked 1960s saloon under a grey sky. Large lettering reading CHOOPER is on the bike frame, and the car has a number plate with characters. There is no frame or border, and nothing violent or nude."
+  },
+  "volkswagen-golf-launched": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dim, painterly industrial assembly hall with smoke and overhead lights. In the foreground a bronze-brown hatchback with glowing headlights and a VW badge on its grille sits on the floor. Behind it a dark blue-grey hatchback is lifted by an overhead hoist, with workers in overalls around it. A rounded Beetle sits at the right edge. The image fills the canvas edge to edge."
+  },
+  "breeze-first-mountain-bike": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a plaid flannel shirt, rolled sleeves, blue jeans and brown boots rides a chrome-framed bicycle with fat knobbly tyres down a dusty dirt trail through dry scrub hills. Dust kicks up behind the rear wheel. The sky is overcast and the coast is visible in the distance. Oil-painting style, filling the frame edge to edge, with no visible text."
+  },
+  "delorean-enters-production": {
+    "state": "qc-fail",
+    "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A silver stainless-steel sports car with both gull-wing doors raised stands in a dim factory workshop while men in dark overalls work on it, with more of the same cars behind. Hanging chains, hoses and fluorescent tubes, plus the car's angular styling, suggest the late twentieth century. White letters reading as DMC are clearly painted on the front grille, with the first letter malformed. There is no frame or border and nothing violent or nude."
   }
 }

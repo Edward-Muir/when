@@ -1,0 +1,15 @@
+{
+  "slug": "delorean-enters-production",
+  "description": "A dark, cluttered workshop with hanging chains, hoses and tools. Four mechanics in dark work clothes lean over a brushed stainless-steel sports car with both gull-wing doors raised. A second similar car with doors up is behind it. A small badge reading DMC sits on the nose. Overhead tube lights and a worn concrete floor complete the scene. Era looks like the early 1980s.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "unsure",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "unsure",
+  "reason": "A small DMC badge is painted on the nose of the car. It is a manufacturer badge on the subject rather than added text, but it is letters in the image, so a human should decide whether it passes the no-text rule."
+}

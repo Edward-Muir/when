@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T04:32:24.043Z",
+  "updated_at": "2026-12-07T05:07:18.584Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,74 +86,74 @@
       "updated_at": "2026-12-07T03:07:01.651Z"
     },
     "willys-jeep-mass-production": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8ea7460766f0abe69ff1f392b282e8d3200ca2f30ffaa6040f1e06eed3f7f335",
-      "updated_at": "2026-12-07T04:09:41.452Z"
+      "updated_at": "2026-12-07T05:07:18.296Z"
     },
     "vespa-scooter-patented": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a2a9bae12793a187e57456a3ac6d514c92aaf6a575b2ab7c78cd56e870bd0e00",
-      "updated_at": "2026-12-07T04:12:07.234Z"
+      "updated_at": "2026-12-07T05:07:18.328Z"
     },
     "citroen-2cv-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d0689a8f9bdba1038f3f548938bf40793517c7d08bcec11e047df544ab2ce218",
-      "updated_at": "2026-12-07T04:14:38.489Z"
+      "updated_at": "2026-12-07T05:07:18.360Z"
     },
     "honda-super-cub-launched": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "Text is painted in: large, legible Japanese lettering on the shop signs and the hanging lantern, plus a script badge on the bike's leg shield. Repaint with blank signs, a plain lantern and no badge.",
       "sha256": "ee0792b0d08c82a39752be40d9cc524b7a8e8c7e42d394f0dd6e3502e77edc01",
-      "updated_at": "2026-12-07T04:17:16.015Z"
+      "updated_at": "2026-12-07T05:07:18.394Z"
     },
     "mini-car-goes-on-sale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "195bc5d1b33b7cbfdae67bc87bf74405721d8795f9a69828c01c7b4d935412d5",
-      "updated_at": "2026-12-07T04:19:48.063Z"
+      "updated_at": "2026-12-07T05:07:18.426Z"
     },
     "ford-mustang-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0f134b4ba9fd18bd79d4fcda24279733b93975bfe8531a44d6bb0ab723230bf8",
-      "updated_at": "2026-12-07T04:22:18.205Z"
+      "updated_at": "2026-12-07T05:07:18.458Z"
     },
     "raleigh-chopper-launched": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate.",
       "sha256": "730d06b194c88f1e6b283cfd989f5d89c561958ff87d6d659ed537b4792f3801",
-      "updated_at": "2026-12-07T04:24:50.176Z"
+      "updated_at": "2026-12-07T05:07:18.489Z"
     },
     "volkswagen-golf-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3f68f0f8fa9c758cfbd0d2e26d84018ef5cca0fd3e8c47e21f55a3cb11670f7d",
-      "updated_at": "2026-12-07T04:27:20.649Z"
+      "updated_at": "2026-12-07T05:07:18.521Z"
     },
     "breeze-first-mountain-bike": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4009ef4f766459bdf030b4da63450956b0be4265297ebfbf50d108e085bf01ee",
-      "updated_at": "2026-12-07T04:29:51.993Z"
+      "updated_at": "2026-12-07T05:07:18.552Z"
     },
     "delorean-enters-production": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge.",
       "sha256": "acad1eca6b587f2d9cf467b7a89f8fa6a20f9fe97e39a1053079631489b8798c",
-      "updated_at": "2026-12-07T04:32:24.043Z"
+      "updated_at": "2026-12-07T05:07:18.584Z"
     },
     "sinclair-c5-launched": {
       "state": "pending",

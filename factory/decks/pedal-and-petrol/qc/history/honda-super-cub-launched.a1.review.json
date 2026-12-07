@@ -1,0 +1,15 @@
+{
+  "slug": "honda-super-cub-launched",
+  "description": "A man in dark work clothes and a black cap rides a pale grey-blue step-through scooter with leg shields through a rainy, lantern-lit Japanese street at night. He holds a tall stack of wooden crates aloft in one hand. Shop signs with Japanese characters, a red-and-white lantern reading そば, and old black sedans with glowing headlights and bicycles fill the background. The painting runs edge to edge with no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Japanese characters are painted into the shop signs and the lantern (そば), which breaks the no-text rule. The scooter is a step-through with leg shields and a rider carrying crates, matching the card, and the 1950s street dress and cars fit 1958."
+}
