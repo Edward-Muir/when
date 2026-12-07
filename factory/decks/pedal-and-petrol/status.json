@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T07:07:11.240Z",
+  "updated_at": "2026-12-07T08:18:32.607Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,11 +107,11 @@
       "updated_at": "2026-12-07T05:07:18.360Z"
     },
     "honda-super-cub-launched": {
-      "state": "qc-fail",
-      "attempts": 2,
+      "state": "downloaded",
+      "attempts": 3,
       "reason": "Shop signs have painted Japanese-style characters, plainly visible on the board at upper left and on the signs down the middle of the street. Repaint with every sign, board and banner blank or removed; the rider, bike and street are otherwise right.",
-      "sha256": "ad524b2605dc52df550fd013c8385b9ddbb03631cac21bc0a951b6a3d8a8dc14",
-      "updated_at": "2026-12-07T07:07:11.085Z"
+      "sha256": "3bea1ee30e2146f575f9ee8c018971a640302798153bac586815b172a55bc74b",
+      "updated_at": "2026-12-07T08:18:32.607Z"
     },
     "mini-car-goes-on-sale": {
       "state": "qc-pass",
