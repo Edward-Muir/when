@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T04:09:41.452Z",
+  "updated_at": "2026-12-07T04:12:07.234Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-07T04:09:41.452Z"
     },
     "vespa-scooter-patented": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a2a9bae12793a187e57456a3ac6d514c92aaf6a575b2ab7c78cd56e870bd0e00",
+      "updated_at": "2026-12-07T04:12:07.234Z"
     },
     "citroen-2cv-unveiled": {
       "state": "pending",
