@@ -1,0 +1,15 @@
+{
+  "slug": "velib-paris-bike-hire",
+  "description": "A painted street scene in a European city with tall cream stone Haussmann-style apartment buildings and a row of trees. In the foreground, several people in dark coats, flat caps and jackets are pulling silver bicycles with wire baskets out of a long line of grey docking posts. A crowd stands on the left and the street recedes to the right. There is no visible text, frame or border, and nothing violent.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

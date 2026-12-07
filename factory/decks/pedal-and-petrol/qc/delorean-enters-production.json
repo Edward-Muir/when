@@ -1,0 +1,15 @@
+{
+  "slug": "delorean-enters-production",
+  "description": "A painterly, dim industrial interior with an overhead crane and hanging tools. In the foreground, a stainless-steel gull-wing sports car with its doors up sits on a rail track. Several men in dark work overalls are bent over it or working at its sides, and more gull-wing cars are visible in the background. The painting fills the frame edge to edge, with no visible border or text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

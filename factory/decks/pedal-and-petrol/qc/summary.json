@@ -92,10 +92,10 @@
   },
   "honda-super-cub-launched": {
     "state": "qc-fail",
-    "reason": "Text is painted in: large, legible Japanese lettering on the shop signs and the hanging lantern, plus a script badge on the bike's leg shield. Repaint with blank signs, a plain lantern and no badge.",
+    "reason": "Shop signs have painted Japanese-style characters, plainly visible on the board at upper left and on the signs down the middle of the street. Repaint with every sign, board and banner blank or removed; the rider, bike and street are otherwise right.",
     "by": "recheck",
-    "attempts": 1,
-    "description": "A man in a black cap and dark work clothes rides a grey-blue step-through motorbike with leg shields, holding a stack of wooden boxes at shoulder height. He is on a wet, lantern-lit Japanese shopping street with bicycles, pedestrians and 1940s-50s black cars. Large Japanese characters are clearly legible on several shop signs and a lantern, and there is a script badge on the leg shield. No frame, and nothing violent or nude."
+    "attempts": 2,
+    "description": "A man in a dark work uniform and cap rides a cream and dark-blue step-through motorbike one-handed, balancing a stack of wooden trays on his shoulder. He is in a crowded, lantern-lit Japanese shopping street with bicycles and people in mid-20th-century dress. Several shop signs carry painted kanji-like characters, clearest at the upper left and centre. There is no frame, gore or nudity."
   },
   "mini-car-goes-on-sale": {
     "state": "qc-pass",
@@ -112,11 +112,11 @@
     "description": "A cream-white convertible car with chrome trim sits on a circular raised platform at night. Behind it rises a huge steel wireframe globe, with fountains and lights glowing beyond. A dense crowd of men in fedoras and overcoats and women in headscarves and coats stands around the platform, watching. The scene is painted in a warm, dark oil style with spotlight beams from above. No text, frame or border is visible, and the painting fills the image edge to edge."
   },
   "raleigh-chopper-launched": {
-    "state": "qc-fail",
-    "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A boy in a patterned jumper and brown trousers rides an orange bicycle with tall chrome handlebars, a long high-backed saddle and a smaller front wheel along a wet pavement, watched by two other boys. Behind are red-brick British semi-detached houses and a parked 1960s saloon under a grey sky. Large lettering reading CHOOPER is on the bike frame, and the car has a number plate with characters. There is no frame or border, and nothing violent or nude."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A boy with short dark hair in a dark jumper rides an orange bike with high chrome handlebars and a long black seat with a backrest, on a wet cobbled street. Terraced brick houses line the street, with a grey saloon car parked behind him. Two boys in jumpers and coats stand at the right edge watching, one with his mouth open. The image is an oil-style painting that fills the full frame, with no visible text, frame or border."
   },
   "volkswagen-golf-launched": {
     "state": "qc-pass",
@@ -133,10 +133,31 @@
     "description": "A man in a plaid flannel shirt, rolled sleeves, blue jeans and brown boots rides a chrome-framed bicycle with fat knobbly tyres down a dusty dirt trail through dry scrub hills. Dust kicks up behind the rear wheel. The sky is overcast and the coast is visible in the distance. Oil-painting style, filling the frame edge to edge, with no visible text."
   },
   "delorean-enters-production": {
-    "state": "qc-fail",
-    "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge.",
-    "by": "recheck",
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A painterly, dim industrial interior with an overhead crane and hanging tools. In the foreground, a stainless-steel gull-wing sports car with its doors up sits on a rail track. Several men in dark work overalls are bent over it or working at its sides, and more gull-wing cars are visible in the background. The painting fills the frame edge to edge, with no visible border or text."
+  },
+  "sinclair-c5-launched": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
     "attempts": 1,
-    "description": "A silver stainless-steel sports car with both gull-wing doors raised stands in a dim factory workshop while men in dark overalls work on it, with more of the same cars behind. Hanging chains, hoses and fluorescent tubes, plus the car's angular styling, suggest the late twentieth century. White letters reading as DMC are clearly painted on the front grille, with the first letter malformed. There is no frame or border and nothing violent or nude."
+    "description": "A man in a flat cap and dark overcoat sits low in a small silver-white, enclosed, three-wheeled vehicle with yellow trim, on a rain-wet city street. A large dark lorry looms at left, and a double-decker bus sits in the background. Several onlookers in mid-century overcoats and hats stand on the pavement, one pointing and laughing. The setting is a grey, damp British-looking street, with brick terraces at right."
+  },
+  "mazda-mx5-unveiled": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A glossy red two-seat convertible roadster with its top down and headlamps raised, sitting on a circular turntable in a dim, spotlit showroom. A crowd of men in dark clothing leans in to look at it from around the stand. The painting is in a loose oil style and fills the frame edge to edge. No legible text is visible, apart from a small badge on the nose."
+  },
+  "velib-paris-bike-hire": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painted street scene in a European city with tall cream stone Haussmann-style apartment buildings and a row of trees. In the foreground, several people in dark coats, flat caps and jackets are pulling silver bicycles with wire baskets out of a long line of grey docking posts. A crowd stands on the left and the street recedes to the right. There is no visible text, frame or border, and nothing violent."
   }
 }

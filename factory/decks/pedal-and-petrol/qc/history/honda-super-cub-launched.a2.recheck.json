@@ -1,0 +1,15 @@
+{
+  "slug": "honda-super-cub-launched",
+  "description": "A man in a dark work uniform and cap rides a cream and dark-blue step-through motorbike one-handed, balancing a stack of wooden trays on his shoulder. He is in a crowded, lantern-lit Japanese shopping street with bicycles and people in mid-20th-century dress. Several shop signs carry painted kanji-like characters, clearest at the upper left and centre. There is no frame, gore or nudity.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Shop signs have painted Japanese-style characters, plainly visible on the board at upper left and on the signs down the middle of the street. Repaint with every sign, board and banner blank or removed; the rider, bike and street are otherwise right."
+}

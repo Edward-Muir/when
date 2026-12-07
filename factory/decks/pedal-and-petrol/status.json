@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T06:24:49.203Z",
+  "updated_at": "2026-12-07T07:07:11.240Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,11 +107,11 @@
       "updated_at": "2026-12-07T05:07:18.360Z"
     },
     "honda-super-cub-launched": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 2,
-      "reason": "Text is painted in: large, legible Japanese lettering on the shop signs and the hanging lantern, plus a script badge on the bike's leg shield. Repaint with blank signs, a plain lantern and no badge.",
+      "reason": "Shop signs have painted Japanese-style characters, plainly visible on the board at upper left and on the signs down the middle of the street. Repaint with every sign, board and banner blank or removed; the rider, bike and street are otherwise right.",
       "sha256": "ad524b2605dc52df550fd013c8385b9ddbb03631cac21bc0a951b6a3d8a8dc14",
-      "updated_at": "2026-12-07T06:09:43.769Z"
+      "updated_at": "2026-12-07T07:07:11.085Z"
     },
     "mini-car-goes-on-sale": {
       "state": "qc-pass",
@@ -128,11 +128,11 @@
       "updated_at": "2026-12-07T05:07:18.458Z"
     },
     "raleigh-chopper-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The bike frame carries large, clearly readable lettering, misspelled as CHOOPER, and the parked car has a number plate with characters. Repaint with a plain frame and a blank or hidden number plate.",
+      "reason": null,
       "sha256": "5c801177ef85bf72b8a564c8f55f0b38c16b247190a23c4cc9ef2d1e529ba284",
-      "updated_at": "2026-12-07T06:12:43.383Z"
+      "updated_at": "2026-12-07T07:07:11.117Z"
     },
     "volkswagen-golf-launched": {
       "state": "qc-pass",
@@ -149,32 +149,32 @@
       "updated_at": "2026-12-07T05:07:18.552Z"
     },
     "delorean-enters-production": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge.",
+      "reason": null,
       "sha256": "7cc43f2e62e59981c3f6592b01c6226e4cd25eb1fa65db086d66a5001f87c429",
-      "updated_at": "2026-12-07T06:15:45.871Z"
+      "updated_at": "2026-12-07T07:07:11.148Z"
     },
     "sinclair-c5-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8a4329e924f998644a69593619fa39b6dc6c87b0955b6713ce045029f950f67e",
-      "updated_at": "2026-12-07T06:18:47.409Z"
+      "updated_at": "2026-12-07T07:07:11.178Z"
     },
     "mazda-mx5-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "907bba87715af74f40e3afc8181f68f6a555239517e15ddb4adf3adb74b6a6d0",
-      "updated_at": "2026-12-07T06:21:48.526Z"
+      "updated_at": "2026-12-07T07:07:11.209Z"
     },
     "velib-paris-bike-hire": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6858587fc6b2168e424d6e9f2f1aae9a91f87e73bea6033d0b2717e328ebcb41",
-      "updated_at": "2026-12-07T06:24:49.203Z"
+      "updated_at": "2026-12-07T07:07:11.240Z"
     }
   }
 }
