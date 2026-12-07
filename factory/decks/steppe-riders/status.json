@@ -1,9 +1,9 @@
 {
   "deck": "steppe-riders",
   "name": "Horse Lords",
-  "stage": "art-in-progress",
+  "stage": "ready-to-ship",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T19:09:39.952Z",
+  "updated_at": "2026-12-07T20:06:49.324Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -12,6 +12,10 @@
     {
       "stage": "art-in-progress",
       "at": "2026-12-07T11:09:36.989Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-07T20:06:49.324Z"
     }
   ],
   "slugs": {
@@ -93,11 +97,11 @@
       "updated_at": "2026-12-07T14:06:54.932Z"
     },
     "ghazan-khan-embraces-islam": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8f8403486b675912d7ce16e571b403be4aea1ca31687c9efbd1df0692ac224c4",
-      "updated_at": "2026-12-07T19:09:39.952Z"
+      "updated_at": "2026-12-07T20:06:49.324Z"
     },
     "great-stand-on-ugra-river": {
       "state": "qc-pass",
