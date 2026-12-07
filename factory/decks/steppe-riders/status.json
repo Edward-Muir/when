@@ -1,9 +1,9 @@
 {
   "deck": "steppe-riders",
   "name": "Horse Lords",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T20:06:49.324Z",
+  "updated_at": "2026-12-07T21:06:51.184Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-12-07T20:06:49.324Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-07T21:06:51.184Z"
     }
   ],
   "slugs": {
