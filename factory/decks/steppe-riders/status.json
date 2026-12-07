@@ -3,7 +3,7 @@
   "name": "Horse Lords",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T10:13:37.824Z",
-  "updated_at": "2026-12-07T11:32:05.131Z",
+  "updated_at": "2026-12-07T11:35:53.188Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-07T11:32:05.131Z"
     },
     "orkhon-inscriptions-kul-tigin": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "112bbecd6894cd27168139e7cf2176b5b08dbc87b1c905a24d0e42bb2c51f545",
+      "updated_at": "2026-12-07T11:35:53.188Z"
     },
     "kyrgyz-overthrow-uyghur-khaganate": {
       "state": "pending",
