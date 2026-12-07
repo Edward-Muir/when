@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T06:15:45.871Z",
+  "updated_at": "2026-12-07T06:18:47.409Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,10 +156,11 @@
       "updated_at": "2026-12-07T06:15:45.871Z"
     },
     "sinclair-c5-launched": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8a4329e924f998644a69593619fa39b6dc6c87b0955b6713ce045029f950f67e",
+      "updated_at": "2026-12-07T06:18:47.409Z"
     },
     "mazda-mx5-unveiled": {
       "state": "pending",
