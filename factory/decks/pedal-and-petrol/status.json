@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T06:12:43.383Z",
+  "updated_at": "2026-12-07T06:15:45.871Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,11 +149,11 @@
       "updated_at": "2026-12-07T05:07:18.552Z"
     },
     "delorean-enters-production": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "White DMC lettering is legible on the front grille, and its first letter is malformed. Repaint the grille as plain black slats with no letters or badge.",
-      "sha256": "acad1eca6b587f2d9cf467b7a89f8fa6a20f9fe97e39a1053079631489b8798c",
-      "updated_at": "2026-12-07T05:07:18.584Z"
+      "sha256": "7cc43f2e62e59981c3f6592b01c6226e4cd25eb1fa65db086d66a5001f87c429",
+      "updated_at": "2026-12-07T06:15:45.871Z"
     },
     "sinclair-c5-launched": {
       "state": "pending",
