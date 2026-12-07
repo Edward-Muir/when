@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T02:19:40.153Z",
+  "updated_at": "2026-12-07T02:22:38.966Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-07T02:19:40.153Z"
     },
     "daimler-reitwagen-motorcycle": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b0613b8b166c1ebc67457d33b7350e5b78d08fe33bf1dded21b7461a2ce50d23",
+      "updated_at": "2026-12-07T02:22:38.966Z"
     },
     "bertha-benz-long-distance-drive": {
       "state": "pending",
