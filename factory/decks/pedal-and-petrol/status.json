@@ -3,7 +3,7 @@
   "name": "Pedal & Petrol",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T01:14:00.858Z",
-  "updated_at": "2026-12-07T02:11:35.707Z",
+  "updated_at": "2026-12-07T02:14:19.796Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-07T02:11:35.707Z"
     },
     "michaux-velocipede-paris-craze": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "26aa54d46f1e0074644a1c1911dec94a59ffd7b2521f57167158a1da36d2a358",
+      "updated_at": "2026-12-07T02:14:19.796Z"
     },
     "starley-ariel-penny-farthing": {
       "state": "pending",
