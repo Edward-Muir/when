@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T08:48:28.850Z",
+  "updated_at": "2026-12-08T09:07:15.791Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,11 +23,11 @@
       "updated_at": "2026-12-08T07:17:51.175Z"
     },
     "ponce-de-leon-settles-puerto-rico": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b2453a71584cea5400517f4cd4027ccddd2da19fb5284d5ee722376f434c9a73",
-      "updated_at": "2026-12-08T08:13:18.838Z"
+      "updated_at": "2026-12-08T09:07:15.576Z"
     },
     "alvarado-invades-guatemala": {
       "state": "qc-pass",
@@ -44,18 +44,18 @@
       "updated_at": "2026-12-08T07:17:51.236Z"
     },
     "coronado-seeks-cities-of-gold": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "866c5a47932eedee7f173c629045d9f8d5c85a807ad31b33d407087c9d7c0010",
-      "updated_at": "2026-12-08T08:48:28.850Z"
+      "updated_at": "2026-12-08T09:07:15.606Z"
     },
     "orellana-descends-amazon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "Visible blood: a dripping red stain on the sail, red streaks on the sword blade and smears on the boat's planks. The women archers on the bank also appear bare-breasted. Repaint with a clean sail, sword and hull, and with the archers' chests fully covered.",
+      "reason": null,
       "sha256": "6ff5edf2dda55c4b865aeb18887e4633b2e4c34fbdc3dff2b50918f52ebe3764",
-      "updated_at": "2026-12-08T08:09:57.368Z"
+      "updated_at": "2026-12-08T09:07:15.637Z"
     },
     "valladolid-debate": {
       "state": "qc-pass",
@@ -91,39 +91,39 @@
       "sha256": null
     },
     "onate-colonises-new-mexico": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "17379fad35e6ce90aa2d6795f87ad41fbd320fa62476eef6d40e87be0953af01",
-      "updated_at": "2026-12-08T08:28:10.835Z"
+      "updated_at": "2026-12-08T09:07:15.667Z"
     },
     "guaman-poma-chronicle": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "feca0795553dc0b2b3345ede092a180bce658067d908f71556af6b166df0e794",
-      "updated_at": "2026-12-08T08:31:31.885Z"
+      "updated_at": "2026-12-08T09:07:15.699Z"
     },
     "england-takes-jamaica": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "55ec99bf6a734bf7888769e6bd5a5bd9d54016ac5493602302d5ac847dd11816",
-      "updated_at": "2026-12-08T08:34:53.008Z"
+      "updated_at": "2026-12-08T09:07:15.732Z"
     },
     "itza-maya-kingdom-falls": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "050a5d1ca5d880b6aab7b1c72199f53b23ca768ba53e5bb1552237b91ca3caa4",
-      "updated_at": "2026-12-08T08:38:14.076Z"
+      "updated_at": "2026-12-08T09:07:15.761Z"
     },
     "treasure-fleet-wrecked-off-florida": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c722741233464d0230976fb69e2d1536d8b8719058efa7c9ae3cbc07cb54466f",
-      "updated_at": "2026-12-08T08:41:35.777Z"
+      "updated_at": "2026-12-08T09:07:15.791Z"
     },
     "alamo-founded-as-mission": {
       "state": "pending",

@@ -21,11 +21,11 @@
     "description": "A kneeling dark-haired man in a rough cream cloak holds a fold of cloth full of red and pink roses, looking up at a glowing oval of golden light. Inside the light stands a serene woman with clasped hands, wearing a pink embroidered dress and a teal star-patterned mantle, on a crescent moon with a small cherub below her. Cacti and dark rocks fill the foreground. The scene is a painted oil-style artwork with no visible text, and it fills the image edge to edge."
   },
   "orellana-descends-amazon": {
-    "state": "qc-fail",
-    "reason": "Visible blood: a dripping red stain on the sail, red streaks on the sword blade and smears on the boat's planks. The women archers on the bank also appear bare-breasted. Repaint with a clean sail, sword and hull, and with the archers' chests fully covered.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "Bearded men in morion helmets and breastplates row a battered wooden boat with a ragged sail along a jungle river under arrow fire; one holds a sword and one aims a crossbow. Archers who appear to be bare-chested women shoot from a high bank and from canoes, with fire and smoke behind them. Red blood stains show on the sail, the sword blade and the hull. No letters, signature or frame."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A wooden boat with a patched sail and oars moves down a wide, dark river through dense jungle. A man in a helmet and armour stands at the stern raising a sword, and a friar in a brown habit holds up a cross in the bow. Several rowers in helmets and shields work the oars. On the right bank, a row of figures with bows and arrows stands among the trees, one with feathered headdress. Light breaks through storm clouds. Another small boat with figures is further back on the water. No text or frame is visible."
   },
   "valladolid-debate": {
     "state": "qc-pass",
@@ -47,5 +47,54 @@
     "by": "review",
     "attempts": 1,
     "description": "A man in steel armour and a helmet, with a dark cape and red sash, wades out of a wooden boat onto a marshy shore in a stormy light. A white flag with a red cross is held up behind him, and a friar in a brown habit raises a crucifix. Armoured soldiers stand in the boat, and on the right several bare-chested people with feathers and spears stand among palmetto fronds. Two ships with sails sit on the sea at left, under a dramatic cloud break with a sunbeam. The painting is oil-style, with no visible text, border or frame."
+  },
+  "ponce-de-leon-settles-puerto-rico": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A bearded man in polished steel armour and a helmet with a brim points with his gloved hand, holding a wooden staff, with a sword at his hip. Behind him, workers raise wooden posts and a log frame near a crumbling tan earthen wall, with smoke rising. Palm trees and dark green hills fill the background. No visible text, frame or border; the painting fills the whole image."
+  },
+  "coronado-seeks-cities-of-gold": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A mounted figure in gilded plate armour and a plumed helmet sits on a dark bay horse in the foreground, looking to the side. Behind him a column of helmeted soldiers with pikes and a banner advances through dust. On the right stands a multi-storey adobe pueblo with ladders, under a red mesa, in a dry tan landscape. Painted in a dark, loose oil style with no visible text."
+  },
+  "onate-colonises-new-mexico": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A bearded rider in a morion helmet, breastplate and cape rides a black horse across a river, holding a tattered pennant. Behind him come ox carts, covered wagons, cattle, sheep, armoured horsemen, a friar, a woman and a child, with a flat-roofed adobe pueblo and red mesas under a stormy sky. There is no lettering, border or frame, and nothing graphic."
+  },
+  "guaman-poma-chronicle": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An older man with long grey hair and a patterned red-and-brown woven poncho writes with a quill feather at a wooden table. Beside him is a thick stack of pages with small pen sketches of figures, plus loose sheets and an inkwell. A lit candle and a stone window opening onto mountains at dusk light a rough stone room. Nothing in the picture is legible text, and the painting runs edge to edge."
+  },
+  "england-takes-jamaica": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A bearded man in a steel morion helmet and brown leather jerkin wades through surf, gripping a sword. Behind him, armoured musketeers and a red-and-white cross flag advance from a boat, with a sailing ship and smoke on the horizon. Small figures move along a tropical shore at left under a dark, stormy sky. There is no visible text, frame or border, and no blood or nudity."
+  },
+  "itza-maya-kingdom-falls": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A three-masted sailing ship with oars and helmeted soldiers firing muskets and a deck cannon, sailing through choppy dark water. Behind it, a stepped stone temple pyramid and thatched huts burn under smoke. Foreground canoes carry bowmen and spear-throwers in feathered or bare-chested dress. No visible text, frame or border; the painting fills the image edge to edge."
+  },
+  "treasure-fleet-wrecked-off-florida": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A large wooden galleon with an ornate gilded stern and tall masts, its sails torn, lies aground on a rocky shore during a violent storm with lightning in the sky. Its hull is splintered and waves break over it. Gold bars, coins and open treasure chests spill into the surf in the foreground. A second, smaller sailing ship is visible far off on the right, and a sandy beach with dune grass is at the left edge. No visible text or frame."
   }
 }
