@@ -1,0 +1,15 @@
+{
+  "slug": "yellowstone-supervolcano",
+  "description": "A huge dark ash column with lightning bolts rises from a glowing, lava-lit volcanic landscape at night. Lava and fire spread across dark ridges, with forested slopes below and snow-capped mountains on the horizon. The sky is smoke-black and orange. No people, buildings or vehicles are visible. The painting fills the frame edge to edge, with no text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

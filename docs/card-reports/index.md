@@ -56,6 +56,22 @@ is the reasoning behind the design and the traps.
 
 ## Open reports
 
+**Triaged 2026-12-08: every image report since 2026-10-10, 13 cards, all remade.**
+`first-ascent-k2`, `gunpowder-cannons-develop`, `yellowstone-supervolcano`, `mh370-disappearance`,
+`henry-ii-becomes-king`, `the-ashes-born-1882`, `tokugawa-shogunate`, `battle-of-marignano`,
+`japan-annexes-korea`, `gaius-institutes-written`, `first-copa-america-1916`,
+`rotary-printing-press-hoe` and `cambrian-explosion` got Nano Banana 3 art from
+[`card-report-remakes-2026-12_prompts.csv`](../curated-themes/art/card-report-remakes-2026-12_prompts.csv),
+each passing `card-art-qc` (verdicts in `factory/remakes/card-reports-2026-12/qc/`). None was a
+cross-card swap: dHash matched every live image only to its own local file. Two were plain wrong
+subjects (K2 a seaplane, the cannon a rocket) and the rest were artefacts or weak scenes. **Treat
+every image report as real:** six of these looked fine at thumbnail size, and each had a visible
+fault such as extra hands. They went up under new `public_id`s through
+`scripts/images/replace-art.js`, which queued the 13 old assets in `cloudinary_delete_list.json`
+(none deleted) and swapped only these `image_url`s. A new id rather than an overwrite, because the
+service worker's image cache is cache-first and unversioned, so an overwritten asset stays stale
+for anyone who already has it.
+
 **Triaged 2026-10-10: 49 reports on 43 cards.** The text and year reports were acted on and are
 recorded in [catalogue-error-backlog.md](../events-images/catalogue-error-backlog.md#2026-10-10-card-report-pass).
 **All 26 art remakes shipped on 2026-10-10, and none is pending.** Every card in the first
