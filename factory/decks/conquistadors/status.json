@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T08:34:53.008Z",
+  "updated_at": "2026-12-08T08:38:14.076Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -111,10 +111,11 @@
       "updated_at": "2026-12-08T08:34:53.008Z"
     },
     "itza-maya-kingdom-falls": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "050a5d1ca5d880b6aab7b1c72199f53b23ca768ba53e5bb1552237b91ca3caa4",
+      "updated_at": "2026-12-08T08:38:14.076Z"
     },
     "treasure-fleet-wrecked-off-florida": {
       "state": "pending",
