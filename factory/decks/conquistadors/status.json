@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T11:40:16.770Z",
+  "updated_at": "2026-12-08T12:07:04.059Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,11 +65,11 @@
       "updated_at": "2026-12-08T07:17:51.298Z"
     },
     "mapuche-kill-valdivia-tucapel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "361a549ee2ca3ae40c2ca0e5b22ea8d851d8255c9935224be3c861e388e2bfb2",
-      "updated_at": "2026-12-08T11:40:16.770Z"
+      "updated_at": "2026-12-08T12:07:03.875Z"
     },
     "lope-de-aguirre-defies-king": {
       "state": "qc-pass",
@@ -86,11 +86,11 @@
       "updated_at": "2026-12-08T07:17:51.360Z"
     },
     "vilcabamba-last-inca-stronghold": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b7a603469b0ec9f9897691b645c4bee0acf1798609db9a47223b493e0f66f2e3",
-      "updated_at": "2026-12-08T11:12:47.864Z"
+      "updated_at": "2026-12-08T12:07:03.907Z"
     },
     "onate-colonises-new-mexico": {
       "state": "qc-pass",
@@ -134,39 +134,39 @@
       "sha256": null
     },
     "cartagena-repels-vernon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "354bb22cc3ae005e9afbe373262b42d664eb8a02d7f69541791f3071629b8784",
-      "updated_at": "2026-12-08T11:20:00.874Z"
+      "updated_at": "2026-12-08T12:07:03.937Z"
     },
     "spain-expels-jesuits-americas": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0912d54dc13d9c471be0f97534d97b50b087107a11e82beda50be8c26179153c",
-      "updated_at": "2026-12-08T11:23:38.192Z"
+      "updated_at": "2026-12-08T12:07:03.968Z"
     },
     "first-california-mission-san-diego": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9f9eb37fca947772f03218b3fbc75b209343be6d8486a3cd5f02578b3785b284",
-      "updated_at": "2026-12-08T11:27:14.257Z"
+      "updated_at": "2026-12-08T12:07:03.998Z"
     },
     "los-angeles-pueblo-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "56ee3e746ead76f1fa6685138e6c449765e7df40bdf2ed8b2c2d08c969ea9ae6",
-      "updated_at": "2026-12-08T11:32:48.641Z"
+      "updated_at": "2026-12-08T12:07:04.029Z"
     },
     "balmis-vaccine-expedition": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ade03a4d191cae3625ab6956ef7e1a7185c056703474c7ac9ee8b8aa0ecc9d54",
-      "updated_at": "2026-12-08T11:36:55.130Z"
+      "updated_at": "2026-12-08T12:07:04.059Z"
     }
   }
 }
