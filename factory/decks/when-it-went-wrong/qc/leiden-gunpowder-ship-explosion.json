@@ -1,0 +1,15 @@
+{
+  "slug": "leiden-gunpowder-ship-explosion",
+  "description": "A large fireball erupts from a wooden boat on a canal, throwing planks and barrels into the air. The boat sits in dark water beside tall brick gabled houses on a cobbled quay. Several people on the left run or crouch, covering their heads. The painting fills the frame edge to edge, with no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
