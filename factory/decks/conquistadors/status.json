@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T07:17:51.360Z",
+  "updated_at": "2026-12-08T08:09:57.368Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -49,11 +49,11 @@
       "sha256": null
     },
     "orellana-descends-amazon": {
-      "state": "qc-fail",
-      "attempts": 1,
+      "state": "downloaded",
+      "attempts": 2,
       "reason": "Visible blood: a dripping red stain on the sail, red streaks on the sword blade and smears on the boat's planks. The women archers on the bank also appear bare-breasted. Repaint with a clean sail, sword and hull, and with the archers' chests fully covered.",
-      "sha256": "7d4e588f7f365c63230d9d15a2e1d08837ec3afc75668c5e36b1ce8c72f979e2",
-      "updated_at": "2026-12-08T07:17:51.267Z"
+      "sha256": "6ff5edf2dda55c4b865aeb18887e4633b2e4c34fbdc3dff2b50918f52ebe3764",
+      "updated_at": "2026-12-08T08:09:57.368Z"
     },
     "valladolid-debate": {
       "state": "qc-pass",
