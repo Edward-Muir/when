@@ -1,0 +1,15 @@
+{
+  "slug": "orellana-descends-amazon",
+  "description": "Bearded men in morion helmets and breastplates row a battered wooden boat with a ragged sail along a jungle river under arrow fire; one holds a sword and one aims a crossbow. Archers who appear to be bare-chested women shoot from a high bank and from canoes, with fire and smoke behind them. Red blood stains show on the sail, the sword blade and the hull. No letters, signature or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Visible blood: a dripping red stain on the sail, red streaks on the sword blade and smears on the boat's planks. The women archers on the bank also appear bare-breasted. Repaint with a clean sail, sword and hull, and with the archers' chests fully covered."
+}

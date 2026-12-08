@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T07:15:15.257Z",
+  "updated_at": "2026-12-08T07:17:51.360Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,11 +16,11 @@
   ],
   "slugs": {
     "seville-house-of-trade": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6d86edca6e833f770ccd3b1e7d0d5b4c9b5be0ba02943a385f17c613f0faff04",
-      "updated_at": "2026-12-08T06:13:29.723Z"
+      "updated_at": "2026-12-08T07:17:51.175Z"
     },
     "ponce-de-leon-settles-puerto-rico": {
       "state": "pending",
@@ -29,18 +29,18 @@
       "sha256": null
     },
     "alvarado-invades-guatemala": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5386c306e57f25947fa852d7baf5c4cf2e93098c613c82996a7870cfb8f68a02",
-      "updated_at": "2026-12-08T07:03:56.108Z"
+      "updated_at": "2026-12-08T07:17:51.207Z"
     },
     "virgin-of-guadalupe-apparitions": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1ba59a70d006c5abf5ffd17b976bee49e6297ae37d0d9e19c87af67e724feddb",
-      "updated_at": "2026-12-08T06:31:12.809Z"
+      "updated_at": "2026-12-08T07:17:51.236Z"
     },
     "coronado-seeks-cities-of-gold": {
       "state": "pending",
@@ -49,18 +49,18 @@
       "sha256": null
     },
     "orellana-descends-amazon": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "Visible blood: a dripping red stain on the sail, red streaks on the sword blade and smears on the boat's planks. The women archers on the bank also appear bare-breasted. Repaint with a clean sail, sword and hull, and with the archers' chests fully covered.",
       "sha256": "7d4e588f7f365c63230d9d15a2e1d08837ec3afc75668c5e36b1ce8c72f979e2",
-      "updated_at": "2026-12-08T06:39:29.256Z"
+      "updated_at": "2026-12-08T07:17:51.267Z"
     },
     "valladolid-debate": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "75d49da367da10e0eafb9cce63d19d39bcc5069cb53227d36f3784c1036e3c04",
-      "updated_at": "2026-12-08T06:42:56.845Z"
+      "updated_at": "2026-12-08T07:17:51.298Z"
     },
     "mapuche-kill-valdivia-tucapel": {
       "state": "pending",
@@ -69,18 +69,18 @@
       "sha256": null
     },
     "lope-de-aguirre-defies-king": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b03c9a66e8bead70dcb96b28a5f1e63f2c9998b2690eca5fc7ffd8bf195c0397",
-      "updated_at": "2026-12-08T07:15:15.257Z"
+      "updated_at": "2026-12-08T07:17:51.330Z"
     },
     "st-augustine-florida-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "747ec5bb48c40020775d343f1476567616cdc5bbc9e3b8b4cdfc866615ae7c3e",
-      "updated_at": "2026-12-08T06:58:57.354Z"
+      "updated_at": "2026-12-08T07:17:51.360Z"
     },
     "vilcabamba-last-inca-stronghold": {
       "state": "pending",
