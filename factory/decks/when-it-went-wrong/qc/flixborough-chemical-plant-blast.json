@@ -1,0 +1,15 @@
+{
+  "slug": "flixborough-chemical-plant-blast",
+  "description": "A painted industrial scene. Two large steel pressure vessels stand on the left and right. A pipe elbow between them is torn open at its flanges, with a bright white-yellow burst and billowing pale vapour around the break. A metal scaffold tower stands in the middle. In the foreground a man in a hard hat and work jacket runs away from the blast. No visible text, frame or border; the painting fills the image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

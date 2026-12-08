@@ -1,0 +1,15 @@
+{
+  "slug": "versailles-rail-disaster",
+  "description": "A dark-toned painting of a 19th-century steam locomotive with a tall chimney and brass dome, derailed and tilted on the tracks. Behind it a wooden passenger carriage burns fiercely, and flames and smoke fill the night sky. On the right, men in top hats and a woman in a shawl pry and hammer at a carriage door, and another person reaches up from the lower right. There is no visible text, frame or border, and no visible blood or nudity.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

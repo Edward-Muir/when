@@ -1,0 +1,15 @@
+{
+  "slug": "comet-jetliner-breakups",
+  "description": "A silver four-engined jet airliner with swept wings and a T-tail is tilting diagonally through dark, stormy cloud, with a ragged hole torn open along its fuselage behind the wing, panels and debris flying off and a wisp of smoke. Shafts of light break through the clouds above. The painting is oil-style, fills the whole square with no frame or border, and shows no visible text. The aircraft has engine pods hanging under the wings.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

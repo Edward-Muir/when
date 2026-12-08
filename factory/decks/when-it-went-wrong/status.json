@@ -1,0 +1,122 @@
+{
+  "deck": "when-it-went-wrong",
+  "name": "When It Went Wrong",
+  "stage": "pr-open",
+  "created_at": "2026-12-07T22:14:34.057Z",
+  "updated_at": "2026-12-08T04:08:24.216Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-07T22:14:34.057Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-07T23:09:30.515Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-08T03:06:59.790Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-08T04:06:51.797Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-08T04:08:24.216Z"
+    }
+  ],
+  "slugs": {
+    "fidenae-amphitheatre-collapse": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f4c6675fc24e590e0ee0cc198ede19486c2ebdc9032b5c757fe3937d28eaa5a6",
+      "updated_at": "2026-12-08T01:07:05.424Z"
+    },
+    "hagia-sophia-dome-collapse": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3c2cc33b3c948e76c0b20b69b0efcbe19ca085ce3e00a02f6a7061002b130472",
+      "updated_at": "2026-12-08T01:07:05.459Z"
+    },
+    "pisa-tower-starts-to-lean": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "68941801b867f7581c8bb990a5f5ee984c47353a17e4a2f7f9e6caba7c9a550d",
+      "updated_at": "2026-12-08T01:07:05.490Z"
+    },
+    "beauvais-choir-vault-collapse": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3077727e8cffcee256227de925069d0289ca3b102ac0e6dc7c56645a64a0f02b",
+      "updated_at": "2026-12-08T01:07:05.520Z"
+    },
+    "delft-thunderclap": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c19163e2aa7b916db2b265f0f9a8b3f4ce08c5fa49e36f4db4d478baf7794760",
+      "updated_at": "2026-12-08T01:07:05.551Z"
+    },
+    "leiden-gunpowder-ship-explosion": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "20d09c23c2a1ac196bb863364a7a8ad89a7b61ab426f7bfae21b56c174ba9baa",
+      "updated_at": "2026-12-08T01:07:05.582Z"
+    },
+    "versailles-rail-disaster": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7d0ccbbf4ec1fb6ad22120316a0fdadd678fe2eebcbfb6817b838b7911ab890b",
+      "updated_at": "2026-12-08T01:07:05.613Z"
+    },
+    "sultana-steamboat-explosion": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cfaf97ab93275a09742468b72cc5a47e4528de9aeb82595c6650f56fbfe7e950",
+      "updated_at": "2026-12-08T01:07:05.644Z"
+    },
+    "washburn-flour-mill-explosion": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e27f16f66e47164177fc851afdb5bba9abf8c1f2d1d77fef77984e3be132127c",
+      "updated_at": "2026-12-08T01:07:05.674Z"
+    },
+    "r101-airship-crash": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5d3e6875016c5307b1faa04ed1b122d67be9e148e71472debe34ee19c982eb87",
+      "updated_at": "2026-12-08T01:07:05.704Z"
+    },
+    "comet-jetliner-breakups": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "db912a3224afd2a2ff4dc4f0b710ee5235a8168df9072b13c10042e7a938341d",
+      "updated_at": "2026-12-08T03:06:59.728Z"
+    },
+    "flixborough-chemical-plant-blast": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "00db80e63a49b8f0618cb0cef7c0f62d3c7f5ed57f32bb49f46243b64fb040ae",
+      "updated_at": "2026-12-08T03:06:59.760Z"
+    },
+    "sampoong-store-collapse": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9395641b84f8d0f3e8d58377a1983f4d52e40f4814caa7133bdb1777d8dabd52",
+      "updated_at": "2026-12-08T03:06:59.790Z"
+    }
+  }
+}
