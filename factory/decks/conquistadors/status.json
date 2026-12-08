@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T11:27:14.257Z",
+  "updated_at": "2026-12-08T11:32:48.641Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -154,10 +154,11 @@
       "updated_at": "2026-12-08T11:27:14.257Z"
     },
     "los-angeles-pueblo-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "56ee3e746ead76f1fa6685138e6c449765e7df40bdf2ed8b2c2d08c969ea9ae6",
+      "updated_at": "2026-12-08T11:32:48.641Z"
     },
     "balmis-vaccine-expedition": {
       "state": "pending",
