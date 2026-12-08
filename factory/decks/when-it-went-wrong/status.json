@@ -1,9 +1,9 @@
 {
   "deck": "when-it-went-wrong",
   "name": "When It Went Wrong",
-  "stage": "art-in-progress",
+  "stage": "ready-to-ship",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-08T02:21:39.878Z",
+  "updated_at": "2026-12-08T03:06:59.790Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -12,6 +12,10 @@
     {
       "stage": "art-in-progress",
       "at": "2026-12-07T23:09:30.515Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-08T03:06:59.790Z"
     }
   ],
   "slugs": {
@@ -86,25 +90,25 @@
       "updated_at": "2026-12-08T01:07:05.704Z"
     },
     "comet-jetliner-breakups": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "db912a3224afd2a2ff4dc4f0b710ee5235a8168df9072b13c10042e7a938341d",
-      "updated_at": "2026-12-08T02:10:10.127Z"
+      "updated_at": "2026-12-08T03:06:59.728Z"
     },
     "flixborough-chemical-plant-blast": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "00db80e63a49b8f0618cb0cef7c0f62d3c7f5ed57f32bb49f46243b64fb040ae",
-      "updated_at": "2026-12-08T02:13:37.421Z"
+      "updated_at": "2026-12-08T03:06:59.760Z"
     },
     "sampoong-store-collapse": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9395641b84f8d0f3e8d58377a1983f4d52e40f4814caa7133bdb1777d8dabd52",
-      "updated_at": "2026-12-08T02:21:39.878Z"
+      "updated_at": "2026-12-08T03:06:59.790Z"
     }
   }
 }
