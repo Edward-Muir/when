@@ -3,7 +3,7 @@
   "name": "When It Went Wrong",
   "stage": "art-in-progress",
   "created_at": "2026-12-07T22:14:34.057Z",
-  "updated_at": "2026-12-08T02:13:37.421Z",
+  "updated_at": "2026-12-08T02:21:39.878Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-08T02:13:37.421Z"
     },
     "sampoong-store-collapse": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9395641b84f8d0f3e8d58377a1983f4d52e40f4814caa7133bdb1777d8dabd52",
+      "updated_at": "2026-12-08T02:21:39.878Z"
     }
   }
 }
