@@ -27387,7 +27387,10 @@
     "year": 1030,
     "category": "art",
     "description": "An Italian monk proposed writing notes on ruled lines and spaces, so singers could learn a tune they had never heard.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "comb-music-box-invented",
@@ -27395,7 +27398,10 @@
     "year": 1796,
     "category": "invention",
     "description": "A Geneva watchmaker used tuned steel teeth to make a tiny mechanism play a melody all by itself.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Switzerland"
+    ]
   },
   {
     "name": "royal-albert-hall-opens",
@@ -27403,7 +27409,10 @@
     "year": 1871,
     "category": "architecture",
     "description": "London gained a vast domed concert hall, built in memory of a queen's late husband.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "berliner-gramophone-patent",
@@ -27411,7 +27420,10 @@
     "year": 1887,
     "category": "invention",
     "description": "A German-born inventor in America swapped the recording cylinder for a flat platter and called his machine the Gramophone.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "caruso-milan-hotel-recording",
@@ -27419,7 +27431,10 @@
     "year": 1902,
     "category": "media",
     "description": "A young Italian tenor sang ten numbers into a recording horn and helped persuade the public to take discs seriously.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "crazy-blues-record-hit",
@@ -27427,7 +27442,10 @@
     "year": 1920,
     "category": "media",
     "description": "Mamie Smith's disc sold in huge numbers and showed record companies there was a large market of Black listeners.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "electrical-recording-adopted",
@@ -27435,7 +27453,10 @@
     "year": 1925,
     "category": "invention",
     "description": "Major labels began capturing performances electrically, so singers no longer had to bellow into a giant funnel.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "abbey-road-studios-open",
@@ -27443,7 +27464,10 @@
     "year": 1931,
     "category": "media",
     "description": "Sir Edward Elgar conducted at the opening of a purpose-built recording complex behind a London townhouse.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "magnetophon-tape-recorder",
@@ -27451,7 +27475,10 @@
     "year": 1935,
     "category": "invention",
     "description": "German engineers showed off a machine that stored sound on a ribbon of coated plastic that could be cut and spliced.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Germany"
+    ]
   },
   {
     "name": "columbia-lp-record-launch",
@@ -27459,7 +27486,10 @@
     "year": 1948,
     "category": "media",
     "description": "A slower-spinning vinyl disc with a much finer groove let a whole symphony fit without constant record changes.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "rca-45-rpm-single",
@@ -27467,7 +27497,10 @@
     "year": 1949,
     "category": "media",
     "description": "RCA Victor introduced a small seven-inch disc with a big centre hole, made for one song a side.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "first-uk-singles-chart",
@@ -27475,7 +27508,10 @@
     "year": 1952,
     "category": "commerce",
     "description": "A music paper phoned around record shops and printed a ranking of best sellers, with Al Martino at the top.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "stereo-records-go-on-sale",
@@ -27483,7 +27519,10 @@
     "year": 1958,
     "category": "media",
     "description": "Buyers could take home discs with two channels in one groove, putting different instruments in left and right speakers.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "motown-records-founded",
@@ -27491,7 +27530,10 @@
     "year": 1959,
     "category": "commerce",
     "description": "With a family loan, a Detroit songwriter started the label that would turn out a long run of soul and pop hits.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "kool-herc-bronx-party",
@@ -27499,7 +27541,10 @@
     "year": 1973,
     "category": "art",
     "description": "A DJ used two turntables to stretch out the drum breaks at his sister's party, a night hailed as the birth of hip-hop.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "now-thats-what-i-call-music",
@@ -27507,7 +27552,10 @@
     "year": 1983,
     "category": "commerce",
     "description": "Rival British labels pooled their chart hits onto one double album, starting a compilation series with many volumes.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "itunes-store-opens",
@@ -27515,6 +27563,9 @@
     "year": 2003,
     "category": "commerce",
     "description": "Listeners could legally download single tracks for 99 cents each from a catalogue backed by the major labels.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   }
 ]
