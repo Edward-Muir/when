@@ -27387,7 +27387,10 @@
     "year": 1503,
     "category": "trade",
     "description": "The Spanish crown set up an office to control every ship, cargo and passenger sailing to and from its new lands overseas.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Spain"
+    ]
   },
   {
     "name": "ponce-de-leon-settles-puerto-rico",
@@ -27395,7 +27398,11 @@
     "year": 1508,
     "category": "migration",
     "description": "The Spaniard later famed for Florida founded a small town called Caparra and began governing the island for the crown.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Puerto Rico",
+      "Spain"
+    ]
   },
   {
     "name": "alvarado-invades-guatemala",
@@ -27403,7 +27410,11 @@
     "year": 1524,
     "category": "warfare",
     "description": "A lieutenant of Cortés marched south with Spanish and native troops to subdue the highland Maya kingdoms.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Guatemala",
+      "Spain"
+    ]
   },
   {
     "name": "virgin-of-guadalupe-apparitions",
@@ -27411,7 +27422,10 @@
     "year": 1531,
     "category": "figures",
     "description": "Juan Diego, a native convert in Mexico, reported visions of Mary, whose image is said to have appeared on his cloak.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Mexico"
+    ]
   },
   {
     "name": "coronado-seeks-cities-of-gold",
@@ -27419,7 +27433,12 @@
     "year": 1540,
     "category": "migration",
     "description": "A large Spanish expedition marched north from Mexico into what is now the US Southwest, chasing tales of golden Cíbola.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Mexico",
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "orellana-descends-amazon",
@@ -27427,7 +27446,13 @@
     "year": 1542,
     "category": "migration",
     "description": "A Spaniard travelled from the Andes to the Atlantic and told of fighting women warriors along the great river.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Brazil",
+      "Ecuador",
+      "Peru",
+      "Spain"
+    ]
   },
   {
     "name": "valladolid-debate",
@@ -27436,7 +27461,10 @@
     "category": "law",
     "description": "Las Casas and Sepúlveda argued before royal judges over whether Spain's conquest of the native peoples could be just.",
     "difficulty": "easy",
-    "year_end": 1551
+    "year_end": 1551,
+    "regions": [
+      "Spain"
+    ]
   },
   {
     "name": "mapuche-kill-valdivia-tucapel",
@@ -27444,7 +27472,11 @@
     "year": 1553,
     "category": "warfare",
     "description": "In Chile, Lautaro, once the Spanish governor's stable boy, led a revolt that crushed his old master, who died in captivity.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Chile",
+      "Spain"
+    ]
   },
   {
     "name": "lope-de-aguirre-defies-king",
@@ -27452,7 +27484,10 @@
     "year": 1561,
     "category": "revolution",
     "description": "A ruthless rebel from a jungle hunt for El Dorado wrote to King Philip II, renouncing all loyalty to him.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Venezuela"
+    ]
   },
   {
     "name": "st-augustine-florida-founded",
@@ -27460,7 +27495,11 @@
     "year": 1565,
     "category": "migration",
     "description": "Pedro Menéndez came ashore and planted a Spanish town on the Florida coast that is still lived in today.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "vilcabamba-last-inca-stronghold",
@@ -27468,7 +27507,11 @@
     "year": 1572,
     "category": "empires",
     "description": "Spanish troops took the jungle refuge of Vilcabamba and put its ruler, Túpac Amaru, to death in Cusco.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Peru",
+      "Spain"
+    ]
   },
   {
     "name": "onate-colonises-new-mexico",
@@ -27476,7 +27519,12 @@
     "year": 1598,
     "category": "migration",
     "description": "Hundreds of settlers and soldiers trekked north from Mexico with their livestock to claim the Pueblo lands for Spain.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Mexico",
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "guaman-poma-chronicle",
@@ -27484,7 +27532,10 @@
     "year": 1615,
     "category": "writing",
     "description": "An Andean author completed a huge letter to the Spanish king, filled with drawings of life under colonial rule in Peru.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Peru"
+    ]
   },
   {
     "name": "england-takes-jamaica",
@@ -27492,7 +27543,12 @@
     "year": 1655,
     "category": "warfare",
     "description": "A fleet sent by Oliver Cromwell failed to take Hispaniola, then seized a thinly defended Spanish island instead.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Jamaica",
+      "Spain",
+      "United Kingdom"
+    ]
   },
   {
     "name": "itza-maya-kingdom-falls",
@@ -27500,7 +27556,11 @@
     "year": 1697,
     "category": "empires",
     "description": "Spanish troops crossed a lake in Guatemala and stormed the island capital of the still unconquered Itza people.",
-    "difficulty": "very-hard"
+    "difficulty": "very-hard",
+    "regions": [
+      "Guatemala",
+      "Spain"
+    ]
   },
   {
     "name": "treasure-fleet-wrecked-off-florida",
@@ -27508,7 +27568,11 @@
     "year": 1715,
     "category": "disasters",
     "description": "A hurricane wrecked a Spanish convoy laden with silver and gold, scattering coins that divers and beachcombers still find.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "alamo-founded-as-mission",
@@ -27516,7 +27580,11 @@
     "year": 1718,
     "category": "architecture",
     "description": "Franciscan friars founded San Antonio de Valero in Spanish Texas, a mission later famous for a very different fight.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "cartagena-repels-vernon",
@@ -27524,7 +27592,12 @@
     "year": 1741,
     "category": "warfare",
     "description": "Blas de Lezo, a Spanish commander who had lost a leg, an eye and the use of an arm, held off Admiral Vernon's huge armada.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Colombia",
+      "Spain",
+      "United Kingdom"
+    ]
   },
   {
     "name": "spain-expels-jesuits-americas",
@@ -27532,7 +27605,12 @@
     "year": 1767,
     "category": "law",
     "description": "On the king's order, Jesuit priests were rounded up and shipped out of Spanish America, leaving their missions behind.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Spain",
+      "North America",
+      "South America"
+    ]
   },
   {
     "name": "first-california-mission-san-diego",
@@ -27540,7 +27618,11 @@
     "year": 1769,
     "category": "migration",
     "description": "Junípero Serra raised a brushwood chapel at San Diego, starting a chain of Spanish missions up the coast.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "los-angeles-pueblo-founded",
@@ -27548,7 +27630,12 @@
     "year": 1781,
     "category": "migration",
     "description": "A band of 44 settlers recruited in what is now northern Mexico set up a small Spanish farming town beside a river.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Mexico",
+      "Spain",
+      "United States"
+    ]
   },
   {
     "name": "balmis-vaccine-expedition",
@@ -27556,6 +27643,12 @@
     "year": 1803,
     "category": "medicine",
     "description": "The Balmis expedition sailed with orphan boys who carried cowpox arm to arm to fight smallpox in Spain's colonies.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Spain",
+      "Southeast Asia",
+      "North America",
+      "South America"
+    ]
   }
 ]
