@@ -1,0 +1,140 @@
+{
+  "checked": [
+    {
+      "slug": "guido-staff-notation",
+      "verdict": "ok",
+      "field": null,
+      "found": "Around 1030, in the prologue to his antiphoner, Guido proposed placing neumes on the lines and spaces of a staff.",
+      "suggestion": null,
+      "source": "https://edisciplinas.usp.br/pluginfile.php/5344411/mod_resource/content/0/The%20origins%20of%20the%20musical%20staff_John%20Haines.pdf"
+    },
+    {
+      "slug": "comb-music-box-invented",
+      "verdict": "ok",
+      "field": null,
+      "found": "Favre of Geneva's tuned steel comb is dated 1796, with Geneva Arts Society records from that year.",
+      "suggestion": null,
+      "source": "https://collections.museumsvictoria.com.au/items/404996"
+    },
+    {
+      "slug": "royal-albert-hall-opens",
+      "verdict": "fix",
+      "field": "description",
+      "found": "The year is right (opened 29 March 1871, in memory of Prince Albert). Naming Queen Victoria in the description points the player to the Victorian era; the spine's own wording avoided her name.",
+      "suggestion": "London gained a vast domed concert hall, built in memory of a queen's husband.",
+      "source": "https://www.nationalarchives.gov.uk/education/resources/significant-places/royal-albert-hall/"
+    },
+    {
+      "slug": "berliner-gramophone-patent",
+      "verdict": "ok",
+      "field": null,
+      "found": "The German Patent Office dates Berliner's disc Gramophone patents to 1887 (DE45048, with US 372,786 issued 8 November 1887). The text of the US patent in spine.json mainly shows a record strip on a drum, so the German page is the better source for the flat disc.",
+      "suggestion": null,
+      "source": "https://www.dpma.de/english/our_office/publications/milestones/inventionsthatmadehistory/grammophon/index.html"
+    },
+    {
+      "slug": "caruso-milan-hotel-recording",
+      "verdict": "ok",
+      "field": null,
+      "found": "On 11 April 1902 Caruso recorded ten arias at a Milan hotel; the discs became best sellers.",
+      "suggestion": null,
+      "source": "https://www.ebsco.com/research-starters/history/caruso-records-gramophone-and-typewriter-company"
+    },
+    {
+      "slug": "crazy-blues-record-hit",
+      "verdict": "ok",
+      "field": null,
+      "found": "Released in 1920, it sold about 70,000 to 75,000 copies in a month and showed labels the market of Black record buyers.",
+      "suggestion": null,
+      "source": "https://www.npr.org/2006/11/11/6473116/mamie-smith-and-the-birth-of-the-blues-market"
+    },
+    {
+      "slug": "electrical-recording-adopted",
+      "verdict": "ok",
+      "field": null,
+      "found": "Victor and Columbia began commercial electrical recording with microphones in 1925.",
+      "suggestion": null,
+      "source": "https://adpprod2.library.ucsb.edu/index.php/resources/detail/114"
+    },
+    {
+      "slug": "abbey-road-studios-open",
+      "verdict": "ok",
+      "field": null,
+      "found": "Opened 12 November 1931 with Elgar conducting the LSO; the studios were built in the garden behind a townhouse.",
+      "suggestion": null,
+      "source": "https://www.londonmuseum.org.uk/collections/london-stories/history-abbey-road-studios/"
+    },
+    {
+      "slug": "magnetophon-tape-recorder",
+      "verdict": "ok",
+      "field": null,
+      "found": "AEG showed the Magnetophon K1 at the Berlin Radio Show in August 1935, using cellulose acetate tape, which could be cut and spliced.",
+      "suggestion": null,
+      "source": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    },
+    {
+      "slug": "columbia-lp-record-launch",
+      "verdict": "ok",
+      "field": null,
+      "found": "Columbia introduced the 33 1/3 rpm vinyl microgroove LP in June 1948.",
+      "suggestion": null,
+      "source": "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/"
+    },
+    {
+      "slug": "rca-45-rpm-single",
+      "verdict": "ok",
+      "field": null,
+      "found": "RCA Victor's seven-inch, large-hole 45 was unveiled and put on sale in early 1949.",
+      "suggestion": null,
+      "source": "https://www.cbsnews.com/news/almanac-the-45-rpm-record"
+    },
+    {
+      "slug": "first-uk-singles-chart",
+      "verdict": "ok",
+      "field": null,
+      "found": "NME published the first chart in November 1952, compiled by phoning record shops, with Al Martino at number one.",
+      "suggestion": null,
+      "source": "https://officialcharts.com/who-we-are/history-official-charts"
+    },
+    {
+      "slug": "stereo-records-go-on-sale",
+      "verdict": "ok",
+      "field": null,
+      "found": "The first commercial single-groove stereo LPs reached shops in 1958 (an industry-only disc came in late 1957).",
+      "suggestion": null,
+      "source": "https://theconversation.com/how-stereo-was-first-sold-to-a-skeptical-public-103668"
+    },
+    {
+      "slug": "motown-records-founded",
+      "verdict": "ok",
+      "field": null,
+      "found": "Gordy, a Detroit songwriter, started Tamla (later Motown) in January 1959 with an $800 family loan.",
+      "suggestion": null,
+      "source": "https://www.smithsonianmag.com/smart-news/motown-records-founded-on-this-day-in-1959-broke-racial-barriers-in-pop-music-180985803/"
+    },
+    {
+      "slug": "kool-herc-bronx-party",
+      "verdict": "ok",
+      "field": null,
+      "found": "At his sister's party on 11 August 1973, Herc used two turntables to extend drum breaks; the night is widely called the birth of hip-hop.",
+      "suggestion": null,
+      "source": "https://www.history.com/this-day-in-history/august-11/hip-hop-is-born-at-a-birthday-party-in-the-bronx"
+    },
+    {
+      "slug": "now-thats-what-i-call-music",
+      "verdict": "ok",
+      "field": null,
+      "found": "Released November 1983 by EMI and Virgin as a double album of UK hits, the first of a long series.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Now_That%27s_What_I_Call_Music_(original_UK_album)"
+    },
+    {
+      "slug": "itunes-store-opens",
+      "verdict": "ok",
+      "field": null,
+      "found": "Apple launched the iTunes Music Store on 28 April 2003, at 99 cents a song with major label catalogues.",
+      "suggestion": null,
+      "source": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    }
+  ]
+}
