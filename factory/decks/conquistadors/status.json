@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T06:58:57.354Z",
+  "updated_at": "2026-12-08T07:03:56.108Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -29,10 +29,11 @@
       "sha256": null
     },
     "alvarado-invades-guatemala": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5386c306e57f25947fa852d7baf5c4cf2e93098c613c82996a7870cfb8f68a02",
+      "updated_at": "2026-12-08T07:03:56.108Z"
     },
     "virgin-of-guadalupe-apparitions": {
       "state": "downloaded",
