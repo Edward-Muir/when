@@ -1,0 +1,236 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "treaty-tordesillas",
+      "why": "Same treaty, same year."
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "seville-house-of-trade"
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "ponce-de-leon-settles-puerto-rico"
+    },
+    {
+      "beat": 3,
+      "decision": "reuse",
+      "slug": "balboa-pacific",
+      "why": "Balboa's first sight of the Pacific, same year."
+    },
+    {
+      "beat": 4,
+      "decision": "reuse",
+      "slug": "cortes-meets-aztecs",
+      "why": "Cortés's arrival in Mexico and first encounter with the Aztecs, same year and same expedition."
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "fall-of-tenochtitlan",
+      "why": "Same siege and fall, same year."
+    },
+    {
+      "beat": 6,
+      "decision": "new",
+      "slug": "alvarado-invades-guatemala"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "virgin-of-guadalupe-apparitions"
+    },
+    {
+      "beat": 8,
+      "decision": "reuse",
+      "slug": "inca-conflict-spanish",
+      "why": "Pizarro capturing Atahualpa at Cajamarca, same year."
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "coronado-seeks-cities-of-gold"
+    },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "de-soto-mississippi",
+      "why": "De Soto reaching the Mississippi, same year."
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "orellana-descends-amazon"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "valladolid-debate"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "mapuche-kill-valdivia-tucapel"
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "lope-de-aguirre-defies-king"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "st-augustine-florida-founded"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "vilcabamba-last-inca-stronghold"
+    },
+    {
+      "beat": 17,
+      "decision": "new",
+      "slug": "onate-colonises-new-mexico"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "guaman-poma-chronicle"
+    },
+    {
+      "beat": 19,
+      "decision": "cut",
+      "slug": "piet-heyn-captures-treasure-fleet",
+      "why": "Dutch raid on shipping, weaker on scope than conquest or colonisation (existing card, not used)."
+    },
+    {
+      "beat": 20,
+      "decision": "cut",
+      "why": "A posthumous printing in Spain, weak on scope."
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "england-takes-jamaica"
+    },
+    {
+      "beat": 22,
+      "decision": "cut",
+      "slug": "morgan-sacks-panama-city",
+      "why": "Foreign buccaneer raid, weaker on scope (existing card, not used)."
+    },
+    {
+      "beat": 23,
+      "decision": "reuse",
+      "slug": "pueblo-revolt-spanish-expelled",
+      "why": "Same revolt, starting the same year."
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "itza-maya-kingdom-falls"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "treasure-fleet-wrecked-off-florida"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "alamo-founded-as-mission"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "cartagena-repels-vernon"
+    },
+    {
+      "beat": 28,
+      "decision": "cut",
+      "why": "Brief British occupation, weak on scope."
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "spain-expels-jesuits-americas"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "first-california-mission-san-diego"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "why": "Densest late stretch, and two other California foundations are already in."
+    },
+    {
+      "beat": 32,
+      "decision": "reuse",
+      "slug": "tupac-amaru-ii-rebellion",
+      "why": "Same rebellion, starting the same year."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "los-angeles-pueblo-founded"
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "balmis-vaccine-expedition"
+    },
+    {
+      "beat": 35,
+      "decision": "cut",
+      "slug": "grito-de-dolores",
+      "why": "Independence era: favoured the conquest and colonial period (existing card, not used)."
+    },
+    {
+      "beat": 36,
+      "decision": "cut",
+      "slug": "san-martin-crosses-andes",
+      "why": "Independence era (existing card, not used)."
+    },
+    {
+      "beat": 37,
+      "decision": "cut",
+      "slug": "mexican-independence",
+      "why": "Independence era (existing card, not used)."
+    },
+    {
+      "beat": 38,
+      "decision": "cut",
+      "slug": "battle-of-ayacucho",
+      "why": "Independence era (existing card, not used)."
+    },
+    {
+      "beat": 39,
+      "decision": "cut",
+      "slug": "grito-de-yara",
+      "why": "Independence era (existing card, not used)."
+    },
+    {
+      "beat": 40,
+      "decision": "cut",
+      "slug": "treaty-paris-spain-cedes-colonies",
+      "why": "Independence era and far from the conquest (existing card, not used)."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 3/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1513-1521 (want 3 or fewer in any 10 years)\n  PASS  shared 2 (rise-up)     (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 100 earlier themes:\n        2  rise-up                pueblo-revolt-spanish-expelled, tupac-amaru-ii-rebellion\n        1  face-to-face           cortes-meets-aztecs",
+  "footholds": [
+    "cortes-meets-aztecs",
+    "fall-of-tenochtitlan",
+    "alvarado-invades-guatemala",
+    "coronado-seeks-cities-of-gold",
+    "lope-de-aguirre-defies-king",
+    "vilcabamba-last-inca-stronghold",
+    "england-takes-jamaica"
+  ]
+}
