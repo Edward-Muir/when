@@ -1,0 +1,145 @@
+/*
+ * The depth rig's techniques (/depth-lab). Every rule is scoped under a `data-depth-*` attribute
+ * that only the rig puts on <html>, so in the game this file does nothing.
+ *
+ * The rules they all keep, from the timeline wheel (docs/ui-redesign): a row moves one-for-one
+ * with the finger, and nothing changes size while the board scrolls. The lean is the one
+ * technique that breaks them, and says so.
+ */
+
+/* ── 1. Elevation ──────────────────────────────────────────────────────────────────────────
+   One light, above the screen, and four heights: the board, the cards lying on it, the hand,
+   and the card being carried. No motion at all. `--depth-elev` scales every reach. */
+html[data-depth-elev] {
+  --depth-ink: 0.22;
+  --depth-edge: rgb(255 255 255 / 0.85);
+  --depth-shelf: color-mix(in srgb, var(--color-bg), white 60%);
+}
+/* On the dark page a shadow has almost nothing to darken, so it is near black and the lit edges
+   and the lighter hand do more of the work. */
+html.dark[data-depth-elev] {
+  --depth-ink: 0.85;
+  --depth-edge: rgb(255 255 255 / 0.2);
+  --depth-shelf: color-mix(in srgb, var(--color-bg), white 5%);
+}
+
+/* A card lying on the board: a tight contact shadow, a little ambient under it, and its top
+   edge catching the light. */
+html[data-depth-elev] [data-board-card] {
+  border-top-color: var(--depth-edge);
+  box-shadow:
+    0 calc(var(--depth-elev) * 1px) calc(var(--depth-elev) * 1.5px) rgb(0 0 0 / var(--depth-ink)),
+    0 calc(var(--depth-elev) * 5px) calc(var(--depth-elev) * 10px) calc(var(--depth-elev) * -2px)
+      rgb(0 0 0 / var(--depth-ink));
+}
+
+/* The hand is nearer than the board: a shade lighter, as a nearer surface is under one light,
+   and shading the board's near edge. The tab is part of the same surface. */
+html[data-depth-elev] [data-testid='hand-bar'],
+html[data-depth-elev] [data-testid='hand-bar'] > button > span {
+  background-color: var(--depth-shelf);
+}
+html[data-depth-elev] [data-testid='hand-bar'] {
+  border-top-color: var(--depth-edge);
+  box-shadow:
+    0 calc(var(--depth-elev) * -1px) 0 rgb(0 0 0 / calc(var(--depth-ink) * 0.6)),
+    0 calc(var(--depth-elev) * -12px) calc(var(--depth-elev) * 24px)
+      rgb(0 0 0 / calc(var(--depth-ink) * 0.8));
+}
+
+/* The cards in the hand, each casting on the one behind it. */
+html[data-depth-elev] .hand-grid .w-\[174px\] {
+  border-top-color: var(--depth-edge);
+  box-shadow:
+    0 calc(var(--depth-elev) * 2px) calc(var(--depth-elev) * 4px) rgb(0 0 0 / var(--depth-ink)),
+    0 calc(var(--depth-elev) * 10px) calc(var(--depth-elev) * 22px) calc(var(--depth-elev) * -4px)
+      rgb(0 0 0 / var(--depth-ink));
+}
+
+/* ── 2. Paintings behind glass ─────────────────────────────────────────────────────────────
+   The art sits a little behind its frame: it is `--depth-art` taller than the card each way
+   and drifts that far as the row crosses the board. The frame, the title, the year and the rail
+   do not: they stay with the finger. The scroll-driven animation runs off the main thread;
+   where it is missing, useArtParallaxFallback writes the same transform by hand. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-depth-art] [data-board-card] img.card-art-fade {
+    top: calc(var(--depth-art) * -1);
+    bottom: auto;
+    height: calc(100% + 2 * var(--depth-art));
+  }
+
+  /* The timeline is the card's own crossing of the board, named so the art can use it: an
+     anonymous `view()` on the img would find the card first, since `overflow: hidden` makes the
+     card a scroll container, and never progress. */
+  @supports (animation-timeline: view()) {
+    html[data-depth-art]:not([data-depth-art-js]) [data-board-card] {
+      view-timeline: --depth-row block;
+    }
+    /* Longhands, not the `animation` shorthand: the build's minifier sorts declarations, puts
+       the shorthand after `animation-timeline`, and the shorthand resets it to `auto`. */
+    html[data-depth-art]:not([data-depth-art-js]) [data-board-card] img.card-art-fade {
+      animation-name: depth-art-drift;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: --depth-row;
+    }
+  }
+}
+
+/* From a row entering at the bottom of the board to one leaving at the top. */
+@keyframes depth-art-drift {
+  from {
+    transform: translateY(calc(var(--depth-art) * -1));
+  }
+  to {
+    transform: translateY(var(--depth-art));
+  }
+}
+
+/* ── 3. Lift and set down ──────────────────────────────────────────────────────────────────
+   The carried card is the nearest thing on the screen. Its scale and lean come through
+   DepthTuningContext; this is the shadow, which falls further the higher the card is held.
+   `--depth-carry` is that height in units of the game's own 5% lift. Two layers, like
+   `.dragging-card`, so the two interpolate. */
+html[data-depth-carry] {
+  --depth-carry-ink: 0.45;
+  --depth-land-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.4), 0 0 0 2px transparent;
+}
+html.dark[data-depth-carry] {
+  --depth-carry-ink: 0.9;
+}
+html[data-depth-carry] .dragging-card {
+  box-shadow:
+    0 calc(var(--depth-carry) * 16px) calc(var(--depth-carry) * 26px)
+      calc(var(--depth-carry) * -4px) rgb(0 0 0 / var(--depth-carry-ink)),
+    0 0 0 2px color-mix(in srgb, var(--color-accent) 50%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-depth-carry] .dragging-card {
+    animation: depth-carry-rise 220ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}
+@keyframes depth-carry-rise {
+  from {
+    box-shadow:
+      0 2px 4px 0 rgb(0 0 0 / 0.4),
+      0 0 0 2px transparent;
+  }
+}
+
+/* ── 4. Board leans away ───────────────────────────────────────────────────────────────────
+   The board hinges at the hand's edge and tips back. This one does change the size and speed
+   of the far rows, which is what made the wheel uncomfortable, so by default it lies flat for
+   as long as the board is moving (`data-depth-moving`, set by the rig while it scrolls). */
+html[data-depth-lean] [data-board-scroller] {
+  transform: perspective(900px) rotateX(var(--depth-lean));
+  transform-origin: 50% 100%;
+}
+html[data-depth-lean][data-depth-moving] [data-board-scroller] {
+  transform: perspective(900px) rotateX(0deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-depth-lean] [data-board-scroller] {
+    transition: transform 220ms ease-out;
+  }
+}

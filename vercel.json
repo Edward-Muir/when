@@ -18,6 +18,7 @@
     { "source": "/timeline", "destination": "/index.html" },
     { "source": "/image-qc", "destination": "/index.html" },
     { "source": "/card-reports", "destination": "/index.html" },
-    { "source": "/admin/dedup", "destination": "/index.html" }
+    { "source": "/admin/dedup", "destination": "/index.html" },
+    { "source": "/depth-lab", "destination": "/index.html" }
   ]
 }

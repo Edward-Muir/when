@@ -1,5 +1,12 @@
-import React, { useState } from 'react';
-import { motion, useTransform } from 'framer-motion';
+import React, { useEffect, useState } from 'react';
+import {
+  motion,
+  useMotionValue,
+  useSpring,
+  useTransform,
+  useVelocity,
+  type MotionValue,
+} from 'framer-motion';
 import type { DropAnimation, DropAnimationFunction } from '@dnd-kit/core';
 import { HistoricalEvent } from '../types';
 import type { DragCarry, DragGrab } from '../hooks/useDragAndDrop';
@@ -8,6 +15,7 @@ import { getImageUrl } from '../utils/cloudinaryImage';
 import CategoryIcon from './CategoryIcon';
 import { titleShadowClass } from './CardFace';
 import { LANDSCAPE_CARD } from '../utils/cardSize';
+import { LAND_SHADOW_VAR, SETTLE_MS_VAR, useDepthTuning } from './depthTuning';
 
 /** Tailwind's `sm` breakpoint, where the landscape card grows (see cardSize.ts). */
 const SM_QUERY = '(min-width: 640px)';
@@ -43,6 +51,48 @@ const ROW_CARD_INSET = 108;
 /** Marks the morphing card inside dnd-kit's overlay, for the settle to find. */
 const DRAG_CARD_ATTR = 'data-drag-card';
 
+/** Sideways speed, px/s, at which the carried card reaches its full lean. */
+const LEAN_FULL_SPEED = 1400;
+const LEAN_SPRING = { stiffness: 260, damping: 26, mass: 1 };
+
+/**
+ * The carried card's lean: it trails the finger a little, like a card held by its middle, and
+ * hangs straight again when the finger stops. Only the depth rig asks for one (`maxDeg` is 0 in
+ * the game, see depthTuning.ts), and at 0 nothing listens and the value never leaves 0.
+ */
+function useCarryLean(maxDeg: number): MotionValue<number> {
+  const pointerX = useMotionValue(0);
+  const speed = useVelocity(pointerX);
+  const target = useTransform(speed, (v) =>
+    maxDeg > 0 ? Math.max(-1, Math.min(1, v / LEAN_FULL_SPEED)) * maxDeg : 0
+  );
+  const lean = useSpring(target, LEAN_SPRING);
+
+  useEffect(() => {
+    if (maxDeg <= 0) return undefined;
+    let seen = false;
+    const track = (x: number) => {
+      // The first reading only sets the origin: a jump from 0 would read as a huge speed.
+      if (seen) pointerX.set(x);
+      else pointerX.jump(x);
+      seen = true;
+    };
+    const onPointer = (e: PointerEvent) => track(e.clientX);
+    const onTouch = (e: TouchEvent) => {
+      const t = e.touches[0];
+      if (t) track(t.clientX);
+    };
+    window.addEventListener('pointermove', onPointer, { passive: true });
+    window.addEventListener('touchmove', onTouch, { passive: true });
+    return () => {
+      window.removeEventListener('pointermove', onPointer);
+      window.removeEventListener('touchmove', onTouch);
+    };
+  }, [maxDeg, pointerX]);
+
+  return lean;
+}
+
 interface HandDragOverlayProps {
   event: HistoricalEvent;
   /** Where it was picked up, and `morph`: 0 = the square in the hand, 1 = the landscape row. */
@@ -61,7 +111,7 @@ interface HandDragOverlayProps {
  *    line (`50% 35%`), exactly as a placed row crops it;
  *  - the card's colour slides out to the right, the art's edge fades into it, and the title
  *    crosses from the bottom of the art to the colour;
- *  - the card lifts by 5%.
+ *  - the card lifts by 5% (`DepthTuning.lift`, which only the depth rig changes).
  *
  * At `morph = 1` this is pixel for pixel the landscape `Card`, which is also what the drop
  * ghost shows. One number rather than mount animations because dnd-kit freezes the overlay's
@@ -69,6 +119,8 @@ interface HandDragOverlayProps {
  */
 const HandDragOverlay: React.FC<HandDragOverlayProps> = ({ event, carry }) => {
   const { morph } = carry;
+  const depth = useDepthTuning();
+  const rotate = useCarryLean(depth.lean);
   const grab = carry.grabRef.current;
   const [imageError, setImageError] = useState(false);
   const { w, h } = landscapeSize();
@@ -80,7 +132,7 @@ const HandDragOverlay: React.FC<HandDragOverlayProps> = ({ event, carry }) => {
   const y = useTransform(morph, mix(0, to.top));
   const width = useTransform(morph, mix(from.width, w));
   const height = useTransform(morph, mix(from.height, h));
-  const scale = useTransform(morph, mix(1, 1.05));
+  const scale = useTransform(morph, mix(1, depth.lift));
   const artWidth = useTransform(morph, mix(from.width, w * ART_SHARE));
   // The square's title leaves first and the row's arrives last, so they are never both legible.
   const squareTitle = useTransform(morph, [0, 0.45], [1, 0]);
@@ -94,7 +146,7 @@ const HandDragOverlay: React.FC<HandDragOverlayProps> = ({ event, carry }) => {
     <motion.div
       {...{ [DRAG_CARD_ATTR]: '' }}
       className="dragging-card absolute left-0 top-0 overflow-hidden border border-border bg-surface"
-      style={{ x, y, width, height, scale, ...getEventColorStyle(event) }}
+      style={{ x, y, width, height, scale, rotate, ...getEventColorStyle(event) }}
     >
       <motion.div className="absolute inset-y-0 left-0" style={{ width: artWidth }}>
         {hasImage ? (
@@ -200,13 +252,21 @@ function placedRow(title: string): HTMLElement | null {
  * It aims at where the row's card will rest, read off the row's own box: the card inside is
  * still mid-entrance and its live position is a moving target. If the row is not there (it
  * always should be: the placement commits with the drop), the card just fades.
+ *
+ * The depth rig can stretch the settle and bring the shadow down with the card, through two
+ * custom properties read off the card (depthTuning.ts). Neither is set in the game.
  */
 export const settleOnBoard: DropAnimationFunction = ({ active, dragOverlay }) => {
   const card = dragOverlay.node.querySelector<HTMLElement>(`[${DRAG_CARD_ATTR}]`);
   if (!card) return undefined;
   const event = active.data.current?.event as HistoricalEvent | undefined;
   const row = event ? placedRow(event.friendly_name) : null;
-  const now = new DOMMatrix(getComputedStyle(card).transform);
+  const style = getComputedStyle(card);
+  const now = new DOMMatrix(style.transform);
+  const duration = Number.parseFloat(style.getPropertyValue(SETTLE_MS_VAR)) || SETTLE_MS;
+  const landed = style.getPropertyValue(LAND_SHADOW_VAR).trim();
+  const lifted = landed ? { boxShadow: style.boxShadow } : {};
+  const down = landed ? { boxShadow: landed } : {};
   let dx = 0;
   let dy = 0;
   if (row) {
@@ -220,11 +280,11 @@ export const settleOnBoard: DropAnimationFunction = ({ active, dragOverlay }) =>
   return card
     .animate(
       [
-        { transform: now.toString(), opacity: 1 },
-        { transform: seated, opacity: 1, offset: 0.7 },
-        { transform: seated, opacity: 0 },
+        { transform: now.toString(), opacity: 1, ...lifted },
+        { transform: seated, opacity: 1, offset: 0.7, ...down },
+        { transform: seated, opacity: 0, ...down },
       ],
-      { duration: SETTLE_MS, easing: DROP_EASING, fill: 'forwards' }
+      { duration, easing: DROP_EASING, fill: 'forwards' }
     )
     .finished.then(() => undefined);
 };

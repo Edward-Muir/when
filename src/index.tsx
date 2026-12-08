@@ -17,6 +17,7 @@ import AnimJig from './pages/AnimJig';
 import ReminderPreview from './pages/ReminderPreview';
 import SharePreview from './pages/SharePreview';
 import TimelineLab from './pages/TimelineLab';
+import DepthLab from './pages/DepthLab';
 import AdminDedup from './pages/AdminDedup';
 import reportWebVitals from './reportWebVitals';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
@@ -42,6 +43,9 @@ root.render(
         <Route path="/reminder-preview" element={<ReminderPreview />} />
         <Route path="/share-preview" element={<SharePreview />} />
         <Route path="/timeline-lab" element={<TimelineLab />} />
+        {/* The depth rig. Dev-only by convention like the lab above, but with a vercel.json
+            rewrite so a preview deployment opens it on a phone. */}
+        <Route path="/depth-lab" element={<DepthLab />} />
         {/* Internal duplicate-review jig. Linked from no navigation (dev-only by
             convention); reachable only by typing the URL, including on the deployed
             dev preview, which is a production build. Needs a matching vercel.json rewrite. */}

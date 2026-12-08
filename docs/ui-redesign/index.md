@@ -490,6 +490,74 @@ merged.** The timeline is the flat list, and it scrolls exactly with the finger.
   of every row, and that was the largest cost of a scroll. Write a value to the one element
   that uses it.
 
+## The depth rig (`/depth-lab`)
+
+A second attempt at depth, after the wheel: the board as a surface further away, the hand
+nearer, a placement as a card set down from one onto the other. It is a rig, not a feature:
+nothing here is on in the game, and **no technique has a verdict yet**. Record one here when it
+has been played on a phone, which is the only test that counts (see the wheel, above).
+
+The rules every technique but one keeps, taken from why the wheel failed: **a row moves
+one-for-one with the finger, and nothing changes size while the board scrolls.** Layers that
+scroll at different speeds and a magnified centre row are not in the rig and should not be added
+to it.
+
+- **It hosts a real game**, unlike `/timeline-lab` (a faked drag) and `/anim-jig` (no marker),
+  because the placement is what is being judged. `DepthLab.tsx` runs `useWhenGame` and `Game` as
+  `App` does, on a seeded Custom deck, and seats `?n=` cards before the first turn by moving the
+  deck's opening cards onto the timeline through `enterReview`, which is a plain `setState`.
+  `Game` is not mounted until that is done.
+- **It has a `vercel.json` rewrite**, unlike the other lab rigs, so a branch's preview
+  deployment opens it on a phone.
+- **Settings are URL params** (listed in `src/pages/depthLab/params.ts`):
+  `?fx=elev,art,carry,lean` and a strength each. On a phone the panel is a sheet behind the
+  round button on the right.
+- **How a technique reaches the game.** CSS in `depthLab/depth.css`, scoped under `data-depth-*`
+  attributes that the rig puts on `<html>` and takes off when it unmounts. On the root, because
+  the carried card and the insertion marker are portalled to `body`. The carried card's lift and
+  lean come through `DepthTuningContext` (`src/components/depthTuning.ts`), the same arrangement
+  as `AnimationTuningContext`: the game mounts no provider and reads defaults that a test pins
+  to what it did before. `settleOnBoard` reads two optional custom properties off the card for
+  the settle's length and its landing shadow; unset, it is the 130ms it was.
+
+The four techniques:
+
+1. **Elevation** (`elev`): static. One light and four heights. Placed cards get a contact
+   shadow and a lit top edge, the hand bar is a shade lighter and shades the board's near edge,
+   the hand cards cast on each other. It breaks the "`shadow-sm` throughout" convention below on
+   purpose; that line changes only if this is adopted.
+2. **Paintings behind glass** (`art`): each card's art is a few px taller than its frame and
+   drifts that far as the row crosses the board. The frame, title, year and rail do not.
+3. **Lift and set down** (`carry`): the carried card is held higher (a larger lift, a shadow
+   that falls further, a degree or two of lean with sideways speed) and its shadow closes up
+   as it lands, over a longer settle.
+4. **Board leans away** (`lean`): `perspective() rotateX()` on `[data-board-scroller]`, hinged
+   at the hand. **This one breaks the rules above** (far rows are smaller and slower than the
+   finger), which is the wheel's failure in a milder form, so it lies flat while the board
+   scrolls unless `?flat=0`.
+
+Traps met building it:
+
+- **The build's CSS minifier sorts declarations.** The usual pair, the `animation` shorthand
+  followed by `animation-timeline`, comes out with the shorthand second, and the shorthand
+  resets `animation-timeline` to `auto`, so the animation runs once on the document timeline
+  and sits at its last frame. Seen in a production build; use the longhands.
+- **`overflow: hidden` makes a scroll container**, so an anonymous `view()` timeline on
+  something inside a board card tracks the card, not the board. The card declares a named
+  `view-timeline` and the art uses it.
+- **Black shadows barely show on the dark page.** `--color-bg` is close to black already. The
+  dark theme's depth comes mostly from lit top edges and a lighter hand, with the shadow near
+  opaque; the light theme needs about a quarter of the ink.
+- **An inset shadow on a board card is invisible**: `CardFace` fills the card and paints over
+  it. The lit edge is the card's `border-top-color`.
+- **Scroll-driven animations are Safari 26+ and Chrome 115+.** Elsewhere
+  `useArtParallaxFallback` writes the same transform from script, straight onto each `img`
+  (the wheel's lesson about inherited custom properties). `?artjs=1` forces that path so it
+  can be tested in Chromium.
+- **While a card is held, the marker is on the ghost row, not on the gap the pointer is in**:
+  the ghost opens the gap and its centre is half a row below. A check that compares the marker
+  with the pointer fails by 44px on a correct board.
+
 ## Onboarding hints
 
 The app teaches itself through single-line contextual hints tied to the moment of need,
