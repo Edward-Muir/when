@@ -3,7 +3,7 @@
   "name": "Conquistadors",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T05:15:51.675Z",
-  "updated_at": "2026-12-08T06:39:29.256Z",
+  "updated_at": "2026-12-08T06:42:56.845Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -55,10 +55,11 @@
       "updated_at": "2026-12-08T06:39:29.256Z"
     },
     "valladolid-debate": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "75d49da367da10e0eafb9cce63d19d39bcc5069cb53227d36f3784c1036e3c04",
+      "updated_at": "2026-12-08T06:42:56.845Z"
     },
     "mapuche-kill-valdivia-tucapel": {
       "state": "pending",
