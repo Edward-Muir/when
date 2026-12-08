@@ -1,0 +1,15 @@
+{
+  "slug": "cambrian-explosion",
+  "description": "Painted underwater scene in an oil-painting style. A large armored, segmented creature with two long spiny grasping appendages in front, a pair of stalked eyes, and fin-like flaps along its back and sides glides over the seabed. Trilobites, spiky round creatures and tube-shaped sponges lie on the sand, with shafts of light coming down through dark green water. No text, no frame, no people.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

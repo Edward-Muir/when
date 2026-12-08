@@ -1,0 +1,15 @@
+{
+  "slug": "battle-of-marignano",
+  "description": "A mounted knight in polished plate armour with a white plume on his helmet raises a sword while charging on a white horse. His blue cape and horse caparison are covered in gold fleurs-de-lis. Behind him a crowd of soldiers in red and yellow doublets and plumed hats thrusts long spears toward him, with a smoky orange and grey sky above. Gunmen with muskets stand at the left edge. The painting fills the frame edge to edge with no text, border or signature.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "unsure"
+  },
+  "verdict": "unsure",
+  "reason": "The scene rule requires exactly two arms, two hands and five fingers per hand. The main knight's arms and hands look correct, but at this resolution the hands of the crowded pikemen on the right and in the background are too small and partly hidden to count fingers reliably. An artist or a closer look at the full-size image should confirm the hands."
+}
