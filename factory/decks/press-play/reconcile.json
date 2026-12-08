@@ -1,0 +1,244 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "guido-staff-notation"
+    },
+    {
+      "beat": 1,
+      "decision": "reuse",
+      "slug": "first-printed-music-notation",
+      "why": "Both are Petrucci's printed anthology of part-songs in Venice, same year."
+    },
+    {
+      "beat": 2,
+      "decision": "reuse",
+      "slug": "san-cassiano-opera-house",
+      "why": "Both are Teatro San Cassiano opening to a paying public in Venice, same year."
+    },
+    {
+      "beat": 3,
+      "decision": "cut",
+      "slug": null,
+      "why": "Low fame (1) and little-known; the early timeline already has staff notation, printing and the opera house."
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "comb-music-box-invented"
+    },
+    {
+      "beat": 5,
+      "decision": "spare",
+      "slug": null,
+      "why": "Low fame (1) royalty society; held back to keep the deck on more recognisable beats."
+    },
+    {
+      "beat": 6,
+      "decision": "reuse",
+      "slug": "phonautograph",
+      "why": "Both are Scott's phonautograph tracing sound on paper, same year."
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "royal-albert-hall-opens"
+    },
+    {
+      "beat": 8,
+      "decision": "reuse",
+      "slug": "phonograph-invented",
+      "why": "Both are Edison's phonograph, same year."
+    },
+    {
+      "beat": 9,
+      "decision": "spare",
+      "slug": null,
+      "why": "Low fame (1), in the crowded stretch around the phonograph and gramophone."
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "berliner-gramophone-patent"
+    },
+    {
+      "beat": 11,
+      "decision": "reuse",
+      "slug": "jukebox-invented",
+      "why": "Both are the coin-operated listening-tube phonograph in a San Francisco saloon, same year."
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "first-promenade-concert",
+      "why": "Both are Henry Wood's first Proms season, same year."
+    },
+    {
+      "beat": 13,
+      "decision": "spare",
+      "slug": null,
+      "why": "A label founding in the densest early cluster, less famous than Caruso nearby."
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "caruso-milan-hotel-recording"
+    },
+    {
+      "beat": 15,
+      "decision": "spare",
+      "slug": null,
+      "why": "Low fame (1) format tweak in a stretch already well covered."
+    },
+    {
+      "beat": 16,
+      "decision": "spare",
+      "slug": null,
+      "why": "Low fame (1); Crazy Blues was preferred for the gap before electrical recording."
+    },
+    {
+      "beat": 17,
+      "decision": "new",
+      "slug": "crazy-blues-record-hit"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "electrical-recording-adopted"
+    },
+    {
+      "beat": 19,
+      "decision": "cut",
+      "slug": null,
+      "why": "Second jukebox card would nearly repeat the reused coin-slot player."
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "abbey-road-studios-open"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "magnetophon-tape-recorder"
+    },
+    {
+      "beat": 22,
+      "decision": "spare",
+      "slug": null,
+      "why": "Less central than the neighbouring recording-technology beats."
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "columbia-lp-record-launch"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "rca-45-rpm-single"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "first-uk-singles-chart"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "stereo-records-go-on-sale"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "motown-records-founded"
+    },
+    {
+      "beat": 28,
+      "decision": "reuse",
+      "slug": "compact-cassette",
+      "why": "Both are Philips introducing the compact cassette, same year."
+    },
+    {
+      "beat": 29,
+      "decision": "reuse",
+      "slug": "woodstock",
+      "why": "Both are the Woodstock festival, same year."
+    },
+    {
+      "beat": 30,
+      "decision": "spare",
+      "slug": null,
+      "why": "Falls a year after Woodstock, in a crowded decade, and would add a second festival."
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "kool-herc-bronx-party"
+    },
+    {
+      "beat": 32,
+      "decision": "reuse",
+      "slug": "compact-disc-invented",
+      "why": "The card is Philips and Sony launching the compact disc, the same on-sale event and year."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "now-thats-what-i-call-music"
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "live-aid",
+      "why": "Both are the Live Aid concerts, same year."
+    },
+    {
+      "beat": 35,
+      "decision": "spare",
+      "slug": null,
+      "why": "Minor format sitting next to the MP3 in a well-covered stretch."
+    },
+    {
+      "beat": 36,
+      "decision": "reuse",
+      "slug": "mp3-audio-format",
+      "why": "Both are the MP3 audio format being released as a standard, same year."
+    },
+    {
+      "beat": 37,
+      "decision": "reuse",
+      "slug": "napster-launched",
+      "why": "Both are Napster launching, same year."
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "itunes-store-opens"
+    },
+    {
+      "beat": 39,
+      "decision": "reuse",
+      "slug": "spotify-launched",
+      "why": "Both are Spotify launching, same year."
+    },
+    {
+      "beat": 40,
+      "decision": "cut",
+      "slug": null,
+      "why": "Weakest streaming beat: Spotify already covers it and it adds a second Apple card."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1887-1895 (want 3 or fewer in any 10 years)\n  PASS  shared 3 (crowd-roars) (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 101 earlier themes:\n        3  crowd-roars            first-promenade-concert, woodstock, live-aid\n        1  on-stage               san-cassiano-opera-house",
+  "footholds": [
+    "guido-staff-notation",
+    "royal-albert-hall-opens",
+    "phonograph-invented",
+    "motown-records-founded",
+    "live-aid",
+    "itunes-store-opens",
+    "spotify-launched"
+  ]
+}
