@@ -1,0 +1,26 @@
+{
+  "id": "conquistadors",
+  "name": "Conquistadors",
+  "scope": "Yes if it is part of the Spanish conquest or colonisation of the Americas",
+  "boundary": "Conquistadors: Spain in the Americas; Columbus's crossing goes to Landfall!, the civilisations before it to Before Columbus, cities still capitals today to Capitals Founded, silver rushes to Strike It Rich.",
+  "neighbours": ["before-columbus", "founding-cities", "strike-it-rich"],
+  "grid": {
+    "categories": ["warfare", "empires", "migration"],
+    "eras": ["earlyModern"],
+    "regions": ["South America", "North America"]
+  },
+  "example_beats": [
+    "Coronado hunts the Seven Cities of Gold (1540)",
+    "Balboa sights the Pacific (1513)",
+    "Cortes lands in Mexico (1519)",
+    "Tenochtitlan falls (1521)",
+    "Pizarro captures Atahualpa (1532)",
+    "De Soto reaches the Mississippi (1541)",
+    "Orellana descends the Amazon (1542)",
+    "Valladolid debate on the Indians (1550)",
+    "St Augustine founded in Florida (1565)",
+    "Last Inca ruler Tupac Amaru executed (1572)"
+  ],
+  "appeal": 2,
+  "status": "queued"
+}
