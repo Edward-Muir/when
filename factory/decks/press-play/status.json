@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T03:10:36.821Z",
+  "updated_at": "2026-12-09T03:14:10.170Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-09T03:10:36.821Z"
     },
     "first-uk-singles-chart": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "05137f01ce8b980212bb4ed23964d54ab50d506fe285a991b19839f71e33eff0",
+      "updated_at": "2026-12-09T03:14:10.170Z"
     },
     "stereo-records-go-on-sale": {
       "state": "pending",
