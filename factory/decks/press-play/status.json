@@ -1,21 +1,26 @@
 {
   "deck": "press-play",
   "name": "Press Play",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-08T23:14:21.248Z",
+  "updated_at": "2026-12-09T01:10:26.156Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-08T23:14:21.248Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-09T01:10:26.156Z"
     }
   ],
   "slugs": {
     "guido-staff-notation": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c04e381bafe1f0b72751efc79779e4a1bb2afb5827fbcd2ed2fe4a82668fc36c",
+      "updated_at": "2026-12-09T01:10:26.156Z"
     },
     "comb-music-box-invented": {
       "state": "pending",
