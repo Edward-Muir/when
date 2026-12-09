@@ -1,0 +1,15 @@
+{
+  "slug": "itunes-store-opens",
+  "description": "An oil-style painting of a young man in a dark sweater, wearing white earphones, seated at a beige CRT computer. His hand rests on a corded mouse, and his gaze is fixed on the screen, which shows a grid of small painted thumbnails. Behind him are shelves of CDs or boxed media. The image has no visible frame and no legible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
