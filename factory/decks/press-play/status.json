@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T01:43:14.697Z",
+  "updated_at": "2026-12-09T02:07:09.494Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "guido-staff-notation": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c04e381bafe1f0b72751efc79779e4a1bb2afb5827fbcd2ed2fe4a82668fc36c",
-      "updated_at": "2026-12-09T01:10:26.156Z"
+      "updated_at": "2026-12-09T02:07:09.218Z"
     },
     "comb-music-box-invented": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d489002e99bae5d3e21881f3eaf89ed621f57dd34a1ea69ebcecf4d47607663d",
-      "updated_at": "2026-12-09T01:13:59.656Z"
+      "updated_at": "2026-12-09T02:07:09.251Z"
     },
     "royal-albert-hall-opens": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "374dd6a2ad04073d7877387a2b9c72054d98b3aef57b72f400acea225fd38ec8",
-      "updated_at": "2026-12-09T01:17:39.443Z"
+      "updated_at": "2026-12-09T02:07:09.282Z"
     },
     "berliner-gramophone-patent": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "817aaca83be59df0781c0cee04ae3f611fae3a62d3010d49b83d84e9ab9a557a",
-      "updated_at": "2026-12-09T01:21:18.218Z"
+      "updated_at": "2026-12-09T02:07:09.313Z"
     },
     "caruso-milan-hotel-recording": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "26bf8be803d3c47526dce2242e8f5ca9c993e2685a819e6b61f094dfee5b041b",
-      "updated_at": "2026-12-09T01:24:57.338Z"
+      "updated_at": "2026-12-09T02:07:09.343Z"
     },
     "crazy-blues-record-hit": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5b9f0a86a68d7c4dc1a64c9f42bfa847fbe5ddfcaebfbd0cf072aa881c354b90",
-      "updated_at": "2026-12-09T01:28:37.380Z"
+      "updated_at": "2026-12-09T02:07:09.373Z"
     },
     "electrical-recording-adopted": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "846e93344efdad71a8e2334f7f6ac2b538abe596a4980d4db4587a7b84d106df",
-      "updated_at": "2026-12-09T01:32:17.918Z"
+      "updated_at": "2026-12-09T02:07:09.403Z"
     },
     "abbey-road-studios-open": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1fb611ecb3d8e7a7ad43c41b30fd4830386c0babf6f8d3e8d3e7c5c8fa2b237c",
-      "updated_at": "2026-12-09T01:35:56.032Z"
+      "updated_at": "2026-12-09T02:07:09.433Z"
     },
     "magnetophon-tape-recorder": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0b46b6edcf9b36c01c3b0913409aedf8920c6bd0c7f321b4a274d5e8ed26ba5d",
-      "updated_at": "2026-12-09T01:39:35.738Z"
+      "updated_at": "2026-12-09T02:07:09.464Z"
     },
     "columbia-lp-record-launch": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "37a2d34e05607c1ca94cd8c01aedc8f101aa2d3e94e85d01d459a9c51ff24085",
-      "updated_at": "2026-12-09T01:43:14.697Z"
+      "updated_at": "2026-12-09T02:07:09.494Z"
     },
     "rca-45-rpm-single": {
       "state": "pending",

@@ -1,0 +1,15 @@
+{
+  "slug": "magnetophon-tape-recorder",
+  "description": "A dim, oil-painting style interior. A man in glasses, white shirt and waistcoat leans over a boxy dark suitcase-like machine with two open brown tape reels on a silver plate, threading a thin ribbon between them. Four onlookers crowd around: one in a fedora, one in a suit and tie, a woman at the right edge and a figure at the left edge. A hanging lamp glows above. No visible text, frame or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
