@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T01:28:37.380Z",
+  "updated_at": "2026-12-09T01:32:17.918Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-12-09T01:28:37.380Z"
     },
     "electrical-recording-adopted": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "846e93344efdad71a8e2334f7f6ac2b538abe596a4980d4db4587a7b84d106df",
+      "updated_at": "2026-12-09T01:32:17.918Z"
     },
     "abbey-road-studios-open": {
       "state": "pending",
