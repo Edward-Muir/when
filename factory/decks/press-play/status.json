@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T03:17:49.202Z",
+  "updated_at": "2026-12-09T03:21:28.498Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,10 +107,11 @@
       "updated_at": "2026-12-09T03:17:49.202Z"
     },
     "motown-records-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a701727446bd0931d3e80e2e00aeb84553274feb4c4f087745a456541fa55910",
+      "updated_at": "2026-12-09T03:21:28.498Z"
     },
     "kool-herc-bronx-party": {
       "state": "pending",
