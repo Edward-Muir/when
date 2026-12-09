@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T01:39:35.738Z",
+  "updated_at": "2026-12-09T01:43:14.697Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-09T01:39:35.738Z"
     },
     "columbia-lp-record-launch": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "37a2d34e05607c1ca94cd8c01aedc8f101aa2d3e94e85d01d459a9c51ff24085",
+      "updated_at": "2026-12-09T01:43:14.697Z"
     },
     "rca-45-rpm-single": {
       "state": "pending",
