@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T01:32:17.918Z",
+  "updated_at": "2026-12-09T01:35:56.032Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-09T01:32:17.918Z"
     },
     "abbey-road-studios-open": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1fb611ecb3d8e7a7ad43c41b30fd4830386c0babf6f8d3e8d3e7c5c8fa2b237c",
+      "updated_at": "2026-12-09T01:35:56.032Z"
     },
     "magnetophon-tape-recorder": {
       "state": "pending",
