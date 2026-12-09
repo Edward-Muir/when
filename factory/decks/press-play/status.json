@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T03:29:05.637Z",
+  "updated_at": "2026-12-09T03:32:37.254Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-12-09T03:29:05.637Z"
     },
     "now-thats-what-i-call-music": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "346b6bbad11c8847bc754633cc9ca30cd742e901d236b79dba1b95efc381e216",
+      "updated_at": "2026-12-09T03:32:37.254Z"
     },
     "itunes-store-opens": {
       "state": "pending",
