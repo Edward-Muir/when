@@ -1,9 +1,9 @@
 {
   "deck": "press-play",
   "name": "Press Play",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T04:07:24.318Z",
+  "updated_at": "2026-12-09T06:07:07.251Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-12-09T04:07:24.318Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-09T06:07:07.251Z"
     }
   ],
   "slugs": {
