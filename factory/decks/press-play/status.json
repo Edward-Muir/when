@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T03:21:28.498Z",
+  "updated_at": "2026-12-09T03:29:05.637Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-09T03:21:28.498Z"
     },
     "kool-herc-bronx-party": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5263dd02ba28cad7f751b14bcac24bffd58f54cc1800d4143c4981c3e1ddf051",
+      "updated_at": "2026-12-09T03:29:05.637Z"
     },
     "now-thats-what-i-call-music": {
       "state": "pending",
