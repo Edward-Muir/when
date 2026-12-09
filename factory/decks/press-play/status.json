@@ -3,7 +3,7 @@
   "name": "Press Play",
   "stage": "art-in-progress",
   "created_at": "2026-12-08T23:14:21.248Z",
-  "updated_at": "2026-12-09T03:14:10.170Z",
+  "updated_at": "2026-12-09T03:17:49.202Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-09T03:14:10.170Z"
     },
     "stereo-records-go-on-sale": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8f26dd11eb9f98ebac4541399aa2f940803a70f39c356829dff8c8ce059a186e",
+      "updated_at": "2026-12-09T03:17:49.202Z"
     },
     "motown-records-founded": {
       "state": "pending",
