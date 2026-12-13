@@ -1,0 +1,23 @@
+{
+  "aristotle-writes-politics": {"recognition": "medium", "inferability": "high", "anchors": ["Alexander the Great", "Aristotle"], "why": "Aristotle and Alexander the Great place it firmly in ancient Greece"},
+  "cicero-on-the-republic": {"recognition": "low", "inferability": "high", "anchors": ["Roman"], "why": "the work is little known, but a Roman orator places it in antiquity"},
+  "augustine-city-of-god": {"recognition": "medium", "inferability": "high", "anchors": ["sack of Rome", "Christians", "Augustine"], "why": "the sack of Rome anchors it to late antiquity"},
+  "al-farabi-virtuous-city": {"recognition": "very-low", "inferability": "medium", "anchors": ["Islamic world"], "why": "a philosopher of the Islamic world suggests the medieval period, though only broadly"},
+  "nizam-al-mulk-book-of-government": {"recognition": "very-low", "inferability": "medium", "anchors": ["Seljuk sultans"], "why": "sultans and a chief minister suggest medieval times, but few can date the Seljuks"},
+  "marsilius-defender-of-peace": {"recognition": "very-low", "inferability": "medium", "anchors": ["Padua", "church and state"], "why": "church rule over the state points broadly to the late medieval or early modern era"},
+  "ibn-khaldun-muqaddimah": {"recognition": "low", "inferability": "medium", "anchors": ["dynasties", "North African scholar"], "why": "talk of dynasties suggests a pre-modern scholar without fixing the era closely"},
+  "machiavelli-prince-printed": {"recognition": "high", "inferability": "high", "anchors": ["Machiavelli", "Florentine", "printing press"], "why": "The Prince, Florence and the press place it in the Renaissance"},
+  "bodin-six-books-commonwealth": {"recognition": "very-low", "inferability": "medium", "anchors": ["French jurist", "sovereignty"], "why": "ideas of the state and sovereignty suggest the early modern era, but loosely"},
+  "milton-areopagitica": {"recognition": "low", "inferability": "high", "anchors": ["Paradise Lost", "printing licence"], "why": "the poet of Paradise Lost and printing licences place it in the seventeenth century"},
+  "swift-modest-proposal": {"recognition": "medium", "inferability": "medium", "anchors": ["Jonathan Swift", "Irish poor"], "why": "Swift's name and satire narrow it to a broad early modern era"},
+  "paine-common-sense": {"recognition": "medium", "inferability": "high", "anchors": ["American colonists", "king"], "why": "colonists breaking with their king means the American Revolution"},
+  "federalist-essays-begin": {"recognition": "medium", "inferability": "high", "anchors": ["Hamilton", "US Constitution"], "why": "the proposed US Constitution fixes it to the founding era"},
+  "tocqueville-democracy-in-america": {"recognition": "medium", "inferability": "medium", "anchors": ["United States", "French aristocrat"], "why": "a French aristocrat touring the United States suggests roughly the late eighteenth or nineteenth century"},
+  "thoreau-civil-disobedience-essay": {"recognition": "low", "inferability": "medium", "anchors": ["American writer"], "why": "an American writer jailed over tax only narrows it to the history of the United States"},
+  "du-bois-souls-of-black-folk": {"recognition": "low", "inferability": "medium", "anchors": ["W. E. B. Du Bois", "colour line"], "why": "the colour line and Du Bois suggest the decades after American slavery"},
+  "keynes-economic-consequences-peace": {"recognition": "low", "inferability": "high", "anchors": ["German reparations", "Keynes"], "why": "German reparations place it just after the First World War"},
+  "hayek-road-to-serfdom": {"recognition": "low", "inferability": "medium", "anchors": ["central planning"], "why": "central planning of the economy points to the twentieth century"},
+  "arendt-origins-totalitarianism": {"recognition": "low", "inferability": "high", "anchors": ["Nazi Germany"], "why": "a refugee from Nazi Germany places it in the mid twentieth century"},
+  "friedan-feminine-mystique": {"recognition": "medium", "inferability": "medium", "anchors": ["American women", "home"], "why": "discontent with domestic roles suggests the modern feminist era"},
+  "havel-power-of-the-powerless": {"recognition": "very-low", "inferability": "high", "anchors": ["communism", "Czech dissident"], "why": "a dissident under communism places it in the Cold War"}
+}
