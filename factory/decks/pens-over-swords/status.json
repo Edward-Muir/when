@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:40:25.605Z",
+  "updated_at": "2026-12-13T11:44:30.440Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -78,10 +78,11 @@
       "updated_at": "2026-12-13T11:40:25.605Z"
     },
     "milton-areopagitica": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "bfbae93da27c2c0b0641958cabf1e37b7e37281327934ba7fcdc03ca5defbc11",
+      "updated_at": "2026-12-13T11:44:30.440Z"
     },
     "swift-modest-proposal": {
       "state": "pending",
