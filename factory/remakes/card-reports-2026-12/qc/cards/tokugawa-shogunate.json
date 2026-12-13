@@ -1,0 +1,12 @@
+{
+  "slug": "tokugawa-shogunate",
+  "friendly_name": "Tokugawa Shogunate Begins",
+  "description": "The Tokugawa clan unified Japan and began 250 years of isolation and peace.",
+  "year": 1603,
+  "scene": "In a gilded castle hall with painted pine screens, a stout, elderly warlord in black court robes and a tall black lacquered cap sits on a raised tatami dais as a kneeling imperial envoy presents a closed scroll on a lacquer stand, rows of samurai retainers bowing low on either side.",
+  "is_birth_card": false,
+  "warnings": [
+    "the scroll is closed, with no writing visible",
+    "every figure has exactly two arms and two hands, five fingers per hand: fail on any extra or missing hand, arm or finger"
+  ]
+}
