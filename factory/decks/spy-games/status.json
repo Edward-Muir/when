@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:30:13.517Z",
+  "updated_at": "2026-12-13T19:39:17.241Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -64,10 +64,11 @@
       "sha256": null
     },
     "benedict-arnold-plot-exposed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "99ab58fcb6bafe10fe0a49db990812e91337fb3136f17c751546b07f0d050f9b",
+      "updated_at": "2026-12-13T19:39:17.241Z"
     },
     "robert-fortune-tea-mission": {
       "state": "pending",
