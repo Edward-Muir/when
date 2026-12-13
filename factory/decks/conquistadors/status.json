@@ -1,0 +1,185 @@
+{
+  "deck": "conquistadors",
+  "name": "Conquistadors",
+  "stage": "pr-open",
+  "created_at": "2026-12-08T05:15:51.675Z",
+  "updated_at": "2026-12-13T09:17:23.512Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-08T05:15:51.675Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-08T06:13:29.723Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-08T21:06:57.369Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-08T22:07:05.498Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-13T09:17:23.512Z"
+    }
+  ],
+  "slugs": {
+    "seville-house-of-trade": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6d86edca6e833f770ccd3b1e7d0d5b4c9b5be0ba02943a385f17c613f0faff04",
+      "updated_at": "2026-12-08T07:17:51.175Z"
+    },
+    "ponce-de-leon-settles-puerto-rico": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b2453a71584cea5400517f4cd4027ccddd2da19fb5284d5ee722376f434c9a73",
+      "updated_at": "2026-12-08T09:07:15.576Z"
+    },
+    "alvarado-invades-guatemala": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5386c306e57f25947fa852d7baf5c4cf2e93098c613c82996a7870cfb8f68a02",
+      "updated_at": "2026-12-08T07:17:51.207Z"
+    },
+    "virgin-of-guadalupe-apparitions": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1ba59a70d006c5abf5ffd17b976bee49e6297ae37d0d9e19c87af67e724feddb",
+      "updated_at": "2026-12-08T07:17:51.236Z"
+    },
+    "coronado-seeks-cities-of-gold": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "866c5a47932eedee7f173c629045d9f8d5c85a807ad31b33d407087c9d7c0010",
+      "updated_at": "2026-12-08T09:07:15.606Z"
+    },
+    "orellana-descends-amazon": {
+      "state": "qc-pass",
+      "attempts": 2,
+      "reason": null,
+      "sha256": "6ff5edf2dda55c4b865aeb18887e4633b2e4c34fbdc3dff2b50918f52ebe3764",
+      "updated_at": "2026-12-08T09:07:15.637Z"
+    },
+    "valladolid-debate": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "75d49da367da10e0eafb9cce63d19d39bcc5069cb53227d36f3784c1036e3c04",
+      "updated_at": "2026-12-08T07:17:51.298Z"
+    },
+    "mapuche-kill-valdivia-tucapel": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "361a549ee2ca3ae40c2ca0e5b22ea8d851d8255c9935224be3c861e388e2bfb2",
+      "updated_at": "2026-12-08T12:07:03.875Z"
+    },
+    "lope-de-aguirre-defies-king": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b03c9a66e8bead70dcb96b28a5f1e63f2c9998b2690eca5fc7ffd8bf195c0397",
+      "updated_at": "2026-12-08T07:17:51.330Z"
+    },
+    "st-augustine-florida-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "747ec5bb48c40020775d343f1476567616cdc5bbc9e3b8b4cdfc866615ae7c3e",
+      "updated_at": "2026-12-08T07:17:51.360Z"
+    },
+    "vilcabamba-last-inca-stronghold": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b7a603469b0ec9f9897691b645c4bee0acf1798609db9a47223b493e0f66f2e3",
+      "updated_at": "2026-12-08T12:07:03.907Z"
+    },
+    "onate-colonises-new-mexico": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "17379fad35e6ce90aa2d6795f87ad41fbd320fa62476eef6d40e87be0953af01",
+      "updated_at": "2026-12-08T09:07:15.667Z"
+    },
+    "guaman-poma-chronicle": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "feca0795553dc0b2b3345ede092a180bce658067d908f71556af6b166df0e794",
+      "updated_at": "2026-12-08T09:07:15.699Z"
+    },
+    "england-takes-jamaica": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "55ec99bf6a734bf7888769e6bd5a5bd9d54016ac5493602302d5ac847dd11816",
+      "updated_at": "2026-12-08T09:07:15.732Z"
+    },
+    "itza-maya-kingdom-falls": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "050a5d1ca5d880b6aab7b1c72199f53b23ca768ba53e5bb1552237b91ca3caa4",
+      "updated_at": "2026-12-08T09:07:15.761Z"
+    },
+    "treasure-fleet-wrecked-off-florida": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c722741233464d0230976fb69e2d1536d8b8719058efa7c9ae3cbc07cb54466f",
+      "updated_at": "2026-12-08T09:07:15.791Z"
+    },
+    "alamo-founded-as-mission": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "33f57f5c935ff12ac5b012a74b2c1ba8866ddbfc72645a4cd60d8a01839d4d25",
+      "updated_at": "2026-12-08T21:06:57.369Z"
+    },
+    "cartagena-repels-vernon": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "354bb22cc3ae005e9afbe373262b42d664eb8a02d7f69541791f3071629b8784",
+      "updated_at": "2026-12-08T12:07:03.937Z"
+    },
+    "spain-expels-jesuits-americas": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0912d54dc13d9c471be0f97534d97b50b087107a11e82beda50be8c26179153c",
+      "updated_at": "2026-12-08T12:07:03.968Z"
+    },
+    "first-california-mission-san-diego": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9f9eb37fca947772f03218b3fbc75b209343be6d8486a3cd5f02578b3785b284",
+      "updated_at": "2026-12-08T12:07:03.998Z"
+    },
+    "los-angeles-pueblo-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "56ee3e746ead76f1fa6685138e6c449765e7df40bdf2ed8b2c2d08c969ea9ae6",
+      "updated_at": "2026-12-08T12:07:04.029Z"
+    },
+    "balmis-vaccine-expedition": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ade03a4d191cae3625ab6956ef7e1a7185c056703474c7ac9ee8b8aa0ecc9d54",
+      "updated_at": "2026-12-08T12:07:04.059Z"
+    }
+  }
+}
