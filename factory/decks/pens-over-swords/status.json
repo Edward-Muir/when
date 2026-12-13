@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T13:21:00.811Z",
+  "updated_at": "2026-12-13T13:24:21.319Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -113,10 +113,11 @@
       "updated_at": "2026-12-13T13:21:00.811Z"
     },
     "thoreau-civil-disobedience-essay": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5924de0ad4a2bfa4b79d9f18471d062814b64c487c1d0713650ddca3b2b9013f",
+      "updated_at": "2026-12-13T13:24:21.319Z"
     },
     "du-bois-souls-of-black-folk": {
       "state": "pending",
