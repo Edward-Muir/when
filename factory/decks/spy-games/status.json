@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T21:29:17.313Z",
+  "updated_at": "2026-12-13T21:32:37.788Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-13T21:29:17.313Z"
     },
     "kgb-established": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "466d8e74f144cbdd79b1f13cf6b996566c3784ad1c12181ccbf54e7ef0595278",
+      "updated_at": "2026-12-13T21:32:37.788Z"
     },
     "kim-philby-flees-to-moscow": {
       "state": "pending",
