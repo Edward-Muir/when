@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:28:03.057Z",
+  "updated_at": "2026-12-13T11:31:52.364Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -57,10 +57,11 @@
       "updated_at": "2026-12-13T11:28:03.057Z"
     },
     "ibn-khaldun-muqaddimah": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7c5972da26f398b70249e3d8207545fea699364555f27de466ade51b2e065a8b",
+      "updated_at": "2026-12-13T11:31:52.364Z"
     },
     "machiavelli-prince-printed": {
       "state": "pending",
