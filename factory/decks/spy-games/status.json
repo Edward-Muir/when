@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:43:05.216Z",
+  "updated_at": "2026-12-13T19:46:52.848Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -78,10 +78,11 @@
       "updated_at": "2026-12-13T19:43:05.216Z"
     },
     "tubman-combahee-river-raid": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "de4933b67bbd539130ba64b6c820dfe1385b73bb42d7fd85c02ac27a2e36e172",
+      "updated_at": "2026-12-13T19:46:52.848Z"
     },
     "secret-service-bureau-founded": {
       "state": "pending",
