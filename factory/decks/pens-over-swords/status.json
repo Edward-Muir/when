@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:44:30.440Z",
+  "updated_at": "2026-12-13T11:48:35.356Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-13T11:10:03.919Z"
     },
     "cicero-on-the-republic": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "070379ed6088d585a053e3a7ff871f4ca08123f7c55d240e1bcd82ed189cfb7e",
+      "updated_at": "2026-12-13T11:48:35.356Z"
     },
     "augustine-city-of-god": {
       "state": "downloaded",
