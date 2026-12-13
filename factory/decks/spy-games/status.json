@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:18:40.146Z",
+  "updated_at": "2026-12-13T19:22:31.236Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-13T19:18:40.146Z"
     },
     "defoe-spies-in-edinburgh": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "6d1df49d1e3b261c065be1e90adf252f3957d825c41561f8f844b78df0483a2b",
+      "updated_at": "2026-12-13T19:22:31.236Z"
     },
     "chevalier-deon-russia-mission": {
       "state": "pending",
