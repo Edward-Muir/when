@@ -1,0 +1,15 @@
+{
+  "slug": "berliner-gramophone-patent",
+  "description": "A realistic oil-style painting of a dark-haired man with a moustache, in a white shirt and waistcoat, bent over a workbench in a dim workshop. He is turning or adjusting a small brass horn on an arm above a flat metal disc on a wooden base, with a crank and gears beside it. A lit oil lamp, glass bottles, tools and a cup of implements sit on the shelves and bench behind. No text, frame or border is visible, and nothing is violent.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,19 @@
+{
+  "guido-staff-notation": {"recognition": "low", "inferability": "medium", "anchors": ["monk"], "why": "an Italian monk devising notation points broadly to the medieval or Renaissance period"},
+  "comb-music-box-invented": {"recognition": "very-low", "inferability": "medium", "anchors": ["Geneva watchmaker", "steel teeth"], "why": "watchmaking and fine steel mechanisms suggest the 18th or 19th century"},
+  "royal-albert-hall-opens": {"recognition": "medium", "inferability": "high", "anchors": ["Royal Albert Hall", "queen's husband"], "why": "a memorial to Prince Albert places it firmly in the Victorian era"},
+  "berliner-gramophone-patent": {"recognition": "low", "inferability": "high", "anchors": ["recording cylinder", "Gramophone"], "why": "the shift from cylinder to disc is a clear late 19th century technology marker"},
+  "caruso-milan-hotel-recording": {"recognition": "very-low", "inferability": "high", "anchors": ["Caruso", "recording horn", "discs"], "why": "horn recording and early discs place it around the turn of the 20th century"},
+  "crazy-blues-record-hit": {"recognition": "low", "inferability": "high", "anchors": ["blues", "record companies"], "why": "an early blues record opening the Black market points to the early 20th century"},
+  "electrical-recording-adopted": {"recognition": "low", "inferability": "high", "anchors": ["microphones", "recording horns"], "why": "the move from horns to microphones is an early 20th century technology marker"},
+  "abbey-road-studios-open": {"recognition": "medium", "inferability": "high", "anchors": ["Elgar", "recording complex"], "why": "Elgar conducting at a recording studio places it in the interwar period"},
+  "magnetophon-tape-recorder": {"recognition": "very-low", "inferability": "high", "anchors": ["tape recorder", "coated plastic"], "why": "early magnetic tape on plastic is a mid 20th century technology"},
+  "columbia-lp-record-launch": {"recognition": "low", "inferability": "high", "anchors": ["LP", "vinyl"], "why": "the arrival of vinyl LPs anchors it to the mid 20th century"},
+  "rca-45-rpm-single": {"recognition": "low", "inferability": "high", "anchors": ["45 RPM", "RCA Victor", "vinyl single"], "why": "the 45 single is a clear mid 20th century format"},
+  "first-uk-singles-chart": {"recognition": "low", "inferability": "high", "anchors": ["singles chart", "record shops", "Al Martino"], "why": "record shops and a first singles chart point to the mid 20th century"},
+  "stereo-records-go-on-sale": {"recognition": "low", "inferability": "high", "anchors": ["stereo", "records"], "why": "the introduction of stereo discs sits in the mid 20th century"},
+  "motown-records-founded": {"recognition": "medium", "inferability": "high", "anchors": ["Motown", "Berry Gordy", "soul"], "why": "Motown and soul are strongly tied to the mid 20th century"},
+  "kool-herc-bronx-party": {"recognition": "low", "inferability": "high", "anchors": ["hip-hop", "turntables", "DJ"], "why": "the birth of hip-hop is clearly late 20th century"},
+  "now-thats-what-i-call-music": {"recognition": "medium", "inferability": "high", "anchors": ["compilation album", "chart hits"], "why": "a double album compilation of chart hits is late 20th century"},
+  "itunes-store-opens": {"recognition": "medium", "inferability": "high", "anchors": ["Apple", "iTunes", "download"], "why": "legal music downloads are an internet-era marker"}
+}
