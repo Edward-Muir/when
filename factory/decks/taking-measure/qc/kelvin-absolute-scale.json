@@ -1,0 +1,15 @@
+{
+  "slug": "kelvin-absolute-scale",
+  "description": "A man in a 19th-century waistcoat and cravat, with brown hair and sideburns, studies a long glass tube held up in his right hand. He is in a dim vaulted stone cellar lab. Brass stands and glass apparatus surround him. A glass flask on the left is covered in frost and icicles, and a small flame burns under a second glass flask on a brass burner in front. The painting fills the frame edge to edge, with no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

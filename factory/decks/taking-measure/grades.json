@@ -1,0 +1,140 @@
+{
+  "ur-nammu-standard-weights": {
+    "recognition": "very-low",
+    "inferability": "high",
+    "anchors": ["Sumerian"],
+    "why": "only experts know the decree, but 'Sumerian king' places it in early antiquity"
+  },
+  "assyrian-bronze-lion-weights": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["Assyrian"],
+    "why": "specialised museum knowledge, but Assyrian kings anchor it to the ancient Near East"
+  },
+  "hipparchus-star-magnitudes": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["Greek astronomer", "Hipparchus"],
+    "why": "specialist astronomy history, but 'Greek astronomer' places it in classical antiquity"
+  },
+  "wang-mang-bronze-measure": {
+    "recognition": "very-low",
+    "inferability": "low",
+    "anchors": ["Chinese usurper", "bronze vessel"],
+    "why": "China had usurpers in many centuries and the bronze vessel only loosely suggests an early date"
+  },
+  "charlemagne-new-pound": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["Charlemagne", "Frankish"],
+    "why": "the reform is little known, but Charlemagne places it in the early medieval period"
+  },
+  "king-edgar-one-measure": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["King Edgar", "royal law", "Winchester"],
+    "why": "English royal law, single coinage and Winchester point to a medieval kingdom, though Edgar is not widely known"
+  },
+  "inch-three-barleycorns": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["English royal rules", "barleycorns"],
+    "why": "barleycorn measure under English royal rules suggests the medieval period"
+  },
+  "england-statute-mile": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Act of Parliament", "furlongs"],
+    "why": "an Act of Parliament fixing an English unit narrows it to the late medieval to early modern centuries"
+  },
+  "watt-defines-horsepower": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["James Watt", "steam engines"],
+    "why": "James Watt and steam engines place it firmly in the Industrial Revolution"
+  },
+  "beaufort-wind-scale": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["British naval officer", "sails of a warship"],
+    "why": "a British navy under sail narrows it to the age of sail"
+  },
+  "mohs-hardness-scale": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["German mineralogist"],
+    "why": "scientific mineralogy by a German suggests the modern scientific era, roughly 18th to 19th century"
+  },
+  "clement-defines-calorie": {
+    "recognition": "very-low",
+    "inferability": "high",
+    "anchors": ["heat engines", "kilogram"],
+    "why": "heat engine lectures and the kilogram place it in the industrial 19th century"
+  },
+  "british-imperial-gallon": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Parliament", "imperial gallon"],
+    "why": "Parliament and 'imperial' suggest the British imperial age"
+  },
+  "quetelet-body-mass-formula": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["Belgian statistician", "average man"],
+    "why": "a Belgian statistician implies a date after Belgium and modern statistics emerged, 19th century or later"
+  },
+  "kelvin-absolute-scale": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["Kelvin", "William Thomson"],
+    "why": "Kelvin is a well-known Victorian physicist and absolute temperature is 19th century physics"
+  },
+  "metre-convention-signed": {
+    "recognition": "low",
+    "inferability": "medium",
+    "anchors": ["metre", "international bureau", "Paris"],
+    "why": "an international metric bureau places it in the modern industrial era"
+  },
+  "volt-and-ohm-made-official": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["congress of electricians", "volt", "ohm"],
+    "why": "standardising electrical units points clearly to the dawn of the electrical age"
+  },
+  "sorensen-ph-scale": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["Carlsberg brewery laboratory", "chemist"],
+    "why": "an industrial brewery laboratory and acidity chemistry place it in the late 19th or 20th century"
+  },
+  "decibel-unit-named": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["telephone company", "Alexander Graham Bell"],
+    "why": "telephone engineers honouring Bell places it in the early to mid 20th century"
+  },
+  "si-units-named": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["modern metric system", "International System of Units"],
+    "why": "the modern metric system and an international conference place it in the 20th century"
+  },
+  "fujita-tornado-scale": {
+    "recognition": "medium",
+    "inferability": "medium",
+    "anchors": ["tornado rating", "Japanese-born researcher in Chicago"],
+    "why": "a Japanese-born researcher in Chicago and damage rating scales point to the 20th century"
+  },
+  "metre-defined-by-light": {
+    "recognition": "low",
+    "inferability": "high",
+    "anchors": ["speed of light", "vacuum"],
+    "why": "defining length by light speed is clearly late modern physics"
+  },
+  "kilogram-redefined-by-constant": {
+    "recognition": "medium",
+    "inferability": "high",
+    "anchors": ["constant of physics", "platinum cylinder replaced"],
+    "why": "retiring the platinum kilogram for a physical constant is clearly recent science"
+  }
+}
