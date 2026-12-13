@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T13:27:43.788Z",
+  "updated_at": "2026-12-13T13:31:06.617Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -127,10 +127,11 @@
       "updated_at": "2026-12-13T13:27:43.788Z"
     },
     "keynes-economic-consequences-peace": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "66b7a851380b707f55f790573bac4d649f4160089481f80bd918f00bd6991703",
+      "updated_at": "2026-12-13T13:31:06.617Z"
     },
     "hayek-road-to-serfdom": {
       "state": "pending",
