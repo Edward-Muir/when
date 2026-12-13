@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:10:55.879Z",
+  "updated_at": "2026-12-13T19:14:51.135Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-13T19:10:55.879Z"
     },
     "covilha-secret-mission": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7279c05a5357375f61d8631d7c45463ab09b233c8c9accb85d5524668eacab3b",
+      "updated_at": "2026-12-13T19:14:51.135Z"
     },
     "aphra-behn-spies-in-antwerp": {
       "state": "pending",
