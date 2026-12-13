@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.43.1](https://github.com/Edward-Muir/when/compare/v1.43.0...v1.43.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **images:** remake 13 player-reported card images ([#169](https://github.com/Edward-Muir/when/issues/169)) ([84977e7](https://github.com/Edward-Muir/when/commit/84977e7e0d9baac1a0ccd0b37779540836df4b73))
+
 ## [1.43.0](https://github.com/Edward-Muir/when/compare/v1.42.0...v1.43.0) (2026-11-28)
 
 
