@@ -27380,5 +27380,322 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "aristotle-writes-politics",
+    "friendly_name": "Aristotle's Politics",
+    "year": -335,
+    "category": "writing",
+    "description": "Alexander the Great's former tutor compared forms of government and declared that humans are by nature political animals.",
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/aristotle-writes-politics_gwzfsw?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "cicero-on-the-republic",
+    "friendly_name": "Cicero's On the Republic",
+    "year": -51,
+    "category": "writing",
+    "description": "A Roman orator finished a dialogue praising a mixed constitution that blends rule by one, by a few and by the many.",
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/cicero-on-the-republic_3ub90v?_a=BAMAMikS0",
+    "color": "#252018",
+    "text_color": "light"
+  },
+  {
+    "name": "augustine-city-of-god",
+    "friendly_name": "Augustine Begins The City of God",
+    "year": 413,
+    "category": "writing",
+    "description": "Answering those who blamed Christians for the sack of Rome, a North African bishop contrasted earthly and heavenly cities.",
+    "difficulty": "easy",
+    "regions": [
+      "Algeria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/augustine-city-of-god_ovpnwg?_a=BAMAMikS0",
+    "color": "#291f16",
+    "text_color": "light"
+  },
+  {
+    "name": "al-farabi-virtuous-city",
+    "friendly_name": "Al-Farabi's The Virtuous City",
+    "year": 942,
+    "category": "writing",
+    "description": "A philosopher of the Islamic world described a model city whose wise ruler guides its people toward true happiness.",
+    "difficulty": "hard",
+    "regions": [
+      "Iraq",
+      "Syria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/al-farabi-virtuous-city_vz7apg?_a=BAMAMikS0",
+    "color": "#25201b",
+    "text_color": "light"
+  },
+  {
+    "name": "nizam-al-mulk-book-of-government",
+    "friendly_name": "Nizam al-Mulk's Book of Government",
+    "year": 1091,
+    "category": "writing",
+    "description": "The chief minister of the Seljuk sultans set out advice on just kingship, spies and officials, illustrated with tales.",
+    "difficulty": "hard",
+    "regions": [
+      "Iran"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/nizam-al-mulk-book-of-government_x2img5?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "marsilius-defender-of-peace",
+    "friendly_name": "Marsilius's Defender of Peace",
+    "year": 1324,
+    "category": "writing",
+    "description": "A scholar from Padua argued that lawmaking power rests with the people and that the church should not rule the state.",
+    "difficulty": "hard",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/marsilius-defender-of-peace_cyb7z7?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "ibn-khaldun-muqaddimah",
+    "friendly_name": "Ibn Khaldun's Muqaddimah",
+    "year": 1377,
+    "category": "writing",
+    "description": "A North African scholar explained why dynasties rise and fall, pointing to the group solidarity that binds their founders.",
+    "difficulty": "medium",
+    "regions": [
+      "Algeria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ibn-khaldun-muqaddimah_0ltw4k?_a=BAMAMikS0",
+    "color": "#291f15",
+    "text_color": "light"
+  },
+  {
+    "name": "machiavelli-prince-printed",
+    "friendly_name": "Machiavelli's The Prince Printed",
+    "year": 1532,
+    "category": "writing",
+    "description": "The Florentine's handbook for rulers reached the press after his death, with its advice that being feared is safer than being loved.",
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/machiavelli-prince-printed_ae4bng?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "bodin-six-books-commonwealth",
+    "friendly_name": "Bodin Defines Sovereignty",
+    "year": 1576,
+    "category": "writing",
+    "description": "A French jurist's Six Books of the Commonwealth argued that every state needs one supreme, undivided power to make law.",
+    "difficulty": "hard",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/bodin-six-books-commonwealth_egb0wd?_a=BAMAMikS0",
+    "color": "#25201a",
+    "text_color": "light"
+  },
+  {
+    "name": "milton-areopagitica",
+    "friendly_name": "Milton's Areopagitica",
+    "year": 1644,
+    "category": "writing",
+    "description": "The poet later famed for Paradise Lost issued a fiery pamphlet against requiring a government licence before printing.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/milton-areopagitica_f72l4z?_a=BAMAMikS0",
+    "color": "#25201a",
+    "text_color": "light"
+  },
+  {
+    "name": "swift-modest-proposal",
+    "friendly_name": "Swift's A Modest Proposal",
+    "year": 1729,
+    "category": "writing",
+    "description": "Jonathan Swift's satire suggested with a straight face that the Irish poor could ease hardship by selling babies as food.",
+    "difficulty": "medium",
+    "regions": [
+      "Ireland"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/swift-modest-proposal_n2riug?_a=BAMAMikS0",
+    "color": "#23211b",
+    "text_color": "light"
+  },
+  {
+    "name": "paine-common-sense",
+    "friendly_name": "Paine's Common Sense",
+    "year": 1776,
+    "category": "writing",
+    "description": "A plain-spoken pamphlet urged American colonists to break with their king, and sold in huge numbers.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/paine-common-sense_wl4hsb?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "federalist-essays-begin",
+    "friendly_name": "The Federalist Papers Begin",
+    "year": 1787,
+    "category": "writing",
+    "description": "Writing as Publius, Hamilton and his allies began newspaper essays urging New York to accept the proposed US Constitution.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/federalist-essays-begin_nladcx?_a=BAMAMikS0",
+    "color": "#281f17",
+    "text_color": "light"
+  },
+  {
+    "name": "tocqueville-democracy-in-america",
+    "friendly_name": "Tocqueville's Democracy in America",
+    "year": 1835,
+    "category": "writing",
+    "description": "A young French aristocrat turned his travels across the United States into a study of equality and self-government.",
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/tocqueville-democracy-in-america_ek14tt?_a=BAMAMikS0",
+    "color": "#3b2d1d",
+    "text_color": "light"
+  },
+  {
+    "name": "thoreau-civil-disobedience-essay",
+    "friendly_name": "Thoreau's Civil Disobedience",
+    "year": 1849,
+    "category": "writing",
+    "description": "After a night in jail for refusing a tax, an American writer argued that conscience should come before unjust law.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/thoreau-civil-disobedience-essay_svk7am?_a=BAMAMikS0",
+    "color": "#242119",
+    "text_color": "light"
+  },
+  {
+    "name": "du-bois-souls-of-black-folk",
+    "friendly_name": "The Souls of Black Folk",
+    "year": 1903,
+    "category": "writing",
+    "description": "W. E. B. Du Bois's essays named the colour line as a defining problem and described a double consciousness.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/du-bois-souls-of-black-folk_dfndik?_a=BAMAMikS0",
+    "color": "#271f17",
+    "text_color": "light"
+  },
+  {
+    "name": "keynes-economic-consequences-peace",
+    "friendly_name": "Keynes Attacks the Peace Treaty",
+    "year": 1919,
+    "category": "writing",
+    "description": "An economist quit his Treasury post and wrote a bestseller warning that crushing German reparations would ruin Europe.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/keynes-economic-consequences-peace_jknko9?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "hayek-road-to-serfdom",
+    "friendly_name": "Hayek's The Road to Serfdom",
+    "year": 1944,
+    "category": "writing",
+    "description": "An Austrian-born economist warned that central planning of the economy leads step by step toward tyranny.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hayek-road-to-serfdom_mp2tm1?_a=BAMAMikS0",
+    "color": "#242118",
+    "text_color": "light"
+  },
+  {
+    "name": "arendt-origins-totalitarianism",
+    "friendly_name": "The Origins of Totalitarianism",
+    "year": 1951,
+    "category": "writing",
+    "description": "Hannah Arendt, a refugee from Nazi Germany, traced how antisemitism and imperialism fed an all-consuming form of rule.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/arendt-origins-totalitarianism_c03ao6?_a=BAMAMikS0",
+    "color": "#2b1e14",
+    "text_color": "light"
+  },
+  {
+    "name": "friedan-feminine-mystique",
+    "friendly_name": "The Feminine Mystique Published",
+    "year": 1963,
+    "category": "writing",
+    "description": "Betty Friedan named the problem that has no name: the discontent of American women expected to live only for the home.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/friedan-feminine-mystique_du5x3q?_a=BAMAMikS0",
+    "color": "#25211a",
+    "text_color": "light"
+  },
+  {
+    "name": "havel-power-of-the-powerless",
+    "friendly_name": "Havel's The Power of the Powerless",
+    "year": 1978,
+    "category": "writing",
+    "description": "A Czech dissident's underground essay used a greengrocer's shop sign to show how people under communism live within a lie.",
+    "difficulty": "easy",
+    "regions": [
+      "Czechia"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/havel-power-of-the-powerless_am8s13?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
   }
 ]
