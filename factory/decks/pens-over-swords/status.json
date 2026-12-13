@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T13:34:25.799Z",
+  "updated_at": "2026-12-13T13:38:04.932Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -141,10 +141,11 @@
       "updated_at": "2026-12-13T13:34:25.799Z"
     },
     "arendt-origins-totalitarianism": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0d4f0f6239425958110ebd7d592749deaa31de929f72fac5c65cd71e5d23dfad",
+      "updated_at": "2026-12-13T13:38:04.932Z"
     },
     "friedan-feminine-mystique": {
       "state": "pending",
