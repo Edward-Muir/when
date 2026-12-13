@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:22:31.236Z",
+  "updated_at": "2026-12-13T19:26:22.412Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-13T19:22:31.236Z"
     },
     "chevalier-deon-russia-mission": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9eb757ea80e33565172c8d5726c5df20dd489eef17cd0ac705791da7c5b32b9a",
+      "updated_at": "2026-12-13T19:26:22.412Z"
     },
     "nathan-hale-hanged": {
       "state": "pending",
