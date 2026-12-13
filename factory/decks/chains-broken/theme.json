@@ -1,0 +1,38 @@
+{
+  "id": "chains-broken",
+  "name": "Chains Broken",
+  "scope": "Yes if it is a step toward ending slavery or serfdom",
+  "boundary": "Chains Broken owns abolition and emancipation, the Emancipation Proclamation and 13th Amendment included; revolts go to Rise Up!, the later fight against segregation to Civil Rights Road, Haiti's revolution to The Liberators.",
+  "neighbours": [
+    "rise-up",
+    "civil-rights",
+    "the-liberators"
+  ],
+  "grid": {
+    "categories": [
+      "law",
+      "revolution"
+    ],
+    "eras": [
+      "earlyModern",
+      "industrial"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Quakers petition against slavery (1688)",
+    "Somerset v Stewart (1772)",
+    "Britain ends the slave trade (1807)",
+    "Slavery Abolition Act (1833)",
+    "France abolishes slavery (1848)",
+    "Russian serfs freed (1861)",
+    "Emancipation Proclamation (1863)",
+    "13th Amendment (1865)",
+    "Brazil's Golden Law (1888)",
+    "Mauritania criminalizes slavery (1981)"
+  ],
+  "appeal": 3,
+  "status": "authoring"
+}

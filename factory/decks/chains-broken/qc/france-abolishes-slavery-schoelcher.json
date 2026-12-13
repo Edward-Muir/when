@@ -1,0 +1,15 @@
+{
+  "slug": "france-abolishes-slavery-schoelcher",
+  "description": "A painting of a sugarcane field at dusk with palm trees and stormy sky. A man in a black frock coat and white collar stands on a wooden cart, raising a folded paper in one hand and holding a French tricolour flag on a pole. Around the cart a crowd of Black field workers in worn period shirts and head wraps cheer, raise cutlasses and hoes, and embrace; an older man and woman hug at the centre. Machetes and hoes lie in the dirt in the foreground. The painting fills the frame edge to edge with no border or text visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
