@@ -27387,7 +27387,10 @@
     "year": -335,
     "category": "writing",
     "description": "Alexander the Great's former tutor compared forms of government and declared that humans are by nature political animals.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ]
   },
   {
     "name": "cicero-on-the-republic",
@@ -27395,7 +27398,10 @@
     "year": -51,
     "category": "writing",
     "description": "A Roman orator finished a dialogue praising a mixed constitution that blends rule by one, by a few and by the many.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "augustine-city-of-god",
@@ -27403,7 +27409,10 @@
     "year": 413,
     "category": "writing",
     "description": "Answering those who blamed Christians for the sack of Rome, a North African bishop contrasted earthly and heavenly cities.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Algeria"
+    ]
   },
   {
     "name": "al-farabi-virtuous-city",
@@ -27411,7 +27420,11 @@
     "year": 942,
     "category": "writing",
     "description": "A philosopher of the Islamic world described a model city whose wise ruler guides its people toward true happiness.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Iraq",
+      "Syria"
+    ]
   },
   {
     "name": "nizam-al-mulk-book-of-government",
@@ -27419,7 +27432,10 @@
     "year": 1091,
     "category": "writing",
     "description": "The chief minister of the Seljuk sultans set out advice on just kingship, spies and officials, illustrated with tales.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Iran"
+    ]
   },
   {
     "name": "marsilius-defender-of-peace",
@@ -27427,7 +27443,10 @@
     "year": 1324,
     "category": "writing",
     "description": "A scholar from Padua argued that lawmaking power rests with the people and that the church should not rule the state.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "ibn-khaldun-muqaddimah",
@@ -27435,7 +27454,10 @@
     "year": 1377,
     "category": "writing",
     "description": "A North African scholar explained why dynasties rise and fall, pointing to the group solidarity that binds their founders.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Algeria"
+    ]
   },
   {
     "name": "machiavelli-prince-printed",
@@ -27443,7 +27465,10 @@
     "year": 1532,
     "category": "writing",
     "description": "The Florentine's handbook for rulers reached the press after his death, with its advice that being feared is safer than being loved.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "bodin-six-books-commonwealth",
@@ -27451,7 +27476,10 @@
     "year": 1576,
     "category": "writing",
     "description": "A French jurist's Six Books of the Commonwealth argued that every state needs one supreme, undivided power to make law.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "milton-areopagitica",
@@ -27459,7 +27487,10 @@
     "year": 1644,
     "category": "writing",
     "description": "The poet later famed for Paradise Lost issued a fiery pamphlet against requiring a government licence before printing.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "swift-modest-proposal",
@@ -27467,7 +27498,10 @@
     "year": 1729,
     "category": "writing",
     "description": "Jonathan Swift's satire suggested with a straight face that the Irish poor could ease hardship by selling babies as food.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Ireland"
+    ]
   },
   {
     "name": "paine-common-sense",
@@ -27475,7 +27509,10 @@
     "year": 1776,
     "category": "writing",
     "description": "A plain-spoken pamphlet urged American colonists to break with their king, and sold in huge numbers.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "federalist-essays-begin",
@@ -27483,7 +27520,10 @@
     "year": 1787,
     "category": "writing",
     "description": "Writing as Publius, Hamilton and his allies began newspaper essays urging New York to accept the proposed US Constitution.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "tocqueville-democracy-in-america",
@@ -27491,7 +27531,11 @@
     "year": 1835,
     "category": "writing",
     "description": "A young French aristocrat turned his travels across the United States into a study of equality and self-government.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "United States"
+    ]
   },
   {
     "name": "thoreau-civil-disobedience-essay",
@@ -27499,7 +27543,10 @@
     "year": 1849,
     "category": "writing",
     "description": "After a night in jail for refusing a tax, an American writer argued that conscience should come before unjust law.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "du-bois-souls-of-black-folk",
@@ -27507,7 +27554,10 @@
     "year": 1903,
     "category": "writing",
     "description": "W. E. B. Du Bois's essays named the colour line as a defining problem and described a double consciousness.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "keynes-economic-consequences-peace",
@@ -27515,7 +27565,10 @@
     "year": 1919,
     "category": "writing",
     "description": "An economist quit his Treasury post and wrote a bestseller warning that crushing German reparations would ruin Europe.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "hayek-road-to-serfdom",
@@ -27523,7 +27576,10 @@
     "year": 1944,
     "category": "writing",
     "description": "An Austrian-born economist warned that central planning of the economy leads step by step toward tyranny.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "arendt-origins-totalitarianism",
@@ -27531,7 +27587,10 @@
     "year": 1951,
     "category": "writing",
     "description": "Hannah Arendt, a refugee from Nazi Germany, traced how antisemitism and imperialism fed an all-consuming form of rule.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "friedan-feminine-mystique",
@@ -27539,7 +27598,10 @@
     "year": 1963,
     "category": "writing",
     "description": "Betty Friedan named the problem that has no name: the discontent of American women expected to live only for the home.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "havel-power-of-the-powerless",
@@ -27547,6 +27609,9 @@
     "year": 1978,
     "category": "writing",
     "description": "A Czech dissident's underground essay used a greengrocer's shop sign to show how people under communism live within a lie.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Czechia"
+    ]
   }
 ]
