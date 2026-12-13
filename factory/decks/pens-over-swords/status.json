@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:36:20.914Z",
+  "updated_at": "2026-12-13T11:40:25.605Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -71,10 +71,11 @@
       "updated_at": "2026-12-13T11:36:20.914Z"
     },
     "bodin-six-books-commonwealth": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "85dc1a09d6473cb76dcf9559446719411852d2e863350efc04ff31eb66abc54b",
+      "updated_at": "2026-12-13T11:40:25.605Z"
     },
     "milton-areopagitica": {
       "state": "pending",
