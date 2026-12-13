@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T13:38:04.932Z",
+  "updated_at": "2026-12-13T13:41:23.317Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -148,10 +148,11 @@
       "updated_at": "2026-12-13T13:38:04.932Z"
     },
     "friedan-feminine-mystique": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ad71b564949b0db9347714d56ef29bc2b922e4ed745f9f56ba716a374b30b730",
+      "updated_at": "2026-12-13T13:41:23.317Z"
     },
     "havel-power-of-the-powerless": {
       "state": "pending",
