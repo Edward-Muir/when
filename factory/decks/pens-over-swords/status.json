@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T14:07:22.234Z",
+  "updated_at": "2026-12-13T15:09:43.875Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,10 +156,11 @@
       "updated_at": "2026-12-13T14:07:22.234Z"
     },
     "havel-power-of-the-powerless": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "425b05befa4dabb1da424cfe9f0aa000a5ab9f8708852517fe40868997fe1068",
+      "updated_at": "2026-12-13T15:09:43.875Z"
     }
   }
 }
