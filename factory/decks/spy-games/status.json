@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T21:39:20.613Z",
+  "updated_at": "2026-12-13T22:07:23.712Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,74 +86,74 @@
       "updated_at": "2026-12-13T20:07:26.270Z"
     },
     "secret-service-bureau-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "38cd16849d79bc04a8b4ebc799cca285036a644df2567361f1370d946cd8cd17",
-      "updated_at": "2026-12-13T21:10:09.537Z"
+      "updated_at": "2026-12-13T22:07:23.391Z"
     },
     "colonel-redl-unmasked": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d7df43683e25d989243ee2e25a8dd918632309779834e2ffd4b948a4e65a02a3",
-      "updated_at": "2026-12-13T21:13:21.484Z"
+      "updated_at": "2026-12-13T22:07:23.431Z"
     },
     "mata-hari-executed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5c424315ccc9e7b6c59143decd3440fe7b8903f4d2d0229718cbbe672294dd1e",
-      "updated_at": "2026-12-13T21:16:20.596Z"
+      "updated_at": "2026-12-13T22:07:23.468Z"
     },
     "sidney-reilly-trapped": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "be4c9bf3a1529c4e89356370ca28842036089f9ed36efbb063673ccdddb75b64",
-      "updated_at": "2026-12-13T21:19:28.647Z"
+      "updated_at": "2026-12-13T22:07:23.506Z"
     },
     "richard-sorge-ring-broken": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5c17f530e2acbdbd105faddb0007169ee55ec15f0ce3dc928c5b504eee4578d0",
-      "updated_at": "2026-12-13T21:22:28.980Z"
+      "updated_at": "2026-12-13T22:07:23.540Z"
     },
     "operation-mincemeat": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b2eca1e660cfa18a2ddedf22d7cdad89cbbf661bd9a0ad0c8f8648f383db0861",
-      "updated_at": "2026-12-13T21:26:05.704Z"
+      "updated_at": "2026-12-13T22:07:23.575Z"
     },
     "rosenbergs-executed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "400d330fe529025907e5a87bf04349af1942121cb2b68b3ebd48d04ad3bd3563",
-      "updated_at": "2026-12-13T21:29:17.313Z"
+      "updated_at": "2026-12-13T22:07:23.610Z"
     },
     "kgb-established": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "466d8e74f144cbdd79b1f13cf6b996566c3784ad1c12181ccbf54e7ef0595278",
-      "updated_at": "2026-12-13T21:32:37.788Z"
+      "updated_at": "2026-12-13T22:07:23.644Z"
     },
     "kim-philby-flees-to-moscow": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ea485afdd8da4363d1793be9ce335e2ed1165aafc2e6fd03f01acd74423b1e68",
-      "updated_at": "2026-12-13T21:35:57.315Z"
+      "updated_at": "2026-12-13T22:07:23.678Z"
     },
     "eli-cohen-hanged": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d4f0511c7d42ddaf33f11391eeb9b623ad75fd9e53d474f82a52d22f3c134ad3",
-      "updated_at": "2026-12-13T21:39:20.613Z"
+      "updated_at": "2026-12-13T22:07:23.712Z"
     },
     "glomar-explorer-submarine-lift": {
       "state": "pending",
