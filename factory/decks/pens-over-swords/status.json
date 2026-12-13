@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:17:09.005Z",
+  "updated_at": "2026-12-13T11:20:45.639Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -36,10 +36,11 @@
       "updated_at": "2026-12-13T11:17:09.005Z"
     },
     "al-farabi-virtuous-city": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7f16ccc0a67770e17639be66207670fe4f0ddab32dc4401b1015349259a3de98",
+      "updated_at": "2026-12-13T11:20:45.639Z"
     },
     "nizam-al-mulk-book-of-government": {
       "state": "pending",
