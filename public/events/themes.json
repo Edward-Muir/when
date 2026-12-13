@@ -27387,7 +27387,13 @@
     "year": -1274,
     "category": "warfare",
     "description": "Two nomads planted by the Hittites told the pharaoh their army was far away, and he marched straight into an ambush.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "Syria",
+      "Turkey",
+      "Middle East & North Africa"
+    ]
   },
   {
     "name": "covilha-secret-mission",
@@ -27395,7 +27401,10 @@
     "year": 1487,
     "category": "diplomacy",
     "description": "Portugal's king sent an Arabic-speaking agent in disguise by way of Cairo to scout the spice trade and seek Prester John.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Portugal"
+    ]
   },
   {
     "name": "aphra-behn-spies-in-antwerp",
@@ -27403,7 +27412,11 @@
     "year": 1666,
     "category": "figures",
     "description": "Code-named Astrea, a future playwright sailed to Flanders to turn an exile into an informer for her king.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Belgium",
+      "United Kingdom"
+    ]
   },
   {
     "name": "defoe-spies-in-edinburgh",
@@ -27411,7 +27424,10 @@
     "year": 1706,
     "category": "diplomacy",
     "description": "The future author of Robinson Crusoe slipped north as a secret agent to sway Scotland toward union with England.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "chevalier-deon-russia-mission",
@@ -27419,7 +27435,12 @@
     "year": 1756,
     "category": "diplomacy",
     "description": "An agent of the French king's private spy network was sent to the Russian court, later claiming to have gone dressed as a woman.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "nathan-hale-hanged",
@@ -27427,7 +27448,11 @@
     "year": 1776,
     "category": "figures",
     "description": "A young schoolteacher turned American officer was caught gathering information behind British lines and hanged without trial.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom",
+      "United States"
+    ]
   },
   {
     "name": "culper-spy-ring-formed",
@@ -27435,7 +27460,10 @@
     "year": 1778,
     "category": "warfare",
     "description": "Friends from Long Island began slipping reports out of occupied New York to George Washington under false names.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "benedict-arnold-plot-exposed",
@@ -27443,7 +27471,11 @@
     "year": 1780,
     "category": "warfare",
     "description": "Militiamen stopped a British officer with papers in his boot, revealing that an American general meant to sell out West Point.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom",
+      "United States"
+    ]
   },
   {
     "name": "robert-fortune-tea-mission",
@@ -27451,7 +27483,12 @@
     "year": 1848,
     "category": "agriculture",
     "description": "A Scottish botanist in Chinese dress toured forbidden tea country, gathering plants and know-how to ship to India.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "China",
+      "India",
+      "United Kingdom"
+    ]
   },
   {
     "name": "tubman-combahee-river-raid",
@@ -27459,7 +27496,10 @@
     "year": 1863,
     "category": "warfare",
     "description": "Using intelligence from her own scouts, she led Union gunboats up the Combahee past mines and brought hundreds to freedom.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "secret-service-bureau-founded",
@@ -27467,7 +27507,10 @@
     "year": 1909,
     "category": "warfare",
     "description": "Fearing German agents, Britain set up a small Secret Service Bureau that later split into its two famous intelligence agencies.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "colonel-redl-unmasked",
@@ -27475,7 +27518,12 @@
     "year": 1913,
     "category": "warfare",
     "description": "Cash in unclaimed letters exposed a former chief of Austrian counter-intelligence as a highly paid agent of Russia.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Austria",
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "mata-hari-executed",
@@ -27483,7 +27531,12 @@
     "year": 1917,
     "category": "figures",
     "description": "A celebrated exotic dancer faced a French firing squad after being convicted of spying for Germany.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Germany",
+      "Netherlands"
+    ]
   },
   {
     "name": "sidney-reilly-trapped",
@@ -27491,7 +27544,11 @@
     "year": 1925,
     "category": "figures",
     "description": "Sidney Reilly was lured into Russia by a sham resistance group run by the Soviet secret police, and never came out.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "richard-sorge-ring-broken",
@@ -27499,7 +27556,12 @@
     "year": 1941,
     "category": "warfare",
     "description": "Japanese police arrested a hard-drinking German journalist who had been sending Tokyo's secrets to Moscow.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Japan",
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "operation-mincemeat",
@@ -27507,7 +27569,12 @@
     "year": 1943,
     "category": "warfare",
     "description": "British intelligence floated a corpse carrying fake invasion plans ashore in Spain, and the Germans took the bait.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Germany",
+      "Spain",
+      "United Kingdom"
+    ]
   },
   {
     "name": "rosenbergs-executed",
@@ -27515,7 +27582,12 @@
     "year": 1953,
     "category": "law",
     "description": "A married couple from New York went to the electric chair for conspiring to pass atomic secrets to the Soviet Union.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "United States",
+      "Europe"
+    ]
   },
   {
     "name": "kgb-established",
@@ -27523,7 +27595,11 @@
     "year": 1954,
     "category": "law",
     "description": "Moscow split state security from the interior ministry, creating the agency that became the best-known name in Soviet spying.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "kim-philby-flees-to-moscow",
@@ -27531,7 +27607,13 @@
     "year": 1963,
     "category": "figures",
     "description": "Confronted in Beirut with proof of his treachery, a former star of British intelligence vanished aboard a Soviet ship.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Lebanon",
+      "Russia",
+      "United Kingdom",
+      "Europe"
+    ]
   },
   {
     "name": "eli-cohen-hanged",
@@ -27539,7 +27621,11 @@
     "year": 1965,
     "category": "figures",
     "description": "An Israeli agent who had charmed his way into Syria's ruling circles was caught mid-transmission and publicly executed.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Israel",
+      "Syria"
+    ]
   },
   {
     "name": "glomar-explorer-submarine-lift",
@@ -27547,7 +27633,10 @@
     "year": 1974,
     "category": "warfare",
     "description": "Posing as a Howard Hughes seabed mining ship, the Glomar Explorer secretly hauled up part of a sunken missile submarine.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "gordievsky-escapes-ussr",
@@ -27555,7 +27644,13 @@
     "year": 1985,
     "category": "figures",
     "description": "British agents smuggled their prize KGB informer past border guards into Finland just as Moscow was closing in on him.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Finland",
+      "Russia",
+      "United Kingdom",
+      "Europe"
+    ]
   },
   {
     "name": "aldrich-ames-arrested",
@@ -27563,7 +27658,12 @@
     "year": 1994,
     "category": "law",
     "description": "The FBI seized a veteran officer who had sold Moscow the names of its own citizens spying for America, then spent lavishly.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "United States",
+      "Europe"
+    ]
   },
   {
     "name": "robert-hanssen-caught",
@@ -27571,7 +27671,12 @@
     "year": 2001,
     "category": "law",
     "description": "An FBI agent who had long sold secrets to Moscow was seized in a park just after leaving a package at a dead drop.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "United States",
+      "Europe"
+    ]
   },
   {
     "name": "russian-sleeper-ring-busted",
@@ -27579,6 +27684,11 @@
     "year": 2010,
     "category": "law",
     "description": "The FBI rounded up Russian sleeper agents living under cover in America, who were soon traded back in a spy swap.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "United States",
+      "Europe"
+    ]
   }
 ]
