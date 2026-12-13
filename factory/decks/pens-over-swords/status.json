@@ -3,7 +3,7 @@
   "name": "Pens Over Swords",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T10:18:00.631Z",
-  "updated_at": "2026-12-13T11:48:35.356Z",
+  "updated_at": "2026-12-13T12:08:15.973Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "aristotle-writes-politics": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "459ba5f215fd68d298b7e1e36e0fdafb44e6fd09b273ad90bbe62fa906c1de9c",
-      "updated_at": "2026-12-13T11:10:03.919Z"
+      "updated_at": "2026-12-13T12:08:14.950Z"
     },
     "cicero-on-the-republic": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "070379ed6088d585a053e3a7ff871f4ca08123f7c55d240e1bcd82ed189cfb7e",
-      "updated_at": "2026-12-13T11:48:35.356Z"
+      "updated_at": "2026-12-13T12:08:15.124Z"
     },
     "augustine-city-of-god": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "dab09f906d0ca06526acd173f0800caf0d64d1d279d5d75561e82217e337b7b3",
-      "updated_at": "2026-12-13T11:17:09.005Z"
+      "updated_at": "2026-12-13T12:08:15.267Z"
     },
     "al-farabi-virtuous-city": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7f16ccc0a67770e17639be66207670fe4f0ddab32dc4401b1015349259a3de98",
-      "updated_at": "2026-12-13T11:20:45.639Z"
+      "updated_at": "2026-12-13T12:08:15.419Z"
     },
     "nizam-al-mulk-book-of-government": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "36900eab0e25c46a5ca00f7f6695922a0a3f9a89dc46cfda9d13e9144a674926",
-      "updated_at": "2026-12-13T11:24:23.726Z"
+      "updated_at": "2026-12-13T12:08:15.546Z"
     },
     "marsilius-defender-of-peace": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b09588206f80e99b719085217024798fdc0350406129a5b75432156f9fb97c16",
-      "updated_at": "2026-12-13T11:28:03.057Z"
+      "updated_at": "2026-12-13T12:08:15.683Z"
     },
     "ibn-khaldun-muqaddimah": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7c5972da26f398b70249e3d8207545fea699364555f27de466ade51b2e065a8b",
-      "updated_at": "2026-12-13T11:31:52.364Z"
+      "updated_at": "2026-12-13T12:08:15.797Z"
     },
     "machiavelli-prince-printed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8f91ba8d6526d09aea2dcbc8f8ae5b3bbf7e59d5b97af2298585c41596c11c03",
-      "updated_at": "2026-12-13T11:36:20.914Z"
+      "updated_at": "2026-12-13T12:08:15.883Z"
     },
     "bodin-six-books-commonwealth": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "85dc1a09d6473cb76dcf9559446719411852d2e863350efc04ff31eb66abc54b",
-      "updated_at": "2026-12-13T11:40:25.605Z"
+      "updated_at": "2026-12-13T12:08:15.934Z"
     },
     "milton-areopagitica": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bfbae93da27c2c0b0641958cabf1e37b7e37281327934ba7fcdc03ca5defbc11",
-      "updated_at": "2026-12-13T11:44:30.440Z"
+      "updated_at": "2026-12-13T12:08:15.973Z"
     },
     "swift-modest-proposal": {
       "state": "pending",
