@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T20:07:26.270Z",
+  "updated_at": "2026-12-13T21:10:09.537Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-13T20:07:26.270Z"
     },
     "secret-service-bureau-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "38cd16849d79bc04a8b4ebc799cca285036a644df2567361f1370d946cd8cd17",
+      "updated_at": "2026-12-13T21:10:09.537Z"
     },
     "colonel-redl-unmasked": {
       "state": "pending",
