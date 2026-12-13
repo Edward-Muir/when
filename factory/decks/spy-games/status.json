@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-13T19:50:46.970Z",
+  "updated_at": "2026-12-13T20:07:26.270Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "kadesh-false-informers": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c5f472c3e7073017dccea3ea30366f9ec2c7889c2c9ddf8768e4a22ab777f4f4",
-      "updated_at": "2026-12-13T19:10:55.879Z"
+      "updated_at": "2026-12-13T20:07:25.988Z"
     },
     "covilha-secret-mission": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7279c05a5357375f61d8631d7c45463ab09b233c8c9accb85d5524668eacab3b",
-      "updated_at": "2026-12-13T19:14:51.135Z"
+      "updated_at": "2026-12-13T20:07:26.020Z"
     },
     "aphra-behn-spies-in-antwerp": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "350a2ed47a9765c67471b8c4bdc0532f1f6504dcf47304cf1d2c68970779f2ac",
-      "updated_at": "2026-12-13T19:18:40.146Z"
+      "updated_at": "2026-12-13T20:07:26.052Z"
     },
     "defoe-spies-in-edinburgh": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6d1df49d1e3b261c065be1e90adf252f3957d825c41561f8f844b78df0483a2b",
-      "updated_at": "2026-12-13T19:22:31.236Z"
+      "updated_at": "2026-12-13T20:07:26.082Z"
     },
     "chevalier-deon-russia-mission": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9eb757ea80e33565172c8d5726c5df20dd489eef17cd0ac705791da7c5b32b9a",
-      "updated_at": "2026-12-13T19:26:22.412Z"
+      "updated_at": "2026-12-13T20:07:26.115Z"
     },
     "nathan-hale-hanged": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "56ab213d27ecc537770eff461feea292a9957a5f00b667d4a0f923c2788eded8",
-      "updated_at": "2026-12-13T19:30:13.517Z"
+      "updated_at": "2026-12-13T20:07:26.145Z"
     },
     "culper-spy-ring-formed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8501ed0de8bd14c3aa5fbf7205365c5d39d78b2c15210eca9a6fda79ede605be",
-      "updated_at": "2026-12-13T19:50:46.970Z"
+      "updated_at": "2026-12-13T20:07:26.178Z"
     },
     "benedict-arnold-plot-exposed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "99ab58fcb6bafe10fe0a49db990812e91337fb3136f17c751546b07f0d050f9b",
-      "updated_at": "2026-12-13T19:39:17.241Z"
+      "updated_at": "2026-12-13T20:07:26.208Z"
     },
     "robert-fortune-tea-mission": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d509781a6fd55996292d30debcb6ab548688bde7628cd1f960af402cdd38e6cd",
-      "updated_at": "2026-12-13T19:43:05.216Z"
+      "updated_at": "2026-12-13T20:07:26.239Z"
     },
     "tubman-combahee-river-raid": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "de4933b67bbd539130ba64b6c820dfe1385b73bb42d7fd85c02ac27a2e36e172",
-      "updated_at": "2026-12-13T19:46:52.848Z"
+      "updated_at": "2026-12-13T20:07:26.270Z"
     },
     "secret-service-bureau-founded": {
       "state": "pending",
