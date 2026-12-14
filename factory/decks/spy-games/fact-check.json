@@ -1,0 +1,180 @@
+{
+  "checked": [
+    {
+      "slug": "kadesh-false-informers",
+      "verdict": "ok",
+      "field": null,
+      "found": "1274 BC (one source gives 1275). Egyptian accounts say two Shasu nomads, sent by the Hittites, told Ramesses II the Hittite army was far off near Aleppo, and he advanced into an ambush.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+    },
+    {
+      "slug": "covilha-secret-mission",
+      "verdict": "ok",
+      "field": null,
+      "found": "Sent by John II in 1487, fluent in Arabic, travelled in disguise through Cairo to investigate the spice trade and Prester John.",
+      "source": "https://en.wikipedia.org/wiki/P%C3%AAro_da_Covilh%C3%A3"
+    },
+    {
+      "slug": "aphra-behn-spies-in-antwerp",
+      "verdict": "fix",
+      "field": "description",
+      "found": "1666, code name Astrea, sent to turn the exile William Scot. But Antwerp was in the Spanish Netherlands, which was not at war with England. Behn stayed in Spanish Flanders while Scot was across the border in Holland, so 'crossed into enemy territory' is wrong. Year and name check out.",
+      "suggestion": "Code-named Astrea, a future playwright sailed to Flanders to turn an exile into an informer for her king.",
+      "source": "https://assets.cambridge.org/052182/0197/excerpt/0521820197_excerpt.htm"
+    },
+    {
+      "slug": "defoe-spies-in-edinburgh",
+      "verdict": "ok",
+      "field": null,
+      "found": "Dispatched to Edinburgh in September or October 1706 as Robert Harley's secret agent to promote the Union.",
+      "source": "https://en.wikipedia.org/wiki/Daniel_Defoe"
+    },
+    {
+      "slug": "chevalier-deon-russia-mission",
+      "verdict": "ok",
+      "field": null,
+      "found": "Joined the Secret du Roi and went to Russia in 1756. A 1755 first trip rests mainly on d'Éon's own memoirs and is widely doubted. The claim of travelling dressed as a woman is d'Éon's own, as the card says.",
+      "source": "https://en.wikipedia.org/wiki/Chevali%C3%A8re_d%27%C3%89on"
+    },
+    {
+      "slug": "nathan-hale-hanged",
+      "verdict": "ok",
+      "field": null,
+      "found": "A former schoolteacher and Continental Army officer, captured while gathering intelligence behind British lines and hanged without trial on 22 September 1776.",
+      "source": "https://www.history.com/this-day-in-history/september-22/patriot-executed-for-spying"
+    },
+    {
+      "slug": "culper-spy-ring-formed",
+      "verdict": "ok",
+      "field": null,
+      "found": "Organised in mid to late 1778 under Benjamin Tallmadge with Long Island friends using aliases, reporting from occupied New York to Washington.",
+      "source": "https://www.history.com/topics/culper-spy-ring"
+    },
+    {
+      "slug": "benedict-arnold-plot-exposed",
+      "verdict": "ok",
+      "field": null,
+      "found": "On 23 September 1780 three militiamen captured Major John André and found Arnold's West Point papers in his boot.",
+      "source": "https://www.mountvernon.org/digital-encyclopedia/article/john-andre/"
+    },
+    {
+      "slug": "robert-fortune-tea-mission",
+      "verdict": "ok",
+      "field": null,
+      "found": "In 1848 the East India Company sent the Scottish botanist, who travelled in Chinese dress into areas closed to foreigners, to collect tea plants and know-how for India.",
+      "source": "https://www.smithsonianmag.com/history/the-great-british-tea-heist-9866709/"
+    },
+    {
+      "slug": "tubman-combahee-river-raid",
+      "verdict": "ok",
+      "field": null,
+      "found": "June 1863. Tubman's scouting located Confederate mines, Union gunboats steered past them up the Combahee, and about 700 to 800 people were freed.",
+      "source": "https://www.nps.gov/articles/000/we-called-ourselves-combee.htm"
+    },
+    {
+      "slug": "secret-service-bureau-founded",
+      "verdict": "ok",
+      "field": null,
+      "found": "The Secret Service Bureau was set up in 1909 amid fear of German spies; its home and foreign sections became MI5 and MI6.",
+      "source": "https://www.mi5.gov.uk/the-establishment-of-the-secret-service-bureau"
+    },
+    {
+      "slug": "colonel-redl-unmasked",
+      "verdict": "ok",
+      "field": null,
+      "found": "In 1913 unclaimed letters containing cash led to a watch on the Vienna post office, exposing Redl, formerly of Austrian counter-intelligence, as a paid Russian agent.",
+      "source": "https://encyclopedia.1914-1918-online.net/article/redl-alfred/"
+    },
+    {
+      "slug": "mata-hari-executed",
+      "verdict": "ok",
+      "field": null,
+      "found": "Executed by French firing squad on 15 October 1917 after conviction for spying for Germany.",
+      "source": "https://www.history.com/this-day-in-history/october-15/mata-hari-executed"
+    },
+    {
+      "slug": "sidney-reilly-trapped",
+      "verdict": "ok",
+      "field": null,
+      "found": "In 1925 Operation Trust, a sham anti-Bolshevik group run by the OGPU, lured Reilly into the USSR, where he was arrested and executed.",
+      "source": "https://en.wikipedia.org/wiki/Operation_Trust"
+    },
+    {
+      "slug": "richard-sorge-ring-broken",
+      "verdict": "ok",
+      "field": null,
+      "found": "Arrested in Tokyo in October 1941 with his ring; a German journalist and heavy drinker spying for Moscow.",
+      "source": "https://www.nippon.com/en/nipponblog/m00143/tokyo-espionage-legendary-soviet-spy-richard-sorge.html"
+    },
+    {
+      "slug": "operation-mincemeat",
+      "verdict": "ok",
+      "field": null,
+      "found": "In April 1943 a corpse carrying false invasion plans was floated ashore near Huelva, Spain, and the Germans were deceived.",
+      "source": "https://www.iwm.org.uk/history/the-war-on-paper-operation-mincemeat"
+    },
+    {
+      "slug": "rosenbergs-executed",
+      "verdict": "ok",
+      "field": null,
+      "found": "Electrocuted on 19 June 1953 after conviction for conspiracy to pass atomic secrets to the Soviet Union.",
+      "source": "https://www.history.com/this-day-in-history/june-19/rosenbergs-executed"
+    },
+    {
+      "slug": "kgb-established",
+      "verdict": "ok",
+      "field": null,
+      "found": "Formed on 13 March 1954 by separating state security from the MVD.",
+      "source": "https://en.wikipedia.org/wiki/KGB"
+    },
+    {
+      "slug": "kim-philby-flees-to-moscow",
+      "verdict": "ok",
+      "field": null,
+      "found": "Confronted in Beirut in January 1963, he disappeared on 23 January, most accounts saying aboard the Soviet freighter Dolmatova.",
+      "source": "https://en.wikipedia.org/wiki/Kim_Philby"
+    },
+    {
+      "slug": "eli-cohen-hanged",
+      "verdict": "ok",
+      "field": null,
+      "found": "Caught while transmitting, then publicly hanged in Damascus on 18 May 1965.",
+      "source": "https://en.wikipedia.org/wiki/Eli_Cohen"
+    },
+    {
+      "slug": "glomar-explorer-submarine-lift",
+      "verdict": "ok",
+      "field": null,
+      "found": "In 1974 the Hughes Glomar Explorer, posing as a deep-sea mining ship, raised part of the Golf II ballistic missile submarine K-129.",
+      "source": "https://www.cia.gov/legacy/museum/exhibit/project-azorian"
+    },
+    {
+      "slug": "gordievsky-escapes-ussr",
+      "verdict": "ok",
+      "field": null,
+      "found": "In July 1985 MI6 smuggled him into Finland in a car boot after he came under KGB suspicion.",
+      "source": "https://www.rferl.org/a/russia-ussr-gordiyevsky-spy-mi6-escape/27137050.html"
+    },
+    {
+      "slug": "aldrich-ames-arrested",
+      "verdict": "ok",
+      "field": null,
+      "found": "FBI arrested the veteran CIA officer on 21 February 1994; he had betrayed CIA sources to Moscow and his unexplained wealth drew attention.",
+      "source": "https://www.fbi.gov/history/famous-cases/aldrich-ames"
+    },
+    {
+      "slug": "robert-hanssen-caught",
+      "verdict": "ok",
+      "field": null,
+      "found": "Arrested on 18 February 2001 at Foxstone Park just after leaving a package at a dead drop.",
+      "source": "https://www.fbi.gov/history/famous-cases/robert-hanssen"
+    },
+    {
+      "slug": "russian-sleeper-ring-busted",
+      "verdict": "ok",
+      "field": null,
+      "found": "The FBI arrested ten Russian illegals, including Anna Chapman, in June 2010; they were exchanged in a spy swap in July.",
+      "source": "https://www.justice.gov/opa/pr/2010/June/10-nsd-753.html"
+    }
+  ]
+}

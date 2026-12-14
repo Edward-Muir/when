@@ -1,0 +1,26 @@
+{
+  "id": "spy-games",
+  "name": "Spy Games",
+  "scope": "Yes if it is a famous spy, spy ring or espionage operation",
+  "boundary": "Spy Games: espionage; making and breaking codes goes to Codes & Ciphers, Cold War crises to Iron Curtain, political murders to Assassinations.",
+  "neighbours": ["ciphers", "iron-curtain", "assassinations"],
+  "grid": {
+    "categories": ["warfare", "figures", "diplomacy"],
+    "eras": ["industrial", "worldWars", "coldWar"],
+    "regions": ["Global", "Europe", "North America"]
+  },
+  "example_beats": [
+    "Nathan Hale hanged (1776)",
+    "MI5 founded (1909)",
+    "Mata Hari executed (1917)",
+    "Operation Mincemeat (1943)",
+    "CIA founded (1947)",
+    "Rosenbergs executed (1953)",
+    "U-2 pilot Gary Powers shot down (1960)",
+    "Kim Philby defects to Moscow (1963)",
+    "Aldrich Ames arrested (1994)",
+    "Litvinenko poisoned in London (2006)"
+  ],
+  "appeal": 3,
+  "status": "queued"
+}
