@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-14T09:07:42.780Z",
+  "updated_at": "2026-12-14T14:04:09.323Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,11 +156,11 @@
       "updated_at": "2026-12-13T22:07:23.712Z"
     },
     "glomar-explorer-submarine-lift": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "03df4e46211faadfa21759a69060945d55612e0d412e41509b0d86ba82f5a4d6",
-      "updated_at": "2026-12-14T09:07:42.780Z"
+      "updated_at": "2026-12-14T14:04:09.323Z"
     },
     "gordievsky-escapes-ussr": {
       "state": "pending",
