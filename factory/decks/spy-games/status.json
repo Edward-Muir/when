@@ -3,7 +3,7 @@
   "name": "Spy Games",
   "stage": "art-in-progress",
   "created_at": "2026-12-13T18:17:48.120Z",
-  "updated_at": "2026-12-14T18:40:40.856Z",
+  "updated_at": "2026-12-14T18:44:14.048Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -170,10 +170,11 @@
       "updated_at": "2026-12-14T18:40:40.856Z"
     },
     "aldrich-ames-arrested": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "458894c9fe31561ca984bdd3d4603e04428e1f458c2cac19ff03ddc21593f690",
+      "updated_at": "2026-12-14T18:44:14.048Z"
     },
     "robert-hanssen-caught": {
       "state": "pending",
