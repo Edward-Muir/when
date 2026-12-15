@@ -27390,7 +27390,8 @@
     "difficulty": "easy",
     "regions": [
       "Italy"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "gutenberg-printing-press-built",
@@ -27401,7 +27402,8 @@
     "difficulty": "easy",
     "regions": [
       "Germany"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "maudslay-screw-cutting-lathe",
@@ -27412,7 +27414,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "portsmouth-block-mills",
@@ -27423,7 +27426,8 @@
     "difficulty": "easy",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "francis-water-turbine-perfected",
@@ -27434,7 +27438,8 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "diesel-first-working-engine",
@@ -27445,7 +27450,8 @@
     "difficulty": "easy",
     "regions": [
       "Germany"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "olds-curved-dash-assembly-line",
@@ -27456,7 +27462,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "taylor-scientific-management",
@@ -27467,7 +27474,8 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "whittle-jet-engine-first-run",
@@ -27478,7 +27486,8 @@
     "difficulty": "easy",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "first-numerically-controlled-mill",
@@ -27489,7 +27498,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "wankel-rotary-engine-runs",
@@ -27500,7 +27510,8 @@
     "difficulty": "medium",
     "regions": [
       "Germany"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "first-programmable-logic-controller",
@@ -27511,6 +27522,7 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   }
 ]
