@@ -5,7 +5,7 @@
     "year": -250,
     "category": "invention",
     "description": "A Greek inventor devised a screw turning inside a tube that raised water uphill for irrigation and for draining ships.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "gutenberg-printing-press-built",
@@ -21,7 +21,7 @@
     "year": 1800,
     "category": "invention",
     "description": "Henry Maudslay built an all-metal lathe that cut precise, uniform screw threads, founding modern machine-tool making.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "name": "portsmouth-block-mills",
@@ -29,7 +29,7 @@
     "year": 1803,
     "category": "craft",
     "description": "Steam-driven machines designed by Marc Brunel turned out pulley blocks for the Royal Navy, the first mass production by machine.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "name": "francis-water-turbine-perfected",
@@ -37,7 +37,7 @@
     "year": 1848,
     "category": "invention",
     "description": "James Francis refined an inward-flow water turbine at Lowell, a design still used in most large hydroelectric plants.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "name": "diesel-first-working-engine",
@@ -45,7 +45,7 @@
     "year": 1893,
     "category": "invention",
     "description": "Rudolf Diesel ran a prototype that ignited fuel by compressing air alone, giving an engine far more efficient than steam.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "olds-curved-dash-assembly-line",
@@ -53,7 +53,7 @@
     "year": 1901,
     "category": "commerce",
     "description": "Ransom Olds had cars built in stages at fixed stations, mass-producing the Curved Dash runabout before Ford did.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "name": "taylor-scientific-management",
@@ -69,7 +69,7 @@
     "year": 1937,
     "category": "invention",
     "description": "Frank Whittle's turbojet ran on a test bed for the first time, powering the jet age that followed.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "name": "first-numerically-controlled-mill",
@@ -77,7 +77,7 @@
     "year": 1952,
     "category": "invention",
     "description": "An MIT-built milling machine followed instructions on punched tape, the start of computer-driven machine tools.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "name": "wankel-rotary-engine-runs",
@@ -93,6 +93,6 @@
     "year": 1968,
     "category": "invention",
     "description": "A rugged programmable computer was specified to replace relay panels, letting factories reprogram their machines with ease.",
-    "difficulty": "very-hard"
+    "difficulty": "medium"
   }
 ]
