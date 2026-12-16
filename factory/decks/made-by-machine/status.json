@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T01:09:10.896Z",
+  "updated_at": "2026-12-16T02:09:42.868Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-16T01:09:10.896Z"
     },
     "wankel-rotary-engine-runs": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0ab5c3058efd6a949436ce97694609db678dbade00b4bcdbf8578722e93ce9c7",
+      "updated_at": "2026-12-16T02:09:42.868Z"
     },
     "first-programmable-logic-controller": {
       "state": "pending",
