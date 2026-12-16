@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T00:12:20.665Z",
+  "updated_at": "2026-12-16T00:15:01.555Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-16T00:12:20.665Z"
     },
     "maudslay-screw-cutting-lathe": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "70aa0a47f2be94c976f5214112491b83808606c2766d59dc5af89b01e48f92e7",
+      "updated_at": "2026-12-16T00:15:01.555Z"
     },
     "portsmouth-block-mills": {
       "state": "pending",
