@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T08:26:40.810Z",
+  "updated_at": "2026-12-16T08:30:27.974Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -109,10 +109,11 @@
       "updated_at": "2026-12-16T08:26:40.810Z"
     },
     "lipitor-approved": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "11fd5b8a30a95cdb1cf00b4c55a5b6239792bdd6ce0fd63634c764599a144243",
+      "updated_at": "2026-12-16T08:30:27.974Z"
     },
     "viagra-approved": {
       "state": "pending",
