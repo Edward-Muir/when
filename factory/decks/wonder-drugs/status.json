@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T15:12:02.894Z",
+  "updated_at": "2026-12-16T16:07:19.831Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -50,11 +50,11 @@
       "updated_at": "2026-12-16T07:07:26.543Z"
     },
     "cocaine-isolated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bc0f288c513d2ba6ec8c9eb7913101db6cddf65c2d85ac818a858d3f6740da16",
-      "updated_at": "2026-12-16T15:12:02.894Z"
+      "updated_at": "2026-12-16T16:07:19.831Z"
     },
     "adrenaline-isolated": {
       "state": "pending",
