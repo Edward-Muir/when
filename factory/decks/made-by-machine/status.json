@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T02:09:42.868Z",
+  "updated_at": "2026-12-16T02:13:58.839Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-16T02:09:42.868Z"
     },
     "first-programmable-logic-controller": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7c9fc37821512893075cc601967d9660935431c19b875cb0ec65fa84c14c5fd0",
+      "updated_at": "2026-12-16T02:13:58.839Z"
     }
   }
 }
