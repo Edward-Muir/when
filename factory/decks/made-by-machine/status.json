@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T00:18:04.387Z",
+  "updated_at": "2026-12-16T00:21:07.066Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-16T00:18:04.387Z"
     },
     "francis-water-turbine-perfected": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cf723506221a2e6ec9fab7f5adad3c0760b8906a7cab747d450503647f1b8ac6",
+      "updated_at": "2026-12-16T00:21:07.066Z"
     },
     "diesel-first-working-engine": {
       "state": "pending",
