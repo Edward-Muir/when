@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T06:39:19.741Z",
+  "updated_at": "2026-12-16T07:07:26.606Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,25 +16,25 @@
   ],
   "slugs": {
     "cinchona-bark-reaches-europe": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0155758fe8550351f0130a0c90016b919d33f610a46bfcf94cea777ade47a3bf",
-      "updated_at": "2026-12-16T06:10:16.159Z"
+      "updated_at": "2026-12-16T07:07:26.447Z"
     },
     "edward-stone-willow-bark": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ab28cd085858e5def9d8a3c581cb5afe172617f2e1657a8d16a2d1272c3a46cc",
-      "updated_at": "2026-12-16T06:13:42.681Z"
+      "updated_at": "2026-12-16T07:07:26.481Z"
     },
     "quinine-isolated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ecea96e278d13cd0280707b740eae67c860fb5ed7743307e3aef49c85f48a7e1",
-      "updated_at": "2026-12-16T06:18:47.901Z"
+      "updated_at": "2026-12-16T07:07:26.512Z"
     },
     "codeine-isolated": {
       "state": "pending",
@@ -43,11 +43,11 @@
       "sha256": null
     },
     "simpson-chloroform-anaesthesia": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9cdeb019aebe24298aa91b1d683b34af316f93f7f588e78435184f4fe227e999",
-      "updated_at": "2026-12-16T06:24:29.565Z"
+      "updated_at": "2026-12-16T07:07:26.543Z"
     },
     "cocaine-isolated": {
       "state": "pending",
@@ -62,11 +62,11 @@
       "sha256": null
     },
     "novocaine-introduced": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c0841eba63162ae44d08939fc690c8d20283c65f770478f6cae7fdff5fc7b926",
-      "updated_at": "2026-12-16T06:32:09.395Z"
+      "updated_at": "2026-12-16T07:07:26.575Z"
     },
     "penicillin-first-patient": {
       "state": "pending",
@@ -75,11 +75,11 @@
       "sha256": null
     },
     "cortisone-first-used": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6a1cbf144c0e34d72613648f76cf39ef516a24b044f2c3b3b1606b1cfed6bcb0",
-      "updated_at": "2026-12-16T06:39:19.741Z"
+      "updated_at": "2026-12-16T07:07:26.606Z"
     },
     "tylenol-introduced": {
       "state": "pending",
