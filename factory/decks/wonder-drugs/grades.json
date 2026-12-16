@@ -1,0 +1,20 @@
+{
+  "cinchona-bark-reaches-europe": {"recognition": "low", "inferability": "high", "anchors": ["viceroy", "Peruvian", "Europe's first malaria remedy"], "why": "viceroy and Peru point to the colonial era, 1600s"},
+  "edward-stone-willow-bark": {"recognition": "low", "inferability": "medium", "anchors": ["Royal Society", "clergyman", "foreshadowing aspirin"], "why": "Royal Society and a clergyman suggest the 1600s-1700s, but the range is broad"},
+  "quinine-isolated": {"recognition": "low", "inferability": "medium", "anchors": ["French chemists", "isolated compound"], "why": "isolating an alkaloid points to the early 19th century, but no firm anchor"},
+  "codeine-isolated": {"recognition": "low", "inferability": "medium", "anchors": ["French chemist", "opium"], "why": "isolating a compound from opium suggests the 19th century"},
+  "simpson-chloroform-anaesthesia": {"recognition": "medium", "inferability": "high", "anchors": ["anaesthesia", "chloroform", "Scottish obstetrician"], "why": "chloroform and early anaesthesia place it in the Victorian era"},
+  "cocaine-isolated": {"recognition": "low", "inferability": "medium", "anchors": ["doctoral student", "alkaloid", "German"], "why": "modern chemistry and German doctoral study suggest the 19th century"},
+  "adrenaline-isolated": {"recognition": "low", "inferability": "medium", "anchors": ["hormone", "New York", "Japanese chemist"], "why": "hormone isolation suggests the early 20th century"},
+  "novocaine-introduced": {"recognition": "medium", "inferability": "medium", "anchors": ["local anaesthetic", "replaces cocaine", "dentists"], "why": "replacing cocaine implies the late 19th or early 20th century"},
+  "penicillin-first-patient": {"recognition": "medium", "inferability": "high", "anchors": ["penicillin", "Oxford", "scarce supply"], "why": "penicillin places it in the 20th century, around WWII"},
+  "cortisone-first-used": {"recognition": "low", "inferability": "medium", "anchors": ["hormone extract", "clinic", "rheumatoid arthritis"], "why": "hormone therapy suggests the 20th century"},
+  "tylenol-introduced": {"recognition": "high", "inferability": "medium", "anchors": ["brand name", "acetaminophen", "children's liquid"], "why": "a modern brand name suggests the 20th century"},
+  "artemisinin-isolated": {"recognition": "medium", "inferability": "medium", "anchors": ["Tu Youyou", "Chinese scientist"], "why": "Tu Youyou is a Nobel laureate, and the modern setting suggests the 20th century"},
+  "human-insulin-approved": {"recognition": "medium", "inferability": "high", "anchors": ["genetically engineered bacteria", "regulators"], "why": "genetic engineering places it in the late 20th century"},
+  "mevacor-first-statin": {"recognition": "low", "inferability": "medium", "anchors": ["statin", "cholesterol", "approval"], "why": "statins and regulatory approval suggest the late 20th century"},
+  "lipitor-approved": {"recognition": "medium", "inferability": "medium", "anchors": ["cholesterol pill", "best-selling drug"], "why": "a modern blockbuster pill suggests the late 20th century"},
+  "viagra-approved": {"recognition": "high", "inferability": "medium", "anchors": ["blue pill", "regulators", "cultural phenomenon"], "why": "a modern pill and regulators suggest the late 20th century"},
+  "gleevec-approved": {"recognition": "low", "inferability": "medium", "anchors": ["targeted pill", "leukaemia", "enzyme"], "why": "targeted molecular therapy suggests the late 20th or early 21st century"},
+  "semaglutide-approved": {"recognition": "medium", "inferability": "high", "anchors": ["weight-loss drugs", "weekly injection", "hugely popular"], "why": "'later became hugely popular weight-loss drugs' points to the 2010s-2020s"}
+}
