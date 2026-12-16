@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T08:21:08.043Z",
+  "updated_at": "2026-12-16T08:26:40.810Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -102,10 +102,11 @@
       "updated_at": "2026-12-16T08:21:08.043Z"
     },
     "mevacor-first-statin": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fd5be6b85c2262c0754080c8d8b25db7071af18fce8b512f7243fc5f42d70d66",
+      "updated_at": "2026-12-16T08:26:40.810Z"
     },
     "lipitor-approved": {
       "state": "pending",
