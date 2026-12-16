@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T06:32:09.395Z",
+  "updated_at": "2026-12-16T06:39:19.741Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -75,10 +75,11 @@
       "sha256": null
     },
     "cortisone-first-used": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "6a1cbf144c0e34d72613648f76cf39ef516a24b044f2c3b3b1606b1cfed6bcb0",
+      "updated_at": "2026-12-16T06:39:19.741Z"
     },
     "tylenol-introduced": {
       "state": "pending",
