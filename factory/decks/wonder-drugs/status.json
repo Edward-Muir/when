@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T13:14:17.792Z",
+  "updated_at": "2026-12-16T14:07:20.552Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -89,11 +89,11 @@
       "updated_at": "2026-12-16T11:07:21.289Z"
     },
     "artemisinin-isolated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6506a2fb38bca36568cec166345824e1d7e826153536682e8bc8ec4b5aa4858a",
-      "updated_at": "2026-12-16T13:14:17.792Z"
+      "updated_at": "2026-12-16T14:07:20.552Z"
     },
     "human-insulin-approved": {
       "state": "qc-pass",
