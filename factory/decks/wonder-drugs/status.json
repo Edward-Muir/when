@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T10:10:19.091Z",
+  "updated_at": "2026-12-16T10:13:45.823Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -123,10 +123,11 @@
       "updated_at": "2026-12-16T09:07:25.455Z"
     },
     "gleevec-approved": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0b267f2c9751e2e0e48c4049271883700cd93869796a652de11cbe7753f3418d",
+      "updated_at": "2026-12-16T10:13:45.823Z"
     },
     "semaglutide-approved": {
       "state": "pending",
