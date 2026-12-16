@@ -1,21 +1,26 @@
 {
   "deck": "wonder-drugs",
   "name": "Wonder Drugs",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T05:17:54.868Z",
+  "updated_at": "2026-12-16T06:10:16.159Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-16T05:17:54.868Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-16T06:10:16.159Z"
     }
   ],
   "slugs": {
     "cinchona-bark-reaches-europe": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0155758fe8550351f0130a0c90016b919d33f610a46bfcf94cea777ade47a3bf",
+      "updated_at": "2026-12-16T06:10:16.159Z"
     },
     "edward-stone-willow-bark": {
       "state": "pending",
