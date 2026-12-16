@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T08:16:01.556Z",
+  "updated_at": "2026-12-16T08:21:08.043Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -95,10 +95,11 @@
       "sha256": null
     },
     "human-insulin-approved": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "988763a7d7ebccddbfcb2d539f076526d7815740dd30acf1b342d80539ebf3bf",
+      "updated_at": "2026-12-16T08:21:08.043Z"
     },
     "mevacor-first-statin": {
       "state": "pending",
