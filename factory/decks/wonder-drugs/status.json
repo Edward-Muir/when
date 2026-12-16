@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T07:07:26.606Z",
+  "updated_at": "2026-12-16T08:16:01.556Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -82,10 +82,11 @@
       "updated_at": "2026-12-16T07:07:26.606Z"
     },
     "tylenol-introduced": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ad8cc22e1759149a599a286dbbd76f90a69fe24210d9982eaf712f310a5188a9",
+      "updated_at": "2026-12-16T08:16:01.556Z"
     },
     "artemisinin-isolated": {
       "state": "pending",
