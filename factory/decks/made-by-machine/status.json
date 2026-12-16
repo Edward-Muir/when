@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T00:15:01.555Z",
+  "updated_at": "2026-12-16T00:18:04.387Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-16T00:15:01.555Z"
     },
     "portsmouth-block-mills": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "502e8f3bc222cb28aee2d63697418d542da7545a705009ff7559527e2427e3ee",
+      "updated_at": "2026-12-16T00:18:04.387Z"
     },
     "francis-water-turbine-perfected": {
       "state": "pending",
