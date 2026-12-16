@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T18:13:02.347Z",
+  "updated_at": "2026-12-16T18:18:02.712Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -71,10 +71,11 @@
       "updated_at": "2026-12-16T07:07:26.575Z"
     },
     "penicillin-first-patient": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "244e2906bee3ad911e20c1b7ed5af83cbe3995c458f94c25d4ef4224354782ff",
+      "updated_at": "2026-12-16T18:18:02.712Z"
     },
     "cortisone-first-used": {
       "state": "qc-pass",
