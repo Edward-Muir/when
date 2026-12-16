@@ -3,7 +3,7 @@
   "name": "Made by Machine",
   "stage": "art-in-progress",
   "created_at": "2026-12-15T23:17:55.877Z",
-  "updated_at": "2026-12-16T00:21:07.066Z",
+  "updated_at": "2026-12-16T00:26:35.715Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-16T00:21:07.066Z"
     },
     "diesel-first-working-engine": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "35f8ba60d9b47983617bbe111395d21b9d554f5a4e35358c34c98673b42e2360",
+      "updated_at": "2026-12-16T00:26:35.715Z"
     },
     "olds-curved-dash-assembly-line": {
       "state": "pending",
