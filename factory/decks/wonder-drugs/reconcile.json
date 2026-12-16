@@ -1,0 +1,243 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "ebers-papyrus-written",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 1,
+      "decision": "reuse",
+      "slug": "dioscorides-de-materia-medica",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 2,
+      "decision": "cut",
+      "slug": "",
+      "why": "a publication standard, not a drug discovery or first use"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "cinchona-bark-reaches-europe",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "edward-stone-willow-bark",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "withering-digitalis",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 6,
+      "decision": "reuse",
+      "slug": "morphine-discovered",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "quinine-isolated",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "codeine-isolated",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "simpson-chloroform-anaesthesia",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "cocaine-isolated",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 11,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure, crowds the 1880s-1900s"
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "surgery-local-anesthesia",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 13,
+      "decision": "reuse",
+      "slug": "aspirin-invented",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "adrenaline-isolated",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "novocaine-introduced",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 16,
+      "decision": "reuse",
+      "slug": "ehrlich-magic-bullet",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "slug": "",
+      "why": "weakest fame, crowded early 1910s"
+    },
+    {
+      "beat": 18,
+      "decision": "reuse",
+      "slug": "first-insulin-injection",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "penicillin-discovered",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 20,
+      "decision": "reuse",
+      "slug": "first-antibiotic-prontosil",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "penicillin-first-patient",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 22,
+      "decision": "reuse",
+      "slug": "streptomycin-cures-tb",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "cortisone-first-used",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 24,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure; crowds the 1940s-50s"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "tylenol-introduced",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 26,
+      "decision": "reuse",
+      "slug": "oral-contraceptive-pill",
+      "why": "Same event in the same year as the existing card."
+    },
+    {
+      "beat": 27,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "artemisinin-isolated",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 29,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "human-insulin-approved",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "mevacor-first-statin",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "lipitor-approved",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "viagra-approved",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "gleevec-approved",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 36,
+      "decision": "cut",
+      "slug": "",
+      "why": "obscure"
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "semaglutide-approved",
+      "why": "No catalogue card for this event."
+    }
+  ],
+  "gates": "PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1897-1905 (want 3 or fewer in any 10 years)\n  PASS  shared 2 (plagues)     (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 105 earlier themes:\n        2  plagues                penicillin-discovered, streptomycin-cures-tb\n        1  eureka                 penicillin-discovered\n        1  under-the-knife        surgery-local-anesthesia",
+  "footholds": [
+    "simpson-chloroform-anaesthesia",
+    "aspirin-invented",
+    "first-insulin-injection",
+    "penicillin-discovered",
+    "tylenol-introduced",
+    "lipitor-approved",
+    "viagra-approved"
+  ]
+}
