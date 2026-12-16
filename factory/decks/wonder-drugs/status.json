@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T08:30:27.974Z",
+  "updated_at": "2026-12-16T08:34:11.693Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -116,10 +116,11 @@
       "updated_at": "2026-12-16T08:30:27.974Z"
     },
     "viagra-approved": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4fb4eed7e3ebe141dd7d81d73f4315a5fad636da1d49484ae921b7dce4c2ea8a",
+      "updated_at": "2026-12-16T08:34:11.693Z"
     },
     "gleevec-approved": {
       "state": "pending",
