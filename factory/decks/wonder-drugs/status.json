@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T08:34:11.693Z",
+  "updated_at": "2026-12-16T09:07:25.455Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -82,11 +82,11 @@
       "updated_at": "2026-12-16T07:07:26.606Z"
     },
     "tylenol-introduced": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "precheck: 1894px; want 1024 or 2048",
       "sha256": "ad8cc22e1759149a599a286dbbd76f90a69fe24210d9982eaf712f310a5188a9",
-      "updated_at": "2026-12-16T08:16:01.556Z"
+      "updated_at": "2026-12-16T09:07:25.329Z"
     },
     "artemisinin-isolated": {
       "state": "pending",
@@ -95,32 +95,32 @@
       "sha256": null
     },
     "human-insulin-approved": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "988763a7d7ebccddbfcb2d539f076526d7815740dd30acf1b342d80539ebf3bf",
-      "updated_at": "2026-12-16T08:21:08.043Z"
+      "updated_at": "2026-12-16T09:07:25.362Z"
     },
     "mevacor-first-statin": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fd5be6b85c2262c0754080c8d8b25db7071af18fce8b512f7243fc5f42d70d66",
-      "updated_at": "2026-12-16T08:26:40.810Z"
+      "updated_at": "2026-12-16T09:07:25.393Z"
     },
     "lipitor-approved": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "11fd5b8a30a95cdb1cf00b4c55a5b6239792bdd6ce0fd63634c764599a144243",
-      "updated_at": "2026-12-16T08:30:27.974Z"
+      "updated_at": "2026-12-16T09:07:25.423Z"
     },
     "viagra-approved": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4fb4eed7e3ebe141dd7d81d73f4315a5fad636da1d49484ae921b7dce4c2ea8a",
-      "updated_at": "2026-12-16T08:34:11.693Z"
+      "updated_at": "2026-12-16T09:07:25.455Z"
     },
     "gleevec-approved": {
       "state": "pending",

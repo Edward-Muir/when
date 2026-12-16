@@ -40,5 +40,40 @@
     "by": "review",
     "attempts": 1,
     "description": "A barefoot woman in a loose white hospital gown stands on a wooden floor in a sunlit room, her hands held out at her sides, looking toward a tall window. Behind her an iron-frame hospital bed has rumpled white sheets. A man in a white coat and waistcoat and a nurse in a white cap stand together at the back, watching her. A small glass bottle sits on a metal bedside table by the window. The setting and clothing suggest a mid-twentieth-century hospital. No text, frame or border is visible, and the painting fills the image edge to edge."
+  },
+  "tylenol-introduced": {
+    "state": "qc-fail",
+    "reason": "precheck: 1894px; want 1024 or 2048",
+    "by": "precheck",
+    "attempts": 1,
+    "description": null
+  },
+  "human-insulin-approved": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A woman in a white lab coat and white head cap holds a small glass vial and a syringe up into a shaft of warm light in a dark room. Behind her on the right are tall polished stainless-steel tanks with valves and gauges, and on the left are glass flasks of pale liquid on a wooden bench. The style is a dark, painterly oil look, and the painting appears to run edge to edge. No visible text, frame or blood."
+  },
+  "mevacor-first-statin": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An oil-painting style still life. Two glass petri dishes hold fuzzy brown and white mould colonies in amber liquid, with a stack of more dishes behind them. In the foreground a brown glass pill bottle lies on its side, spilling orange tablets, and a few white round tablets sit on the wooden bench. A glass flask and a red anatomical heart model sit on a shelf in the dim background. No visible text, no frame."
+  },
+  "lipitor-approved": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An older man with grey hair and a white lab coat leans over a wooden counter, looking down at an amber pill bottle that a hand from the right is holding. A small metal tray with white oval tablets sits in the lower left. Behind him, shelves hold rows of amber bottles with blank labels against a dark, warm, painterly background."
+  },
+  "viagra-approved": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A weathered older hand, palm up, wearing a grey sleeve, holds one small blue diamond-shaped pill. Behind it sits an old CRT monitor showing a green heartbeat trace on a dark background. On a wooden table in the foreground lie a stethoscope and a blister pack of pills. The painting is dark and warm-toned, with no visible text, border or frame."
   }
 }
