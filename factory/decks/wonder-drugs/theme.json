@@ -1,0 +1,39 @@
+{
+  "id": "wonder-drugs",
+  "name": "Wonder Drugs",
+  "scope": "Yes if it is a medicine or drug being discovered or first used",
+  "boundary": "Wonder Drugs owns medicines; vaccines and epidemics go to Plague Years, psychiatric landmarks to Inside the Mind, operations to Under the Knife.",
+  "neighbours": [
+    "plagues",
+    "under-the-knife",
+    "inside-the-mind"
+  ],
+  "grid": {
+    "categories": [
+      "medicine",
+      "science"
+    ],
+    "eras": [
+      "industrial",
+      "worldWars",
+      "coldWar"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Withering publishes on digitalis (1785)",
+    "Morphine isolated (1804)",
+    "Quinine isolated (1820)",
+    "Aspirin synthesised at Bayer (1897)",
+    "Salvarsan, the first magic bullet (1909)",
+    "Insulin first used on a patient (1922)",
+    "Prontosil, the first sulfa drug (1935)",
+    "The Pill approved (1960)",
+    "Artemisinin isolated (1972)",
+    "Statins, Mevacor (1987)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
