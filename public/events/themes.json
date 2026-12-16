@@ -27387,7 +27387,11 @@
     "year": 1640,
     "category": "medicine",
     "description": "Bark from a Peruvian tree, said to have cured a viceroy's wife of fever, became Europe's first effective malaria remedy.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Peru",
+      "Spain"
+    ]
   },
   {
     "name": "edward-stone-willow-bark",
@@ -27395,7 +27399,10 @@
     "year": 1763,
     "category": "medicine",
     "description": "An English clergyman told the Royal Society that powdered willow bark relieved fevers, foreshadowing aspirin.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "quinine-isolated",
@@ -27403,7 +27410,10 @@
     "year": 1820,
     "category": "medicine",
     "description": "Two French chemists extracted the active malaria-fighting compound from cinchona bark, allowing precise doses.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "codeine-isolated",
@@ -27411,7 +27421,10 @@
     "year": 1832,
     "category": "medicine",
     "description": "A French chemist separated a milder painkiller and cough suppressant from opium that became widely used worldwide.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "simpson-chloroform-anaesthesia",
@@ -27419,7 +27432,10 @@
     "year": 1847,
     "category": "medicine",
     "description": "A Scottish obstetrician found by experiment that a volatile liquid could put patients to sleep, and used it in childbirth.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "cocaine-isolated",
@@ -27427,7 +27443,10 @@
     "year": 1860,
     "category": "medicine",
     "description": "A German doctoral student purified the active alkaloid from coca leaves and noted that it numbed his tongue.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Germany"
+    ]
   },
   {
     "name": "adrenaline-isolated",
@@ -27435,7 +27454,11 @@
     "year": 1901,
     "category": "medicine",
     "description": "A Japanese chemist working in New York purified the first hormone in pure form, later used for shock and asthma.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Japan",
+      "United States"
+    ]
   },
   {
     "name": "novocaine-introduced",
@@ -27443,7 +27466,10 @@
     "year": 1905,
     "category": "medicine",
     "description": "A German chemist created a safer local anaesthetic that dentists and surgeons adopted in place of cocaine.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Germany"
+    ]
   },
   {
     "name": "penicillin-first-patient",
@@ -27451,7 +27477,10 @@
     "year": 1941,
     "category": "medicine",
     "description": "An Oxford policeman with a deadly infection improved after injections of the mould's extract, until the scarce supply ran out.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "cortisone-first-used",
@@ -27459,7 +27488,10 @@
     "year": 1948,
     "category": "medicine",
     "description": "A hormone extract from the adrenal gland dramatically eased a woman's crippling rheumatoid arthritis at a famous clinic.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "tylenol-introduced",
@@ -27467,7 +27499,10 @@
     "year": 1955,
     "category": "medicine",
     "description": "A drugmaker launched a children's liquid built on acetaminophen, an aspirin-free painkiller that became a household name.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "artemisinin-isolated",
@@ -27475,7 +27510,10 @@
     "year": 1972,
     "category": "medicine",
     "description": "Chinese scientist Tu Youyou extracted a compound from sweet wormwood that became the leading treatment for malaria.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "China"
+    ]
   },
   {
     "name": "human-insulin-approved",
@@ -27483,7 +27521,10 @@
     "year": 1982,
     "category": "medicine",
     "description": "Regulators approved the first medicine made by genetically engineered bacteria, replacing insulin taken from animals.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "mevacor-first-statin",
@@ -27491,7 +27532,10 @@
     "year": 1987,
     "category": "medicine",
     "description": "The first cholesterol-lowering statin won approval and became one of the most prescribed drug classes in history.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "lipitor-approved",
@@ -27499,7 +27543,10 @@
     "year": 1996,
     "category": "medicine",
     "description": "A cholesterol-lowering pill won approval and went on to become the best-selling prescription drug of all time.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "viagra-approved",
@@ -27507,7 +27554,10 @@
     "year": 1998,
     "category": "medicine",
     "description": "Regulators approved a blue pill first tested as a heart drug, which became a cultural phenomenon.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "gleevec-approved",
@@ -27515,7 +27565,10 @@
     "year": 2001,
     "category": "medicine",
     "description": "A pill designed to block one rogue enzyme turned a fatal blood cancer into a manageable condition.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "semaglutide-approved",
@@ -27523,6 +27576,9 @@
     "year": 2017,
     "category": "medicine",
     "description": "A weekly injection for diabetes was cleared, and its relatives later became hugely popular weight-loss drugs.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   }
 ]
