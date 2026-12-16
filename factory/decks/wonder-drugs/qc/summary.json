@@ -42,11 +42,11 @@
     "description": "A barefoot woman in a loose white hospital gown stands on a wooden floor in a sunlit room, her hands held out at her sides, looking toward a tall window. Behind her an iron-frame hospital bed has rumpled white sheets. A man in a white coat and waistcoat and a nurse in a white cap stand together at the back, watching her. A small glass bottle sits on a metal bedside table by the window. The setting and clothing suggest a mid-twentieth-century hospital. No text, frame or border is visible, and the painting fills the image edge to edge."
   },
   "tylenol-introduced": {
-    "state": "qc-fail",
-    "reason": "precheck: 1894px; want 1024 or 2048",
-    "by": "precheck",
-    "attempts": 1,
-    "description": null
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "An oil-style painting in warm lamplight. A tousled young child in plaid pyjamas sits at a table, chin resting on both hands, looking glum. An adult hand pours dark amber liquid from a brown glass bottle with a blank cream label into a silver spoon. Another hand holds the spoon. A glass dropper lies on a cloth at lower right. No visible text, and the painting fills the frame edge to edge."
   },
   "human-insulin-approved": {
     "state": "qc-pass",
@@ -75,5 +75,19 @@
     "by": "review",
     "attempts": 1,
     "description": "A weathered older hand, palm up, wearing a grey sleeve, holds one small blue diamond-shaped pill. Behind it sits an old CRT monitor showing a green heartbeat trace on a dark background. On a wooden table in the foreground lie a stethoscope and a blister pack of pills. The painting is dark and warm-toned, with no visible text, border or frame."
+  },
+  "gleevec-approved": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An oil-style painting in warm, dim light. A woman with short dark hair in a plain grey-beige t-shirt holds a small yellow-green capsule near her mouth and a glass of water in her other hand. Behind her to the right, a man in a white lab coat looks on beside a black-and-brass monocular microscope. On the table in front is a glass slide with pink-purple dots. The painting fills the frame edge to edge, with no visible text or border."
+  },
+  "semaglutide-approved": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A woman in a brown t-shirt lifts her shirt hem with one hand, exposing her bare midriff. A silver pen-style device lies on a rough wooden table beside a glass of water. Warm sunlight comes through a window at the right, in an oil-painting style."
   }
 }

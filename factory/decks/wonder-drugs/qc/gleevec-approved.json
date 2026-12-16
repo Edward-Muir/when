@@ -1,0 +1,15 @@
+{
+  "slug": "gleevec-approved",
+  "description": "An oil-style painting in warm, dim light. A woman with short dark hair in a plain grey-beige t-shirt holds a small yellow-green capsule near her mouth and a glass of water in her other hand. Behind her to the right, a man in a white lab coat looks on beside a black-and-brass monocular microscope. On the table in front is a glass slide with pink-purple dots. The painting fills the frame edge to edge, with no visible text or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
