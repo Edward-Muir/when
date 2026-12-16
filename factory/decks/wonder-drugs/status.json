@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T16:07:19.831Z",
+  "updated_at": "2026-12-16T18:13:02.347Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -57,10 +57,11 @@
       "updated_at": "2026-12-16T16:07:19.831Z"
     },
     "adrenaline-isolated": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "771651a89d309a0323f9a41e4bb8c394406a45c0910463e1920f4a52a19716dc",
+      "updated_at": "2026-12-16T18:13:02.347Z"
     },
     "novocaine-introduced": {
       "state": "qc-pass",
