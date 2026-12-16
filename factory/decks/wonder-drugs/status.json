@@ -3,7 +3,7 @@
   "name": "Wonder Drugs",
   "stage": "art-in-progress",
   "created_at": "2026-12-16T05:17:54.868Z",
-  "updated_at": "2026-12-16T06:24:29.565Z",
+  "updated_at": "2026-12-16T06:32:09.395Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -62,10 +62,11 @@
       "sha256": null
     },
     "novocaine-introduced": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c0841eba63162ae44d08939fc690c8d20283c65f770478f6cae7fdff5fc7b926",
+      "updated_at": "2026-12-16T06:32:09.395Z"
     },
     "penicillin-first-patient": {
       "state": "pending",
