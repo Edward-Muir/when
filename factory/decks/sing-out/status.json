@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:15:19.302Z",
+  "updated_at": "2026-12-18T23:19:25.368Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-18T23:15:19.302Z"
     },
     "il-canto-degli-italiani-written": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "62c34577db21211b88c47389e545ff88bf34badc64927459f03361767edfef40",
+      "updated_at": "2026-12-18T23:19:25.368Z"
     },
     "battle-hymn-republic-written": {
       "state": "pending",
