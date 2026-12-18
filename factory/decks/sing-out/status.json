@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:19:25.368Z",
+  "updated_at": "2026-12-18T23:22:39.595Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-18T23:19:25.368Z"
     },
     "battle-hymn-republic-written": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "78dd5077be06cc556a4fe8ed5ca8fa968d26f3d7c903355c2edbf3dbd8cb9f31",
+      "updated_at": "2026-12-18T23:22:39.595Z"
     },
     "internationale-set-to-music": {
       "state": "pending",
