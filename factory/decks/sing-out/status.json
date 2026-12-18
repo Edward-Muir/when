@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:25:42.344Z",
+  "updated_at": "2026-12-18T23:29:23.786Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-18T23:25:42.344Z"
     },
     "nkosi-sikelel-iafrika-composed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0b679a24f01fb8afeaf20d87bcf9d09d623d6ff144311d055878196e0851fb1e",
+      "updated_at": "2026-12-18T23:29:23.786Z"
     },
     "lift-every-voice-and-sing-performed": {
       "state": "pending",
