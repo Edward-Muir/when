@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:06:29.345Z",
+  "updated_at": "2026-12-18T23:09:12.016Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-18T23:06:29.345Z"
     },
     "god-save-the-king-first-performed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "90dcb5a366e1382ec52d2f123ab8fd798542d67481eb49c99f75af1888a83e86",
+      "updated_at": "2026-12-18T23:09:12.016Z"
     },
     "la-marseillaise-composed": {
       "state": "pending",
