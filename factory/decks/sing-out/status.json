@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:09:12.016Z",
+  "updated_at": "2026-12-18T23:12:25.064Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-18T23:09:12.016Z"
     },
     "la-marseillaise-composed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a904efc5052703785ebdc58391bc0a1ddc6f259b0c733ea0e9ad51efabd6fe4b",
+      "updated_at": "2026-12-18T23:12:25.064Z"
     },
     "star-spangled-banner-written": {
       "state": "pending",
