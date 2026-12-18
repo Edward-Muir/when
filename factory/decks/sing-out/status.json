@@ -1,21 +1,26 @@
 {
   "deck": "sing-out",
   "name": "Sing Out!",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:01:55.005Z",
+  "updated_at": "2026-12-18T23:06:29.345Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-18T23:01:55.005Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-18T23:06:29.345Z"
     }
   ],
   "slugs": {
     "rule-britannia-first-performed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "aafdbf5b5097c53742b7be493aad359b5536f9889532e1c7ef69eb0f0a2dd824",
+      "updated_at": "2026-12-18T23:06:29.345Z"
     },
     "god-save-the-king-first-performed": {
       "state": "pending",
