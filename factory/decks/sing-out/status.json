@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-18T23:29:23.786Z",
+  "updated_at": "2026-12-19T06:20:46.378Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,60 +16,60 @@
   ],
   "slugs": {
     "rule-britannia-first-performed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "aafdbf5b5097c53742b7be493aad359b5536f9889532e1c7ef69eb0f0a2dd824",
-      "updated_at": "2026-12-18T23:06:29.345Z"
+      "updated_at": "2026-12-19T06:20:46.153Z"
     },
     "god-save-the-king-first-performed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "90dcb5a366e1382ec52d2f123ab8fd798542d67481eb49c99f75af1888a83e86",
-      "updated_at": "2026-12-18T23:09:12.016Z"
+      "updated_at": "2026-12-19T06:20:46.185Z"
     },
     "la-marseillaise-composed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a904efc5052703785ebdc58391bc0a1ddc6f259b0c733ea0e9ad51efabd6fe4b",
-      "updated_at": "2026-12-18T23:12:25.064Z"
+      "updated_at": "2026-12-19T06:20:46.218Z"
     },
     "star-spangled-banner-written": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fe1d1b9458f2d48018db4b0d59d680ee70c76c0b70ae540bc932ddc49f9154b9",
-      "updated_at": "2026-12-18T23:15:19.302Z"
+      "updated_at": "2026-12-19T06:20:46.251Z"
     },
     "il-canto-degli-italiani-written": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "62c34577db21211b88c47389e545ff88bf34badc64927459f03361767edfef40",
-      "updated_at": "2026-12-18T23:19:25.368Z"
+      "updated_at": "2026-12-19T06:20:46.284Z"
     },
     "battle-hymn-republic-written": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "78dd5077be06cc556a4fe8ed5ca8fa968d26f3d7c903355c2edbf3dbd8cb9f31",
-      "updated_at": "2026-12-18T23:22:39.595Z"
+      "updated_at": "2026-12-19T06:20:46.315Z"
     },
     "internationale-set-to-music": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4d63239c7d56d441a1c0b561b9a4195be16baad79fb927e1d0f70205833c7ce8",
-      "updated_at": "2026-12-18T23:25:42.344Z"
+      "updated_at": "2026-12-19T06:20:46.347Z"
     },
     "nkosi-sikelel-iafrika-composed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0b679a24f01fb8afeaf20d87bcf9d09d623d6ff144311d055878196e0851fb1e",
-      "updated_at": "2026-12-18T23:29:23.786Z"
+      "updated_at": "2026-12-19T06:20:46.378Z"
     },
     "lift-every-voice-and-sing-performed": {
       "state": "pending",
