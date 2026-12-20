@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T18:48:36.073Z",
+  "updated_at": "2026-12-20T18:50:44.902Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -127,10 +127,11 @@
       "updated_at": "2026-12-20T18:48:36.073Z"
     },
     "give-peace-a-chance-recorded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "232353f52cfb26b31336583cad200d72b1e699ed6daef101fabacbdeb61923f9",
+      "updated_at": "2026-12-20T18:50:44.902Z"
     },
     "imagine-released": {
       "state": "pending",
