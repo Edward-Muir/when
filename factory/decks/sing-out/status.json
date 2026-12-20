@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-19T06:20:46.378Z",
+  "updated_at": "2026-12-20T15:12:29.738Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-12-19T06:20:46.378Z"
     },
     "lift-every-voice-and-sing-performed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "40b046d429bac40d97d2af26b99697479b007f23e9b2e2e8191af4985bab6dcb",
+      "updated_at": "2026-12-20T15:12:29.738Z"
     },
     "jana-gana-mana-first-sung": {
       "state": "pending",
