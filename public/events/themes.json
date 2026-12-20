@@ -27387,7 +27387,11 @@
     "year": 1959,
     "category": "science",
     "description": "A Soviet probe crashed deliberately into the lunar surface, the first human-made object to reach another world.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "mariner-2-venus-flyby",
@@ -27395,7 +27399,10 @@
     "year": 1962,
     "category": "science",
     "description": "An American probe passed close to Venus and sent back the first successful data from another planet.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "mariner-4-mars-flyby",
@@ -27403,7 +27410,10 @@
     "year": 1965,
     "category": "science",
     "description": "A NASA probe sent back the first close-up photographs of the Martian surface, showing a cratered, barren world.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "apollo-8-moon-orbit",
@@ -27411,7 +27421,10 @@
     "year": 1968,
     "category": "science",
     "description": "Three astronauts became the first humans to leave Earth's influence and circle the Moon, photographing Earthrise.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "mariner-9-mars-orbit",
@@ -27419,7 +27432,10 @@
     "year": 1971,
     "category": "science",
     "description": "A NASA probe became the first spacecraft to circle another planet, mapping Mars and revealing giant volcanoes and canyons.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "pioneer-10-jupiter-flyby",
@@ -27427,7 +27443,10 @@
     "year": 1973,
     "category": "science",
     "description": "A NASA probe crossed the asteroid belt and became the first to reach the giant planet, sending back close images.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "voyager-1-jupiter-flyby",
@@ -27435,7 +27454,10 @@
     "year": 1979,
     "category": "science",
     "description": "A NASA probe revealed volcanoes erupting on the moon Io and faint rings around the largest planet.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "voyager-1-saturn-flyby",
@@ -27443,7 +27465,10 @@
     "year": 1980,
     "category": "science",
     "description": "The probe returned detailed views of the ringed planet and the thick orange haze of its moon Titan.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "voyager-2-uranus-flyby",
@@ -27451,7 +27476,10 @@
     "year": 1986,
     "category": "science",
     "description": "The only probe ever to visit the tilted ice giant revealed new moons, rings and a strangely angled magnetic field.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "galileo-gaspra-flyby",
@@ -27459,7 +27487,10 @@
     "year": 1991,
     "category": "science",
     "description": "On its way to Jupiter, a NASA probe made the first close encounter with an asteroid, imaging its irregular shape.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "galileo-jupiter-arrival",
@@ -27467,7 +27498,10 @@
     "year": 1995,
     "category": "science",
     "description": "The first spacecraft to orbit a giant planet also dropped a probe into its turbulent atmosphere.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "mars-pathfinder-sojourner",
@@ -27475,7 +27509,10 @@
     "year": 1997,
     "category": "science",
     "description": "A cushioned landing delivered a small wheeled rover that drove across the red planet and beamed images home.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "huygens-titan-landing",
@@ -27483,7 +27520,10 @@
     "year": 2005,
     "category": "science",
     "description": "A European probe parachuted through orange haze to the surface of Saturn's largest moon, the farthest landing yet.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Europe"
+    ]
   },
   {
     "name": "phoenix-mars-landing",
@@ -27491,7 +27531,10 @@
     "year": 2008,
     "category": "science",
     "description": "A NASA lander dug into the polar soil of Mars and confirmed that water ice lies just beneath the surface.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "hayabusa-asteroid-sample-return",
@@ -27499,7 +27542,11 @@
     "year": 2010,
     "category": "science",
     "description": "A Japanese capsule came back to Earth with grains from an asteroid, the first sample returned from such a body.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Australia",
+      "Japan"
+    ]
   },
   {
     "name": "philae-comet-landing",
@@ -27507,7 +27554,10 @@
     "year": 2014,
     "category": "science",
     "description": "A small European lander bounced down onto a comet speeding through space, the first touchdown on such a body.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Europe"
+    ]
   },
   {
     "name": "juno-jupiter-orbit",
@@ -27515,7 +27565,10 @@
     "year": 2016,
     "category": "science",
     "description": "A solar-powered NASA probe slipped into a looping polar orbit to study the giant planet's interior and storms.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "chandrayaan-3-moon-landing",
@@ -27523,7 +27576,10 @@
     "year": 2023,
     "category": "science",
     "description": "An Indian lander and rover touched down near the Moon's southern pole, making India the fourth nation to land there.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "India"
+    ]
   },
   {
     "name": "odysseus-private-moon-landing",
@@ -27531,6 +27587,9 @@
     "year": 2024,
     "category": "science",
     "description": "A commercial lander built by a private company touched down near the lunar south pole, tipping onto its side.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   }
 ]
