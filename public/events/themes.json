@@ -27391,7 +27391,8 @@
     "regions": [
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "mariner-2-venus-flyby",
@@ -27402,7 +27403,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "mariner-4-mars-flyby",
@@ -27413,7 +27415,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "apollo-8-moon-orbit",
@@ -27424,7 +27427,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "mariner-9-mars-orbit",
@@ -27435,7 +27439,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "pioneer-10-jupiter-flyby",
@@ -27446,7 +27451,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "voyager-1-jupiter-flyby",
@@ -27457,7 +27463,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "voyager-1-saturn-flyby",
@@ -27468,7 +27475,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "voyager-2-uranus-flyby",
@@ -27479,7 +27487,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "galileo-gaspra-flyby",
@@ -27490,7 +27499,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "galileo-jupiter-arrival",
@@ -27501,7 +27511,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "mars-pathfinder-sojourner",
@@ -27512,7 +27523,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "huygens-titan-landing",
@@ -27523,7 +27535,8 @@
     "difficulty": "easy",
     "regions": [
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "phoenix-mars-landing",
@@ -27534,7 +27547,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "hayabusa-asteroid-sample-return",
@@ -27546,7 +27560,8 @@
     "regions": [
       "Australia",
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "philae-comet-landing",
@@ -27557,7 +27572,8 @@
     "difficulty": "easy",
     "regions": [
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "juno-jupiter-orbit",
@@ -27568,7 +27584,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "chandrayaan-3-moon-landing",
@@ -27579,7 +27596,8 @@
     "difficulty": "easy",
     "regions": [
       "India"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "odysseus-private-moon-landing",
@@ -27590,6 +27608,7 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   }
 ]
