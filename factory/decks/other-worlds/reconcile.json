@@ -1,0 +1,255 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "luna-2-hits-moon",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "mariner-2-venus-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "mariner-4-mars-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 3,
+      "decision": "reuse",
+      "slug": "luna-9-launched",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "apollo-8-moon-orbit",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "moon-landing",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "slug": null,
+      "why": "Venera 7: cut for 1965-74 bunching"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "mariner-9-mars-orbit",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 8,
+      "decision": "reuse",
+      "slug": "apollo-17-last-moon-mission",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "pioneer-10-jupiter-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 10,
+      "decision": "cut",
+      "slug": null,
+      "why": "Mariner 10: cut for 1965-74 bunching"
+    },
+    {
+      "beat": 11,
+      "decision": "reuse",
+      "slug": "viking-lands-on-mars",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "voyager-1-jupiter-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "voyager-1-saturn-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 14,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "voyager-2-uranus-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 16,
+      "decision": "reuse",
+      "slug": "voyager-2-neptune",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 17,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "galileo-gaspra-flyby",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "galileo-jupiter-arrival",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "mars-pathfinder-sojourner",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 21,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 22,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 23,
+      "decision": "reuse",
+      "slug": "spirit-mars-rover",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "huygens-titan-landing",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 25,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "phoenix-mars-landing",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "hayabusa-asteroid-sample-return",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 28,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 29,
+      "decision": "reuse",
+      "slug": "mars-curiosity-landing",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "philae-comet-landing",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 31,
+      "decision": "reuse",
+      "slug": "new-horizons-pluto",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "juno-jupiter-orbit",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 33,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "change-4-landing",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 35,
+      "decision": "spare",
+      "slug": null,
+      "why": "Fame-1 spare, not needed."
+    },
+    {
+      "beat": 36,
+      "decision": "reuse",
+      "slug": "perseverance-mars-landing",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 37,
+      "decision": "reuse",
+      "slug": "dart-asteroid-impact",
+      "why": "Same event, same year as the existing card."
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "chandrayaan-3-moon-landing",
+      "why": "No catalogue card for this event."
+    },
+    {
+      "beat": 39,
+      "decision": "new",
+      "slug": "odysseus-private-moon-landing",
+      "why": "No catalogue card for this event."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 2/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 7 in 1965-1973 (want 7 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 107 earlier themes:\n  no card is shared with any earlier theme",
+  "footholds": [
+    "luna-2-hits-moon",
+    "mariner-2-venus-flyby",
+    "mars-pathfinder-sojourner",
+    "huygens-titan-landing",
+    "philae-comet-landing",
+    "chandrayaan-3-moon-landing",
+    "odysseus-private-moon-landing"
+  ]
+}
