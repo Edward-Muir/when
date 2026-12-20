@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:22:10.768Z",
+  "updated_at": "2026-12-20T20:34:12.143Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -183,10 +183,11 @@
       "sha256": null
     },
     "candle-in-the-wind-1997": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "95403d6f9cab2d2e63c3541eee028c8d1c030a89512eef84dda594e3ed76e3e5",
+      "updated_at": "2026-12-20T20:34:12.143Z"
     },
     "where-is-the-love-released": {
       "state": "pending",
