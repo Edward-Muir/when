@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:34:12.143Z",
+  "updated_at": "2026-12-20T20:50:59.761Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -196,10 +196,11 @@
       "sha256": null
     },
     "wavin-flag-charity-remake": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "03dc85b7b49fae0e43298c82b489fced53189620050a6cb8afde07524684d655",
+      "updated_at": "2026-12-20T20:50:59.761Z"
     },
     "alright-kendrick-lamar-released": {
       "state": "pending",
