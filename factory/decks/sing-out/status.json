@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T15:17:26.220Z",
+  "updated_at": "2026-12-20T17:27:11.819Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,18 +72,18 @@
       "updated_at": "2026-12-19T06:20:46.378Z"
     },
     "lift-every-voice-and-sing-performed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "40b046d429bac40d97d2af26b99697479b007f23e9b2e2e8191af4985bab6dcb",
-      "updated_at": "2026-12-20T15:12:29.738Z"
+      "updated_at": "2026-12-20T17:27:11.788Z"
     },
     "jana-gana-mana-first-sung": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ec3951ec2066c3418095d4818b8912d22e5a582cb3e31e4ad73fe933ffd3bd0a",
-      "updated_at": "2026-12-20T15:17:26.220Z"
+      "updated_at": "2026-12-20T17:27:11.819Z"
     },
     "jerusalem-hymn-first-performed": {
       "state": "pending",
