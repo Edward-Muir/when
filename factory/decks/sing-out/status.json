@@ -1,9 +1,9 @@
 {
   "deck": "sing-out",
   "name": "Sing Out!",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T21:05:25.660Z",
+  "updated_at": "2026-12-20T22:06:59.534Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-12-20T21:05:25.660Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-20T22:06:59.534Z"
     }
   ],
   "slugs": {
