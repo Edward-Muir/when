@@ -1,9 +1,9 @@
 {
   "deck": "sing-out",
   "name": "Sing Out!",
-  "stage": "art-in-progress",
+  "stage": "ready-to-ship",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T21:02:10.879Z",
+  "updated_at": "2026-12-20T21:05:25.660Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -12,6 +12,10 @@
     {
       "stage": "art-in-progress",
       "at": "2026-12-18T23:06:29.345Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-20T21:05:25.660Z"
     }
   ],
   "slugs": {
@@ -156,67 +160,67 @@
       "updated_at": "2026-12-20T19:07:38.282Z"
     },
     "do-they-know-its-christmas": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "246c7a0090f24ad5363182f7c85f516ddd203bd3fb00ef8187ade09eb7bb1353",
-      "updated_at": "2026-12-20T20:19:57.090Z"
+      "updated_at": "2026-12-20T21:05:25.418Z"
     },
     "we-are-the-world-recorded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "da0d849777a5073a91c804aa782b8c878e5bfacd431a04c050e21b65201f806e",
-      "updated_at": "2026-12-20T20:18:23.546Z"
+      "updated_at": "2026-12-20T21:05:25.449Z"
     },
     "wind-of-change-scorpions": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fa581c0349a857652ab00776f8dc44b94c3a8ae340e060e55d70ddd553fe3f9b",
-      "updated_at": "2026-12-20T20:22:10.768Z"
+      "updated_at": "2026-12-20T21:05:25.479Z"
     },
     "zombie-cranberries-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5bdf2cd8c3be37b6bc1eaafca310b9e5b547cf42d3b9524f2824747e18a7838d",
-      "updated_at": "2026-12-20T20:53:16.948Z"
+      "updated_at": "2026-12-20T21:05:25.509Z"
     },
     "candle-in-the-wind-1997": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "95403d6f9cab2d2e63c3541eee028c8d1c030a89512eef84dda594e3ed76e3e5",
-      "updated_at": "2026-12-20T20:34:12.143Z"
+      "updated_at": "2026-12-20T21:05:25.539Z"
     },
     "where-is-the-love-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cffad05ac0356f57b22a13fac220e2852019124ddc97549cdc64d88496d9bb22",
-      "updated_at": "2026-12-20T20:57:06.190Z"
+      "updated_at": "2026-12-20T21:05:25.569Z"
     },
     "wavin-flag-charity-remake": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "03dc85b7b49fae0e43298c82b489fced53189620050a6cb8afde07524684d655",
-      "updated_at": "2026-12-20T20:50:59.761Z"
+      "updated_at": "2026-12-20T21:05:25.599Z"
     },
     "alright-kendrick-lamar-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8aa6db0d38b9a96c6afa69080da5fced7da9ec5c4ddf3ddd752486ec010f7acc",
-      "updated_at": "2026-12-20T21:01:57.867Z"
+      "updated_at": "2026-12-20T21:05:25.630Z"
     },
     "this-is-america-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "625017a9e68ecec9acd09d9881456eff438540fd756ed2b2494fbb691eb6f62c",
-      "updated_at": "2026-12-20T21:02:10.879Z"
+      "updated_at": "2026-12-20T21:05:25.660Z"
     }
   }
 }
