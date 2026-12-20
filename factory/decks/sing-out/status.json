@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:18:23.546Z",
+  "updated_at": "2026-12-20T20:19:57.090Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,10 +156,11 @@
       "updated_at": "2026-12-20T19:07:38.282Z"
     },
     "do-they-know-its-christmas": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "246c7a0090f24ad5363182f7c85f516ddd203bd3fb00ef8187ade09eb7bb1353",
+      "updated_at": "2026-12-20T20:19:57.090Z"
     },
     "we-are-the-world-recorded": {
       "state": "downloaded",
