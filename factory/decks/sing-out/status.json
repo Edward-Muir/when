@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:57:06.190Z",
+  "updated_at": "2026-12-20T21:02:10.879Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -205,16 +205,18 @@
       "updated_at": "2026-12-20T20:50:59.761Z"
     },
     "alright-kendrick-lamar-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8aa6db0d38b9a96c6afa69080da5fced7da9ec5c4ddf3ddd752486ec010f7acc",
+      "updated_at": "2026-12-20T21:01:57.867Z"
     },
     "this-is-america-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "625017a9e68ecec9acd09d9881456eff438540fd756ed2b2494fbb691eb6f62c",
+      "updated_at": "2026-12-20T21:02:10.879Z"
     }
   }
 }
