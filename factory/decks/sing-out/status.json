@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T18:56:26.654Z",
+  "updated_at": "2026-12-20T19:04:49.422Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-20T17:27:11.819Z"
     },
     "jerusalem-hymn-first-performed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "eeddecb5271f5fbf76614496e7aa48b8ba8ef59a5b64ccd58faae3f31ebf296f",
+      "updated_at": "2026-12-20T19:04:49.422Z"
     },
     "brother-can-you-spare-a-dime": {
       "state": "downloaded",
@@ -148,10 +149,11 @@
       "updated_at": "2026-12-20T18:56:26.654Z"
     },
     "biko-peter-gabriel-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c03fc32f29ecf8ced0b184f11c29fd934ca645ca70c03eb734ece128006e524f",
+      "updated_at": "2026-12-20T19:04:33.731Z"
     },
     "do-they-know-its-christmas": {
       "state": "pending",
