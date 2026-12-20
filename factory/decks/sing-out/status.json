@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T18:50:44.902Z",
+  "updated_at": "2026-12-20T18:54:18.846Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -134,10 +134,11 @@
       "updated_at": "2026-12-20T18:50:44.902Z"
     },
     "imagine-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cb06f459ea24f7719e956a8c24c861a98dbcad52bf99f0f1dde89866724ad488",
+      "updated_at": "2026-12-20T18:54:18.846Z"
     },
     "el-pueblo-unido-composed": {
       "state": "pending",
