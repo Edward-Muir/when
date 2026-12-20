@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T19:04:49.422Z",
+  "updated_at": "2026-12-20T19:07:38.282Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,74 +86,74 @@
       "updated_at": "2026-12-20T17:27:11.819Z"
     },
     "jerusalem-hymn-first-performed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "eeddecb5271f5fbf76614496e7aa48b8ba8ef59a5b64ccd58faae3f31ebf296f",
-      "updated_at": "2026-12-20T19:04:49.422Z"
+      "updated_at": "2026-12-20T19:07:38.008Z"
     },
     "brother-can-you-spare-a-dime": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5d8a10d3ebfc1929687dc87b0a19084c9fde8f60c6c84a0c0960b8498e979d66",
-      "updated_at": "2026-12-20T18:27:11.690Z"
+      "updated_at": "2026-12-20T19:07:38.039Z"
     },
     "holiday-records-strange-fruit": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f436fb465a318fe7df7ab507b7bdce6ca8774b5ca53b6af009bd98fda114d18f",
-      "updated_at": "2026-12-20T18:37:40.162Z"
+      "updated_at": "2026-12-20T19:07:38.070Z"
     },
     "this-land-is-your-land-written": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1efb1964fd30432f57bc23ef015abe602cbd9bb7e3e38d715d98a277ea4b000a",
-      "updated_at": "2026-12-20T18:37:56.037Z"
+      "updated_at": "2026-12-20T19:07:38.100Z"
     },
     "chant-des-partisans-composed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d51947d276a6ae6c5b8515e22c18d0613c660f7843606e8c14ec92887f78bfad",
-      "updated_at": "2026-12-20T18:46:22.350Z"
+      "updated_at": "2026-12-20T19:07:38.131Z"
     },
     "blowin-in-the-wind-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ba29e4693d7b154d9889b865ae89b06e63b9f68b1e7b2c6aa0f39ff54e484e1a",
-      "updated_at": "2026-12-20T18:48:36.073Z"
+      "updated_at": "2026-12-20T19:07:38.161Z"
     },
     "give-peace-a-chance-recorded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "232353f52cfb26b31336583cad200d72b1e699ed6daef101fabacbdeb61923f9",
-      "updated_at": "2026-12-20T18:50:44.902Z"
+      "updated_at": "2026-12-20T19:07:38.191Z"
     },
     "imagine-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cb06f459ea24f7719e956a8c24c861a98dbcad52bf99f0f1dde89866724ad488",
-      "updated_at": "2026-12-20T18:54:18.846Z"
+      "updated_at": "2026-12-20T19:07:38.221Z"
     },
     "el-pueblo-unido-composed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1c42f7ec443c9e0ace0a7ed4147530205a39be106e41272a1c4556aefbc95847",
-      "updated_at": "2026-12-20T18:56:26.654Z"
+      "updated_at": "2026-12-20T19:07:38.251Z"
     },
     "biko-peter-gabriel-released": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c03fc32f29ecf8ced0b184f11c29fd934ca645ca70c03eb734ece128006e524f",
-      "updated_at": "2026-12-20T19:04:33.731Z"
+      "updated_at": "2026-12-20T19:07:38.282Z"
     },
     "do-they-know-its-christmas": {
       "state": "pending",
