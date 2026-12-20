@@ -1,0 +1,21 @@
+{
+  "luna-2-hits-moon": {"recognition": "low", "inferability": "high", "anchors": ["Soviet", "space probe"], "why": "Soviet space probe to the Moon places it in the Cold War space age"},
+  "mariner-2-venus-flyby": {"recognition": "low", "inferability": "high", "anchors": ["American probe", "first data from another planet"], "why": "interplanetary probe means space age, early on"},
+  "mariner-4-mars-flyby": {"recognition": "medium", "inferability": "high", "anchors": ["NASA probe", "first close-up photographs"], "why": "NASA probe imaging Mars as a first places it in the 1960s space age"},
+  "apollo-8-moon-orbit": {"recognition": "high", "inferability": "high", "anchors": ["Apollo", "Earthrise", "astronauts"], "why": "Apollo and Earthrise are famous space-race markers"},
+  "mariner-9-mars-orbit": {"recognition": "low", "inferability": "high", "anchors": ["NASA probe", "first to orbit another planet"], "why": "NASA probe era is space age"},
+  "pioneer-10-jupiter-flyby": {"recognition": "low", "inferability": "high", "anchors": ["NASA probe", "asteroid belt"], "why": "NASA probe to Jupiter places it in the space age"},
+  "voyager-1-jupiter-flyby": {"recognition": "medium", "inferability": "high", "anchors": ["Voyager", "NASA probe"], "why": "Voyager is well known; space-age probe"},
+  "voyager-1-saturn-flyby": {"recognition": "medium", "inferability": "high", "anchors": ["Voyager", "probe"], "why": "Voyager probe places it in the space age"},
+  "voyager-2-uranus-flyby": {"recognition": "medium", "inferability": "high", "anchors": ["Voyager", "probe"], "why": "Voyager probe places it in the space age"},
+  "galileo-gaspra-flyby": {"recognition": "low", "inferability": "high", "anchors": ["NASA probe", "asteroid"], "why": "NASA probe means space age"},
+  "galileo-jupiter-arrival": {"recognition": "low", "inferability": "high", "anchors": ["spacecraft", "atmospheric probe"], "why": "orbiter and atmospheric probe mean late space age"},
+  "mars-pathfinder-sojourner": {"recognition": "medium", "inferability": "high", "anchors": ["rover", "red planet"], "why": "robotic rover on Mars means space age"},
+  "huygens-titan-landing": {"recognition": "low", "inferability": "high", "anchors": ["European probe", "Titan"], "why": "probe landing on a Saturn moon means modern space age"},
+  "phoenix-mars-landing": {"recognition": "low", "inferability": "high", "anchors": ["NASA lander", "Mars"], "why": "NASA lander means space age"},
+  "hayabusa-asteroid-sample-return": {"recognition": "low", "inferability": "high", "anchors": ["Japanese capsule", "asteroid sample"], "why": "asteroid sample return means modern space age"},
+  "philae-comet-landing": {"recognition": "medium", "inferability": "high", "anchors": ["European lander", "comet"], "why": "lander on a comet means modern space age"},
+  "juno-jupiter-orbit": {"recognition": "low", "inferability": "high", "anchors": ["solar-powered NASA probe"], "why": "NASA probe means space age; solar power suggests recent"},
+  "chandrayaan-3-moon-landing": {"recognition": "medium", "inferability": "high", "anchors": ["India", "fourth nation to land"], "why": "fourth nation to land on the Moon implies recent decades"},
+  "odysseus-private-moon-landing": {"recognition": "low", "inferability": "high", "anchors": ["commercial lander", "private company"], "why": "private commercial Moon lander implies the 2020s"}
+}
