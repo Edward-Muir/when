@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:50:59.761Z",
+  "updated_at": "2026-12-20T20:53:16.948Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -177,10 +177,11 @@
       "updated_at": "2026-12-20T20:22:10.768Z"
     },
     "zombie-cranberries-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5bdf2cd8c3be37b6bc1eaafca310b9e5b547cf42d3b9524f2824747e18a7838d",
+      "updated_at": "2026-12-20T20:53:16.948Z"
     },
     "candle-in-the-wind-1997": {
       "state": "downloaded",
