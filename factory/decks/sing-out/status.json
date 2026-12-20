@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T18:54:18.846Z",
+  "updated_at": "2026-12-20T18:56:26.654Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -141,10 +141,11 @@
       "updated_at": "2026-12-20T18:54:18.846Z"
     },
     "el-pueblo-unido-composed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1c42f7ec443c9e0ace0a7ed4147530205a39be106e41272a1c4556aefbc95847",
+      "updated_at": "2026-12-20T18:56:26.654Z"
     },
     "biko-peter-gabriel-released": {
       "state": "pending",
