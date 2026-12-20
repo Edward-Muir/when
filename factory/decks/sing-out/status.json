@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:53:16.948Z",
+  "updated_at": "2026-12-20T20:57:06.190Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -191,10 +191,11 @@
       "updated_at": "2026-12-20T20:34:12.143Z"
     },
     "where-is-the-love-released": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cffad05ac0356f57b22a13fac220e2852019124ddc97549cdc64d88496d9bb22",
+      "updated_at": "2026-12-20T20:57:06.190Z"
     },
     "wavin-flag-charity-remake": {
       "state": "downloaded",
