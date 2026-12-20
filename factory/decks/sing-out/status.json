@@ -3,7 +3,7 @@
   "name": "Sing Out!",
   "stage": "art-in-progress",
   "created_at": "2026-12-18T23:01:55.005Z",
-  "updated_at": "2026-12-20T20:19:57.090Z",
+  "updated_at": "2026-12-20T20:22:10.768Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -170,10 +170,11 @@
       "updated_at": "2026-12-20T20:18:23.546Z"
     },
     "wind-of-change-scorpions": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fa581c0349a857652ab00776f8dc44b94c3a8ae340e060e55d70ddd553fe3f9b",
+      "updated_at": "2026-12-20T20:22:10.768Z"
     },
     "zombie-cranberries-released": {
       "state": "pending",
