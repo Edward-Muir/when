@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T12:41:55.992Z",
+  "updated_at": "2026-12-21T12:54:07.220Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-21T12:41:55.992Z"
     },
     "herbert-dune-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "58e4c6ce3d29232542834e0fdf6e971a65f78163001b33a50406977c1f0dda79",
+      "updated_at": "2026-12-21T12:54:07.220Z"
     },
     "dick-do-androids-dream": {
       "state": "pending",
