@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T10:40:25.307Z",
+  "updated_at": "2026-12-21T10:53:24.994Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-21T10:40:25.307Z"
     },
     "verne-twenty-thousand-leagues": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ba68dd919fd38718b0ac20d33a0de5f89792dfa42e5651f0162d534d3cfa4359",
+      "updated_at": "2026-12-21T10:53:24.994Z"
     },
     "abbott-flatland": {
       "state": "pending",
