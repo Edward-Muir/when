@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T12:10:59.654Z",
+  "updated_at": "2026-12-21T12:21:08.352Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-21T12:10:59.654Z"
     },
     "zamyatin-we-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "3589c086438dcfd92a20daacc490c75c70a5a7190fd22b055f25e15564d58588",
+      "updated_at": "2026-12-21T12:21:08.352Z"
     },
     "huxley-brave-new-world": {
       "state": "pending",
