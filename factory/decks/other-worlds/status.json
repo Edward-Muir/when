@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T06:22:16.976Z",
+  "updated_at": "2026-12-21T06:26:40.633Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,10 +128,11 @@
       "updated_at": "2026-12-21T06:22:16.976Z"
     },
     "juno-jupiter-orbit": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8dd660e79d8a636e692c4baa73bab8565a5962e93d4ef97ff13abb097eb6d184",
+      "updated_at": "2026-12-21T06:26:40.633Z"
     },
     "chandrayaan-3-moon-landing": {
       "state": "pending",
