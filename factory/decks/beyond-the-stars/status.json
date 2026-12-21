@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T13:12:34.017Z",
+  "updated_at": "2026-12-21T13:20:54.731Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2026-12-21T13:12:34.017Z"
     },
     "atwood-handmaids-tale": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a7ed3658b1fb8c3fc3f1b4f8a7daf2aaf742573e45c119daf5a249cc886dc5eb",
+      "updated_at": "2026-12-21T13:20:54.731Z"
     },
     "crichton-jurassic-park-novel": {
       "state": "pending",
