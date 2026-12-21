@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T12:54:07.220Z",
+  "updated_at": "2026-12-21T13:01:26.629Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-12-21T12:54:07.220Z"
     },
     "dick-do-androids-dream": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "d14b9422a9c96274ccf9e7a99b1a5a2f27dfec578dd5d07d853afedaf70c4fe9",
+      "updated_at": "2026-12-21T13:01:26.629Z"
     },
     "adams-hitchhikers-guide-novel": {
       "state": "pending",
