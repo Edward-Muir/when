@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T06:26:40.633Z",
+  "updated_at": "2026-12-21T06:29:48.500Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-21T06:26:40.633Z"
     },
     "chandrayaan-3-moon-landing": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a466c869858013a9d4ecba6bcbdbf6a94240a4b25c0108cf1ba577dfde9eb9a5",
+      "updated_at": "2026-12-21T06:29:48.500Z"
     },
     "odysseus-private-moon-landing": {
       "state": "pending",
