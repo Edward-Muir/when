@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T12:29:31.370Z",
+  "updated_at": "2026-12-21T12:36:46.296Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-21T12:29:31.370Z"
     },
     "bradbury-fahrenheit-451": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0073159e6abbc1ab26bfc3b76ee4821a1c70bdde6d782620ff0ba322f68bf6a3",
+      "updated_at": "2026-12-21T12:36:46.296Z"
     },
     "lem-solaris-novel": {
       "state": "pending",
