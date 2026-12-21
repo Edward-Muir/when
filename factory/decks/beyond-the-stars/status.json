@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T21:14:11.063Z",
+  "updated_at": "2026-12-21T21:30:00.990Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -163,10 +163,11 @@
       "updated_at": "2026-12-21T21:14:11.063Z"
     },
     "gaiman-american-gods": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "65e9072654a62e7c0748ba0eabea135d3d8c0dc9c00571a7f8450eacf0449a46",
+      "updated_at": "2026-12-21T21:30:00.990Z"
     },
     "liu-three-body-problem": {
       "state": "pending",
