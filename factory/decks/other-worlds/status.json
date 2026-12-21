@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T04:15:51.343Z",
+  "updated_at": "2026-12-21T05:06:51.861Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,18 +86,18 @@
       "updated_at": "2026-12-21T03:07:45.688Z"
     },
     "galileo-jupiter-arrival": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c2b13d88200224ab8d6788476875fcb87336a2e2cb12900abd6d1178bc5be6a6",
-      "updated_at": "2026-12-21T04:10:59.202Z"
+      "updated_at": "2026-12-21T05:06:51.830Z"
     },
     "mars-pathfinder-sojourner": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "539bcbf8c26966f72b01ccca92d1178226bd0bd6027d4d4cf855fc7c8f42b18e",
-      "updated_at": "2026-12-21T04:15:51.343Z"
+      "updated_at": "2026-12-21T05:06:51.861Z"
     },
     "huygens-titan-landing": {
       "state": "pending",
