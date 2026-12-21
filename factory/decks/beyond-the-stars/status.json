@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T10:35:55.028Z",
+  "updated_at": "2026-12-21T10:40:25.307Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-21T10:35:55.028Z"
     },
     "verne-journey-center-earth": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a8999df4c1f7905b49c9a55e94c60a66a3275f9ef684e5cb8b48f1e15ed913cf",
+      "updated_at": "2026-12-21T10:40:25.307Z"
     },
     "verne-twenty-thousand-leagues": {
       "state": "pending",
