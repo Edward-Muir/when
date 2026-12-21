@@ -1,9 +1,9 @@
 {
   "deck": "other-worlds",
   "name": "Other Worlds",
-  "stage": "art-in-progress",
+  "stage": "ready-to-ship",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T06:32:38.583Z",
+  "updated_at": "2026-12-21T07:07:12.444Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -12,6 +12,10 @@
     {
       "stage": "art-in-progress",
       "at": "2026-12-21T02:10:58.750Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-21T07:07:12.444Z"
     }
   ],
   "slugs": {
@@ -100,53 +104,53 @@
       "updated_at": "2026-12-21T05:06:51.861Z"
     },
     "huygens-titan-landing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8d81fbd5c3fe74570cbb8b86b52f615ab8f70078c09223a49c93cbb9d01af2f4",
-      "updated_at": "2026-12-21T06:11:12.263Z"
+      "updated_at": "2026-12-21T07:07:12.248Z"
     },
     "phoenix-mars-landing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "aa97b9914e7f892b04cfbf7f5be3c7fe688fa37fcacc2201caa96a603225f82c",
-      "updated_at": "2026-12-21T06:15:49.210Z"
+      "updated_at": "2026-12-21T07:07:12.282Z"
     },
     "hayabusa-asteroid-sample-return": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f1ac21cf29fe60c785cb4e77ef0ecf05cc0bc87cec8de14a633d1336edd3bb2c",
-      "updated_at": "2026-12-21T06:19:34.631Z"
+      "updated_at": "2026-12-21T07:07:12.315Z"
     },
     "philae-comet-landing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c9a0655e07b4db313d4bc3c117370e54fd90547cb13ac3c6ef5b3c544f6f15a0",
-      "updated_at": "2026-12-21T06:22:16.976Z"
+      "updated_at": "2026-12-21T07:07:12.346Z"
     },
     "juno-jupiter-orbit": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8dd660e79d8a636e692c4baa73bab8565a5962e93d4ef97ff13abb097eb6d184",
-      "updated_at": "2026-12-21T06:26:40.633Z"
+      "updated_at": "2026-12-21T07:07:12.378Z"
     },
     "chandrayaan-3-moon-landing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a466c869858013a9d4ecba6bcbdbf6a94240a4b25c0108cf1ba577dfde9eb9a5",
-      "updated_at": "2026-12-21T06:29:48.500Z"
+      "updated_at": "2026-12-21T07:07:12.410Z"
     },
     "odysseus-private-moon-landing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "983f78dd546931411cfda43b669885afe721d123f708d46b943cf52201ca040d",
-      "updated_at": "2026-12-21T06:32:38.583Z"
+      "updated_at": "2026-12-21T07:07:12.444Z"
     }
   }
 }

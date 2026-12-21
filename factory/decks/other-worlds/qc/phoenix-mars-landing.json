@@ -1,0 +1,15 @@
+{
+  "slug": "phoenix-mars-landing",
+  "description": "A spacecraft lander with two large octagonal solar panel wings and a camera mast on top stands on a cracked, dusty reddish-brown plain under a dark sky. A jointed robotic arm ends in a scoop over a small trench where a bright white patch of material shows in the soil. Oil-painting style, dark and warm-toned, filling the canvas edge to edge. No visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
