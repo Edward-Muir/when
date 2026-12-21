@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T13:01:26.629Z",
+  "updated_at": "2026-12-21T13:07:03.640Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,10 +128,11 @@
       "updated_at": "2026-12-21T13:01:26.629Z"
     },
     "adams-hitchhikers-guide-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "49ab6726f536e1713b0a8df1f75475ff6b9dff56eadf7f92dc218d0c4110eaaf",
+      "updated_at": "2026-12-21T13:07:03.640Z"
     },
     "gibson-neuromancer": {
       "state": "pending",
