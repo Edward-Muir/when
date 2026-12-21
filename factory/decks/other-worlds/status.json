@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T05:06:51.861Z",
+  "updated_at": "2026-12-21T06:11:12.263Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-21T05:06:51.861Z"
     },
     "huygens-titan-landing": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8d81fbd5c3fe74570cbb8b86b52f615ab8f70078c09223a49c93cbb9d01af2f4",
+      "updated_at": "2026-12-21T06:11:12.263Z"
     },
     "phoenix-mars-landing": {
       "state": "pending",
