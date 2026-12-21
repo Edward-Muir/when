@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T06:15:49.210Z",
+  "updated_at": "2026-12-21T06:19:34.631Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-21T06:15:49.210Z"
     },
     "hayabusa-asteroid-sample-return": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f1ac21cf29fe60c785cb4e77ef0ecf05cc0bc87cec8de14a633d1336edd3bb2c",
+      "updated_at": "2026-12-21T06:19:34.631Z"
     },
     "philae-comet-landing": {
       "state": "pending",
