@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T04:10:59.202Z",
+  "updated_at": "2026-12-21T04:15:51.343Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-21T04:10:59.202Z"
     },
     "mars-pathfinder-sojourner": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "539bcbf8c26966f72b01ccca92d1178226bd0bd6027d4d4cf855fc7c8f42b18e",
+      "updated_at": "2026-12-21T04:15:51.343Z"
     },
     "huygens-titan-landing": {
       "state": "pending",
