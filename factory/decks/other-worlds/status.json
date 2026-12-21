@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T06:29:48.500Z",
+  "updated_at": "2026-12-21T06:32:38.583Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2026-12-21T06:29:48.500Z"
     },
     "odysseus-private-moon-landing": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "983f78dd546931411cfda43b669885afe721d123f708d46b943cf52201ca040d",
+      "updated_at": "2026-12-21T06:32:38.583Z"
     }
   }
 }
