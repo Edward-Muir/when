@@ -1,9 +1,9 @@
 {
   "deck": "other-worlds",
   "name": "Other Worlds",
-  "stage": "uploaded",
+  "stage": "pr-open",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T08:07:02.039Z",
+  "updated_at": "2026-12-21T08:09:05.501Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -20,6 +20,10 @@
     {
       "stage": "uploaded",
       "at": "2026-12-21T08:07:02.039Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-21T08:09:05.501Z"
     }
   ],
   "slugs": {
