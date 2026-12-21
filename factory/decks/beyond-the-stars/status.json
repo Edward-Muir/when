@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T11:23:46.634Z",
+  "updated_at": "2026-12-21T11:40:22.989Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,67 +16,67 @@
   ],
   "slugs": {
     "lucian-true-history": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f3bc78b237a975a621659d23d13e8b7070b3aa2381c970ca5a316cd00c94b849",
-      "updated_at": "2026-12-21T10:11:08.725Z"
+      "updated_at": "2026-12-21T11:40:22.748Z"
     },
     "malory-morte-darthur": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6f0793180475dce66ad5a0ab53a253884b9d0b8820ec5bf7667d61737027d316",
-      "updated_at": "2026-12-21T10:23:36.186Z"
+      "updated_at": "2026-12-21T11:40:22.780Z"
     },
     "kepler-somnium-moon-story": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a9ef83673977a901d443cd7cdcad03d5758e490585dc64f97e3a42fc16856256",
-      "updated_at": "2026-12-21T10:28:49.754Z"
+      "updated_at": "2026-12-21T11:40:22.812Z"
     },
     "swift-gullivers-travels": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "16a000861546b9793045d714d0e801f63e1d28ede0ad2c39aeffd863df9bc3ef",
-      "updated_at": "2026-12-21T10:35:55.028Z"
+      "updated_at": "2026-12-21T11:40:22.841Z"
     },
     "verne-journey-center-earth": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a8999df4c1f7905b49c9a55e94c60a66a3275f9ef684e5cb8b48f1e15ed913cf",
-      "updated_at": "2026-12-21T10:40:25.307Z"
+      "updated_at": "2026-12-21T11:40:22.870Z"
     },
     "verne-twenty-thousand-leagues": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ba68dd919fd38718b0ac20d33a0de5f89792dfa42e5651f0162d534d3cfa4359",
-      "updated_at": "2026-12-21T10:53:24.994Z"
+      "updated_at": "2026-12-21T11:40:22.901Z"
     },
     "abbott-flatland": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "55948a6511b930fa2e6dbba3bcd2a28fe0734e9ee9ba59c6b1a808b4b17439ef",
-      "updated_at": "2026-12-21T11:02:01.053Z"
+      "updated_at": "2026-12-21T11:40:22.930Z"
     },
     "wells-time-machine-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9668598fe05139f302c2f927f2887c3ea7798a7c8065e554aa07d9577f6ca852",
-      "updated_at": "2026-12-21T11:14:29.844Z"
+      "updated_at": "2026-12-21T11:40:22.959Z"
     },
     "wells-war-worlds-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "051ed559451e28236f35c15e98be8c50d93ce69d699a03bf9de492515a1c5ec8",
-      "updated_at": "2026-12-21T11:23:46.634Z"
+      "updated_at": "2026-12-21T11:40:22.989Z"
     },
     "burroughs-princess-of-mars": {
       "state": "pending",

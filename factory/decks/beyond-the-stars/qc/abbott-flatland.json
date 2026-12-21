@@ -1,0 +1,15 @@
+{
+  "slug": "abbott-flatland",
+  "description": "A large glowing golden sphere hovers in the upper middle of a dark painted scene. Below it, a dark floor carries faint thin gold geometric lines, circles and crossing diagonals. On a glowing elliptical ring at the bottom centre stand two small luminous shapes, a square and a triangle. The style is painterly oil with a warm light and a black background, with no visible text, frame or people.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
