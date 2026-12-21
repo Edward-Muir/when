@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T11:40:22.989Z",
+  "updated_at": "2026-12-21T12:10:59.654Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-21T11:40:22.989Z"
     },
     "burroughs-princess-of-mars": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cea585f7b9581c14a8e86ff7f690179d96a17d8e3a4029ee41093c3fe57b5c5e",
+      "updated_at": "2026-12-21T12:10:59.654Z"
     },
     "zamyatin-we-novel": {
       "state": "pending",
