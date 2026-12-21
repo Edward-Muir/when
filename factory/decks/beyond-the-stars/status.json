@@ -1,21 +1,26 @@
 {
   "deck": "beyond-the-stars",
   "name": "Beyond the Stars",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T09:16:54.549Z",
+  "updated_at": "2026-12-21T10:11:08.725Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-21T09:16:54.549Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-21T10:11:08.725Z"
     }
   ],
   "slugs": {
     "lucian-true-history": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f3bc78b237a975a621659d23d13e8b7070b3aa2381c970ca5a316cd00c94b849",
+      "updated_at": "2026-12-21T10:11:08.725Z"
     },
     "malory-morte-darthur": {
       "state": "pending",
