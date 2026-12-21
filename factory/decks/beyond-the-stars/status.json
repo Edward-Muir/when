@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T21:53:52.961Z",
+  "updated_at": "2026-12-21T22:02:49.190Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -184,10 +184,11 @@
       "updated_at": "2026-12-21T21:53:52.961Z"
     },
     "weir-the-martian-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b74a94b94595fc3bc99219dffb69d13ebec3d6c6fb78f73610ffcb31073389f5",
+      "updated_at": "2026-12-21T22:02:49.190Z"
     },
     "weir-project-hail-mary": {
       "state": "pending",
