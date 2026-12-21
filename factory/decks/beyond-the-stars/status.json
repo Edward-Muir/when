@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T11:02:01.053Z",
+  "updated_at": "2026-12-21T11:14:29.844Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-21T11:02:01.053Z"
     },
     "wells-time-machine-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9668598fe05139f302c2f927f2887c3ea7798a7c8065e554aa07d9577f6ca852",
+      "updated_at": "2026-12-21T11:14:29.844Z"
     },
     "wells-war-worlds-novel": {
       "state": "pending",
