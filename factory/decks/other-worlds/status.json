@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T02:34:02.345Z",
+  "updated_at": "2026-12-21T02:36:50.059Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-12-21T02:34:02.345Z"
     },
     "voyager-2-uranus-flyby": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "aae4b02eec67bc7facf18c1076dbd7edf4a8328308a3e01c77fc5706ab78c125",
+      "updated_at": "2026-12-21T02:36:50.059Z"
     },
     "galileo-gaspra-flyby": {
       "state": "pending",
