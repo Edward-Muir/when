@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T22:02:49.190Z",
+  "updated_at": "2026-12-21T22:11:06.716Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,39 +156,39 @@
       "updated_at": "2026-12-21T20:07:33.025Z"
     },
     "martin-game-of-thrones-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2378e401a027eca0096aeb3c4556706c22677b795a096b16a88fd7e45e8a65e3",
-      "updated_at": "2026-12-21T21:14:11.063Z"
+      "updated_at": "2026-12-21T22:11:06.546Z"
     },
     "gaiman-american-gods": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "65e9072654a62e7c0748ba0eabea135d3d8c0dc9c00571a7f8450eacf0449a46",
-      "updated_at": "2026-12-21T21:30:00.990Z"
+      "updated_at": "2026-12-21T22:11:06.594Z"
     },
     "liu-three-body-problem": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2ecdbe582c012103b2ec3d0511e381a164ab14f5b51c391aaba543eace339dad",
-      "updated_at": "2026-12-21T21:38:56.736Z"
+      "updated_at": "2026-12-21T22:11:06.633Z"
     },
     "collins-hunger-games-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d6fbefb92b96436864f2d181ac10a37600ab1e9f25a0b6c2fe64cb6c2fd67b78",
-      "updated_at": "2026-12-21T21:53:52.961Z"
+      "updated_at": "2026-12-21T22:11:06.677Z"
     },
     "weir-the-martian-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b74a94b94595fc3bc99219dffb69d13ebec3d6c6fb78f73610ffcb31073389f5",
-      "updated_at": "2026-12-21T22:02:49.190Z"
+      "updated_at": "2026-12-21T22:11:06.716Z"
     },
     "weir-project-hail-mary": {
       "state": "pending",
