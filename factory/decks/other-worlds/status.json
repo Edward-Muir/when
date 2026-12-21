@@ -1,21 +1,26 @@
 {
   "deck": "other-worlds",
   "name": "Other Worlds",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-20T23:17:43.425Z",
+  "updated_at": "2026-12-21T02:10:58.750Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-20T23:17:43.425Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-21T02:10:58.750Z"
     }
   ],
   "slugs": {
     "luna-2-hits-moon": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "309231665e9e0780cab592f39ac25952ec6523d3c9d963e12f9cdbfa795d0803",
+      "updated_at": "2026-12-21T02:10:58.750Z"
     },
     "mariner-2-venus-flyby": {
       "state": "pending",
