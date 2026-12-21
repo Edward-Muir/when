@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T13:20:54.731Z",
+  "updated_at": "2026-12-21T13:23:42.380Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,74 +79,74 @@
       "updated_at": "2026-12-21T11:40:22.989Z"
     },
     "burroughs-princess-of-mars": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cea585f7b9581c14a8e86ff7f690179d96a17d8e3a4029ee41093c3fe57b5c5e",
-      "updated_at": "2026-12-21T12:10:59.654Z"
+      "updated_at": "2026-12-21T13:23:42.115Z"
     },
     "zamyatin-we-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3589c086438dcfd92a20daacc490c75c70a5a7190fd22b055f25e15564d58588",
-      "updated_at": "2026-12-21T12:21:08.352Z"
+      "updated_at": "2026-12-21T13:23:42.145Z"
     },
     "huxley-brave-new-world": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "36b09fba310b12117f8ff6aeebbf4437a7037fbe2188b04c4035ee1bbd8260f5",
-      "updated_at": "2026-12-21T12:29:31.370Z"
+      "updated_at": "2026-12-21T13:23:42.174Z"
     },
     "bradbury-fahrenheit-451": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0073159e6abbc1ab26bfc3b76ee4821a1c70bdde6d782620ff0ba322f68bf6a3",
-      "updated_at": "2026-12-21T12:36:46.296Z"
+      "updated_at": "2026-12-21T13:23:42.203Z"
     },
     "lem-solaris-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "05e7344e14e2118799a68faf2d8fd9f55d21bdcf9b9eade74efccd658627d1c3",
-      "updated_at": "2026-12-21T12:41:55.992Z"
+      "updated_at": "2026-12-21T13:23:42.234Z"
     },
     "herbert-dune-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "58e4c6ce3d29232542834e0fdf6e971a65f78163001b33a50406977c1f0dda79",
-      "updated_at": "2026-12-21T12:54:07.220Z"
+      "updated_at": "2026-12-21T13:23:42.263Z"
     },
     "dick-do-androids-dream": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d14b9422a9c96274ccf9e7a99b1a5a2f27dfec578dd5d07d853afedaf70c4fe9",
-      "updated_at": "2026-12-21T13:01:26.629Z"
+      "updated_at": "2026-12-21T13:23:42.292Z"
     },
     "adams-hitchhikers-guide-novel": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "49ab6726f536e1713b0a8df1f75475ff6b9dff56eadf7f92dc218d0c4110eaaf",
-      "updated_at": "2026-12-21T13:07:03.640Z"
+      "updated_at": "2026-12-21T13:23:42.321Z"
     },
     "gibson-neuromancer": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2948a8756ca1b6e52bfa7c191f7ea4754fd36457669d650c6556e061f0c2b953",
-      "updated_at": "2026-12-21T13:12:34.017Z"
+      "updated_at": "2026-12-21T13:23:42.351Z"
     },
     "atwood-handmaids-tale": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a7ed3658b1fb8c3fc3f1b4f8a7daf2aaf742573e45c119daf5a249cc886dc5eb",
-      "updated_at": "2026-12-21T13:20:54.731Z"
+      "updated_at": "2026-12-21T13:23:42.380Z"
     },
     "crichton-jurassic-park-novel": {
       "state": "pending",
