@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T11:14:29.844Z",
+  "updated_at": "2026-12-21T11:23:46.634Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-12-21T11:14:29.844Z"
     },
     "wells-war-worlds-novel": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "051ed559451e28236f35c15e98be8c50d93ce69d699a03bf9de492515a1c5ec8",
+      "updated_at": "2026-12-21T11:23:46.634Z"
     },
     "burroughs-princess-of-mars": {
       "state": "pending",
