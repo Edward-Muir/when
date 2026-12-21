@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T02:10:58.750Z",
+  "updated_at": "2026-12-21T02:15:22.385Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-21T02:10:58.750Z"
     },
     "mariner-2-venus-flyby": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "6d77c73a06fdf1c70b922516caabf558779b5721c355431b4e7247dc26c17e28",
+      "updated_at": "2026-12-21T02:15:22.385Z"
     },
     "mariner-4-mars-flyby": {
       "state": "pending",
