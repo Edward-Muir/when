@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T10:23:36.186Z",
+  "updated_at": "2026-12-21T10:28:49.754Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-21T10:23:36.186Z"
     },
     "kepler-somnium-moon-story": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a9ef83673977a901d443cd7cdcad03d5758e490585dc64f97e3a42fc16856256",
+      "updated_at": "2026-12-21T10:28:49.754Z"
     },
     "swift-gullivers-travels": {
       "state": "pending",
