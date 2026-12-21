@@ -1,0 +1,15 @@
+{
+  "slug": "voyager-2-uranus-flyby",
+  "description": "A painted spacecraft with a large white dish antenna, gold foil panels and long thin booms floats in the foreground of a black background. Behind it sits a pale blue-teal planet with a faint, wide ring system, and a cratered grey moon sits at the upper right. The image fills the frame edge to edge with no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

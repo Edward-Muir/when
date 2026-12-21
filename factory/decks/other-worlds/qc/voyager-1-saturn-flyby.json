@@ -1,0 +1,15 @@
+{
+  "slug": "voyager-1-saturn-flyby",
+  "description": "A painted spacecraft with a large white dish antenna, a thin rod-like boom and instrument pods in gold and black, with a long lattice arm extending to the right, floats in front of a pale, banded gold planet ringed by wide, layered rings. A small orange moon sits in the dark upper right. The background is near-black and the whole image is an oil-painting style, filling the frame edge to edge with no text or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

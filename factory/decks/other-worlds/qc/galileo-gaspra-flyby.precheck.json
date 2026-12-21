@@ -1,0 +1,20 @@
+{
+  "slug": "galileo-gaspra-flyby",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "3a49aad92c8f2163d81f4d9bc21cc9a39d1cd9639f20bb9ec3a72c90c23c76e7",
+  "dhash": "93b1b03cc4c38d56",
+  "nearest": {
+    "deck": {
+      "slug": "voyager-1-jupiter-flyby",
+      "distance": 26
+    },
+    "catalogue": {
+      "slug": "communications-satellite-relay",
+      "distance": 17
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

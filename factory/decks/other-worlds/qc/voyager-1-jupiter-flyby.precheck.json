@@ -1,0 +1,20 @@
+{
+  "slug": "voyager-1-jupiter-flyby",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "3fa3a91500ebfaea739883395e8487b942f3f5dde71aa354e906b512b53dda0e",
+  "dhash": "3074747464a48908",
+  "nearest": {
+    "deck": {
+      "slug": "mariner-2-venus-flyby",
+      "distance": 26
+    },
+    "catalogue": {
+      "slug": "vacuum-tube-diode",
+      "distance": 15
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

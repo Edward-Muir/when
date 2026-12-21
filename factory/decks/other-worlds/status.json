@@ -3,7 +3,7 @@
   "name": "Other Worlds",
   "stage": "art-in-progress",
   "created_at": "2026-12-20T23:17:43.425Z",
-  "updated_at": "2026-12-21T02:39:38.577Z",
+  "updated_at": "2026-12-21T03:07:45.688Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "luna-2-hits-moon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "309231665e9e0780cab592f39ac25952ec6523d3c9d963e12f9cdbfa795d0803",
-      "updated_at": "2026-12-21T02:10:58.750Z"
+      "updated_at": "2026-12-21T03:07:45.403Z"
     },
     "mariner-2-venus-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6d77c73a06fdf1c70b922516caabf558779b5721c355431b4e7247dc26c17e28",
-      "updated_at": "2026-12-21T02:15:22.385Z"
+      "updated_at": "2026-12-21T03:07:45.436Z"
     },
     "mariner-4-mars-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e7e14cff7eef6f86b53156865554d935696de8a2523da9e274a217ab3ed440be",
-      "updated_at": "2026-12-21T02:19:40.773Z"
+      "updated_at": "2026-12-21T03:07:45.466Z"
     },
     "apollo-8-moon-orbit": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "96bb2acf17fa4cfde46098ff2ddaa5a97da255ecff34f07c8e206804b91b0a83",
-      "updated_at": "2026-12-21T02:22:34.909Z"
+      "updated_at": "2026-12-21T03:07:45.498Z"
     },
     "mariner-9-mars-orbit": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2c4b70cca11808d6889b83d158d0e6d51236bd0cdb8a7bf9f98b0408ca2a3e8d",
-      "updated_at": "2026-12-21T02:25:19.346Z"
+      "updated_at": "2026-12-21T03:07:45.529Z"
     },
     "pioneer-10-jupiter-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "964fe76dd3303cad689f1e43c0513aa28b96977900a8745c891390a794f67a4e",
-      "updated_at": "2026-12-21T02:28:06.454Z"
+      "updated_at": "2026-12-21T03:07:45.560Z"
     },
     "voyager-1-jupiter-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3fa3a91500ebfaea739883395e8487b942f3f5dde71aa354e906b512b53dda0e",
-      "updated_at": "2026-12-21T02:30:53.082Z"
+      "updated_at": "2026-12-21T03:07:45.590Z"
     },
     "voyager-1-saturn-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "afed08c35731e7fffe2a6101cf49d3225522f0a692cf35e9a1e6e0dccdfa95fe",
-      "updated_at": "2026-12-21T02:34:02.345Z"
+      "updated_at": "2026-12-21T03:07:45.624Z"
     },
     "voyager-2-uranus-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "aae4b02eec67bc7facf18c1076dbd7edf4a8328308a3e01c77fc5706ab78c125",
-      "updated_at": "2026-12-21T02:36:50.059Z"
+      "updated_at": "2026-12-21T03:07:45.656Z"
     },
     "galileo-gaspra-flyby": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3a49aad92c8f2163d81f4d9bc21cc9a39d1cd9639f20bb9ec3a72c90c23c76e7",
-      "updated_at": "2026-12-21T02:39:38.577Z"
+      "updated_at": "2026-12-21T03:07:45.688Z"
     },
     "galileo-jupiter-arrival": {
       "state": "pending",
