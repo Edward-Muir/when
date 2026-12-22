@@ -1,0 +1,22 @@
+{
+  "arch-of-constantine-dedicated": {"recognition": "medium", "inferability": "high", "anchors": ["Constantine", "Milvian Bridge", "Colosseum", "triumphal arch"], "why": "Milvian Bridge and Rome place it in late antiquity"},
+  "great-buddha-kamakura-cast": {"recognition": "medium", "inferability": "medium", "anchors": ["bronze Buddha", "Japanese temple", "hall swept away"], "why": "Japan and bronze casting suggest medieval, but no firm anchor"},
+  "manneken-pis-statue-cast": {"recognition": "medium", "inferability": "low", "anchors": ["Brussels", "bronze"], "why": "famous mascot, but text gives no era clue"},
+  "bronze-horseman-unveiled": {"recognition": "medium", "inferability": "high", "anchors": ["Catherine the Great", "Peter the Great", "St Petersburg"], "why": "Catherine the Great places it in the 18th century"},
+  "brandenburg-gate-completed": {"recognition": "high", "inferability": "medium", "anchors": ["neoclassical", "Berlin", "royal avenues"], "why": "neoclassical and royal Berlin suggest 18th-19th century"},
+  "lion-of-lucerne-carved": {"recognition": "medium", "inferability": "high", "anchors": ["Swiss guards", "Tuileries Palace"], "why": "Tuileries guards massacre points to French Revolution aftermath"},
+  "arc-de-triomphe-inaugurated": {"recognition": "high", "inferability": "high", "anchors": ["Napoleon", "Champs-Elysees"], "why": "Napoleon anchors the early 19th century"},
+  "nelsons-column-completed": {"recognition": "high", "inferability": "high", "anchors": ["Nelson", "Trafalgar", "admiral"], "why": "Trafalgar victory places it in the 19th century"},
+  "albert-memorial-opens": {"recognition": "medium", "inferability": "high", "anchors": ["prince consort", "queen", "Gothic", "Kensington"], "why": "Prince Albert and grieving queen mean Victorian era"},
+  "vittoriano-inaugurated-rome": {"recognition": "medium", "inferability": "high", "anchors": ["Italy's first king", "Unknown Soldier"], "why": "Italy's first king and Unknown Soldier point to late 19th-early 20th century"},
+  "little-mermaid-statue-unveiled": {"recognition": "high", "inferability": "medium", "anchors": ["fairy-tale", "Copenhagen", "bronze statue"], "why": "Andersen tale implies after 1837, but era is broad"},
+  "cenotaph-whitehall-unveiled": {"recognition": "high", "inferability": "high", "anchors": ["Armistice", "war dead"], "why": "second anniversary of the Armistice pins 1920"},
+  "christ-the-redeemer-completed": {"recognition": "high", "inferability": "high", "anchors": ["Art Deco", "Rio de Janeiro"], "why": "Art Deco places it in the 1920s-30s"},
+  "iwo-jima-memorial-dedicated": {"recognition": "high", "inferability": "high", "anchors": ["marines", "famous photograph", "Arlington"], "why": "Iwo Jima flag raising places it after WWII"},
+  "motherland-calls-unveiled": {"recognition": "medium", "inferability": "high", "anchors": ["Stalingrad", "Soviet", "decisive battle"], "why": "Soviet Stalingrad memorial is post-WWII Cold War era"},
+  "vietnam-veterans-memorial-dedicated": {"recognition": "high", "inferability": "high", "anchors": ["Vietnam", "Maya Lin", "National Mall"], "why": "Vietnam War memorial places it after the war"},
+  "angel-of-the-north-installed": {"recognition": "medium", "inferability": "medium", "anchors": ["Antony Gormley", "steel", "major English road"], "why": "modern steel sculpture, late 20th century, but no firm anchor"},
+  "national-wwii-memorial-opens": {"recognition": "medium", "inferability": "high", "anchors": ["Second World War", "National Mall"], "why": "honours WWII veterans so after the war; opened decades later"},
+  "genghis-khan-equestrian-statue-unveiled": {"recognition": "medium", "inferability": "medium", "anchors": ["stainless-steel", "Ulaanbaatar", "Mongol conqueror"], "why": "giant stainless statue is modern but the text gives no sharp era"},
+  "mlk-memorial-opens-washington": {"recognition": "medium", "inferability": "high", "anchors": ["civil rights leader", "Stone of Hope"], "why": "civil rights leader memorial implies a modern, post-1968 date"}
+}
