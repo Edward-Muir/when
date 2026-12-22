@@ -1,0 +1,246 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "colossus-rhodes",
+      "why": "same colossus statue, same year"
+    },
+    {
+      "beat": 1,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 1, weak scope; Roman cluster"
+    },
+    {
+      "beat": 2,
+      "decision": "cut",
+      "slug": "",
+      "why": "Roman arch cluster, trimmed"
+    },
+    {
+      "beat": 3,
+      "decision": "reuse",
+      "slug": "trajan-column",
+      "why": "same column dedication, same year"
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "arch-of-constantine-dedicated",
+      "why": "written new"
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "nara-todaiji",
+      "why": "Todai-ji completion is the consecration of its Great Buddha, same year"
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "slug": "",
+      "why": "densest-gap trim, ancient Buddha duplicate theme"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "great-buddha-kamakura-cast",
+      "why": "written new"
+    },
+    {
+      "beat": 8,
+      "decision": "reuse",
+      "slug": "michelangelo-david",
+      "why": "same statue, same year"
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "manneken-pis-statue-cast",
+      "why": "written new"
+    },
+    {
+      "beat": 10,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 2, least famous in crowded stretch"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "bronze-horseman-unveiled",
+      "why": "written new"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "brandenburg-gate-completed",
+      "why": "written new"
+    },
+    {
+      "beat": 13,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 1"
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "lion-of-lucerne-carved",
+      "why": "written new"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "arc-de-triomphe-inaugurated",
+      "why": "written new"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "nelsons-column-completed",
+      "why": "written new"
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 1"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "albert-memorial-opens",
+      "why": "written new"
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "washington-monument-completed",
+      "why": "same monument completion, same year"
+    },
+    {
+      "beat": 20,
+      "decision": "reuse",
+      "slug": "statue-liberty",
+      "why": "same statue dedication, same year"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "vittoriano-inaugurated-rome",
+      "why": "written new"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "little-mermaid-statue-unveiled",
+      "why": "written new"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "cenotaph-whitehall-unveiled",
+      "why": "written new"
+    },
+    {
+      "beat": 24,
+      "decision": "reuse",
+      "slug": "lincoln-memorial",
+      "why": "same memorial, same year"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "christ-the-redeemer-completed",
+      "why": "written new"
+    },
+    {
+      "beat": 26,
+      "decision": "reuse",
+      "slug": "mount-rushmore",
+      "why": "same carving completed, same year"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "iwo-jima-memorial-dedicated",
+      "why": "written new"
+    },
+    {
+      "beat": 28,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 1"
+    },
+    {
+      "beat": 29,
+      "decision": "reuse",
+      "slug": "gateway-arch",
+      "why": "same arch completed, same year"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "motherland-calls-unveiled",
+      "why": "written new"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "slug": "",
+      "why": "fame 2 and 2000s-era crowding trimmed; least famous"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "vietnam-veterans-memorial-dedicated",
+      "why": "written new"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "angel-of-the-north-installed",
+      "why": "written new"
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "national-wwii-memorial-opens",
+      "why": "written new"
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "genghis-khan-equestrian-statue-unveiled",
+      "why": "written new"
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "mlk-memorial-opens-washington",
+      "why": "written new"
+    },
+    {
+      "beat": 37,
+      "decision": "reuse",
+      "slug": "statue-unity",
+      "why": "same statue, same year"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 8/8               (advisory, 6+ is spread)\n  PASS  band 0 10              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1911-1920 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (skyline)     (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 110 earlier themes:\n        1  skyline                washington-monument-completed\n        1  faiths-of-asia         nara-todaiji\n        1  houses-of-worship      nara-todaiji\n        1  letters-and-type       trajan-column",
+  "footholds": [
+    "colossus-rhodes",
+    "michelangelo-david",
+    "statue-liberty",
+    "mount-rushmore",
+    "brandenburg-gate-completed",
+    "arc-de-triomphe-inaugurated",
+    "nelsons-column-completed",
+    "little-mermaid-statue-unveiled",
+    "christ-the-redeemer-completed",
+    "vietnam-veterans-memorial-dedicated"
+  ]
+}
