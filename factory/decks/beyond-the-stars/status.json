@@ -3,7 +3,7 @@
   "name": "Beyond the Stars",
   "stage": "art-in-progress",
   "created_at": "2026-12-21T09:16:54.549Z",
-  "updated_at": "2026-12-21T22:11:06.716Z",
+  "updated_at": "2026-12-22T13:13:16.380Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -191,10 +191,11 @@
       "updated_at": "2026-12-21T22:11:06.716Z"
     },
     "weir-project-hail-mary": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c31bd3ebfa25ba18cf76ad36e49990b6f5d80aae7f77c6349bf71d8cb2a49942",
+      "updated_at": "2026-12-22T13:13:16.380Z"
     }
   }
 }
