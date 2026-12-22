@@ -1,0 +1,41 @@
+{
+  "id": "unveiled",
+  "name": "Unveiled!",
+  "scope": "Yes if it is a famous statue, memorial or monument",
+  "boundary": "Unveiled!: monuments that honour; pyramids go to Pharaohs, monuments that set height records to Tallest in the World, Mughal tombs to Peacock Throne.",
+  "neighbours": [
+    "pharaohs",
+    "skyline",
+    "mughals"
+  ],
+  "grid": {
+    "categories": [
+      "art",
+      "architecture"
+    ],
+    "eras": [
+      "ancient",
+      "industrial",
+      "worldWars"
+    ],
+    "regions": [
+      "Europe",
+      "North America",
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Trajan's Column dedicated in Rome (113)",
+    "Michelangelo's David unveiled (1504)",
+    "Arc de Triomphe completed (1836)",
+    "Statue of Liberty dedicated (1886)",
+    "The Little Mermaid unveiled in Copenhagen (1913)",
+    "Lincoln Memorial dedicated (1922)",
+    "Christ the Redeemer completed (1931)",
+    "Mount Rushmore completed (1941)",
+    "Vietnam Veterans Memorial dedicated (1982)",
+    "Statue of Unity inaugurated (2018)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
