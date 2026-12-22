@@ -1,21 +1,26 @@
 {
   "deck": "unveiled",
   "name": "Unveiled!",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-22T20:18:05.465Z",
+  "updated_at": "2026-12-22T21:13:22.950Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-22T20:18:05.465Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-22T21:13:22.950Z"
     }
   ],
   "slugs": {
     "arch-of-constantine-dedicated": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "708f0783e9e4872aa0ba7e2d9fdb9224f0d6c2abda44abe36cc49984f9f9adec",
+      "updated_at": "2026-12-22T21:13:22.950Z"
     },
     "great-buddha-kamakura-cast": {
       "state": "pending",
