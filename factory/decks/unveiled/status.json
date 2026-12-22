@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-22T21:31:02.172Z",
+  "updated_at": "2026-12-22T21:40:46.156Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-22T21:31:02.172Z"
     },
     "brandenburg-gate-completed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "542f2154d7f349f6815a4fc52a556b6aeed413693442b3c0f368668d604c9783",
+      "updated_at": "2026-12-22T21:40:46.156Z"
     },
     "lion-of-lucerne-carved": {
       "state": "pending",
