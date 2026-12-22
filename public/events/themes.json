@@ -27387,7 +27387,10 @@
     "year": 315,
     "category": "architecture",
     "description": "Rome's largest surviving triumphal arch was inaugurated beside the Colosseum to mark a victory at the Milvian Bridge.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "great-buddha-kamakura-cast",
@@ -27395,7 +27398,10 @@
     "year": 1252,
     "category": "art",
     "description": "A colossal bronze Buddha was cast beside a Japanese temple, later left open to the sky after its hall was swept away.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Japan"
+    ]
   },
   {
     "name": "manneken-pis-statue-cast",
@@ -27403,7 +27409,10 @@
     "year": 1619,
     "category": "art",
     "description": "A small bronze boy fountain was cast for a Brussels street corner and became the city's cheeky, much-dressed mascot.",
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "regions": [
+      "Belgium"
+    ]
   },
   {
     "name": "bronze-horseman-unveiled",
@@ -27411,7 +27420,11 @@
     "year": 1782,
     "category": "art",
     "description": "Catherine the Great's monument to Peter the Great, a rearing horse atop a giant granite rock, was unveiled in St Petersburg.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "brandenburg-gate-completed",
@@ -27419,7 +27432,10 @@
     "year": 1791,
     "category": "architecture",
     "description": "A neoclassical gate crowned by a chariot of victory was finished as the grand entrance to Berlin's royal avenues.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Germany"
+    ]
   },
   {
     "name": "lion-of-lucerne-carved",
@@ -27427,7 +27443,10 @@
     "year": 1821,
     "category": "art",
     "description": "A dying lion was carved into a sandstone cliff to honour Swiss guards killed defending the Tuileries Palace.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Switzerland"
+    ]
   },
   {
     "name": "arc-de-triomphe-inaugurated",
@@ -27435,7 +27454,10 @@
     "year": 1836,
     "category": "architecture",
     "description": "Napoleon's monument to his armies was finally finished at the head of the Champs-Elysees, in Paris.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "nelsons-column-completed",
@@ -27443,7 +27465,10 @@
     "year": 1843,
     "category": "art",
     "description": "A granite column topped with a statue of the admiral was raised above Trafalgar Square to honour his naval victory.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "albert-memorial-opens",
@@ -27451,7 +27476,10 @@
     "year": 1872,
     "category": "architecture",
     "description": "A gilded Gothic canopy built as a monument to a prince consort was opened in Kensington Gardens by his grieving queen.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "vittoriano-inaugurated-rome",
@@ -27459,7 +27487,10 @@
     "year": 1911,
     "category": "architecture",
     "description": "A vast white marble monument to Italy's first king was opened on the Capitoline Hill, later home to the Tomb of the Unknown Soldier.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "little-mermaid-statue-unveiled",
@@ -27467,7 +27498,10 @@
     "year": 1913,
     "category": "art",
     "description": "A small bronze statue of a fairy-tale sea maiden was placed on a rock in Copenhagen harbour.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Denmark"
+    ]
   },
   {
     "name": "cenotaph-whitehall-unveiled",
@@ -27475,7 +27509,10 @@
     "year": 1920,
     "category": "architecture",
     "description": "A plain stone tomb-shaped memorial to the war dead was unveiled in London on the second anniversary of the Armistice.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "christ-the-redeemer-completed",
@@ -27483,7 +27520,10 @@
     "year": 1931,
     "category": "art",
     "description": "A giant Art Deco statue of Jesus with outstretched arms was finished atop a peak over Rio de Janeiro.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Brazil"
+    ]
   },
   {
     "name": "iwo-jima-memorial-dedicated",
@@ -27491,7 +27531,10 @@
     "year": 1954,
     "category": "art",
     "description": "A bronze sculpture of marines raising a flag, copied from a famous photograph, was dedicated beside Arlington Cemetery.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "motherland-calls-unveiled",
@@ -27499,7 +27542,11 @@
     "year": 1967,
     "category": "art",
     "description": "A towering sword-wielding woman was unveiled on a hill at Stalingrad to honour the Soviet dead of a decisive battle.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "vietnam-veterans-memorial-dedicated",
@@ -27507,7 +27554,10 @@
     "year": 1982,
     "category": "architecture",
     "description": "Maya Lin's black granite wall, engraved with the names of the fallen, was dedicated on the National Mall.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "angel-of-the-north-installed",
@@ -27515,7 +27565,10 @@
     "year": 1998,
     "category": "art",
     "description": "Antony Gormley's rust-coloured steel angel, with giant wings, was raised on a hill beside a major English road.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "national-wwii-memorial-opens",
@@ -27523,7 +27576,10 @@
     "year": 2004,
     "category": "architecture",
     "description": "A granite plaza of pillars and fountains honouring Americans of the Second World War opened on the National Mall.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "genghis-khan-equestrian-statue-unveiled",
@@ -27531,7 +27587,10 @@
     "year": 2008,
     "category": "art",
     "description": "A gigantic stainless-steel statue of the Mongol conqueror on horseback was completed on the steppe east of Ulaanbaatar.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Mongolia"
+    ]
   },
   {
     "name": "mlk-memorial-opens-washington",
@@ -27539,6 +27598,9 @@
     "year": 2011,
     "category": "architecture",
     "description": "A granite likeness of the civil rights leader, emerging from a Stone of Hope, opened near the Tidal Basin.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   }
 ]
