@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-22T21:13:22.950Z",
+  "updated_at": "2026-12-22T21:18:31.299Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-22T21:13:22.950Z"
     },
     "great-buddha-kamakura-cast": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8bd6738384270895bc7047ad9aee30a53e27c32e098f0ee70151e6857026925e",
+      "updated_at": "2026-12-22T21:18:31.299Z"
     },
     "manneken-pis-statue-cast": {
       "state": "pending",
