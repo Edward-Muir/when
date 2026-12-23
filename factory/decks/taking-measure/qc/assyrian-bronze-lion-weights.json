@@ -1,0 +1,15 @@
+{
+  "slug": "assyrian-bronze-lion-weights",
+  "description": "Bronze lion-shaped weights, several of them, sit on a worn wooden table in a dark, painterly interior. Each lion has small carved marks on its flank that resemble cuneiform. A hand on the right holds a balance scale whose pans hold silver ingots and small stones. Blurred figures stand in the shadowy background. The painting fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "unsure",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "unsure",
+  "reason": "The lions carry cuneiform-like inscribed marks on their flanks. They are part of the object and not legible, but they read as text-like lettering, so a human should confirm they are acceptable under the no-text rule."
+}

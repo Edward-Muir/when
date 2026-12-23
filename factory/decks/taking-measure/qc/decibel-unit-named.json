@@ -1,0 +1,15 @@
+{
+  "slug": "decibel-unit-named",
+  "description": "A man in a dim workshop wears a headset and leans over a desk, sketching on a paper pad with a pen. Beside him sit a black candlestick telephone, a wooden-cased analog meter with a dial face, glass vacuum tubes and coiled wire. The painting is an oil-style scene that fills the frame edge to edge. I see no legible text, numbers or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

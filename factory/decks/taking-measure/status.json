@@ -1,0 +1,192 @@
+{
+  "deck": "taking-measure",
+  "name": "Taking Measure",
+  "stage": "pr-open",
+  "created_at": "2026-11-29T11:23:13.407Z",
+  "updated_at": "2026-11-29T18:09:16.071Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-11-29T11:23:13.407Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-11-29T12:10:41.295Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-11-29T17:07:06.742Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-11-29T18:07:09.922Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-11-29T18:09:16.071Z"
+    }
+  ],
+  "slugs": {
+    "ur-nammu-standard-weights": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "2998ca314f887b647a80acfd17c7a8f7bab6c5a65ac5f69596c5bfa6a59116fb",
+      "updated_at": "2026-11-29T13:08:12.294Z"
+    },
+    "assyrian-bronze-lion-weights": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "bfb69b75ff82070e3105731878826c7cee6e6136567c53c8749328b88c6eb096",
+      "updated_at": "2026-11-29T13:08:12.326Z"
+    },
+    "hipparchus-star-magnitudes": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a61b053cd89b7ab094945d09e7893082cb44b795855ffee74dea28b3729d67de",
+      "updated_at": "2026-11-29T13:08:12.357Z"
+    },
+    "wang-mang-bronze-measure": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "2aa14e91bae1738f91f756896dad9bf88672a00949338e17242a0063124d3f25",
+      "updated_at": "2026-11-29T13:08:12.388Z"
+    },
+    "charlemagne-new-pound": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "27b3590085133af0477a36a5467e58fd58c0cdc2e54aa77881ea795ca618140e",
+      "updated_at": "2026-11-29T13:08:12.419Z"
+    },
+    "king-edgar-one-measure": {
+      "state": "qc-pass",
+      "attempts": 3,
+      "reason": null,
+      "sha256": "de530a42ebe3720dcdb956981dd6338f58a5487d277c5a9bd162a43e7e0f54d3",
+      "updated_at": "2026-11-29T17:07:06.620Z"
+    },
+    "inch-three-barleycorns": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ce83c35f9513c4673d3b5248e9a6a63b8ba465d10ed1ee85c1dbc49b22ec3154",
+      "updated_at": "2026-11-29T13:08:12.480Z"
+    },
+    "england-statute-mile": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "32d4c8f9f90055c83bc4ff4110521bcdd34010adb1bce9b3ab9fd51609816a7d",
+      "updated_at": "2026-11-29T13:08:12.511Z"
+    },
+    "watt-defines-horsepower": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "65dc26ce155522559194d9053ec8632caaa67432c99230b09e9180c947827b1d",
+      "updated_at": "2026-11-29T13:08:12.541Z"
+    },
+    "beaufort-wind-scale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4005de9b483e9e97ef5feb7da6d7f782749329ffa94faa2b6acb90f119d33aec",
+      "updated_at": "2026-11-29T13:08:12.572Z"
+    },
+    "mohs-hardness-scale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "069c575c5dbb9f2ee28f7ccc0dade755201b5d9482ee4fab09a4676889837344",
+      "updated_at": "2026-11-29T15:07:42.890Z"
+    },
+    "clement-defines-calorie": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fc3da4f06f5e49c553d415aba9aeb81128fe432a8817c7f4549037410e308838",
+      "updated_at": "2026-11-29T15:07:42.921Z"
+    },
+    "british-imperial-gallon": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "329a8225f85cc23dd47095a93fa23d140651ef98d0a01da4eac11a5ee8826b92",
+      "updated_at": "2026-11-29T15:07:42.951Z"
+    },
+    "quetelet-body-mass-formula": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a747ea33d7280de0db66cbcdc01aff5b3dd32258891d401cc6fad40a52f82543",
+      "updated_at": "2026-11-29T15:07:42.980Z"
+    },
+    "kelvin-absolute-scale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3e362c38aafcc38bcaf1ae14ddae8763eac141b9b525803477ef5e3c68f48739",
+      "updated_at": "2026-11-29T15:07:43.010Z"
+    },
+    "metre-convention-signed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a84d5718a9037e5f2d8fb9519bc0bc8d01cd2e68b97295570ecbb38e0149281a",
+      "updated_at": "2026-11-29T15:07:43.040Z"
+    },
+    "volt-and-ohm-made-official": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f6116e6b069776bc67c20f2cebc0e4ed607d2464996eff8ba44a6fddbd4c7390",
+      "updated_at": "2026-11-29T15:07:43.070Z"
+    },
+    "sorensen-ph-scale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3fc18acdd39a06c83ba937d28ca873dedb4380674d3f4cb220522eeb077dfd9e",
+      "updated_at": "2026-11-29T15:07:43.100Z"
+    },
+    "decibel-unit-named": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "da181daebad674699389eba9e118d1cbafc51d1597ad5558b710519484bea8eb",
+      "updated_at": "2026-11-29T15:07:43.131Z"
+    },
+    "si-units-named": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d52900139135c0ea1bf38938b59a1396b32e093b215c77ff6ba5b38a608152e9",
+      "updated_at": "2026-11-29T17:07:06.652Z"
+    },
+    "fujita-tornado-scale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "af2c4656b0c315a870f403b77e46f212c118a7eee2b922ddb6add8cf9bd767b3",
+      "updated_at": "2026-11-29T17:07:06.683Z"
+    },
+    "metre-defined-by-light": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8e86460b4665a60465d15d590cd73b71dbed47e468d91732331c1bcb6f28026a",
+      "updated_at": "2026-11-29T17:07:06.713Z"
+    },
+    "kilogram-redefined-by-constant": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1e60d74e382640670338d6acb0b343d69196c1efd84baaaa1cffee429339a4df",
+      "updated_at": "2026-11-29T17:07:06.742Z"
+    }
+  }
+}

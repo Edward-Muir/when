@@ -1,0 +1,15 @@
+{
+  "slug": "king-edgar-one-measure",
+  "description": "A bearded man in a green cloak with embroidered trim holds a small balance scale in one hand and a brass tankard-like measure of grain in the other over a wooden market table, facing a poorer-dressed man in dark clothes. Silver coins, spilled grain, a wooden bucket and sacks lie around. Behind are timber-framed buildings, market stalls, a crowd with some in metal helmets, and a large stone church with a tall pointed Gothic window filled with stone tracery. No text, frame or graphic content.",
+  "checks": {
+    "subject": "pass",
+    "era": "fail",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The background has a large Gothic church with a tall pointed traceried window, a style from centuries after 959, along with later medieval half-timbered buildings. Replace them with Anglo-Saxon architecture: timber and thatch buildings, and at most a small stone church with narrow round-headed windows."
+}
