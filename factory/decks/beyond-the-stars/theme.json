@@ -1,0 +1,40 @@
+{
+  "id": "beyond-the-stars",
+  "name": "Beyond the Stars",
+  "scope": "Yes if it is a science fiction or fantasy book",
+  "boundary": "Beyond the Stars: speculative books; horror, Frankenstein included, goes to Fright Night, children's classics to Bedtime Stories, real space exploration to Other Worlds.",
+  "neighbours": [
+    "fright-night",
+    "bedtime-stories",
+    "other-worlds"
+  ],
+  "grid": {
+    "categories": [
+      "writing",
+      "media"
+    ],
+    "eras": [
+      "industrial",
+      "worldWars",
+      "coldWar"
+    ],
+    "regions": [
+      "Europe",
+      "North America"
+    ]
+  },
+  "example_beats": [
+    "Gulliver's Travels (1726)",
+    "Twenty Thousand Leagues Under the Sea (1870)",
+    "The Time Machine (1895)",
+    "The War of the Worlds (1898)",
+    "Brave New World (1932)",
+    "Nineteen Eighty-Four (1949)",
+    "The Lord of the Rings (1954)",
+    "Dune (1965)",
+    "The Hitchhiker's Guide to the Galaxy (1979)",
+    "Neuromancer (1984)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}

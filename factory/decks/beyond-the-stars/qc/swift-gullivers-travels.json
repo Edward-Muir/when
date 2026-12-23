@@ -1,0 +1,15 @@
+{
+  "slug": "swift-gullivers-travels",
+  "description": "A man in a black tricorn hat and a tan 18th-century coat lies on a sandy beach under a stormy dark sky, with the sea behind him. Thin ropes stake him to the sand, and tiny soldiers in red and blue coats march over his chest and arms, with small ladders leaning against him. The painting fills the frame edge to edge. A tiny mark sits in the bottom right corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

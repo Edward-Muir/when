@@ -1,0 +1,374 @@
+{
+  "theme": "beyond-the-stars",
+  "beats": [
+    {
+      "year": 165,
+      "title": "Lucian Writes A True History",
+      "description": "A Greek satirist told of sailors blown to the Moon and caught in a war between lunar and solar kings, a very early voyage tale.",
+      "fame": 1,
+      "why_in": "early science fiction book",
+      "source": "https://en.wikipedia.org/wiki/True_History",
+      "note": "Composed in the 160s CE or a little after; 165 is approximate."
+    },
+    {
+      "year": 1320,
+      "title": "Dante Completes the Divine Comedy",
+      "description": "An Italian poet imagined a journey through Hell, Purgatory and Paradise in an epic of the afterlife.",
+      "fame": 2,
+      "why_in": "fantasy epic",
+      "source": "https://en.wikipedia.org/wiki/Divine_Comedy",
+      "note": "Completed about 1320."
+    },
+    {
+      "year": 1485,
+      "title": "Le Morte d'Arthur Is Printed",
+      "description": "Sir Thomas Malory's collected tales of King Arthur, Merlin and the Round Table became the foundation of English fantasy.",
+      "fame": 2,
+      "why_in": "Arthurian fantasy book",
+      "source": "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur",
+      "note": null
+    },
+    {
+      "year": 1516,
+      "title": "More Imagines Utopia",
+      "description": "An English statesman described an invented island society with shared property, giving a name to every perfect imagined place.",
+      "fame": 2,
+      "why_in": "speculative fiction book",
+      "source": "https://en.wikipedia.org/wiki/Utopia_(book)",
+      "note": null
+    },
+    {
+      "year": 1634,
+      "title": "Kepler's Somnium Describes the Moon",
+      "description": "An astronomer's story of a dream voyage to the Moon is often called the first work of science fiction about space travel.",
+      "fame": 1,
+      "why_in": "early science fiction book",
+      "source": "https://en.wikipedia.org/wiki/Somnium_(Kepler)",
+      "note": "Published posthumously in 1634."
+    },
+    {
+      "year": 1657,
+      "title": "Cyrano Sends Rockets to the Moon",
+      "description": "A French duelling poet's comic travel tale had its hero rise to the Moon on rockets and meet its strange inhabitants.",
+      "fame": 1,
+      "why_in": "early science fiction book",
+      "source": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon",
+      "note": null
+    },
+    {
+      "year": 1726,
+      "title": "Gulliver's Travels Is Published",
+      "description": "Jonathan Swift's satire follows a ship's surgeon to lands of tiny Lilliputians, giants, flying islands and talking horses.",
+      "fame": 3,
+      "why_in": "fantasy satire book",
+      "source": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
+      "note": null
+    },
+    {
+      "year": 1752,
+      "title": "Voltaire's Micromegas Visits Earth",
+      "description": "A giant from a star near Sirius tours the solar system and mocks human pride in a short philosophical tale.",
+      "fame": 1,
+      "why_in": "early science fiction book",
+      "source": "https://en.wikipedia.org/wiki/Micromegas",
+      "note": null
+    },
+    {
+      "year": 1786,
+      "title": "Beckford Writes Vathek",
+      "description": "An English millionaire dashed off a gaudy Oriental fantasy about a caliph who craves forbidden powers and pays dearly.",
+      "fame": 1,
+      "why_in": "fantasy novel",
+      "source": "https://en.wikipedia.org/wiki/Vathek",
+      "note": "English edition 1786; French original 1782."
+    },
+    {
+      "year": 1826,
+      "title": "Shelley Imagines The Last Man",
+      "description": "A novel set in a future century follows survivors of a plague that slowly erases humanity from the Earth.",
+      "fame": 1,
+      "why_in": "apocalyptic science fiction",
+      "source": "https://en.wikipedia.org/wiki/The_Last_Man",
+      "note": null
+    },
+    {
+      "year": 1864,
+      "title": "Journey to the Center of the Earth",
+      "description": "A German professor and his nephew descend into an Icelandic volcano and find a hidden world of prehistoric beasts.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth",
+      "note": null
+    },
+    {
+      "year": 1870,
+      "title": "20,000 Leagues Under the Sea",
+      "description": "Captain Nemo takes a captive professor around the oceans aboard the submarine Nautilus in Jules Verne's adventure.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
+      "note": "Book form 1870 (serial from 1869)."
+    },
+    {
+      "year": 1872,
+      "title": "Butler's Erewhon Reverses Machines",
+      "description": "A traveller finds a hidden land that has banned machines for fear they will evolve and rule their makers.",
+      "fame": 1,
+      "why_in": "speculative novel",
+      "source": "https://en.wikipedia.org/wiki/Erewhon",
+      "note": null
+    },
+    {
+      "year": 1884,
+      "title": "Abbott Publishes Flatland",
+      "description": "A square living in a two-dimensional world meets a sphere in a short satire about extra dimensions.",
+      "fame": 2,
+      "why_in": "science fiction novella",
+      "source": "https://en.wikipedia.org/wiki/Flatland",
+      "note": null
+    },
+    {
+      "year": 1888,
+      "title": "Bellamy's Looking Backward",
+      "description": "A man sleeps for over a century and wakes in a reformed society of shared wealth in Edward Bellamy's bestselling utopia.",
+      "fame": 1,
+      "why_in": "utopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/Looking_Backward",
+      "note": null
+    },
+    {
+      "year": 1895,
+      "title": "The Time Machine Is Published",
+      "description": "H. G. Wells sends a Victorian inventor far into the future, where he meets the gentle Eloi and the underground Morlocks.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_Time_Machine",
+      "note": null
+    },
+    {
+      "year": 1898,
+      "title": "The War of the Worlds Arrives",
+      "description": "Martians land in southern England in cylinders and ravage the country with tripod war machines and heat rays.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds",
+      "note": "Book form 1898 (serial in 1897)."
+    },
+    {
+      "year": 1901,
+      "title": "The First Men in the Moon",
+      "description": "An eccentric inventor and a bankrupt playwright travel to the Moon in a sphere coated with anti-gravity material.",
+      "fame": 1,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon",
+      "note": null
+    },
+    {
+      "year": 1912,
+      "title": "A Princess of Mars Debuts",
+      "description": "A Confederate veteran is whisked to Barsoom, a dying Mars of warring tribes, in Edgar Rice Burroughs's pulp serial.",
+      "fame": 2,
+      "why_in": "planetary romance novel",
+      "source": "https://en.wikipedia.org/wiki/A_Princess_of_Mars",
+      "note": "Serialised from 1912."
+    },
+    {
+      "year": 1924,
+      "title": "Zamyatin Publishes We",
+      "description": "A Russian engineer wrote of a glass-walled One State where citizens are numbers, the model for later dystopias.",
+      "fame": 2,
+      "why_in": "dystopian novel",
+      "source": "https://en.wikipedia.org/wiki/We_(novel)",
+      "note": "First published in English in 1924."
+    },
+    {
+      "year": 1930,
+      "title": "Stapledon Writes Last and First Men",
+      "description": "A philosopher traced two billion years of human descendants across eighteen species in a vast imagined future history.",
+      "fame": 1,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Last_and_First_Men",
+      "note": null
+    },
+    {
+      "year": 1932,
+      "title": "Brave New World Is Published",
+      "description": "Aldous Huxley pictures a society of engineered castes, mood-calming drugs and conditioned happiness.",
+      "fame": 3,
+      "why_in": "dystopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/Brave_New_World",
+      "note": null
+    },
+    {
+      "year": 1938,
+      "title": "Lewis Sends Ransom to Malacandra",
+      "description": "A philologist is kidnapped to Mars in Out of the Silent Planet, the first of C. S. Lewis's space trilogy.",
+      "fame": 1,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Out_of_the_Silent_Planet",
+      "note": null
+    },
+    {
+      "year": 1949,
+      "title": "Nineteen Eighty-Four Is Published",
+      "description": "George Orwell's novel of Big Brother, Newspeak and constant surveillance gave the language a stock of warnings.",
+      "fame": 3,
+      "why_in": "dystopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+      "note": null
+    },
+    {
+      "year": 1953,
+      "title": "Fahrenheit 451 Burns the Books",
+      "description": "Ray Bradbury writes of a fireman whose job is to burn books in a society numbed by screens.",
+      "fame": 3,
+      "why_in": "dystopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/Fahrenheit_451",
+      "note": null
+    },
+    {
+      "year": 1954,
+      "title": "The Fellowship of the Ring Appears",
+      "description": "J. R. R. Tolkien's epic of the One Ring began publication with its first volume, launching modern fantasy.",
+      "fame": 3,
+      "why_in": "fantasy novel",
+      "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings",
+      "note": "First volume published 1954; used for The Lord of the Rings."
+    },
+    {
+      "year": 1961,
+      "title": "Lem Publishes Solaris",
+      "description": "Scientists orbiting a mysterious ocean planet find it conjures up people from their memories.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Solaris_(novel)",
+      "note": null
+    },
+    {
+      "year": 1965,
+      "title": "Dune Is Published",
+      "description": "Frank Herbert's desert-planet saga of spice, sandworms and the rise of Paul Atreides became a landmark of science fiction.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Dune_(novel)",
+      "note": null
+    },
+    {
+      "year": 1968,
+      "title": "Do Androids Dream of Electric Sheep",
+      "description": "Philip K. Dick's bounty hunter tracks escaped androids in a ruined future, the basis of Blade Runner.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F",
+      "note": null
+    },
+    {
+      "year": 1973,
+      "title": "Rendezvous with Rama Is Published",
+      "description": "Explorers board a vast, silent cylindrical starship passing through the solar system in Arthur C. Clarke's novel.",
+      "fame": 1,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+      "note": null
+    },
+    {
+      "year": 1979,
+      "title": "Hitchhiker's Guide to the Galaxy",
+      "description": "Douglas Adams's comic novel follows Arthur Dent as Earth is demolished for a bypass and he hitches a ride through space.",
+      "fame": 3,
+      "why_in": "comic science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)",
+      "note": "Novel 1979; the radio series came in 1978."
+    },
+    {
+      "year": 1984,
+      "title": "Neuromancer Jacks In",
+      "description": "William Gibson's novel of a washed-up hacker and a cyberspace heist defined the cyberpunk genre.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Neuromancer",
+      "note": null
+    },
+    {
+      "year": 1985,
+      "title": "The Handmaid's Tale Is Published",
+      "description": "Margaret Atwood imagines a theocratic republic where fertile women are forced into servitude as childbearers.",
+      "fame": 3,
+      "why_in": "dystopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale",
+      "note": null
+    },
+    {
+      "year": 1990,
+      "title": "Jurassic Park Is Published",
+      "description": "Michael Crichton's techno-thriller tells of cloned dinosaurs running amok on an island theme park.",
+      "fame": 3,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)",
+      "note": null
+    },
+    {
+      "year": 1996,
+      "title": "A Game of Thrones Begins the Saga",
+      "description": "George R. R. Martin opens A Song of Ice and Fire, a gritty fantasy of rival houses fighting for a throne.",
+      "fame": 3,
+      "why_in": "fantasy novel",
+      "source": "https://en.wikipedia.org/wiki/A_Game_of_Thrones",
+      "note": null
+    },
+    {
+      "year": 2001,
+      "title": "Gaiman's American Gods Is Published",
+      "description": "Old gods brought by immigrants battle new deities of media and technology in Neil Gaiman's road-trip fantasy.",
+      "fame": 2,
+      "why_in": "fantasy novel",
+      "source": "https://en.wikipedia.org/wiki/American_Gods",
+      "note": null
+    },
+    {
+      "year": 2006,
+      "title": "The Three-Body Problem Appears",
+      "description": "Liu Cixin's tale of first contact with an alien civilisation began serialisation and became China's best-known science fiction.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+      "note": "Serialised 2006; book form 2008."
+    },
+    {
+      "year": 2008,
+      "title": "The Hunger Games Is Published",
+      "description": "Suzanne Collins's novel sends teenagers into a televised fight to the death in a divided future nation.",
+      "fame": 3,
+      "why_in": "dystopian science fiction",
+      "source": "https://en.wikipedia.org/wiki/The_Hunger_Games",
+      "note": null
+    },
+    {
+      "year": 2011,
+      "title": "Weir Releases The Martian",
+      "description": "Andy Weir's stranded astronaut must grow food and survive on Mars, a novel first put online for free.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)",
+      "note": "Self-published 2011; a trade edition followed in 2014."
+    },
+    {
+      "year": 2020,
+      "title": "Clarke's Piranesi Wins Acclaim",
+      "description": "A man lives in an endless house of statues and tides in Susanna Clarke's fantasy, her first novel in sixteen years.",
+      "fame": 1,
+      "why_in": "fantasy novel",
+      "source": "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+      "note": null
+    },
+    {
+      "year": 2021,
+      "title": "Project Hail Mary Is Published",
+      "description": "A lone amnesiac astronaut wakes on a ship far from home and must save Earth with help from an alien engineer.",
+      "fame": 2,
+      "why_in": "science fiction novel",
+      "source": "https://en.wikipedia.org/wiki/Project_Hail_Mary",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "lem-solaris-novel",
+  "description": "A large grey metallic space station with cylindrical modules and truss arms hovers above a dark ocean. A giant grey, glistening humanoid hand rises from the waves, dripping water. A lit porthole on the station shows two dark silhouetted figures. The sky is dark with a red sunset glow on the horizon. Painterly style, edge to edge, no text visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

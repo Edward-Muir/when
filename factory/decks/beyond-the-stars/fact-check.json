@@ -1,0 +1,30 @@
+{
+  "checked": [
+    {"slug": "lucian-true-history", "verdict": "unsupported", "field": "year", "found": "Sources say only 2nd century AD; no source gives 165 or the 160s. Name and description are fine.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/A_True_Story"},
+    {"slug": "malory-morte-darthur", "verdict": "ok", "field": null, "found": "Printed by Caxton in 1485.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur"},
+    {"slug": "kepler-somnium-moon-story", "verdict": "ok", "field": null, "found": "Published posthumously in 1634 (written 1608).", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Somnium_(Kepler)"},
+    {"slug": "swift-gullivers-travels", "verdict": "ok", "field": null, "found": "Published 1726.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"},
+    {"slug": "verne-journey-center-earth", "verdict": "ok", "field": null, "found": "Published 1864.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth"},
+    {"slug": "verne-twenty-thousand-leagues", "verdict": "ok", "field": null, "found": "Serialised 1869-70, book form 1870.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas"},
+    {"slug": "abbott-flatland", "verdict": "ok", "field": null, "found": "Published 1884.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Flatland"},
+    {"slug": "wells-time-machine-novel", "verdict": "fix", "field": "description", "found": "Year 1895 is correct, but the description uses the dating word 'Victorian'.", "suggestion": "H. G. Wells sends an inventor far into the future, where he meets the gentle Eloi and the underground Morlocks.", "source": "https://en.wikipedia.org/wiki/The_Time_Machine"},
+    {"slug": "wells-war-worlds-novel", "verdict": "ok", "field": null, "found": "Book form 1898 (serial 1897).", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds"},
+    {"slug": "burroughs-princess-of-mars", "verdict": "ok", "field": null, "found": "Serialised Feb-Jul 1912 as Under the Moons of Mars; book form 1917 as A Princess of Mars. 1912 is the start of the span.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/A_Princess_of_Mars"},
+    {"slug": "zamyatin-we-novel", "verdict": "ok", "field": null, "found": "First published in English by Dutton in 1924 (written 1920-21).", "suggestion": null, "source": "https://en.wikipedia.org/wiki/We_(novel)"},
+    {"slug": "huxley-brave-new-world", "verdict": "ok", "field": null, "found": "Published 1932.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Brave_New_World"},
+    {"slug": "bradbury-fahrenheit-451", "verdict": "ok", "field": null, "found": "Published 1953.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Fahrenheit_451"},
+    {"slug": "lem-solaris-novel", "verdict": "ok", "field": null, "found": "Published 1961.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Solaris_(novel)"},
+    {"slug": "herbert-dune-novel", "verdict": "ok", "field": null, "found": "Published 1965 as a book (serial 1963-65).", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Dune_(novel)"},
+    {"slug": "dick-do-androids-dream", "verdict": "ok", "field": null, "found": "Published 1968.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F"},
+    {"slug": "adams-hitchhikers-guide-novel", "verdict": "ok", "field": null, "found": "Novel published 1979.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)"},
+    {"slug": "gibson-neuromancer", "verdict": "ok", "field": null, "found": "Published 1984.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Neuromancer"},
+    {"slug": "atwood-handmaids-tale", "verdict": "ok", "field": null, "found": "Published 1985.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale"},
+    {"slug": "crichton-jurassic-park-novel", "verdict": "ok", "field": null, "found": "Published 1990.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)"},
+    {"slug": "martin-game-of-thrones-novel", "verdict": "ok", "field": null, "found": "Published 1996.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/A_Game_of_Thrones"},
+    {"slug": "gaiman-american-gods", "verdict": "ok", "field": null, "found": "Published 2001. Name is exactly 35 characters.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/American_Gods"},
+    {"slug": "liu-three-body-problem", "verdict": "ok", "field": null, "found": "Serialised 2006, book form 2008; the card uses the serial start.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)"},
+    {"slug": "collins-hunger-games-novel", "verdict": "ok", "field": null, "found": "Published 2008.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_Hunger_Games"},
+    {"slug": "weir-the-martian-novel", "verdict": "ok", "field": null, "found": "Self-published 2011 (earlier web serial; trade edition 2014).", "suggestion": null, "source": "https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)"},
+    {"slug": "weir-project-hail-mary", "verdict": "ok", "field": null, "found": "Published 2021.", "suggestion": null, "source": "https://en.wikipedia.org/wiki/Project_Hail_Mary"}
+  ]
+}

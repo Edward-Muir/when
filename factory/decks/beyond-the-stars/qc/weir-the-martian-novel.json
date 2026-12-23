@@ -1,0 +1,15 @@
+{
+  "slug": "weir-the-martian-novel",
+  "description": "An astronaut in a white spacesuit kneels on reddish soil in a dim, pipe-lined interior, tending a row of young green seedlings under a hanging lamp. A round porthole behind shows an orange-red landscape with a small low building and a hazy sky. No legible text; a tiny blue mark sits in the bottom right corner. The painting runs edge to edge with no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
