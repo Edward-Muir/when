@@ -1,0 +1,15 @@
+{
+  "slug": "saudi-arabia-abolishes-slavery",
+  "description": "A painted interior in warm brown oil tones. An arched doorway on the left opens onto a sunlit sandy courtyard with mud-brick walls, and an open iron shackle lies on the floor just inside. On the right, a carved wooden table holds a partly unrolled parchment scroll covered in Arabic-looking script with a red wax seal, beside a polished brass dallah coffee pot. The arched room is dark in the background. No people, no frame, no visible violence. The image fills edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The parchment is covered in painted Arabic-style script, which reads as lettering in the picture. Repaint the scroll with blank or abstract marks, or with the text hidden by a fold or the table edge."
+}
