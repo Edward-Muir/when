@@ -28,8 +28,8 @@ says: for "how does X work", read the source.
   the grading criteria. Grade recognition and inferability; never grade crowding.
 - [sharing-challenges/](sharing-challenges/index.md) — **read before touching the challenge-code
   encoding.** It is positional; a careless change misdecodes every link ever issued. Also
-  **read before rewording any share**: the message deliberately carries no call to action, and
-  the caption deliberately repeats nothing the card already shows.
+  **read before changing any share**: every share is one string with the link in it, and never
+  carries an image, because the iPhone sheet's Copy then drops the link.
 
 ## By area
 
