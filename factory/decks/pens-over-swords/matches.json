@@ -1,0 +1,3052 @@
+[
+  {
+    "beat": 0,
+    "year": -375,
+    "title": "Plato Writes The Republic",
+    "candidates": [
+      {
+        "name": "animal-driven-rotary-mill",
+        "friendly_name": "Animal-Driven Rotary Mill",
+        "year": -375,
+        "description": "Grain mills powered by oxen or donkeys walking in circles to turn heavy grinding stones.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "bantu-expansion-africa",
+        "friendly_name": "Bantu Migration Across Africa",
+        "year": -400,
+        "year_end": 500,
+        "description": "Farming communities speaking Bantu languages spread outward from West-Central Africa across much of the continent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "blast-furnace-invented",
+        "friendly_name": "Blast Furnace Invented",
+        "year": -400,
+        "year_end": 100,
+        "description": "Chinese metalworkers developed the blast furnace, reaching temperatures high enough to produce cast iron on an industrial scale.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "huangdi-neijing-compiled",
+        "friendly_name": "Huangdi Neijing Compiled",
+        "year": -400,
+        "year_end": 260,
+        "description": "China's foundational medical text outlined theories of the body, disease, and treatment by needling.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "warring-states-innovations",
+        "friendly_name": "Warring States Innovations",
+        "year": -475,
+        "year_end": -221,
+        "description": "China's Warring States period drove innovations in iron casting, crossbows, and large-scale irrigation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": -350,
+    "title": "Aristotle Writes His Politics",
+    "candidates": [
+      {
+        "name": "aristotle-studies-animals",
+        "friendly_name": "Aristotle Studies Animals",
+        "year": -350,
+        "description": "The Greek philosopher Aristotle described and classified hundreds of species, founding biology.",
+        "score": 2,
+        "shared": [
+          "aristotle",
+          "animals"
+        ]
+      },
+      {
+        "name": "aristotle-celestial-spheres",
+        "friendly_name": "Aristotle's Celestial Spheres",
+        "year": -350,
+        "description": "Aristotle placed a motionless Earth inside nested crystalline spheres carrying the planets and stars.",
+        "score": 1,
+        "shared": [
+          "aristotle"
+        ]
+      },
+      {
+        "name": "aristotle-diving-kettle",
+        "friendly_name": "Aristotle's Diving Kettle",
+        "year": -350,
+        "description": "Aristotle described divers drawing breath from an upturned cauldron lowered with them, the first account of a diving bell.",
+        "score": 1,
+        "shared": [
+          "aristotle"
+        ]
+      },
+      {
+        "name": "nazca-lines",
+        "friendly_name": "Nazca Lines Construction Period",
+        "year": -500,
+        "year_end": 500,
+        "description": "The Nazca civilization in Peru created massive desert geoglyphs depicting animals and geometric shapes.",
+        "score": 1,
+        "shared": [
+          "animals"
+        ]
+      },
+      {
+        "name": "water-wheel-invented",
+        "friendly_name": "Water Wheel Invented",
+        "year": -350,
+        "description": "Ancient engineers developed the water wheel to harness river currents for grinding grain.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "aeneas-tacticus-secret-messages",
+        "friendly_name": "Aeneas Tacticus Hides Messages",
+        "year": -350,
+        "description": "A Greek general's siege manual catalogued ways to smuggle word past a blockade, from pricked books to hollow soles.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": -51,
+    "title": "Cicero Finishes On the Republic",
+    "candidates": [
+      {
+        "name": "roman-leather-shoes-caligae",
+        "friendly_name": "Roman Soldiers Wear Caligae",
+        "year": -50,
+        "description": "Roman legionaries marched in caligae, hobnailed leather sandals built for durability on long campaigns.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      },
+      {
+        "name": "el-mirador-maya-city-rises",
+        "friendly_name": "El Mirador Rises as a Maya City",
+        "year": -300,
+        "year_end": 150,
+        "description": "In the jungles of Guatemala, a Maya city raised huge pyramids, among them La Danta, one of the largest ever built.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      },
+      {
+        "name": "zapotec-empire",
+        "friendly_name": "Zapotec Empire Flourishes",
+        "year": -500,
+        "year_end": 700,
+        "description": "The Zapotec civilization built Monte Alban in Oaxaca, one of Mesoamerica's earliest major urban centers.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "cleopatra-vii-reign",
+        "friendly_name": "Cleopatra VII Rules Egypt",
+        "year": -51,
+        "description": "Cleopatra VII ascended as co-ruler of Ptolemaic Egypt, becoming the last active pharaoh of ancient Egypt.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vercingetorix-gallic-revolt",
+        "friendly_name": "Vercingetorix Leads Gallic Revolt",
+        "year": -52,
+        "description": "Gallic chieftain Vercingetorix united the tribes against Caesar but was defeated at the Siege of Alesia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 413,
+    "title": "Augustine Begins The City of God",
+    "candidates": [
+      {
+        "name": "theodosian-walls-completed",
+        "friendly_name": "Theodosian Walls Completed",
+        "year": 413,
+        "description": "Constantinople's triple land walls were finished, making the city nearly impregnable for many centuries.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "pelagian-controversy",
+        "friendly_name": "Pelagian Controversy on Free Will",
+        "year": 410,
+        "year_end": 418,
+        "description": "Pelagius challenged Augustine's doctrine of original sin, sparking a major debate on grace and free will.",
+        "score": 1,
+        "shared": [
+          "augustine"
+        ]
+      },
+      {
+        "name": "tiwanaku-city",
+        "friendly_name": "Tiwanaku City Flourishes",
+        "year": 375,
+        "year_end": 1000,
+        "description": "The city of Tiwanaku near Lake Titicaca reached its peak with monumental stone architecture and wide trade networks.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "maya-classical-period",
+        "friendly_name": "Maya Classical Period Flourishes",
+        "year": 250,
+        "year_end": 900,
+        "description": "Maya city-states like Tikal and Palenque reached their cultural and architectural zenith.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "hopewell-culture",
+        "friendly_name": "Hopewell Culture Trade Networks",
+        "year": -200,
+        "year_end": 500,
+        "description": "Hopewell peoples maintained vast trade networks across eastern North America, exchanging obsidian, copper, and mica.",
+        "score": 1,
+        "shared": [
+          "north"
+        ]
+      },
+      {
+        "name": "zoroastrian-avesta",
+        "friendly_name": "Zoroastrian Avesta Codified",
+        "year": 400,
+        "year_end": 600,
+        "description": "The Sassanid Empire compiled Zoroastrian sacred texts into the written Avesta canon.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 942,
+    "title": "Al-Farabi's The Virtuous City",
+    "candidates": [
+      {
+        "name": "inuit-thule-culture",
+        "friendly_name": "Thule Culture Inuit Expansion",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Thule people expanded rapidly eastward from Alaska across Arctic Canada, replacing the earlier Dorset culture.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "bukhara-samanid-scholars",
+        "friendly_name": "Bukhara Scholarship Peak",
+        "year": 892,
+        "year_end": 999,
+        "description": "Under the Samanid dynasty, Bukhara became a leading center of Persian and Islamic scholarship, nurturing scholars like Ibn Sina.",
+        "score": 1,
+        "shared": [
+          "islamic"
+        ]
+      },
+      {
+        "name": "bukhara-trading-city",
+        "friendly_name": "Bukhara Trading Center",
+        "year": 800,
+        "year_end": 999,
+        "description": "Bukhara grew into a major Silk Road trading and scholarly center under the Samanid dynasty in Central Asia.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "lucayan-archipelago",
+        "friendly_name": "Lucayan Settlement of Bahamas",
+        "year": 700,
+        "year_end": 1100,
+        "description": "Taino-related Lucayan people migrated from Hispaniola to settle the Bahamas archipelago by canoe.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "nalanda-university",
+        "friendly_name": "Nalanda University Flourishes",
+        "year": 427,
+        "year_end": 1200,
+        "description": "Nalanda in Bihar, India became one of the world's first residential universities, attracting scholars across Asia.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "tiwanaku-city",
+        "friendly_name": "Tiwanaku City Flourishes",
+        "year": 375,
+        "year_end": 1000,
+        "description": "The city of Tiwanaku near Lake Titicaca reached its peak with monumental stone architecture and wide trade networks.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "fremont-culture",
+        "friendly_name": "Fremont Culture of Great Basin",
+        "year": 1,
+        "year_end": 1301,
+        "description": "The Fremont people developed farming and rock art traditions in Utah's Great Basin region.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1091,
+    "title": "Nizam al-Mulk's Book of Government",
+    "candidates": [
+      {
+        "name": "nizam-al-mulk-assassinated",
+        "friendly_name": "Nizam al-Mulk Assassinated",
+        "year": 1092,
+        "description": "The Seljuk vizier was killed by an agent of the Nizari Ismailis, the sect that gave English the word assassin.",
+        "score": 3,
+        "shared": [
+          "nizam",
+          "mulk",
+          "seljuk"
+        ]
+      },
+      {
+        "name": "mi-fu-landscape-art",
+        "friendly_name": "Mi Fu's Landscape Style",
+        "year": 1090,
+        "description": "Song dynasty artist Mi Fu pioneered a misty, impressionistic landscape style using ink dots instead of outlines.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "su-song-clock-tower",
+        "friendly_name": "Su Song's Astronomical Clock",
+        "year": 1092,
+        "description": "The Chinese official Su Song raised a water-driven clock tower whose puppet figures struck bells and drums each hour.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "khorezm-state",
+        "friendly_name": "Khorezm Sultanate Flourishes",
+        "year": 1077,
+        "year_end": 1231,
+        "description": "The Khwarezmian Empire expanded across Central Asia and Persia before its destruction by the Mongols.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1313,
+    "title": "Dante Argues for a World Monarch",
+    "candidates": [
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "birth-boccaccio",
+        "friendly_name": "Birth of Giovanni Boccaccio",
+        "year": 1313,
+        "description": "The Italian writer whose Decameron, a collection of tales told during the plague, founded Italian prose.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-of-bannockburn",
+        "friendly_name": "Battle of Bannockburn",
+        "year": 1314,
+        "description": "Robert the Bruce's Scottish forces defeated the English army, securing Scottish independence.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "edward-ii-bans-football-london-1314",
+        "friendly_name": "Edward II Bans Football in London",
+        "year": 1314,
+        "description": "King Edward II banned football within the City of London, citing the tumult and brawling caused by mob football games.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "somali-adal-sultanate",
+        "friendly_name": "Adal Sultanate Emerges in Somalia",
+        "year": 1300,
+        "year_end": 1415,
+        "description": "The Adal Sultanate emerged in the Horn of Africa as an Islamic trading state rivaling Christian Ethiopia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1324,
+    "title": "Marsilius Writes Defender of Peace",
+    "candidates": [
+      {
+        "name": "tran-dynasty-rule",
+        "friendly_name": "Tran Dynasty Rules Vietnam",
+        "year": 1225,
+        "year_end": 1400,
+        "description": "The Tran dynasty took power in Vietnam, later repelling three Mongol invasions and strengthening Vietnamese identity.",
+        "score": 2,
+        "shared": [
+          "power",
+          "rule"
+        ]
+      },
+      {
+        "name": "somali-adal-sultanate",
+        "friendly_name": "Adal Sultanate Emerges in Somalia",
+        "year": 1300,
+        "year_end": 1415,
+        "description": "The Adal Sultanate emerged in the Horn of Africa as an Islamic trading state rivaling Christian Ethiopia.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      },
+      {
+        "name": "swahili-kilwa-sultanate",
+        "friendly_name": "Kilwa Sultanate Swahili Peak",
+        "year": 1300,
+        "year_end": 1450,
+        "description": "The Kilwa Sultanate reached its apex as a Swahili trading power on the East African coast.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "walls-of-benin-city-built",
+        "friendly_name": "Walls of Benin City Built",
+        "year": 1280,
+        "year_end": 1460,
+        "description": "Over generations the Edo people raised an enormous system of earthen walls and moats around Benin City.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "water-power-industrial",
+        "friendly_name": "Water Power Drives Early Industries",
+        "year": 900,
+        "year_end": 1384,
+        "description": "Water power was adapted beyond grain milling to drive sawmills, fulling mills, and metalworking hammers.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1377,
+    "title": "Ibn Khaldun Writes the Muqaddimah",
+    "candidates": [
+      {
+        "name": "madura-sultanate-fall",
+        "friendly_name": "Fall of Madura Sultanate",
+        "year": 1378,
+        "description": "The Madura Sultanate on Java was overthrown by the expanding Majapahit Empire.",
+        "score": 1,
+        "shared": [
+          "fall"
+        ]
+      },
+      {
+        "name": "swahili-kilwa-sultanate",
+        "friendly_name": "Kilwa Sultanate Swahili Peak",
+        "year": 1300,
+        "year_end": 1450,
+        "description": "The Kilwa Sultanate reached its apex as a Swahili trading power on the East African coast.",
+        "score": 1,
+        "shared": [
+          "african"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "african"
+        ]
+      },
+      {
+        "name": "hanseatic-cog",
+        "friendly_name": "The Hanseatic Cog",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "The flat bottomed, single masted cog, fitted with a stern rudder and high sides, became the workhorse cargo ship of North Sea trade.",
+        "score": 1,
+        "shared": [
+          "north"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "african"
+        ]
+      },
+      {
+        "name": "avignon-papacy-ends",
+        "friendly_name": "Avignon Papacy Ends",
+        "year": 1377,
+        "description": "Pope Gregory XI returned the papacy to Rome after nearly seven decades in France.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1407,
+    "title": "Christine de Pizan's Body Politic",
+    "candidates": [
+      {
+        "name": "louis-of-orleans-assassinated",
+        "friendly_name": "Louis of Orleans Assassinated",
+        "year": 1407,
+        "description": "The French king's brother was killed in Paris on the orders of the Duke of Burgundy, starting a long civil war.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "double-entry-bookkeeping",
+        "friendly_name": "Double-Entry Bookkeeping",
+        "year": 1300,
+        "year_end": 1494,
+        "description": "Accounting method recording every transaction as both a debit and credit, refined by medieval Italian merchants.",
+        "score": 1,
+        "shared": [
+          "every"
+        ]
+      },
+      {
+        "name": "timurid-dynasty",
+        "friendly_name": "Timurid Dynasty Power",
+        "year": 1405,
+        "year_end": 1507,
+        "description": "The Timurid dynasty ruled Central Asia after Timur's death, fostering a golden age of Persian art and science.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sulu-sultanate",
+        "friendly_name": "Sulu Sultanate Philippine Islands",
+        "year": 1405,
+        "year_end": 1457,
+        "description": "The Sulu Sultanate was established in the southern Philippines as a center of Islamic trade and governance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chatham-islands-settlement",
+        "friendly_name": "Chatham Islands Settled",
+        "year": 1400,
+        "year_end": 1500,
+        "description": "Polynesian voyagers settled the remote Chatham Islands east of New Zealand, becoming the Moriori people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "open-field-system-abandonment",
+        "friendly_name": "Open Field System Declines",
+        "year": 1400,
+        "year_end": 1600,
+        "description": "England's medieval open field system began declining as landowners consolidated strips into enclosed private farms.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1516,
+    "title": "Thomas More Publishes Utopia",
+    "candidates": [
+      {
+        "name": "utopia-published",
+        "friendly_name": "Utopia Published",
+        "year": 1516,
+        "description": "Thomas More published his influential work describing an ideal society on a fictional island nation.",
+        "score": 4,
+        "shared": [
+          "thomas",
+          "more",
+          "utopia",
+          "island"
+        ]
+      },
+      {
+        "name": "joachimsthal-silver-rush",
+        "friendly_name": "Silver Rush at Joachimsthal",
+        "year": 1516,
+        "description": "A silver strike in the Bohemian mountains led to the coins whose name gave the world the word dollar.",
+        "score": 3,
+        "shared": [
+          "gave",
+          "world",
+          "word"
+        ]
+      },
+      {
+        "name": "timbuktu-learning-center",
+        "friendly_name": "Timbuktu Center of Learning",
+        "year": 1325,
+        "year_end": 1591,
+        "description": "The Malian city became one of the world's great centers of Islamic scholarship.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "charles-v-king-spain",
+        "friendly_name": "Charles V Becomes King of Spain",
+        "year": 1516,
+        "description": "The Habsburg prince inherited Spain, beginning an empire on which the sun never set.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "reinheitsgebot-beer-purity",
+        "friendly_name": "Bavarian Beer Purity Law",
+        "year": 1516,
+        "description": "Bavaria decreed that beer be brewed from barley, hops and water alone, a purity rule German brewers still cite.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "barbarossa-brothers-seize-algiers",
+        "friendly_name": "Barbarossa Brothers Seize Algiers",
+        "year": 1516,
+        "description": "Corsair brothers Aruj and Hayreddin Barbarossa seized control of Algiers, turning it into the base of Ottoman aligned piracy in the western sea.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1520,
+    "title": "Luther Appeals to German Nobles",
+    "candidates": [
+      {
+        "name": "printing-reformation-pamphlets",
+        "friendly_name": "Reformation Pamphlets Spread",
+        "year": 1520,
+        "description": "The printing press allowed Luther's ideas to spread rapidly through pamphlets across German-speaking lands.",
+        "score": 2,
+        "shared": [
+          "luther",
+          "german"
+        ]
+      },
+      {
+        "name": "diet-of-worms",
+        "friendly_name": "Diet of Worms",
+        "year": 1521,
+        "description": "Martin Luther defended his writings before Emperor Charles V, refusing to recant his reforms.",
+        "score": 1,
+        "shared": [
+          "luther"
+        ]
+      },
+      {
+        "name": "mannerism-art-style",
+        "friendly_name": "Mannerism Art Style Emerges",
+        "year": 1520,
+        "description": "Artists like Pontormo and Parmigianino developed Mannerism, featuring elongated forms and unusual compositions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "field-of-cloth-of-gold",
+        "friendly_name": "Field of the Cloth of Gold",
+        "year": 1520,
+        "description": "Henry VIII and Francis I met in an extravagant diplomatic summit that failed to secure lasting alliance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "population-collapse-americas",
+        "friendly_name": "American Population Collapse",
+        "year": 1520,
+        "description": "Smallpox and other Old World diseases caused catastrophic population decline among Indigenous Americans.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1532,
+    "title": "Machiavelli's The Prince Is Printed",
+    "candidates": [
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "inca-conflict-spanish",
+        "friendly_name": "Capture of Atahualpa",
+        "year": 1532,
+        "description": "Pizarro captured Atahualpa at Cajamarca during the Inca civil war, beginning Spain's conquest of Peru.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pizarro-meets-incas",
+        "friendly_name": "Pizarro Meets Incas",
+        "year": 1532,
+        "description": "Francisco Pizarro first encountered the Inca Empire in Peru.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "carolina-criminal-code",
+        "friendly_name": "Carolina Criminal Code",
+        "year": 1532,
+        "description": "Charles V issued the first general criminal code of the Holy Roman Empire, standardizing trials and torture.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "spanish-conquest-peru",
+        "friendly_name": "Conquest of Peru by Spain",
+        "year": 1533,
+        "description": "Pizarro executed Atahualpa and captured Cusco, toppling the Inca Empire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "antwerp-stock-exchange",
+        "friendly_name": "Antwerp Stock Exchange",
+        "year": 1531,
+        "description": "The Antwerp Bourse became the world's first purpose-built stock exchange for trading commodities and securities.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1576,
+    "title": "Bodin Defines Sovereignty",
+    "candidates": [
+      {
+        "name": "polish-lithuanian-golden-age",
+        "friendly_name": "Polish-Lithuanian Golden Age",
+        "year": 1573,
+        "year_end": 1648,
+        "description": "The Polish-Lithuanian Commonwealth entered its golden age as Europe's largest and most tolerant state.",
+        "score": 2,
+        "shared": [
+          "commonwealth",
+          "state"
+        ]
+      },
+      {
+        "name": "wars-of-religion-france",
+        "friendly_name": "Wars of Religion in France",
+        "year": 1562,
+        "year_end": 1598,
+        "description": "Decades of civil war between French Catholics and Huguenots devastated France and killed millions.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "timbuktu-learning-center",
+        "friendly_name": "Timbuktu Center of Learning",
+        "year": 1325,
+        "year_end": 1591,
+        "description": "The Malian city became one of the world's great centers of Islamic scholarship.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "tycho-brahe-astronomical-observations",
+        "friendly_name": "Tycho Brahe's Observations",
+        "year": 1576,
+        "description": "Danish astronomer Tycho Brahe built Uraniborg observatory and made the most precise pre-telescope star measurements.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-haldighati-mughals-mewar",
+        "friendly_name": "Battle of Haldighati",
+        "year": 1576,
+        "description": "Akbar's army, led by a Rajput general, met the Mewar ruler Maharana Pratap in a narrow mountain pass in Rajasthan.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "el-greco-arrives-spain",
+        "friendly_name": "El Greco Arrives in Spain",
+        "year": 1577,
+        "description": "The Greek painter settled in Toledo, where he developed his distinctive elongated, mystical style.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1625,
+    "title": "Grotius on the Law of War and Peace",
+    "candidates": [
+      {
+        "name": "grotius-publishes-on-the-law-of-war-and-peace",
+        "friendly_name": "Grotius' Law of War and Peace",
+        "year": 1625,
+        "description": "Dutch jurist Hugo Grotius published his foundational work on international law, establishing principles for just war and the laws governing armed conflict.",
+        "score": 5,
+        "shared": [
+          "grotius",
+          "law",
+          "war",
+          "peace",
+          "dutch"
+        ]
+      },
+      {
+        "name": "st-olafs-spire-burns",
+        "friendly_name": "St. Olaf's Spire Burns",
+        "year": 1625,
+        "description": "A lightning strike set fire to St. Olaf's Church in Tallinn, destroying the spire that had made it the world's tallest structure.",
+        "score": 1,
+        "shared": [
+          "had"
+        ]
+      },
+      {
+        "name": "palmares-republic-zumbi",
+        "friendly_name": "Palmares Quilombo Resists",
+        "year": 1605,
+        "year_end": 1694,
+        "description": "Escaped enslaved Africans established Palmares, the largest quilombo in Brazil, resisting Portuguese colonial rule for nearly a century.",
+        "score": 1,
+        "shared": [
+          "escaped"
+        ]
+      },
+      {
+        "name": "baroque-period-peak",
+        "friendly_name": "Baroque Period Artistic Peak",
+        "year": 1625,
+        "year_end": 1675,
+        "description": "Baroque art reached its peak across Europe with dramatic works by Bernini, Rubens, and Rembrandt.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kuba-kingdom",
+        "friendly_name": "Kuba Kingdom Floruit in Congo",
+        "year": 1625,
+        "description": "The Kuba Kingdom flourished in the Congo under King Shyaam, known for sophisticated art and governance.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1644,
+    "title": "Milton's Areopagitica",
+    "candidates": [
+      {
+        "name": "portuguese-restoration-war",
+        "friendly_name": "Portuguese Restoration War",
+        "year": 1640,
+        "year_end": 1668,
+        "description": "Portugal revolted against Spanish rule, beginning a 28-year war to restore independence.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "battle-marston-moor",
+        "friendly_name": "Battle of Marston Moor",
+        "year": 1644,
+        "description": "Parliament's largest victory in the English Civil War, showcasing Cromwell's cavalry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "qing-dynasty",
+        "friendly_name": "Qing Dynasty Established",
+        "year": 1644,
+        "description": "The Manchu Qing Dynasty conquered Ming China and would rule for nearly three centuries.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "torricelli-barometer",
+        "friendly_name": "Torricelli Invents Barometer",
+        "year": 1643,
+        "description": "Evangelista Torricelli invented the mercury barometer to measure air pressure.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "potala-palace",
+        "friendly_name": "Potala Palace Begun",
+        "year": 1645,
+        "description": "The Dalai Lama's residence began construction in Lhasa, Tibet.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gondar-castles-construction",
+        "friendly_name": "Gondar Royal Castles Constructed",
+        "year": 1645,
+        "year_end": 1700,
+        "description": "The Fasil Ghebbi royal enclosure at Gondar grew with successive Ethiopian emperors adding palaces and churches.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1651,
+    "title": "Hobbes Publishes Leviathan",
+    "candidates": [
+      {
+        "name": "hobbes-leviathan",
+        "friendly_name": "Hobbes Publishes Leviathan",
+        "year": 1651,
+        "description": "Thomas Hobbes published Leviathan, arguing for a powerful sovereign to prevent the \"war of all against all.\"",
+        "score": 5,
+        "shared": [
+          "hobbes",
+          "publishes",
+          "leviathan",
+          "powerful",
+          "sovereign"
+        ]
+      },
+      {
+        "name": "navigation-acts-england",
+        "friendly_name": "English Navigation Acts",
+        "year": 1651,
+        "year_end": 1696,
+        "description": "England's Navigation Acts required colonial trade to be carried on English ships, establishing a mercantilist framework for the British Empire.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "great-level-fens-drained",
+        "friendly_name": "England's Great Level Drained",
+        "year": 1652,
+        "description": "An engineer finished draining a vast stretch of eastern English marshland into new channels, turning fen into farmland.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "kuba-raffia-textiles",
+        "friendly_name": "Kuba Raffia Textile Art",
+        "year": 1650,
+        "description": "The Kuba people of Central Africa created intricate embroidered raffia cloth with bold geometric designs.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "quaker-founding",
+        "friendly_name": "Quaker Society Founding and Growth",
+        "year": 1652,
+        "description": "George Fox founded the Religious Society of Friends (Quakers) in England, emphasizing inner light and pacifism.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kabuki-women-actors",
+        "friendly_name": "Kabuki Becomes All-Male",
+        "year": 1652,
+        "description": "With youths barred from the stage after women, kabuki matured into a sophisticated tradition of adult male actors.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1689,
+    "title": "Locke's Two Treatises of Government",
+    "candidates": [
+      {
+        "name": "two-treatises-government",
+        "friendly_name": "Locke Defends Natural Rights",
+        "year": 1689,
+        "description": "John Locke published his influential defense of natural rights and limited government.",
+        "score": 4,
+        "shared": [
+          "locke",
+          "two",
+          "treatises",
+          "government"
+        ]
+      },
+      {
+        "name": "first-paper-money-colonial",
+        "friendly_name": "First American Paper Money",
+        "year": 1690,
+        "description": "Massachusetts Bay issued the first government paper money in the American colonies to pay soldiers.",
+        "score": 1,
+        "shared": [
+          "government"
+        ]
+      },
+      {
+        "name": "siege-of-derry",
+        "friendly_name": "Siege of Derry",
+        "year": 1689,
+        "description": "Protestant defenders held the city of Derry for 105 days against Jacobite forces loyal to the deposed Catholic King James II.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "deccan-campaigns-mughal",
+        "friendly_name": "Mughal Deccan Campaigns Peak",
+        "year": 1689,
+        "description": "Aurangzeb captured and executed Maratha king Sambhaji, but guerrilla resistance drained Mughal resources.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "haiku-poetry-tradition",
+        "friendly_name": "Haiku Poetry Tradition Formalized",
+        "year": 1689,
+        "description": "Matsuo Basho elevated haiku to high art with The Narrow Road to the Deep North, defining the form's aesthetic.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "english-rights-act",
+        "friendly_name": "English Bill of Rights",
+        "year": 1689,
+        "description": "Parliament enacted the Bill of Rights after the Glorious Revolution, limiting royal power and guaranteeing parliamentary supremacy.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1729,
+    "title": "Swift's A Modest Proposal",
+    "candidates": [
+      {
+        "name": "birth-edmund-burke",
+        "friendly_name": "Birth of Edmund Burke",
+        "year": 1729,
+        "description": "The Irish statesman and philosopher whose writings on tradition founded modern conservative thought.",
+        "score": 1,
+        "shared": [
+          "irish"
+        ]
+      },
+      {
+        "name": "beggars-opera-premieres",
+        "friendly_name": "The Beggar's Opera Premieres",
+        "year": 1728,
+        "description": "A London stage show set satirical lyrics to popular tunes instead of composed arias, founding the ballad opera as a new form.",
+        "score": 1,
+        "shared": [
+          "satirical"
+        ]
+      },
+      {
+        "name": "ibrahim-muteferrika-first-printed-book",
+        "friendly_name": "First Muslim-Printed Ottoman Book",
+        "year": 1729,
+        "description": "Ibrahim Muteferrika, a Hungarian-born convert, ran the first Muslim-run Ottoman press and issued a dictionary in Turkish.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "maroon-wars-jamaica",
+        "friendly_name": "Maroon Wars for Freedom in Jamaica",
+        "year": 1728,
+        "year_end": 1739,
+        "description": "Jamaican Maroons fought the British to a peace treaty recognizing their autonomy and land rights.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chile-earthquake-1730",
+        "friendly_name": "Chilean Earthquake and Tsunami",
+        "year": 1730,
+        "description": "An estimated magnitude 8.7 earthquake caused a tsunami damaging over 1,000 km of Chilean coastline.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "bering-strait",
+        "friendly_name": "Bering Discovers Bering Strait",
+        "year": 1728,
+        "description": "Vitus Bering proved that Asia and North America were separate continents.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1748,
+    "title": "Montesquieu's Spirit of the Laws",
+    "candidates": [
+      {
+        "name": "montesquieu-spirit-laws",
+        "friendly_name": "Montesquieu Spirit of the Laws",
+        "year": 1748,
+        "description": "Montesquieu published The Spirit of the Laws, advocating separation of powers that influenced the U.S. Constitution.",
+        "score": 4,
+        "shared": [
+          "montesquieu",
+          "spirit",
+          "laws",
+          "powers"
+        ]
+      },
+      {
+        "name": "french-enlightenment-peak",
+        "friendly_name": "French Enlightenment Flourishes",
+        "year": 1715,
+        "year_end": 1789,
+        "description": "French philosophes led by Voltaire and Montesquieu championed reason, tolerance, and reform across Europe.",
+        "score": 2,
+        "shared": [
+          "montesquieu",
+          "french"
+        ]
+      },
+      {
+        "name": "gin-craze-london",
+        "friendly_name": "London Gin Craze",
+        "year": 1720,
+        "year_end": 1751,
+        "description": "Cheap gin flooded London, causing widespread drunkenness and prompting laws to curb its sale.",
+        "score": 1,
+        "shared": [
+          "laws"
+        ]
+      },
+      {
+        "name": "treaty-aix-la-chapelle",
+        "friendly_name": "Treaty of Aix-la-Chapelle",
+        "year": 1748,
+        "description": "The treaty ended the War of Austrian Succession.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "euler-mathematics",
+        "friendly_name": "Euler Advances Mathematics",
+        "year": 1748,
+        "description": "Euler published Introductio in Analysin Infinitorum, advancing analysis, number theory, and mathematical notation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pompeii-excavation-begins",
+        "friendly_name": "Pompeii Rediscovered",
+        "year": 1748,
+        "description": "Spanish engineer Rocque Joaquin de Alcubierre led excavations that rediscovered the buried Roman city.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1762,
+    "title": "Rousseau's The Social Contract",
+    "candidates": [
+      {
+        "name": "rousseaus-social-contract",
+        "friendly_name": "Rousseau's Social Contract",
+        "year": 1762,
+        "description": "Jean-Jacques Rousseau published his influential political philosophy arguing that legitimate rule requires popular consent.",
+        "score": 4,
+        "shared": [
+          "rousseau",
+          "social",
+          "contract",
+          "his"
+        ]
+      },
+      {
+        "name": "peter-iii-of-russia-killed",
+        "friendly_name": "Peter III of Russia Killed",
+        "year": 1762,
+        "description": "The Russian emperor was deposed by guards loyal to his wife Catherine and died in custody days afterwards.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "social"
+        ]
+      },
+      {
+        "name": "veterinary-school",
+        "friendly_name": "Royal Veterinary School",
+        "year": 1762,
+        "description": "Claude Bourgelat founded the first veterinary school in Lyon, France, establishing veterinary medicine as a profession.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "winter-palace-completed",
+        "friendly_name": "Winter Palace Completed",
+        "year": 1762,
+        "description": "The Russian imperial residence in St. Petersburg was finished.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sandwich-named",
+        "friendly_name": "The Sandwich Is Named",
+        "year": 1762,
+        "description": "The Earl of Sandwich popularized meat between bread so he could eat without leaving the gambling table.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1776,
+    "title": "Paine's Common Sense",
+    "candidates": [
+      {
+        "name": "battle-bunker-hill",
+        "friendly_name": "Battle of Bunker Hill",
+        "year": 1775,
+        "description": "American colonists proved they could stand against British regulars despite losing.",
+        "score": 2,
+        "shared": [
+          "american",
+          "colonists"
+        ]
+      },
+      {
+        "name": "declaration-of-independence-drafted",
+        "friendly_name": "Declaration of Independence Drafted",
+        "year": 1776,
+        "description": "Thomas Jefferson drafted and the Continental Congress adopted the Declaration, proclaiming American independence from Britain.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "remember-the-ladies-letter",
+        "friendly_name": "Remember the Ladies Letter",
+        "year": 1776,
+        "description": "Abigail Adams urged her husband to remember women in the new nation's laws, or women would foment a rebellion.",
+        "score": 1,
+        "shared": [
+          "urged"
+        ]
+      },
+      {
+        "name": "american-revolution-start",
+        "friendly_name": "American Revolutionary War Begins",
+        "year": 1775,
+        "description": "The Battles of Lexington and Concord marked the start of American independence.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "flag-grand-union-raised",
+        "friendly_name": "Grand Union Flag Raised",
+        "year": 1775,
+        "description": "Rebel colonists flew a banner of thirteen red and white stripes with the old crosses in the corner aboard a warship.",
+        "score": 1,
+        "shared": [
+          "colonists"
+        ]
+      },
+      {
+        "name": "famine-cycles-break",
+        "friendly_name": "Famine Cycles End in Europe",
+        "year": 1700,
+        "year_end": 1817,
+        "description": "Agricultural improvements and New World crops helped break the recurring cycle of devastating famines in Western Europe.",
+        "score": 1,
+        "shared": [
+          "break"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1787,
+    "title": "The Federalist Papers Appear",
+    "candidates": [
+      {
+        "name": "gibbon-decline-fall-published",
+        "friendly_name": "Gibbon's Decline and Fall Published",
+        "year": 1776,
+        "year_end": 1789,
+        "description": "Edward Gibbon began publishing his monumental history of the Roman Empire's fall.",
+        "score": 2,
+        "shared": [
+          "his",
+          "began"
+        ]
+      },
+      {
+        "name": "birth-lord-byron",
+        "friendly_name": "Birth of Lord Byron",
+        "year": 1788,
+        "description": "The English Romantic poet of Don Juan and Childe Harold, as famed for his scandalous life as his verse.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "paris-catacombs-created",
+        "friendly_name": "Paris Catacombs Created",
+        "year": 1786,
+        "year_end": 1859,
+        "description": "Paris began transferring remains to underground tunnels, creating the famous Catacombs.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "selective-breeding-animals",
+        "friendly_name": "Selective Breeding of Livestock",
+        "year": 1760,
+        "year_end": 1795,
+        "description": "British farmers began systematic selective breeding of cattle and sheep, increasing meat and wool yields.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "mozart-don-giovanni",
+        "friendly_name": "Mozart Premieres Don Giovanni",
+        "year": 1787,
+        "description": "Mozart's opera about the legendary seducer premiered in Prague.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "constitutional-convention",
+        "friendly_name": "Constitutional Convention",
+        "year": 1787,
+        "description": "Delegates gathered in Philadelphia to draft the US Constitution.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1790,
+    "title": "Burke Attacks the French Revolution",
+    "candidates": [
+      {
+        "name": "burke-reflections-published",
+        "friendly_name": "Burke's Reflections Published",
+        "year": 1790,
+        "description": "Edmund Burke published his critique of the French Revolution, founding modern conservatism.",
+        "score": 3,
+        "shared": [
+          "burke",
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "civil-constitution-clergy",
+        "friendly_name": "Civil Constitution of the Clergy",
+        "year": 1790,
+        "description": "The French Revolution subordinated the Catholic Church to the state, requiring clergy to swear loyalty oaths.",
+        "score": 2,
+        "shared": [
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "french-revolution-start",
+        "friendly_name": "French Revolution Begins",
+        "year": 1789,
+        "description": "The storming of the Bastille ignited revolutionary fervor across France.",
+        "score": 2,
+        "shared": [
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "estates-general-convened",
+        "friendly_name": "Estates-General Convened",
+        "year": 1789,
+        "description": "Louis XVI convened the Estates-General at Versailles for the first time in well over a century, triggering the events of the French Revolution.",
+        "score": 2,
+        "shared": [
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "haitian-revolution-uprising-begins",
+        "friendly_name": "Haitian Revolution Begins",
+        "year": 1791,
+        "description": "Enslaved people in the French colony of Saint-Domingue rose in a vast uprising that launched a long revolution.",
+        "score": 2,
+        "shared": [
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "declaration-rights-woman-gouges",
+        "friendly_name": "Declaration of the Rights of Woman",
+        "year": 1791,
+        "description": "A French playwright answered the revolution's declaration of rights by demanding equal civil and political rights for women.",
+        "score": 2,
+        "shared": [
+          "french",
+          "revolution"
+        ]
+      },
+      {
+        "name": "french-declaration-rights",
+        "friendly_name": "Declaration of the Rights of Man",
+        "year": 1789,
+        "description": "Revolutionary France proclaimed fundamental rights and freedoms.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "tennis-court-oath",
+        "friendly_name": "Tennis Court Oath",
+        "year": 1789,
+        "description": "French National Assembly members swore not to disband until they had written a constitution, defying royal authority.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "enclosure-movement",
+        "friendly_name": "English Parliamentary Enclosure",
+        "year": 1760,
+        "year_end": 1832,
+        "description": "Acts of Parliament consolidated open fields into private holdings, boosting productivity but displacing the rural poor.",
+        "score": 1,
+        "shared": [
+          "parliament"
+        ]
+      },
+      {
+        "name": "famine-cycles-break",
+        "friendly_name": "Famine Cycles End in Europe",
+        "year": 1700,
+        "year_end": 1817,
+        "description": "Agricultural improvements and New World crops helped break the recurring cycle of devastating famines in Western Europe.",
+        "score": 1,
+        "shared": [
+          "end"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1792,
+    "title": "Vindication of the Rights of Woman",
+    "candidates": [
+      {
+        "name": "wollstonecraft-vindication-rights-woman",
+        "friendly_name": "Wollstonecraft's Vindication",
+        "year": 1792,
+        "description": "A London writer argued that women are not naturally inferior to men and only appear so for lack of education.",
+        "score": 11,
+        "shared": [
+          "vindication",
+          "rights",
+          "woman",
+          "wollstonecraft",
+          "argued",
+          "women",
+          "only",
+          "inferior",
+          "men",
+          "are",
+          "education"
+        ]
+      },
+      {
+        "name": "vindication-rights-of-woman",
+        "friendly_name": "Vindication of the Rights of Woman",
+        "year": 1792,
+        "description": "Mary Wollstonecraft published a landmark book arguing that women deserve education and a full place in public life.",
+        "score": 7,
+        "shared": [
+          "vindication",
+          "rights",
+          "woman",
+          "mary",
+          "wollstonecraft",
+          "women",
+          "education"
+        ]
+      },
+      {
+        "name": "declaration-rights-woman-gouges",
+        "friendly_name": "Declaration of the Rights of Woman",
+        "year": 1791,
+        "description": "A French playwright answered the revolution's declaration of rights by demanding equal civil and political rights for women.",
+        "score": 3,
+        "shared": [
+          "rights",
+          "woman",
+          "women"
+        ]
+      },
+      {
+        "name": "bill-of-rights-us",
+        "friendly_name": "US Bill of Rights Ratified",
+        "year": 1791,
+        "description": "The first ten amendments to the US Constitution were adopted.",
+        "score": 1,
+        "shared": [
+          "rights"
+        ]
+      },
+      {
+        "name": "narino-prints-rights-of-man",
+        "friendly_name": "Narino Prints the Rights of Man",
+        "year": 1793,
+        "description": "Antonio Narino secretly printed a Spanish translation of the French declaration of rights in Bogota and was jailed for it.",
+        "score": 1,
+        "shared": [
+          "rights"
+        ]
+      },
+      {
+        "name": "storming-tuileries",
+        "friendly_name": "Storming of the Tuileries",
+        "year": 1792,
+        "description": "Revolutionary crowds stormed the royal palace, ending the French monarchy.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1835,
+    "title": "Tocqueville's Democracy in America",
+    "candidates": [
+      {
+        "name": "birth-edgar-degas",
+        "friendly_name": "Birth of Edgar Degas",
+        "year": 1834,
+        "description": "The French Impressionist painter and sculptor renowned for his studies of ballet dancers.",
+        "score": 2,
+        "shared": [
+          "french",
+          "his"
+        ]
+      },
+      {
+        "name": "zollverein-formed",
+        "friendly_name": "Zollverein Formed",
+        "year": 1834,
+        "description": "German customs union that eliminated trade barriers between German states, paving the way for unification.",
+        "score": 1,
+        "shared": [
+          "states"
+        ]
+      },
+      {
+        "name": "texas-revolution",
+        "friendly_name": "Texas Revolution",
+        "year": 1835,
+        "year_end": 1836,
+        "description": "American settlers in Texas rebelled against Mexico, leading to the famous Battle of the Alamo and Texas independence.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-fire-new-york",
+        "friendly_name": "Great Fire of New York",
+        "year": 1835,
+        "description": "A devastating fire destroyed much of lower Manhattan.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "combine-harvester",
+        "friendly_name": "Combine Harvester Invented",
+        "year": 1835,
+        "description": "Hiram Moore built and patented the first combine harvester, unifying reaping, threshing, and winnowing.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "electromechanical-relay",
+        "friendly_name": "Electromechanical Relay",
+        "year": 1835,
+        "description": "Joseph Henry's electrically operated switch, essential for telegraph and early computing systems.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1840,
+    "title": "Proudhon Asks What Is Property?",
+    "candidates": [
+      {
+        "name": "birth-renoir",
+        "friendly_name": "Birth of Renoir",
+        "year": 1841,
+        "description": "The French Impressionist painter celebrated for his luminous, joyful scenes of social life.",
+        "score": 2,
+        "shared": [
+          "french",
+          "his"
+        ]
+      },
+      {
+        "name": "birth-auguste-rodin",
+        "friendly_name": "Birth of Auguste Rodin",
+        "year": 1840,
+        "description": "The French sculptor of The Thinker and The Kiss, regarded as the father of modern sculpture.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "birth-claude-monet",
+        "friendly_name": "Birth of Claude Monet",
+        "year": 1840,
+        "description": "The French painter whose Impression, Sunrise gave Impressionism its name through studies of light.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "birth-paul-cezanne",
+        "friendly_name": "Birth of Paul Cezanne",
+        "year": 1839,
+        "description": "The French Post-Impressionist painter whose structured forms bridged Impressionism and Cubism.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "tanzimat-reforms-gulhane-edict",
+        "friendly_name": "Tanzimat Reforms Proclaimed",
+        "year": 1839,
+        "description": "The Gulhane decree promised all Ottoman subjects security of life and property, launching decades of modernising reform.",
+        "score": 1,
+        "shared": [
+          "property"
+        ]
+      },
+      {
+        "name": "chopin-24-preludes-published",
+        "friendly_name": "Chopin Publishes His 24 Preludes",
+        "year": 1839,
+        "description": "A Polish-born pianist-composer published a set of short piano pieces that pass through every major and minor key.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "william-henry-harrison-inauguration",
+        "friendly_name": "William Henry Harrison Sworn In",
+        "year": 1841,
+        "description": "He gave the longest inaugural speech in history in freezing weather, then died of illness barely a month into his term.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1849,
+    "title": "Thoreau's Civil Disobedience",
+    "candidates": [
+      {
+        "name": "fugitive-slave-act",
+        "friendly_name": "Fugitive Slave Act",
+        "year": 1850,
+        "description": "A US law forced citizens to help capture escaped slaves, deepening sectional conflict before the Civil War.",
+        "score": 3,
+        "shared": [
+          "civil",
+          "before",
+          "law"
+        ]
+      },
+      {
+        "name": "california-gold-rush",
+        "friendly_name": "California Gold Rush",
+        "year": 1848,
+        "year_end": 1855,
+        "description": "Discovery of gold at Sutter's Mill sparked a massive migration to California, transforming the American West.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "birth-wyatt-earp",
+        "friendly_name": "Birth of Wyatt Earp",
+        "year": 1848,
+        "description": "The American frontier lawman known for the gunfight at the O.K. Corral in Tombstone, Arizona.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "oregon-trail-migration",
+        "friendly_name": "Oregon Trail Migration",
+        "year": 1843,
+        "year_end": 1869,
+        "description": "Settlers traveled the Oregon Trail by wagon train, opening the American West to mass migration.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "safety-pin-invented",
+        "friendly_name": "Safety Pin Invented",
+        "year": 1849,
+        "description": "Walter Hunt invented the safety pin in New York, designing and patenting it in just three hours.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "repeating-rifle",
+        "friendly_name": "Repeating Rifle",
+        "year": 1849,
+        "description": "Rifles using metallic cartridges and internal magazines, allowing rapid sequential firing.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1859,
+    "title": "John Stuart Mill's On Liberty",
+    "candidates": [
+      {
+        "name": "mill-on-liberty",
+        "friendly_name": "Mill's On Liberty",
+        "year": 1859,
+        "description": "An English philosopher defended free speech and individual freedom, limited only by harm to others.",
+        "score": 7,
+        "shared": [
+          "mill",
+          "liberty",
+          "english",
+          "philosopher",
+          "only",
+          "harm",
+          "others"
+        ]
+      },
+      {
+        "name": "john-browns-raid",
+        "friendly_name": "John Brown's Raid",
+        "year": 1859,
+        "description": "Abolitionist John Brown led a failed raid on Harpers Ferry armory, hoping to spark a slave rebellion.",
+        "score": 1,
+        "shared": [
+          "john"
+        ]
+      },
+      {
+        "name": "john-brown-trial-harpers-ferry",
+        "friendly_name": "John Brown Tried for Harpers Ferry",
+        "year": 1859,
+        "description": "The abolitionist was convicted of treason and murder after his raid on a federal arsenal, and hanged weeks later.",
+        "score": 1,
+        "shared": [
+          "john"
+        ]
+      },
+      {
+        "name": "source-of-nile",
+        "friendly_name": "Source of the Nile Found",
+        "year": 1858,
+        "description": "John Hanning Speke identified Lake Victoria as the source of the Nile.",
+        "score": 1,
+        "shared": [
+          "john"
+        ]
+      },
+      {
+        "name": "worth-paris-couture-house",
+        "friendly_name": "Worth Opens a Paris Couture House",
+        "year": 1858,
+        "description": "An English tailor in Paris designed seasonal collections shown on live models, founding haute couture.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "origin-of-species",
+        "friendly_name": "Origin of Species Published",
+        "year": 1859,
+        "description": "Charles Darwin published his theory of evolution by natural selection.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1869,
+    "title": "Mill's The Subjection of Women",
+    "candidates": [
+      {
+        "name": "grant-first-inauguration",
+        "friendly_name": "Ulysses S. Grant Inaugurated",
+        "year": 1869,
+        "description": "The victorious Union general became president, and his predecessor refused to attend the ceremony.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "wyoming-women-vote",
+        "friendly_name": "Wyoming Women Get the Vote",
+        "year": 1869,
+        "description": "A western territory became the first place in the United States to give women full voting rights.",
+        "score": 1,
+        "shared": [
+          "women"
+        ]
+      },
+      {
+        "name": "battle-sedan",
+        "friendly_name": "Battle of Sedan",
+        "year": 1870,
+        "description": "Prussia captured Napoleon III, leading to the fall of the Second French Empire.",
+        "score": 1,
+        "shared": [
+          "leading"
+        ]
+      },
+      {
+        "name": "womens-property-rights",
+        "friendly_name": "Women Property Rights Act",
+        "year": 1870,
+        "description": "Britain's Married Women's Property Act allowed married women to own and control their own earnings and property.",
+        "score": 1,
+        "shared": [
+          "women"
+        ]
+      },
+      {
+        "name": "grito-de-yara",
+        "friendly_name": "Grito de Yara",
+        "year": 1868,
+        "description": "Carlos Manuel de Cespedes freed his slaves and declared war on Spain, opening Cuba's first long war for independence.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "british-storm-magdala",
+        "friendly_name": "British Storm Magdala",
+        "year": 1868,
+        "description": "A British-Indian army marched across the Ethiopian highlands to free captives held by the emperor, who took his own life.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "papal-infallibility-declared",
+        "friendly_name": "Papal Infallibility Declared",
+        "year": 1870,
+        "description": "The First Vatican Council defined that the pope cannot err when he teaches on faith and morals from his chair.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1892,
+    "title": "Kropotkin's The Conquest of Bread",
+    "candidates": [
+      {
+        "name": "russian-famine-imperial",
+        "friendly_name": "Imperial Russian Famine",
+        "year": 1891,
+        "year_end": 1892,
+        "description": "Crop failures led to widespread famine affecting millions across Russia.",
+        "score": 1,
+        "shared": [
+          "russian"
+        ]
+      },
+      {
+        "name": "birth-sergei-prokofiev",
+        "friendly_name": "Birth of Sergei Prokofiev",
+        "year": 1891,
+        "description": "The Russian composer of Peter and the Wolf and Romeo and Juliet, a master of modern orchestral music.",
+        "score": 1,
+        "shared": [
+          "russian"
+        ]
+      },
+      {
+        "name": "ellis-island-opens",
+        "friendly_name": "Ellis Island Opens",
+        "year": 1892,
+        "description": "Ellis Island began processing immigrants, eventually welcoming over 12 million people to America.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cinematograph",
+        "friendly_name": "Cinematograph",
+        "year": 1892,
+        "description": "Léon Bouly's combined camera and projector device for recording and displaying motion pictures.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "electric-oven",
+        "friendly_name": "Electric Oven",
+        "year": 1892,
+        "description": "Thomas Ahearn demonstrated the first electric cooking oven at a hotel dinner in Ottawa.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gas-powered-tractor",
+        "friendly_name": "Gas-Powered Tractor",
+        "year": 1892,
+        "description": "John Froelich built the first successful gasoline-powered tractor for agricultural use.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1903,
+    "title": "Du Bois's The Souls of Black Folk",
+    "candidates": [
+      {
+        "name": "first-world-series",
+        "friendly_name": "First World Series Played",
+        "year": 1903,
+        "description": "Baseball's American and National Leagues met in the first World Series, won by the Boston Americans.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "end-of-philippine-american-war",
+        "friendly_name": "End of Philippine-American War",
+        "year": 1902,
+        "description": "The US declared victory in the Philippine-American War, though guerrilla resistance continued for years in parts of the archipelago.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "birth-charles-lindbergh",
+        "friendly_name": "Birth of Charles Lindbergh",
+        "year": 1902,
+        "description": "The American aviator who made the first solo nonstop flight across the Atlantic.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "birth-john-steinbeck",
+        "friendly_name": "Birth of John Steinbeck",
+        "year": 1902,
+        "description": "The American author of The Grapes of Wrath, a Nobel laureate who portrayed Depression-era hardship.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "birth-robert-oppenheimer",
+        "friendly_name": "Birth of Oppenheimer",
+        "year": 1904,
+        "description": "The American physicist who led the Manhattan Project to build the first atomic bomb.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "ice-cream-cone-debut",
+        "friendly_name": "Ice Cream Cone Popularized",
+        "year": 1904,
+        "description": "The St. Louis World's Fair helped popularize the edible ice cream cone to a mass American audience.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "thermos-vacuum-flask",
+        "friendly_name": "Thermos Flask Patented",
+        "year": 1904,
+        "description": "A German glassblower's double-walled vacuum bottle kept drinks hot or cold on journeys and picnics.",
+        "score": 1,
+        "shared": [
+          "double"
+        ]
+      },
+      {
+        "name": "cuba-becomes-republic",
+        "friendly_name": "Cuba Becomes a Republic",
+        "year": 1902,
+        "description": "The American occupation ended and Tomas Estrada Palma took office as the first president of independent Cuba.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "rocky-mountain-locust-extinct",
+        "friendly_name": "The Rocky Mountain Locust Vanishes",
+        "year": 1902,
+        "description": "Swarms once the size of a large state had darkened the American plains, yet the insect was gone after one last live specimen.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "new-york-subway-opens",
+        "friendly_name": "New York Subway Opens",
+        "year": 1904,
+        "description": "Crowds rode the city's first underground line from City Hall to Harlem on a gala evening, launching the subway.",
+        "score": 1,
+        "shared": [
+          "line"
+        ]
+      },
+      {
+        "name": "knossos-palace-excavated",
+        "friendly_name": "Knossos Palace Excavated",
+        "year": 1900,
+        "year_end": 1905,
+        "description": "Arthur Evans uncovered a labyrinth of halls and frescoes on Crete and named their builders the Minoans.",
+        "score": 1,
+        "shared": [
+          "named"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1909,
+    "title": "Gandhi Writes Hind Swaraj",
+    "candidates": [
+      {
+        "name": "gandhi-hind-swaraj",
+        "friendly_name": "Gandhi's Hind Swaraj",
+        "year": 1909,
+        "description": "Written aboard a ship in under two weeks, a short book set out a vision of self-rule through nonviolence.",
+        "score": 5,
+        "shared": [
+          "gandhi",
+          "hind",
+          "swaraj",
+          "self",
+          "rule"
+        ]
+      },
+      {
+        "name": "union-of-south-africa",
+        "friendly_name": "Union of South Africa",
+        "year": 1910,
+        "description": "Four British colonies merged to form the Union of South Africa as a self-governing dominion.",
+        "score": 3,
+        "shared": [
+          "south",
+          "africa",
+          "self"
+        ]
+      },
+      {
+        "name": "japan-annexes-korea",
+        "friendly_name": "Japan Annexes Korea",
+        "year": 1910,
+        "description": "Japan formally annexed Korea, beginning 35 years of colonial rule on the peninsula.",
+        "score": 1,
+        "shared": [
+          "rule"
+        ]
+      },
+      {
+        "name": "birth-mother-teresa",
+        "friendly_name": "Birth of Mother Teresa",
+        "year": 1910,
+        "description": "The Albanian-Indian nun who served Kolkata's poor and was later canonized as a Catholic saint.",
+        "score": 1,
+        "shared": [
+          "indian"
+        ]
+      },
+      {
+        "name": "haldane-decompression-tables",
+        "friendly_name": "Staged Decompression Tables",
+        "year": 1908,
+        "description": "John Scott Haldane's tables of staged ascents let divers surface from depth without crippling nitrogen bubbles.",
+        "score": 1,
+        "shared": [
+          "without"
+        ]
+      },
+      {
+        "name": "indentured-labor-diaspora",
+        "friendly_name": "Indian Indentured Diaspora",
+        "year": 1834,
+        "year_end": 1917,
+        "description": "Indian indentured laborers were shipped to colonies worldwide, settling the Caribbean, Fiji, and beyond.",
+        "score": 1,
+        "shared": [
+          "indian"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1919,
+    "title": "Keynes Condemns the Peace Treaty",
+    "candidates": [
+      {
+        "name": "treaty-versailles",
+        "friendly_name": "Treaty of Versailles Signed",
+        "year": 1919,
+        "description": "The peace treaty officially ended World War I and imposed harsh terms on Germany.",
+        "score": 2,
+        "shared": [
+          "peace",
+          "treaty"
+        ]
+      },
+      {
+        "name": "roaring-twenties-era",
+        "friendly_name": "Roaring Twenties Begin",
+        "year": 1920,
+        "year_end": 1929,
+        "description": "Post-WWI prosperity fueled jazz, flappers, and cultural liberation across America and Europe.",
+        "score": 2,
+        "shared": [
+          "post",
+          "europe"
+        ]
+      },
+      {
+        "name": "madrid-metro-opens",
+        "friendly_name": "Madrid Metro Opens",
+        "year": 1919,
+        "description": "The king inaugurated a short underground line in Madrid, the start of one of Europe's largest metro networks.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "gandhi-non-cooperation-movement",
+        "friendly_name": "Gandhi's Non-Cooperation Movement",
+        "year": 1920,
+        "year_end": 1922,
+        "description": "Mahatma Gandhi launched his first mass civil disobedience campaign against British rule in India.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "league-of-nations",
+        "friendly_name": "League of Nations Founded",
+        "year": 1920,
+        "description": "The first international organization for world peace was established.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "fourteen-points",
+        "friendly_name": "Fourteen Points",
+        "year": 1918,
+        "description": "President Wilson outlined principles for peace including self-determination and a League of Nations.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "birth-john-paul-ii",
+        "friendly_name": "Birth of Pope John Paul II",
+        "year": 1920,
+        "description": "The Polish pope who led the Catholic Church for decades and helped hasten communism's fall in Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "first-prix-arc-de-triomphe",
+        "friendly_name": "First Prix de l'Arc de Triomphe",
+        "year": 1920,
+        "description": "The Prix de l'Arc de Triomphe was first run at Longchamp in Paris, won by Comrade, becoming Europe's premier race.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1929,
+    "title": "Woolf's A Room of One's Own",
+    "candidates": [
+      {
+        "name": "forssmann-heart-catheter",
+        "friendly_name": "Forssmann Catheterises His Heart",
+        "year": 1929,
+        "description": "A young German doctor pushed a tube through a vein in his own arm into his heart, then walked to get an X-ray.",
+        "score": 1,
+        "shared": [
+          "own"
+        ]
+      },
+      {
+        "name": "sumpah-pemuda-youth-pledge",
+        "friendly_name": "The Youth Pledge",
+        "year": 1928,
+        "description": "Indonesian delegates in Batavia declared one homeland, one nation and one language.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "child-allowance",
+        "friendly_name": "Child Allowance",
+        "year": 1930,
+        "description": "Belgium introduced one of the first national child allowance systems, providing financial support to families with children.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "sonja-henie-first-olympic-gold",
+        "friendly_name": "Sonja Henie's First Olympic Gold",
+        "year": 1928,
+        "description": "Norway's Sonja Henie won her first Olympic gold at age 15 in St. Moritz, transforming ladies' skating with balletic style.",
+        "score": 1,
+        "shared": [
+          "her"
+        ]
+      },
+      {
+        "name": "bobby-jones-grand-slam-1930",
+        "friendly_name": "Bobby Jones's Grand Slam",
+        "year": 1930,
+        "description": "Amateur Bobby Jones won all four majors of his era in one calendar year, golf's only single-season Grand Slam.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "equal-franchise-act-uk",
+        "friendly_name": "Equal Franchise Act",
+        "year": 1928,
+        "description": "British women gained the vote on the same terms as men, lowering the age for women to twenty-one.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1944,
+    "title": "Hayek's The Road to Serfdom",
+    "candidates": [
+      {
+        "name": "paricutin-volcano-born",
+        "friendly_name": "Parícutin Erupts in a Cornfield",
+        "year": 1943,
+        "description": "A Mexican farmer watched a fissure split his field and grow into a cinder cone hundreds of feet tall, burying two villages.",
+        "score": 1,
+        "shared": [
+          "born"
+        ]
+      },
+      {
+        "name": "d-day",
+        "friendly_name": "D-Day Invasion",
+        "year": 1944,
+        "description": "Allied forces landed on Normandy beaches in the largest amphibious invasion in history.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-bulge",
+        "friendly_name": "Battle of the Bulge",
+        "year": 1944,
+        "description": "Germany's last major offensive in the West caught the Allies off guard.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "siege-leningrad-lifted",
+        "friendly_name": "Siege of Leningrad Lifted",
+        "year": 1944,
+        "description": "The 900-day Siege of Leningrad by German forces ends.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-monte-cassino-begins",
+        "friendly_name": "Battle of Monte Cassino Begins",
+        "year": 1944,
+        "description": "Allied forces launch the first assault on Monte Cassino, a four-month battle costing 105,000 casualties.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "liberation-paris",
+        "friendly_name": "Liberation of Paris",
+        "year": 1944,
+        "description": "Allied and French Resistance forces freed Paris from German occupation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 1949,
+    "title": "Beauvoir's The Second Sex",
+    "candidates": [
+      {
+        "name": "beauvoir-second-sex",
+        "friendly_name": "Beauvoir's The Second Sex",
+        "year": 1949,
+        "description": "A French philosopher argued that one is not born but becomes a woman, founding modern feminist theory.",
+        "score": 11,
+        "shared": [
+          "beauvoir",
+          "second",
+          "sex",
+          "french",
+          "philosopher",
+          "one",
+          "not",
+          "born",
+          "woman",
+          "but",
+          "becomes"
+        ]
+      },
+      {
+        "name": "shannon-perfect-secrecy",
+        "friendly_name": "Perfect Secrecy Proved",
+        "year": 1949,
+        "description": "Claude Shannon put cryptography on a mathematical footing and proved the one-time pad the only theoretically unbreakable cipher.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "video-game-bertie-the-brain",
+        "friendly_name": "Video Game (Bertie the Brain)",
+        "year": 1950,
+        "description": "Josef Kates built one of the first electronic games, a tic-tac-toe machine standing four meters tall.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "first-f1-world-championship-race-1950",
+        "friendly_name": "First F1 World Championship",
+        "year": 1950,
+        "description": "Nino Farina won the first Formula One World Championship race at Silverstone in an Alfa Romeo, watched by King George VI.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "india-women-vote-constitution",
+        "friendly_name": "India Gives Women the Vote",
+        "year": 1950,
+        "description": "A new constitution gave all adult Indian citizens, women included, an equal vote from the start of the republic.",
+        "score": 1,
+        "shared": [
+          "women"
+        ]
+      },
+      {
+        "name": "post-war-german-expulsions",
+        "friendly_name": "German Expulsions From the East",
+        "year": 1945,
+        "year_end": 1950,
+        "description": "Millions of ethnic Germans were expelled from Eastern Europe at the close of the Second World War.",
+        "score": 1,
+        "shared": [
+          "second"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 1951,
+    "title": "Arendt's Origins of Totalitarianism",
+    "candidates": [
+      {
+        "name": "credit-card-invented",
+        "friendly_name": "Credit Card Invented",
+        "year": 1950,
+        "description": "The Diners Club card became the first widely accepted credit card, changing how people pay for goods.",
+        "score": 1,
+        "shared": [
+          "how"
+        ]
+      },
+      {
+        "name": "linear-b-deciphered",
+        "friendly_name": "Linear B Deciphered",
+        "year": 1952,
+        "description": "Michael Ventris, an architect working in his spare time, showed that the Mycenaean tablet script recorded an early form of Greek.",
+        "score": 1,
+        "shared": [
+          "form"
+        ]
+      },
+      {
+        "name": "india-women-vote-constitution",
+        "friendly_name": "India Gives Women the Vote",
+        "year": 1950,
+        "description": "A new constitution gave all adult Indian citizens, women included, an equal vote from the start of the republic.",
+        "score": 1,
+        "shared": [
+          "all"
+        ]
+      },
+      {
+        "name": "european-coal-steel",
+        "friendly_name": "European Coal and Steel Community",
+        "year": 1951,
+        "description": "Six nations created the first European supranational organization.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "anzus-treaty",
+        "friendly_name": "ANZUS Treaty",
+        "year": 1951,
+        "description": "Security alliance between Australia, New Zealand, and the United States for Pacific defense.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "farnsworth-house",
+        "friendly_name": "Farnsworth House Completed",
+        "year": 1951,
+        "description": "Mies van der Rohe's glass pavilion was completed in Illinois.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 1961,
+    "title": "Fanon's The Wretched of the Earth",
+    "candidates": [
+      {
+        "name": "algeria-independence",
+        "friendly_name": "Algeria Independence",
+        "year": 1962,
+        "description": "Algeria gained independence from France after eight years of brutal war, ending 132 years of colonial rule.",
+        "score": 2,
+        "shared": [
+          "colonial",
+          "rule"
+        ]
+      },
+      {
+        "name": "amnesty-international-founded",
+        "friendly_name": "Amnesty International Founded",
+        "year": 1961,
+        "description": "A London lawyer launched a global movement to free prisoners of conscience and defend human rights.",
+        "score": 1,
+        "shared": [
+          "free"
+        ]
+      },
+      {
+        "name": "kennedy-inauguration",
+        "friendly_name": "Kennedy Inaugurated",
+        "year": 1961,
+        "description": "The youngest elected president urged Americans to ask what they could do for their country, on a bright, bitterly cold day.",
+        "score": 1,
+        "shared": [
+          "what"
+        ]
+      },
+      {
+        "name": "milgram-obedience-experiment",
+        "friendly_name": "Milgram's Obedience Experiment",
+        "year": 1961,
+        "description": "Volunteers told to give what seemed painful shocks to a stranger mostly kept obeying the experimenter.",
+        "score": 1,
+        "shared": [
+          "what"
+        ]
+      },
+      {
+        "name": "efta-formed",
+        "friendly_name": "EFTA Formed",
+        "year": 1960,
+        "description": "Seven European nations formed a free trade alternative to the EEC.",
+        "score": 1,
+        "shared": [
+          "free"
+        ]
+      },
+      {
+        "name": "decolonization-africa",
+        "friendly_name": "African Year of Independence",
+        "year": 1960,
+        "description": "Seventeen African nations gained independence from European colonial powers.",
+        "score": 1,
+        "shared": [
+          "colonial"
+        ]
+      },
+      {
+        "name": "mariana-trench",
+        "friendly_name": "Mariana Trench Explored",
+        "year": 1960,
+        "description": "Jacques Piccard and Don Walsh descended to the deepest point on Earth.",
+        "score": 1,
+        "shared": [
+          "earth"
+        ]
+      },
+      {
+        "name": "fraser-sub-minute-1962",
+        "friendly_name": "Fraser First Woman Under a Minute",
+        "year": 1962,
+        "description": "Dawn Fraser became the first woman to break one minute for 100m freestyle, swimming 59.9 in Melbourne.",
+        "score": 1,
+        "shared": [
+          "break"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 1963,
+    "title": "Friedan's The Feminine Mystique",
+    "candidates": [
+      {
+        "name": "first-lung-transplant",
+        "friendly_name": "First Lung Transplant",
+        "year": 1963,
+        "description": "Surgeon James Hardy performed the first human lung transplant, though the patient survived only a few weeks.",
+        "score": 1,
+        "shared": [
+          "only"
+        ]
+      },
+      {
+        "name": "zip-codes-introduced",
+        "friendly_name": "ZIP Codes Come to American Mail",
+        "year": 1963,
+        "description": "The US post office introduced five-digit codes to speed the sorting of letters by machine.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "iran-women-vote-referendum",
+        "friendly_name": "Iranian Women Gain the Vote",
+        "year": 1963,
+        "description": "A package of reforms put to a referendum brought votes for Iranian women, drawing fierce opposition from clerics.",
+        "score": 1,
+        "shared": [
+          "women"
+        ]
+      },
+      {
+        "name": "operation-chopper-vietnam",
+        "friendly_name": "Operation Chopper Vietnam",
+        "year": 1962,
+        "description": "Operation Chopper, the first American combat mission in the Vietnam War, takes place.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "beatles-ed-sullivan",
+        "friendly_name": "Beatles on Ed Sullivan",
+        "year": 1964,
+        "description": "The Beatles' American TV debut launched the British Invasion.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "alaska-earthquake",
+        "friendly_name": "Great Alaska Earthquake",
+        "year": 1964,
+        "description": "The most powerful earthquake in North American history struck Alaska.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "communications-satellite",
+        "friendly_name": "First Communications Satellite",
+        "year": 1962,
+        "description": "Telstar became the first active communications satellite, relaying live television across the Atlantic.",
+        "score": 1,
+        "shared": [
+          "live"
+        ]
+      },
+      {
+        "name": "luge-olympic-debut-1964",
+        "friendly_name": "Luge Joins the Olympics",
+        "year": 1964,
+        "description": "Luge made its Olympic debut at the Innsbruck Winter Games with men's and women's singles and doubles events.",
+        "score": 1,
+        "shared": [
+          "women"
+        ]
+      },
+      {
+        "name": "flag-nepal-double-pennant",
+        "friendly_name": "Nepal's Double Pennant Flag",
+        "year": 1962,
+        "description": "A constitution fixed the design of two stacked crimson triangles, making the only national flag that is not a rectangle.",
+        "score": 1,
+        "shared": [
+          "only"
+        ]
+      },
+      {
+        "name": "m16-rifle-adopted",
+        "friendly_name": "M16 Rifle Adopted",
+        "year": 1964,
+        "description": "A light, black plastic-stocked American rifle replaced wooden-stocked designs and went to jungle war.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 40,
+    "year": 1971,
+    "title": "Rawls's A Theory of Justice",
+    "candidates": [
+      {
+        "name": "rawls-theory-of-justice",
+        "friendly_name": "Rawls's A Theory of Justice",
+        "year": 1971,
+        "description": "A Harvard philosopher proposed choosing society's rules from behind a veil of ignorance about one's own place in it.",
+        "score": 8,
+        "shared": [
+          "rawls",
+          "theory",
+          "justice",
+          "harvard",
+          "philosopher",
+          "rules",
+          "place",
+          "society"
+        ]
+      },
+      {
+        "name": "china-un-seat",
+        "friendly_name": "PRC Takes UN Seat",
+        "year": 1971,
+        "description": "The People's Republic of China replaced Taiwan as China's representative at the UN, taking the Security Council seat too.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "coke-hilltop-teach-the-world",
+        "friendly_name": "Coke's Hilltop Ad",
+        "year": 1971,
+        "description": "Young people from around the world sang on a hillside about buying the world a soft drink in a landmark TV commercial.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "club-of-rome-report",
+        "friendly_name": "Club of Rome Report",
+        "year": 1972,
+        "description": "Limits to Growth report warned that economic growth would deplete Earth's resources within a century.",
+        "score": 1,
+        "shared": [
+          "would"
+        ]
+      },
+      {
+        "name": "tonghai-earthquake",
+        "friendly_name": "Tonghai Earthquake",
+        "year": 1970,
+        "description": "A 7.1 magnitude earthquake in Yunnan, China kills 10,000-15,000 people.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "pocket-calculator",
+        "friendly_name": "Pocket Calculator",
+        "year": 1970,
+        "description": "Handheld electronic calculators replaced slide rules and mechanical adding machines.",
+        "score": 1,
+        "shared": [
+          "rules"
+        ]
+      },
+      {
+        "name": "hp-35-pocket-calculator",
+        "friendly_name": "HP-35 Pocket Calculator",
+        "year": 1972,
+        "description": "A shirt-pocket calculator handled logs and trigonometry, making engineers' slide rules obsolete within a few years.",
+        "score": 1,
+        "shared": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 41,
+    "year": 1978,
+    "title": "Havel's Power of the Powerless",
+    "candidates": [
+      {
+        "name": "walkman-released",
+        "friendly_name": "Sony Walkman Released",
+        "year": 1979,
+        "description": "Sony introduced the portable cassette player that changed how people listened to music.",
+        "score": 2,
+        "shared": [
+          "how",
+          "people"
+        ]
+      },
+      {
+        "name": "year-three-popes",
+        "friendly_name": "Papal Year of Three Popes",
+        "year": 1978,
+        "description": "Pope Paul VI and John Paul I both died, and John Paul II was elected, all within one year.",
+        "score": 1,
+        "shared": [
+          "within"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "ben-jerrys-scoop-shop",
+        "friendly_name": "Ben and Jerry Open Their Scoop Shop",
+        "year": 1978,
+        "description": "Two friends sold hand-made ice cream from a renovated Vermont petrol station, starting a famous brand.",
+        "score": 1,
+        "shared": [
+          "shop"
+        ]
+      },
+      {
+        "name": "egypt-israel-peace",
+        "friendly_name": "Egypt-Israel Peace Treaty",
+        "year": 1979,
+        "description": "Egypt became the first Arab nation to sign a peace treaty with Israel.",
+        "score": 1,
+        "shared": [
+          "sign"
+        ]
+      },
+      {
+        "name": "three-mile-island",
+        "friendly_name": "Three Mile Island Accident",
+        "year": 1979,
+        "description": "A partial nuclear meltdown occurred at a Pennsylvania power plant.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "microwave-meals-spread",
+        "friendly_name": "Microwave Cooking Spreads",
+        "year": 1967,
+        "year_end": 1985,
+        "description": "Affordable countertop microwave ovens reached homes, changing how families reheated and cooked food.",
+        "score": 1,
+        "shared": [
+          "how"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "checked": [
+    {
+      "slug": "aristotle-writes-politics",
+      "verdict": "fix",
+      "field": "year",
+      "found": "Sources split. The Stanford Encyclopedia says Aristotle wrote or at least completed the Politics in his second Athens period, 335-323 BC; 'ca. 350 BC' is a common convention (Constitution Center). He tutored Alexander from 343 BC, so the description's 'former tutor' contradicts a date of 350 BC. 'Political animal' is supported.",
+      "suggestion": "-335 (start of the Stanford span, consistent with 'former tutor'). Alternative: an evidence window of year -350, year_end -323, which keeps the conventional date and also accepts the later one.",
+      "source": "https://plato.stanford.edu/entries/aristotle-politics/"
+    },
+    {
+      "slug": "cicero-on-the-republic",
+      "verdict": "ok",
+      "field": null,
+      "found": "Written about 54-51 BC and finished before Cicero left to govern Cilicia in 51 BC; a dialogue favouring a mixed constitution.",
+      "suggestion": null,
+      "source": "https://ebsco.com/research-starters/political-science/ciceros-de-republica"
+    },
+    {
+      "slug": "augustine-city-of-god",
+      "verdict": "ok",
+      "field": null,
+      "found": "Begun 413 (finished about 426) in reply to those who blamed Christians for the sack of Rome; contrasts the earthly and heavenly cities.",
+      "suggestion": null,
+      "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/saint-augustines-city-god"
+    },
+    {
+      "slug": "al-farabi-virtuous-city",
+      "verdict": "ok",
+      "field": null,
+      "found": "Al-Farabi was in Baghdad until at least September 942 and finished the book in Damascus in AH 331 (by September 943). 942 is the start of that span. The ruler guiding citizens to happiness is supported by the Stanford Encyclopedia.",
+      "suggestion": null,
+      "source": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    {
+      "slug": "nizam-al-mulk-book-of-government",
+      "verdict": "ok",
+      "field": null,
+      "found": "Composed 1086-1091, so 1091 is the completion year, as the spine notes. Covers advice to the ruler, spies and officials, with historical anecdotes.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Siyasatnama"
+    },
+    {
+      "slug": "marsilius-defender-of-peace",
+      "verdict": "ok",
+      "field": null,
+      "found": "Completed 24 June 1324; the legislator is the body of citizens, and the church has no authority over the state.",
+      "suggestion": null,
+      "source": "https://plato.stanford.edu/entries/marsilius-padua/"
+    },
+    {
+      "slug": "ibn-khaldun-muqaddimah",
+      "verdict": "ok",
+      "field": null,
+      "found": "A draft was completed in 1377; group solidarity (asabiyyah) drives the rise and fall of dynasties.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Muqaddimah"
+    },
+    {
+      "slug": "machiavelli-prince-printed",
+      "verdict": "ok",
+      "field": null,
+      "found": "Written about 1513 and first printed in 1532, five years after his death; says it is safer to be feared than loved if one cannot be both.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/The_Prince"
+    },
+    {
+      "slug": "bodin-six-books-commonwealth",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 1576; sovereignty is absolute, perpetual and indivisible, and includes making law.",
+      "suggestion": null,
+      "source": "https://plato.stanford.edu/entries/bodin/"
+    },
+    {
+      "slug": "milton-areopagitica",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published November 1644 against the Licensing Order's pre-publication censorship.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Areopagitica"
+    },
+    {
+      "slug": "swift-modest-proposal",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 1729; deadpan satire proposing that the Irish poor sell their children as food.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/A_Modest_Proposal"
+    },
+    {
+      "slug": "paine-common-sense",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 10 January 1776; urged independence and sold on the order of 100,000 or more copies.",
+      "suggestion": null,
+      "source": "https://www.history.com/this-day-in-history/january-10/thomas-paine-publishes-common-sense"
+    },
+    {
+      "slug": "federalist-essays-begin",
+      "verdict": "ok",
+      "field": null,
+      "found": "Federalist No. 1 appeared 27 October 1787 under the name Publius, to persuade New York to ratify the Constitution.",
+      "suggestion": null,
+      "source": "https://founders.archives.gov/documents/Hamilton/01-04-02-0152"
+    },
+    {
+      "slug": "tocqueville-democracy-in-america",
+      "verdict": "ok",
+      "field": null,
+      "found": "First volume 1835 (second 1840), by a French aristocrat after travelling in the United States; equality is the central theme.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Democracy_in_America"
+    },
+    {
+      "slug": "thoreau-civil-disobedience-essay",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 1849 as 'Resistance to Civil Government'; followed a night in jail for unpaid poll tax.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)"
+    },
+    {
+      "slug": "du-bois-souls-of-black-folk",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 1903; essays on the colour line and double consciousness.",
+      "suggestion": null,
+      "source": "https://www.docsouth.unc.edu/church/duboissouls/summary.html"
+    },
+    {
+      "slug": "keynes-economic-consequences-peace",
+      "verdict": "ok",
+      "field": null,
+      "found": "Keynes resigned from the Treasury delegation in mid-1919 and published The Economic Consequences of the Peace that year; a bestseller against the reparations imposed on Germany.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace"
+    },
+    {
+      "slug": "hayek-road-to-serfdom",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published March 1944; an Austrian-born economist warning that central planning leads to tyranny.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/The_Road_to_Serfdom"
+    },
+    {
+      "slug": "arendt-origins-totalitarianism",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 1951; parts on antisemitism, imperialism and totalitarianism; Arendt fled Germany in 1933. 'Nazi Germany' is a mild period clue but not a stated date or dating word.",
+      "suggestion": null,
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/origins-totalitarianism-hannah-arendt"
+    },
+    {
+      "slug": "friedan-feminine-mystique",
+      "verdict": "ok",
+      "field": null,
+      "found": "Published 19 February 1963; opens with 'the problem that has no name'.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/The_Feminine_Mystique"
+    },
+    {
+      "slug": "havel-power-of-the-powerless",
+      "verdict": "ok",
+      "field": null,
+      "found": "Written October 1978, circulated as samizdat; the greengrocer's sign illustrates living within a lie under communism.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/The_Power_of_the_Powerless"
+    }
+  ]
+}
