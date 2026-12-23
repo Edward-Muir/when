@@ -1,0 +1,15 @@
+{
+  "slug": "luna-2-hits-moon",
+  "description": "A silver, spherical metal spacecraft with a conical protrusion and several thin antenna rods sits on a grey, heavily cratered lunar surface in a painterly, textured oil style. The sky is solid black with no stars. A small blue-and-white Earth hangs low on the right edge. There is no visible text, frame or border, and the painting fills the image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

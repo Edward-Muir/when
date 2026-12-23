@@ -1,0 +1,15 @@
+{
+  "slug": "chandrayaan-3-moon-landing",
+  "description": "A painted scene of a gold-foiled, four-legged lunar lander with solar panels and a small rover on a ramp, standing on grey cratered moon dust under a black sky with a small Earth low on the horizon. No visible text, frame or people.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

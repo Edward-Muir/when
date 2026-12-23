@@ -1,0 +1,20 @@
+{
+  "slug": "voyager-2-uranus-flyby",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "aae4b02eec67bc7facf18c1076dbd7edf4a8328308a3e01c77fc5706ab78c125",
+  "dhash": "cd92b8ec64f2aea8",
+  "nearest": {
+    "deck": {
+      "slug": "mariner-9-mars-orbit",
+      "distance": 26
+    },
+    "catalogue": {
+      "slug": "us-cambodia-incursion",
+      "distance": 16
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

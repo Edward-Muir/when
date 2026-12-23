@@ -1,0 +1,2885 @@
+[
+  {
+    "beat": 0,
+    "year": 1959,
+    "title": "Luna 2 Hits the Moon",
+    "candidates": [
+      {
+        "name": "ns-lenin-enters-service",
+        "friendly_name": "NS Lenin Enters Service",
+        "year": 1959,
+        "description": "The Soviet Union commissioned Lenin, the first nuclear powered surface ship, an icebreaker built to keep Arctic shipping lanes open year round.",
+        "score": 2,
+        "shared": [
+          "soviet",
+          "surface"
+        ]
+      },
+      {
+        "name": "olduvai-tools-found",
+        "friendly_name": "Oldest Stone Tools Found",
+        "year": 1959,
+        "description": "The Leakeys uncovered early human fossils and stone tools at Olduvai Gorge in Tanzania.",
+        "score": 1,
+        "shared": [
+          "human"
+        ]
+      },
+      {
+        "name": "european-court-human-rights",
+        "friendly_name": "European Court of Human Rights",
+        "year": 1959,
+        "description": "Europe established a court in Strasbourg to hear cases of human rights violations against member states.",
+        "score": 1,
+        "shared": [
+          "human"
+        ]
+      },
+      {
+        "name": "groningen-gas-field-discovery",
+        "friendly_name": "Giant Gas Field Found in Groningen",
+        "year": 1959,
+        "description": "A Dutch exploration well hit one of the largest natural gas fields in the world, reshaping Europe's energy supply.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "kitchen-debate-nixon-khrushchev",
+        "friendly_name": "The Kitchen Debate",
+        "year": 1959,
+        "description": "At a Moscow trade fair, a US vice president and the Soviet premier argued over rival ways of life beside a model home.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "indus-water-treaty",
+        "friendly_name": "Indus Waters Treaty",
+        "year": 1960,
+        "description": "India and Pakistan signed a water-sharing treaty brokered by the World Bank.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "nasa-founded",
+        "friendly_name": "NASA Founded",
+        "year": 1958,
+        "description": "US created NASA to lead the space race against the Soviet Union after Sputnik's launch.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "u2-incident",
+        "friendly_name": "U-2 Incident",
+        "year": 1960,
+        "description": "Soviet Union shot down American U-2 spy plane, capturing pilot Gary Powers and escalating Cold War tensions.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "pele-first-world-cup-win",
+        "friendly_name": "Pele Wins First World Cup",
+        "year": 1958,
+        "description": "A teenage Pele starred as Brazil won the World Cup in Sweden, announcing one of soccer's greatest players.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "aral-sea-drying",
+        "friendly_name": "Aral Sea Begins Drying",
+        "year": 1960,
+        "description": "Soviet irrigation projects began diverting rivers, eventually shrinking the Aral Sea to 10% of its size.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "first-european-nations-cup-1960",
+        "friendly_name": "First European Nations' Cup",
+        "year": 1960,
+        "description": "The Soviet Union won the first European Nations' Cup, beating Yugoslavia 2-1 in the final in Paris.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "bandaranaike-becomes-worlds-first-pm",
+        "friendly_name": "Bandaranaike Sworn In as PM",
+        "year": 1960,
+        "description": "Sirimavo Bandaranaike was sworn in as Prime Minister of Ceylon, becoming the world's first woman to lead a national government.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1962,
+    "title": "Mariner 2 Flies Past Venus",
+    "candidates": [
+      {
+        "name": "operation-chopper-vietnam",
+        "friendly_name": "Operation Chopper Vietnam",
+        "year": 1962,
+        "description": "Operation Chopper, the first American combat mission in the Vietnam War, takes place.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "peace-corps-founded",
+        "friendly_name": "Peace Corps Founded",
+        "year": 1961,
+        "description": "Kennedy established the Peace Corps to send American volunteers to developing countries.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "zip-codes-introduced",
+        "friendly_name": "ZIP Codes Come to American Mail",
+        "year": 1963,
+        "description": "The US post office introduced five-digit codes to speed the sorting of letters by machine.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "vienna-summit-kennedy-khrushchev",
+        "friendly_name": "Kennedy Meets Khrushchev in Vienna",
+        "year": 1961,
+        "description": "The young American president and the Soviet premier held a tense two-day summit that left Kennedy shaken.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "warhol-soup-cans",
+        "friendly_name": "Warhol's Campbell's Soup Cans",
+        "year": 1962,
+        "description": "Andy Warhol exhibited his iconic pop art series.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "silent-spring-published",
+        "friendly_name": "Silent Spring Published",
+        "year": 1962,
+        "description": "Rachel Carson's book on pesticide dangers launched the modern environmental movement.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1965,
+    "title": "Mariner 4 Flies Past Mars",
+    "candidates": [
+      {
+        "name": "astrodome-opens",
+        "friendly_name": "Astrodome Opens",
+        "year": 1965,
+        "description": "The world's first domed sports stadium opened in Houston.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "green-revolution-begins",
+        "friendly_name": "Green Revolution Begins",
+        "year": 1965,
+        "description": "High-yield crop varieties and fertilizers vastly raised harvests, easing famine across the developing world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "tokyo-olympics-1964",
+        "friendly_name": "Tokyo Olympics",
+        "year": 1964,
+        "description": "Japan hosted the Olympics, showcasing its postwar recovery to the world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "verrazano-narrows-bridge",
+        "friendly_name": "Verrazzano-Narrows Bridge Opens",
+        "year": 1964,
+        "description": "The world's longest suspension bridge opened in New York.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "shinkansen-opens",
+        "friendly_name": "Shinkansen Opens",
+        "year": 1964,
+        "description": "Japan launched the world's first high-speed rail line, the Bullet Train.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "vehicle-assembly-building",
+        "friendly_name": "Vehicle Assembly Building Completed",
+        "year": 1966,
+        "description": "NASA's massive rocket assembly building was completed at Kennedy Space Center.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "ali-defeats-liston",
+        "friendly_name": "Ali Wins Heavyweight Title",
+        "year": 1964,
+        "description": "Cassius Clay, soon known as Muhammad Ali, upset Sonny Liston to win the world heavyweight boxing title.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "england-win-world-cup-1966",
+        "friendly_name": "England Win the World Cup",
+        "year": 1966,
+        "description": "England beat West Germany 4-2 after extra time at Wembley, with Geoff Hurst scoring a famous hat-trick.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "caspian-sea-monster-flies",
+        "friendly_name": "The Caspian Sea Monster Flies",
+        "year": 1966,
+        "description": "A huge Soviet craft made its first flight skimming just above the water on a cushion of trapped air, neither floating nor truly flying.",
+        "score": 1,
+        "shared": [
+          "flies"
+        ]
+      },
+      {
+        "name": "montreal-metro-opens",
+        "friendly_name": "Montreal Metro Opens",
+        "year": 1966,
+        "description": "Montreal opened a rubber-tyred metro with art-filled stations, ahead of a world exposition.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1966,
+    "title": "Luna 9 Soft-Lands on the Moon",
+    "candidates": [
+      {
+        "name": "luna-9-launched",
+        "friendly_name": "Luna 9 Launched",
+        "year": 1966,
+        "description": "The Soviet Union launches the unmanned Luna 9 spacecraft to achieve first soft landing on the Moon.",
+        "score": 4,
+        "shared": [
+          "luna",
+          "soft",
+          "moon",
+          "soviet"
+        ]
+      },
+      {
+        "name": "caspian-sea-monster-flies",
+        "friendly_name": "The Caspian Sea Monster Flies",
+        "year": 1966,
+        "description": "A huge Soviet craft made its first flight skimming just above the water on a cushion of trapped air, neither floating nor truly flying.",
+        "score": 2,
+        "shared": [
+          "soviet",
+          "craft"
+        ]
+      },
+      {
+        "name": "england-win-world-cup-1966",
+        "friendly_name": "England Win the World Cup",
+        "year": 1966,
+        "description": "England beat West Germany 4-2 after extra time at Wembley, with Geoff Hurst scoring a famous hat-trick.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "montreal-metro-opens",
+        "friendly_name": "Montreal Metro Opens",
+        "year": 1966,
+        "description": "Montreal opened a rubber-tyred metro with art-filled stations, ahead of a world exposition.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "astrodome-opens",
+        "friendly_name": "Astrodome Opens",
+        "year": 1965,
+        "description": "The world's first domed sports stadium opened in Houston.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "green-revolution-begins",
+        "friendly_name": "Green Revolution Begins",
+        "year": 1965,
+        "description": "High-yield crop varieties and fertilizers vastly raised harvests, easing famine across the developing world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1968,
+    "title": "Apollo 8 Orbits the Moon",
+    "candidates": [
+      {
+        "name": "apollo-11-launch",
+        "friendly_name": "Apollo 11 Launches",
+        "year": 1969,
+        "description": "The mission that would land humans on the Moon launched from Florida.",
+        "score": 3,
+        "shared": [
+          "apollo",
+          "moon",
+          "humans"
+        ]
+      },
+      {
+        "name": "moon-landing",
+        "friendly_name": "First Moon Landing",
+        "year": 1969,
+        "description": "Neil Armstrong became the first human to walk on the Moon.",
+        "score": 2,
+        "shared": [
+          "moon",
+          "became"
+        ]
+      },
+      {
+        "name": "plate-tectonics-confirmed",
+        "friendly_name": "Plate Tectonics Confirmed",
+        "year": 1968,
+        "description": "Scientists confirmed that Earth's surface is divided into moving plates.",
+        "score": 1,
+        "shared": [
+          "earth"
+        ]
+      },
+      {
+        "name": "apollo-5-lunar-module",
+        "friendly_name": "Apollo 5 Lunar Module",
+        "year": 1968,
+        "description": "Apollo 5 lifts off carrying the first Lunar Module into space.",
+        "score": 1,
+        "shared": [
+          "apollo"
+        ]
+      },
+      {
+        "name": "killy-triple-gold-1968",
+        "friendly_name": "Killy Sweeps Alpine Gold",
+        "year": 1968,
+        "description": "France's Jean-Claude Killy swept all three Alpine skiing gold medals at the Grenoble Winter Olympics.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "plaisted-reaches-north-pole",
+        "friendly_name": "Plaisted Reaches the North Pole",
+        "year": 1968,
+        "description": "Ralph Plaisted's snowmobile expedition became the first confirmed surface party to reach the North Pole.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "suharto-new-order",
+        "friendly_name": "Suharto's New Order Begins",
+        "year": 1967,
+        "description": "Suharto replaced Sukarno as president, beginning three decades of authoritarian rule.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "apollo-11-treaty",
+        "friendly_name": "Outer Space Treaty",
+        "year": 1967,
+        "description": "Nations agreed that space should be free for exploration and cannot be claimed.",
+        "score": 1,
+        "shared": [
+          "apollo"
+        ]
+      },
+      {
+        "name": "si-second-caesium",
+        "friendly_name": "The Second Redefined",
+        "year": 1967,
+        "description": "Weights and measures delegates defined the second by caesium atom vibrations, untying it from the spin of the Earth.",
+        "score": 1,
+        "shared": [
+          "earth"
+        ]
+      },
+      {
+        "name": "switzer-runs-boston-marathon",
+        "friendly_name": "Switzer Runs Boston Marathon",
+        "year": 1967,
+        "description": "Kathrine Switzer became the first woman to run the Boston Marathon with an official race number, despite an official trying to grab her.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "beatles-sgt-pepper",
+        "friendly_name": "Sgt. Pepper Released",
+        "year": 1967,
+        "description": "The Beatles' studio-bound concept album, with its crowded cover collage, became the emblem of a countercultural moment.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "beatles-abbey-road",
+        "friendly_name": "Abbey Road Released",
+        "year": 1969,
+        "description": "The Beatles' last recorded album, with its medley and a zebra-crossing cover, became one of the most copied images in music.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1969,
+    "title": "Apollo 11 Lands on the Moon",
+    "candidates": [
+      {
+        "name": "apollo-11-launch",
+        "friendly_name": "Apollo 11 Launches",
+        "year": 1969,
+        "description": "The mission that would land humans on the Moon launched from Florida.",
+        "score": 3,
+        "shared": [
+          "apollo",
+          "moon",
+          "humans"
+        ]
+      },
+      {
+        "name": "apollo-5-lunar-module",
+        "friendly_name": "Apollo 5 Lunar Module",
+        "year": 1968,
+        "description": "Apollo 5 lifts off carrying the first Lunar Module into space.",
+        "score": 2,
+        "shared": [
+          "apollo",
+          "lunar"
+        ]
+      },
+      {
+        "name": "nixon-doctrine",
+        "friendly_name": "Nixon Doctrine",
+        "year": 1969,
+        "description": "Nixon declared allies must take primary responsibility for their own defense while US provided support.",
+        "score": 1,
+        "shared": [
+          "while"
+        ]
+      },
+      {
+        "name": "moon-landing",
+        "friendly_name": "First Moon Landing",
+        "year": 1969,
+        "description": "Neil Armstrong became the first human to walk on the Moon.",
+        "score": 1,
+        "shared": [
+          "moon"
+        ]
+      },
+      {
+        "name": "lake-pontchartrain-causeway",
+        "friendly_name": "Lake Pontchartrain Causeway",
+        "year": 1969,
+        "description": "The world's longest bridge over water was doubled in Louisiana.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-women-reach-south-pole",
+        "friendly_name": "First Women Reach South Pole",
+        "year": 1969,
+        "description": "Six American women scientists stepped off a supply plane together, becoming the first women to reach the South Pole.",
+        "score": 1,
+        "shared": [
+          "stepped"
+        ]
+      },
+      {
+        "name": "plate-tectonics-confirmed",
+        "friendly_name": "Plate Tectonics Confirmed",
+        "year": 1968,
+        "description": "Scientists confirmed that Earth's surface is divided into moving plates.",
+        "score": 1,
+        "shared": [
+          "surface"
+        ]
+      },
+      {
+        "name": "world-trade-center-begins",
+        "friendly_name": "World Trade Center Begun",
+        "year": 1968,
+        "description": "Work began on the Twin Towers in Lower Manhattan.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "beamon-long-jump-leap-1968",
+        "friendly_name": "Beamon's Long Jump Leap",
+        "year": 1968,
+        "description": "Bob Beamon long jumped 8.90m at the Mexico City Olympics, shattering the world record by nearly 55 centimetres.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "afl-nfl-merger-1970",
+        "friendly_name": "AFL-NFL Merger",
+        "year": 1970,
+        "description": "The AFL and NFL completed their merger into one league split into two conferences, the AFC and NFC.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "red-yellow-cards-debut-1970",
+        "friendly_name": "Red and Yellow Cards Debut",
+        "year": 1970,
+        "description": "Colour-coded yellow and red cards were introduced at the World Cup in Mexico to clarify disciplinary decisions.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "alekseyev-600kg-total-1970",
+        "friendly_name": "Alekseyev Tops 600 kg Total",
+        "year": 1970,
+        "description": "Soviet weightlifter Vasily Alekseyev became the first man to total 600 kg across the three lifts, starting a run of 80 world records.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1970,
+    "title": "Venera 7 Lands on Venus",
+    "candidates": [
+      {
+        "name": "caspian-tiger-extinct",
+        "friendly_name": "The Caspian Tiger Fades Away",
+        "year": 1970,
+        "description": "A long-legged tiger of the lands around an inland sea was last seen, victim of hunting and the loss of its river forests.",
+        "score": 2,
+        "shared": [
+          "lands",
+          "long"
+        ]
+      },
+      {
+        "name": "alekseyev-600kg-total-1970",
+        "friendly_name": "Alekseyev Tops 600 kg Total",
+        "year": 1970,
+        "description": "Soviet weightlifter Vasily Alekseyev became the first man to total 600 kg across the three lifts, starting a run of 80 world records.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "low-loss-optical-fibre",
+        "friendly_name": "Low-Loss Optical Fibre",
+        "year": 1970,
+        "description": "Corning drew glass fibre pure enough to carry light for kilometres, turning optical communication into engineering.",
+        "score": 1,
+        "shared": [
+          "enough"
+        ]
+      },
+      {
+        "name": "pacific-dc-intertie-opens",
+        "friendly_name": "Pacific DC Intertie Opens",
+        "year": 1970,
+        "description": "A direct-current line carried hydropower from the Pacific Northwest to Los Angeles, a milestone in long-distance transmission.",
+        "score": 1,
+        "shared": [
+          "long"
+        ]
+      },
+      {
+        "name": "jan-palach-death",
+        "friendly_name": "Jan Palachs Death",
+        "year": 1969,
+        "description": "Czech student dies after self-immolation protesting Soviet invasion.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "golf-played-on-the-moon-1971",
+        "friendly_name": "Golf Played on the Moon",
+        "year": 1971,
+        "description": "Apollo 14 astronaut Alan Shepard hit two golf balls on the lunar surface, the first time golf was played off Earth.",
+        "score": 1,
+        "shared": [
+          "surface"
+        ]
+      },
+      {
+        "name": "swiss-women-federal-vote",
+        "friendly_name": "Swiss Men Vote Yes for Women",
+        "year": 1971,
+        "description": "Swiss men approved a referendum giving women the federal vote, long after most of Europe.",
+        "score": 1,
+        "shared": [
+          "long"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1971,
+    "title": "Mariner 9 Orbits Mars",
+    "candidates": [
+      {
+        "name": "first-arcade-video-game",
+        "friendly_name": "First Arcade Video Game",
+        "year": 1971,
+        "description": "Computer Space, created by Nolan Bushnell, became the first commercially sold arcade video game.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "cadbury-creme-egg-named",
+        "friendly_name": "Cadbury Creme Egg Is Named",
+        "year": 1971,
+        "description": "Cadbury renamed its fondant-filled chocolate egg, which became the spring treat sold by the hundreds of millions.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "led-zeppelin-iv-album",
+        "friendly_name": "Led Zeppelin IV Released",
+        "year": 1971,
+        "description": "An untitled record with four runic symbols on the label held the band's most famous song and became a hard rock landmark.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "alekseyev-600kg-total-1970",
+        "friendly_name": "Alekseyev Tops 600 kg Total",
+        "year": 1970,
+        "description": "Soviet weightlifter Vasily Alekseyev became the first man to total 600 kg across the three lifts, starting a run of 80 world records.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "landsat-earth-imaging",
+        "friendly_name": "First Landsat Satellite",
+        "year": 1972,
+        "description": "A NASA satellite began imaging the land surface in repeating swaths, giving mapmakers a continuous view from orbit.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "flag-bangladesh-adopted",
+        "friendly_name": "Bangladesh Adopts Its Flag",
+        "year": 1972,
+        "description": "After a war of separation, the new republic formally fixed a flag with a red circle on a deep green field.",
+        "score": 1,
+        "shared": [
+          "circle"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1972,
+    "title": "Apollo 17 Leaves the Moon",
+    "candidates": [
+      {
+        "name": "apollo-17-last-moon-mission",
+        "friendly_name": "Apollo 17 (Last Moon Mission)",
+        "year": 1972,
+        "description": "Apollo 17 was the final crewed lunar mission, with astronauts Cernan and Schmitt spending 75 hours on the Moon.",
+        "score": 6,
+        "shared": [
+          "apollo",
+          "moon",
+          "final",
+          "crewed",
+          "lunar",
+          "mission"
+        ]
+      },
+      {
+        "name": "golf-played-on-the-moon-1971",
+        "friendly_name": "Golf Played on the Moon",
+        "year": 1971,
+        "description": "Apollo 14 astronaut Alan Shepard hit two golf balls on the lunar surface, the first time golf was played off Earth.",
+        "score": 3,
+        "shared": [
+          "apollo",
+          "moon",
+          "lunar"
+        ]
+      },
+      {
+        "name": "nixon-china",
+        "friendly_name": "Nixon Visits China",
+        "year": 1972,
+        "description": "President Nixon's visit opened diplomatic relations between the US and China.",
+        "score": 1,
+        "shared": [
+          "visits"
+        ]
+      },
+      {
+        "name": "end-of-bretton-woods",
+        "friendly_name": "End of Bretton Woods",
+        "year": 1971,
+        "description": "Nixon ended dollar convertibility to gold, collapsing the fixed exchange rate system.",
+        "score": 1,
+        "shared": [
+          "ended"
+        ]
+      },
+      {
+        "name": "smithsonian-agreement",
+        "friendly_name": "Smithsonian Agreement",
+        "year": 1971,
+        "description": "Major nations realigned currencies after the US ended dollar-gold convertibility, ending fixed Bretton Woods rates.",
+        "score": 1,
+        "shared": [
+          "ended"
+        ]
+      },
+      {
+        "name": "lions-series-win-new-zealand-1971",
+        "friendly_name": "Lions Win Series in New Zealand",
+        "year": 1971,
+        "description": "The British and Irish Lions won their only Test series in New Zealand, a landmark result over the All Blacks.",
+        "score": 1,
+        "shared": [
+          "only"
+        ]
+      },
+      {
+        "name": "pink-floyd-dark-side-album",
+        "friendly_name": "Dark Side of the Moon",
+        "year": 1973,
+        "description": "A prism on a black sleeve covered a seamless concept album that stayed on the charts for an astonishing length of time.",
+        "score": 1,
+        "shared": [
+          "moon"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1973,
+    "title": "Pioneer 10 Flies Past Jupiter",
+    "candidates": [
+      {
+        "name": "sears-tower",
+        "friendly_name": "Sears Tower Completed",
+        "year": 1973,
+        "description": "The Chicago skyscraper became the world's tallest building.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "barcode-scanned",
+        "friendly_name": "First Barcode Scanned",
+        "year": 1974,
+        "description": "A pack of Wrigley's gum became the first product scanned with a UPC barcode at a supermarket in Troy, Ohio.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "rubiks-cube-invented",
+        "friendly_name": "Rubik's Cube Invented",
+        "year": 1974,
+        "description": "Hungarian Erno Rubik built a twisting cube of colored squares that became a hugely popular puzzle toy.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "landsat-earth-imaging",
+        "friendly_name": "First Landsat Satellite",
+        "year": 1972,
+        "description": "A NASA satellite began imaging the land surface in repeating swaths, giving mapmakers a continuous view from orbit.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "von-furstenberg-wrap-dress",
+        "friendly_name": "Von Furstenberg's Wrap Dress",
+        "year": 1974,
+        "description": "A jersey dress that tied at the waist became a symbol of women's independence in the workplace.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "yom-kippur-war",
+        "friendly_name": "Yom Kippur War",
+        "year": 1973,
+        "description": "Egypt and Syria launched a surprise attack on Israel during the Jewish holiday.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1974,
+    "title": "Mariner 10 Flies Past Mercury",
+    "candidates": [
+      {
+        "name": "watergate",
+        "friendly_name": "Nixon Resigns Over Watergate",
+        "year": 1974,
+        "description": "President Nixon resigned facing impeachment for the Watergate scandal.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ethiopian-revolution",
+        "friendly_name": "Ethiopian Revolution",
+        "year": 1974,
+        "description": "A military junta overthrew Emperor Haile Selassie after 44 years of rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "patty-hearst-kidnapped",
+        "friendly_name": "Patty Hearst Kidnapped",
+        "year": 1974,
+        "description": "The Symbionese Liberation Army kidnaps newspaper heiress Patty Hearst in Berkeley, California.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "disco-era-begins",
+        "friendly_name": "Disco Era Begins",
+        "year": 1974,
+        "description": "Disco music emerged from underground clubs to dominate popular culture.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "carnation-revolution",
+        "friendly_name": "Carnation Revolution",
+        "year": 1974,
+        "description": "Peaceful military coup ended decades of dictatorship in Portugal, named for flowers placed in gun barrels.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cyprus-divided",
+        "friendly_name": "Cyprus Divided",
+        "year": 1974,
+        "description": "Turkish invasion following Greek coup divided Cyprus into Greek and Turkish zones that remain today.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1976,
+    "title": "Viking 1 Lands on Mars",
+    "candidates": [
+      {
+        "name": "viking-lands-on-mars",
+        "friendly_name": "Viking Lands on Mars",
+        "year": 1976,
+        "description": "NASA's Viking 1 became the first spacecraft to successfully land on Mars and transmit surface images.",
+        "score": 4,
+        "shared": [
+          "viking",
+          "lands",
+          "mars",
+          "nasa"
+        ]
+      },
+      {
+        "name": "grameen-microcredit",
+        "friendly_name": "Grameen Microcredit Begins",
+        "year": 1976,
+        "description": "Muhammad Yunus began lending tiny sums to poor villagers in Bangladesh, pioneering modern microfinance.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "voyager-1-launched",
+        "friendly_name": "Voyager 1 Launched",
+        "year": 1977,
+        "description": "NASA launched Voyager 1, now the farthest human-made object from Earth.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "red-rum-third-grand-national-1977",
+        "friendly_name": "Red Rum's Third Grand National",
+        "year": 1977,
+        "description": "Red Rum won a record third Grand National, cementing his status as Aintree's most beloved steeplechaser.",
+        "score": 1,
+        "shared": [
+          "red"
+        ]
+      },
+      {
+        "name": "hydrothermal-vents-discovered",
+        "friendly_name": "Hydrothermal Vents Discovered",
+        "year": 1977,
+        "description": "The submersible Alvin found hot vents on the Galapagos Rift crowded with life fed by chemistry rather than sunlight.",
+        "score": 1,
+        "shared": [
+          "life"
+        ]
+      },
+      {
+        "name": "trans-alaska-pipeline-first-oil",
+        "friendly_name": "Oil Flows Through Alaska Pipeline",
+        "year": 1977,
+        "description": "The first crude from the North Slope began its long journey south across Alaska to a port on the Pacific.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1979,
+    "title": "Voyager 1 Flies Past Jupiter",
+    "candidates": [
+      {
+        "name": "soviet-afghanistan",
+        "friendly_name": "Soviet-Afghan War Begins",
+        "year": 1979,
+        "description": "The Soviet Union invaded Afghanistan to support its communist government.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "iran-hostage-crisis",
+        "friendly_name": "Iran Hostage Crisis",
+        "year": 1979,
+        "year_end": 1981,
+        "description": "Iranian revolutionaries seized the US Embassy in Tehran, holding 52 Americans hostage for 444 days and contributing to Carter's election defeat.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "walkman-released",
+        "friendly_name": "Sony Walkman Released",
+        "year": 1979,
+        "description": "Sony introduced the portable cassette player that changed how people listened to music.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hip-hop-emerges",
+        "friendly_name": "Hip Hop Emerges",
+        "year": 1979,
+        "description": "Rapper's Delight became the first hip hop hit, launching a global genre.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "salt-ii",
+        "friendly_name": "SALT II Signed",
+        "year": 1979,
+        "description": "The US and USSR agreed to further limits on nuclear weapons.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "egypt-israel-peace",
+        "friendly_name": "Egypt-Israel Peace Treaty",
+        "year": 1979,
+        "description": "Egypt became the first Arab nation to sign a peace treaty with Israel.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1980,
+    "title": "Voyager 1 Flies Past Saturn",
+    "candidates": [
+      {
+        "name": "iran-iraq-war",
+        "friendly_name": "Iran-Iraq War Begins",
+        "year": 1980,
+        "description": "Saddam Hussein invaded Iran, beginning an eight-year war killing over a million.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gwangju-uprising",
+        "friendly_name": "Gwangju Uprising",
+        "year": 1980,
+        "description": "South Korean citizens rose up against the military dictatorship, sparking democratization.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "john-lennon-killed",
+        "friendly_name": "John Lennon Killed",
+        "year": 1980,
+        "description": "Former Beatle John Lennon was shot dead outside his New York apartment by Mark David Chapman, who remains imprisoned.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "solidarity-poland",
+        "friendly_name": "Solidarity Union Founded",
+        "year": 1980,
+        "description": "Polish workers formed the first independent labor union in a Soviet bloc country.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "zimbabwe-independence",
+        "friendly_name": "Zimbabwe Independence",
+        "year": 1980,
+        "description": "Rhodesia became independent Zimbabwe under Robert Mugabe, ending white minority rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mount-st-helens",
+        "friendly_name": "Mount St. Helens Erupts",
+        "year": 1980,
+        "description": "A catastrophic volcanic eruption killed 57 people in Washington State.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1982,
+    "title": "Venera 13 Sends Colour Venus Views",
+    "candidates": [
+      {
+        "name": "korean-air-lines-007-shot-down",
+        "friendly_name": "Korean Air Lines 007 Shot Down",
+        "year": 1983,
+        "description": "Soviet fighters shot down a Korean passenger jet that strayed into Soviet airspace, killing all 269 aboard and escalating Cold War tensions.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "falklands-war",
+        "friendly_name": "Falklands War",
+        "year": 1982,
+        "description": "Britain and Argentina fought over the Falkland Islands in the South Atlantic.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lebanon-war-1982",
+        "friendly_name": "Lebanon War",
+        "year": 1982,
+        "description": "Israel invaded Lebanon to expel the PLO, beginning an 18-year occupation of southern Lebanon and reshaping Middle Eastern politics.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sabra-and-shatila-massacre",
+        "friendly_name": "Sabra and Shatila Massacre",
+        "year": 1982,
+        "description": "Lebanese Christian militiamen massacred hundreds to thousands of Palestinians in Beirut refugee camps while Israeli forces surrounded the area.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "michael-jackson-thriller",
+        "friendly_name": "Thriller Album Released",
+        "year": 1982,
+        "description": "Michael Jackson released the best-selling album of all time.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-artificial-heart",
+        "friendly_name": "First Artificial Heart",
+        "year": 1982,
+        "description": "Dr. Barney Clark received the first permanent artificial heart, living 112 days with the device.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1986,
+    "title": "Voyager 2 Flies Past Uranus",
+    "candidates": [
+      {
+        "name": "voyager-nonstop-world-flight",
+        "friendly_name": "Voyager Circles the World Nonstop",
+        "year": 1986,
+        "description": "Dick Rutan and Jeana Yeager flew the featherweight Voyager nonstop around the world without refuelling.",
+        "score": 1,
+        "shared": [
+          "voyager"
+        ]
+      },
+      {
+        "name": "dusky-seaside-sparrow-last-dies",
+        "friendly_name": "Last Dusky Seaside Sparrow Dies",
+        "year": 1987,
+        "description": "The final bird of a marsh sparrow found only on one Florida coast died in captivity, a lone male named Orange Band.",
+        "score": 1,
+        "shared": [
+          "only"
+        ]
+      },
+      {
+        "name": "adams-nixon-in-china-premiere",
+        "friendly_name": "Adams's Nixon in China Premieres",
+        "year": 1987,
+        "description": "An American composer's opera dramatised a famous diplomatic visit to Beijing, with sung roles for the leaders and their wives.",
+        "score": 1,
+        "shared": [
+          "visit"
+        ]
+      },
+      {
+        "name": "prozac-reaches-market",
+        "friendly_name": "Prozac Reaches the Market",
+        "year": 1987,
+        "description": "An American drug company launched an antidepressant that became one of the most prescribed and discussed medicines ever.",
+        "score": 1,
+        "shared": [
+          "ever"
+        ]
+      },
+      {
+        "name": "european-union-precursor",
+        "friendly_name": "Single European Act",
+        "year": 1986,
+        "description": "European nations agreed to create a single market.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "people-power-revolution",
+        "friendly_name": "People Power Revolution",
+        "year": 1986,
+        "description": "Peaceful mass protests overthrew dictator Ferdinand Marcos, restoring democracy in the Philippines.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1989,
+    "title": "Voyager 2 Flies Past Neptune",
+    "candidates": [
+      {
+        "name": "voyager-2-neptune",
+        "friendly_name": "Voyager 2 Reaches Neptune",
+        "year": 1989,
+        "description": "Voyager 2 completed the first and only flyby of Neptune, revealing its Great Dark Spot.",
+        "score": 5,
+        "shared": [
+          "voyager",
+          "neptune",
+          "great",
+          "dark",
+          "spot"
+        ]
+      },
+      {
+        "name": "b-2-stealth-bomber-first-flight",
+        "friendly_name": "B-2 Stealth Bomber Flies",
+        "year": 1989,
+        "description": "A huge flying-wing bomber, built to slip past air defences unseen, took to the air for the first time.",
+        "score": 2,
+        "shared": [
+          "flies",
+          "past"
+        ]
+      },
+      {
+        "name": "berlin-wall-fall",
+        "friendly_name": "Fall of the Berlin Wall",
+        "year": 1989,
+        "description": "East Germany opened its borders, symbolizing the end of the Cold War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "tiananmen-square",
+        "friendly_name": "Tiananmen Square Massacre",
+        "year": 1989,
+        "description": "Chinese troops killed pro-democracy protesters in Beijing.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "panama-invasion",
+        "friendly_name": "Panama Invasion",
+        "year": 1989,
+        "year_end": 1990,
+        "description": "US forces invaded Panama to depose dictator Manuel Noriega on drug trafficking charges, the largest American military operation since Vietnam.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ayatollah-khomeini-dies",
+        "friendly_name": "Ayatollah Khomeini Dies",
+        "year": 1989,
+        "description": "The leader of Iran's Islamic Revolution died, drawing millions of mourners to his funeral.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1990,
+    "title": "Magellan Arrives at Venus",
+    "candidates": [
+      {
+        "name": "human-genome-project",
+        "friendly_name": "Human Genome Project Begins",
+        "year": 1990,
+        "description": "Scientists began the massive effort to map all human genes.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "yugoslavia-wars-start",
+        "friendly_name": "Yugoslav Wars Begin",
+        "year": 1991,
+        "description": "Yugoslavia began to dissolve amid ethnic conflicts and declarations of independence.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "golden-toad-last-seen",
+        "friendly_name": "The Golden Toad Is Last Seen",
+        "year": 1989,
+        "description": "A brilliant orange amphibian from one Costa Rican cloud forest vanished, a warning sign of climate change and disease.",
+        "score": 1,
+        "shared": [
+          "cloud"
+        ]
+      },
+      {
+        "name": "first-intifada",
+        "friendly_name": "First Intifada",
+        "year": 1987,
+        "year_end": 1993,
+        "description": "Palestinians began a sustained uprising against Israeli occupation.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "nelson-mandela-freed",
+        "friendly_name": "Nelson Mandela Released",
+        "year": 1990,
+        "description": "The anti-apartheid leader was freed after 27 years in prison.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "german-reunification",
+        "friendly_name": "German Reunification",
+        "year": 1990,
+        "description": "East and West Germany united into a single nation after the fall of the Berlin Wall.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1991,
+    "title": "Galileo Flies Past Asteroid Gaspra",
+    "candidates": [
+      {
+        "name": "www-goes-public",
+        "friendly_name": "World Wide Web Goes Public",
+        "year": 1991,
+        "description": "Tim Berners-Lee made the World Wide Web available to the general public.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "chicxulub-crater-confirmed",
+        "friendly_name": "Dinosaur-Killer Crater Found",
+        "year": 1991,
+        "description": "A vast buried crater in Mexico was identified as the asteroid impact that doomed the dinosaurs.",
+        "score": 1,
+        "shared": [
+          "asteroid"
+        ]
+      },
+      {
+        "name": "hubble-launch",
+        "friendly_name": "Hubble Telescope Launched",
+        "year": 1990,
+        "description": "NASA launched the Hubble Space Telescope into orbit.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "short-track-olympic-debut-1992",
+        "friendly_name": "Short Track's Olympic Debut",
+        "year": 1992,
+        "description": "Short track speed skating made its official Olympic debut at the Albertville Winter Games with four medal events.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "badminton-olympic-debut-1992",
+        "friendly_name": "Badminton Olympic Debut",
+        "year": 1992,
+        "description": "Badminton made its Olympic debut at the Barcelona Games, with Indonesia winning both singles gold medals.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "jemison-flies-into-space",
+        "friendly_name": "Jemison Flies Into Space",
+        "year": 1992,
+        "description": "Mae Jemison launched aboard the Space Shuttle Endeavour, becoming the first Black woman to fly in space.",
+        "score": 1,
+        "shared": [
+          "flies"
+        ]
+      },
+      {
+        "name": "gardner-museum-art-heist",
+        "friendly_name": "Gardner Museum Art Heist",
+        "year": 1990,
+        "description": "Two men disguised as police officers talked their way into a Boston museum overnight and stole thirteen artworks that remain missing.",
+        "score": 1,
+        "shared": [
+          "way"
+        ]
+      },
+      {
+        "name": "fmri-brain-imaging",
+        "friendly_name": "fMRI Watches the Working Brain",
+        "year": 1992,
+        "description": "Researchers used magnetic scanning to show blood flow changes in a living human brain as it responded to tasks.",
+        "score": 1,
+        "shared": [
+          "imaging"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1995,
+    "title": "Galileo Arrives at Jupiter",
+    "candidates": [
+      {
+        "name": "oklahoma-city-bombing",
+        "friendly_name": "Oklahoma City Bombing",
+        "year": 1995,
+        "description": "A domestic terrorist attack killed 168 people at a federal building.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "srebrenica-massacre",
+        "friendly_name": "Srebrenica Massacre",
+        "year": 1995,
+        "description": "Bosnian Serb forces killed over 8,000 Bosniak Muslims in Europe's worst post-WWII atrocity.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "million-man-march",
+        "friendly_name": "Million Man March",
+        "year": 1995,
+        "description": "Hundreds of thousands of African American men gathered in Washington.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wto-founded",
+        "friendly_name": "World Trade Organization Founded",
+        "year": 1995,
+        "description": "The international organization for trade rules and negotiations was established.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dayton-accords",
+        "friendly_name": "Dayton Accords",
+        "year": 1995,
+        "description": "The agreement ended the war in Bosnia and Herzegovina.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "schengen-area",
+        "friendly_name": "Schengen Area Expands",
+        "year": 1995,
+        "description": "European nations abolished border controls for passport-free travel.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1997,
+    "title": "Mars Pathfinder Lands Sojourner",
+    "candidates": [
+      {
+        "name": "asian-financial-crisis",
+        "friendly_name": "Asian Financial Crisis",
+        "year": 1997,
+        "year_end": 1999,
+        "description": "A currency crisis devastated economies across East and Southeast Asia.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "thrustssc-breaks-sound-barrier-1997",
+        "friendly_name": "ThrustSSC Breaks Sound Barrier",
+        "year": 1997,
+        "description": "Andy Green drove ThrustSSC to 763 mph in Nevada's Black Rock Desert, the first land vehicle to break the sound barrier.",
+        "score": 1,
+        "shared": [
+          "drove"
+        ]
+      },
+      {
+        "name": "ousland-solo-crossing-antarctica",
+        "friendly_name": "Ousland Solos Across Antarctica",
+        "year": 1997,
+        "description": "Borge Ousland completed the first solo, unsupported crossing of Antarctica, hauling his own supplies the entire way.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "harry-potter-published",
+        "friendly_name": "Harry Potter Published",
+        "year": 1997,
+        "description": "J.K. Rowling published the first Harry Potter book, launching a global phenomenon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kyoto-protocol",
+        "friendly_name": "Kyoto Protocol",
+        "year": 1997,
+        "description": "Nations agreed to reduce greenhouse gas emissions to combat climate change.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hong-kong-handover",
+        "friendly_name": "Hong Kong Handover",
+        "year": 1997,
+        "description": "Britain returned Hong Kong to China after 156 years of colonial rule.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1998,
+    "title": "Lunar Prospector Hints at Moon Ice",
+    "candidates": [
+      {
+        "name": "confederation-bridge",
+        "friendly_name": "Confederation Bridge Opens",
+        "year": 1997,
+        "description": "The longest bridge over ice-covered water connected PEI to mainland Canada.",
+        "score": 2,
+        "shared": [
+          "ice",
+          "water"
+        ]
+      },
+      {
+        "name": "first-emoji-created",
+        "friendly_name": "First Emoji Created",
+        "year": 1999,
+        "description": "Shigetaka Kurita designed a set of small pictographs for Japanese phones, the first emoji.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "us-embassy-bombings",
+        "friendly_name": "US Embassy Bombings",
+        "year": 1998,
+        "description": "Al-Qaeda bombed US embassies in Kenya and Tanzania, killing 224 people and marking a major escalation in jihadist attacks on America.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "fall-of-suharto",
+        "friendly_name": "Fall of Suharto",
+        "year": 1998,
+        "description": "Economic collapse and mass protests forced Suharto to resign after 31 years, starting Reformasi.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "google-founded",
+        "friendly_name": "Google Founded",
+        "year": 1998,
+        "description": "Larry Page and Sergey Brin founded the search engine company.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "good-friday-agreement",
+        "friendly_name": "Good Friday Agreement",
+        "year": 1998,
+        "description": "A peace agreement largely ended decades of conflict in Northern Ireland.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 2000,
+    "title": "NEAR Shoemaker Orbits Eros",
+    "candidates": [
+      {
+        "name": "taekwondo-becomes-olympic-sport-2000",
+        "friendly_name": "Taekwondo Becomes Olympic Sport",
+        "year": 2000,
+        "description": "Taekwondo became a full Olympic medal sport at the Sydney Games, with eight weight divisions for men and women.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "burj-al-arab",
+        "friendly_name": "Burj Al Arab Completed",
+        "year": 1999,
+        "description": "The sail-shaped luxury hotel opened in Dubai.",
+        "score": 1,
+        "shared": [
+          "shaped"
+        ]
+      },
+      {
+        "name": "aes-encryption-standard",
+        "friendly_name": "AES Becomes The Standard",
+        "year": 2001,
+        "description": "Rijndael, a Belgian design, won an open international contest and became the cipher guarding government files and web traffic.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "first-coachella-festival",
+        "friendly_name": "Coachella Is First Held",
+        "year": 1999,
+        "description": "A two-day music festival in a California desert polo field launched what became one of the world's biggest annual festivals.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "second-intifada",
+        "friendly_name": "Second Intifada Begins",
+        "year": 2000,
+        "description": "A more violent Palestinian uprising erupted after peace talks collapsed.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "y2k",
+        "friendly_name": "Y2K Millennium Bug",
+        "year": 2000,
+        "description": "The world braced for computer failures as the calendar rolled to a new millennium.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 2004,
+    "title": "Spirit and Opportunity Land on Mars",
+    "candidates": [
+      {
+        "name": "spirit-mars-rover",
+        "friendly_name": "Spirit Mars Rover Lands",
+        "year": 2004,
+        "description": "NASAs Spirit rover landed successfully on Mars to explore the surface.",
+        "score": 2,
+        "shared": [
+          "spirit",
+          "mars"
+        ]
+      },
+      {
+        "name": "red-sox-end-86-year-drought-2004",
+        "friendly_name": "Red Sox End 86-Year Drought",
+        "year": 2004,
+        "description": "The Boston Red Sox swept the World Series to win their first title in 86 years, ending the Curse of the Bambino.",
+        "score": 1,
+        "shared": [
+          "red"
+        ]
+      },
+      {
+        "name": "eris-discovery",
+        "friendly_name": "Dwarf Planet Eris Discovered",
+        "year": 2005,
+        "description": "Discovery of Eris led the IAU to define planet for the first time, demoting Pluto.",
+        "score": 1,
+        "shared": [
+          "planet"
+        ]
+      },
+      {
+        "name": "google-earth-launch",
+        "friendly_name": "Google Earth Launches",
+        "year": 2005,
+        "description": "A free virtual globe stitched satellite imagery into a zoomable model of the planet, putting survey data on home computers.",
+        "score": 1,
+        "shared": [
+          "planet"
+        ]
+      },
+      {
+        "name": "madrid-bombings",
+        "friendly_name": "Madrid Train Bombings",
+        "year": 2004,
+        "description": "Terrorist attacks on commuter trains killed 193 people in Spain.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beslan-school-siege",
+        "friendly_name": "Beslan School Siege",
+        "year": 2004,
+        "description": "Chechen terrorists took over a school in Russia, resulting in over 330 deaths.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 2005,
+    "title": "Huygens Lands on Titan",
+    "candidates": [
+      {
+        "name": "eu-eastern-expansion",
+        "friendly_name": "EU Eastern Expansion",
+        "year": 2004,
+        "description": "Ten countries joined the European Union in its largest single expansion.",
+        "score": 2,
+        "shared": [
+          "european",
+          "largest"
+        ]
+      },
+      {
+        "name": "spirit-mars-rover",
+        "friendly_name": "Spirit Mars Rover Lands",
+        "year": 2004,
+        "description": "NASAs Spirit rover landed successfully on Mars to explore the surface.",
+        "score": 2,
+        "shared": [
+          "lands",
+          "surface"
+        ]
+      },
+      {
+        "name": "angela-merkel-elected",
+        "friendly_name": "Angela Merkel Elected",
+        "year": 2005,
+        "description": "Angela Merkel became Germany's first female Chancellor, leading Europe's largest economy for 16 years.",
+        "score": 1,
+        "shared": [
+          "largest"
+        ]
+      },
+      {
+        "name": "orange-revolution",
+        "friendly_name": "Orange Revolution",
+        "year": 2004,
+        "year_end": 2005,
+        "description": "Mass protests in Ukraine overturned fraudulent election and brought pro-Western government to power.",
+        "score": 1,
+        "shared": [
+          "orange"
+        ]
+      },
+      {
+        "name": "three-gorges-dam",
+        "friendly_name": "Three Gorges Dam Completed",
+        "year": 2006,
+        "description": "The world's largest hydroelectric dam was finished on China's Yangtze River.",
+        "score": 1,
+        "shared": [
+          "largest"
+        ]
+      },
+      {
+        "name": "london-bombings",
+        "friendly_name": "London Bombings",
+        "year": 2005,
+        "description": "Suicide bombers attacked London's transport system, killing 52 people.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 2006,
+    "title": "Stardust Returns Comet Dust",
+    "candidates": [
+      {
+        "name": "darpa-grand-challenge-won",
+        "friendly_name": "DARPA Grand Challenge Won",
+        "year": 2005,
+        "description": "Stanford's driverless car Stanley crossed a desert course alone, showing autonomous driving could work.",
+        "score": 1,
+        "shared": [
+          "desert"
+        ]
+      },
+      {
+        "name": "twitter-launched",
+        "friendly_name": "Twitter Launched",
+        "year": 2006,
+        "description": "The microblogging platform began with its 140-character posts.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "montenegro-independence",
+        "friendly_name": "Montenegro Independence",
+        "year": 2006,
+        "description": "Montenegro voted for independence from Serbia, completing Yugoslavia's dissolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "north-korea-nuclear-test",
+        "friendly_name": "North Korea Nuclear Test",
+        "year": 2006,
+        "description": "North Korea conducted its first underground nuclear test, becoming the eighth country to detonate a nuclear device.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cloud-computing-amazon",
+        "friendly_name": "Cloud Computing (Amazon)",
+        "year": 2006,
+        "description": "Amazon Web Services launched, pioneering scalable on-demand cloud computing infrastructure.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "three-gorges-dam",
+        "friendly_name": "Three Gorges Dam Completed",
+        "year": 2006,
+        "description": "The world's largest hydroelectric dam was finished on China's Yangtze River.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 2008,
+    "title": "Phoenix Lands in the Martian Arctic",
+    "candidates": [
+      {
+        "name": "obama-elected",
+        "friendly_name": "Obama Elected President",
+        "year": 2008,
+        "description": "Barack Obama became the first Black president of the United States.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "georgia-russia-war",
+        "friendly_name": "Russo-Georgian War",
+        "year": 2008,
+        "description": "Russia invaded Georgia over the breakaway regions of South Ossetia and Abkhazia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beijing-olympics-2008",
+        "friendly_name": "Beijing Olympics",
+        "year": 2008,
+        "description": "China hosted the Olympics, showcasing its rise as a global superpower.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kosovo-independence",
+        "friendly_name": "Kosovo Independence",
+        "year": 2008,
+        "description": "Kosovo declared independence from Serbia, recognized by many Western nations but disputed by Russia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cyclone-nargis",
+        "friendly_name": "Cyclone Nargis",
+        "year": 2008,
+        "description": "A devastating cyclone killed over 138,000 people in Myanmar.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sichuan-earthquake",
+        "friendly_name": "Sichuan Earthquake",
+        "year": 2008,
+        "description": "A massive earthquake killed over 69,000 people in central China.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 2010,
+    "title": "Hayabusa Returns Asteroid Dust",
+    "candidates": [
+      {
+        "name": "old-spice-man-your-man-could-smell-like",
+        "friendly_name": "The Man Your Man Could Smell Like",
+        "year": 2010,
+        "description": "A shirtless actor delivered a rapid, absurd pitch for body wash in a spot that became a viral hit.",
+        "score": 1,
+        "shared": [
+          "body"
+        ]
+      },
+      {
+        "name": "emoji-added-to-unicode",
+        "friendly_name": "Emoji Added to Unicode",
+        "year": 2010,
+        "description": "The universal text standard adopted hundreds of Japanese-origin pictograms, making them part of everyday writing worldwide.",
+        "score": 1,
+        "shared": [
+          "japanese"
+        ]
+      },
+      {
+        "name": "fukushima-disaster",
+        "friendly_name": "Fukushima Nuclear Disaster",
+        "year": 2011,
+        "description": "An earthquake and tsunami caused meltdowns at a Japanese nuclear plant.",
+        "score": 1,
+        "shared": [
+          "japanese"
+        ]
+      },
+      {
+        "name": "instagram-launched",
+        "friendly_name": "Instagram Launched",
+        "year": 2010,
+        "description": "The photo-sharing app that transformed social media was released.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wikileaks-cables",
+        "friendly_name": "WikiLeaks Cables",
+        "year": 2010,
+        "description": "WikiLeaks released thousands of classified US diplomatic cables, embarrassing governments worldwide.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chilean-mine-rescue",
+        "friendly_name": "Chilean Mine Rescue",
+        "year": 2010,
+        "description": "All 33 miners trapped underground for 69 days were rescued in a dramatic televised operation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 2011,
+    "title": "MESSENGER Orbits Mercury",
+    "candidates": [
+      {
+        "name": "rinderpest-eradicated",
+        "friendly_name": "Rinderpest Eradicated",
+        "year": 2011,
+        "description": "Rinderpest became the second disease (after smallpox) to be eradicated through vaccination.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "lagarde-leads-the-imf",
+        "friendly_name": "Lagarde Takes Over the IMF",
+        "year": 2011,
+        "description": "Christine Lagarde became Managing Director of the International Monetary Fund, the first woman chosen to lead the institution.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "adele-21-album",
+        "friendly_name": "Adele's 21 Released",
+        "year": 2011,
+        "description": "A British singer's heartbreak album of big ballads became a worldwide best-seller and swept the Grammy Awards.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "voyager-leaves-solar-system",
+        "friendly_name": "Voyager 1 Leaves Solar System",
+        "year": 2012,
+        "description": "Voyager 1 became the first spacecraft to enter interstellar space.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "mars-curiosity-landing",
+        "friendly_name": "Curiosity Lands on Mars",
+        "year": 2012,
+        "description": "NASA's Curiosity rover landed on Mars to search for signs of life.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "greek-debt-crisis",
+        "friendly_name": "Greek Debt Crisis",
+        "year": 2010,
+        "description": "Greece needed massive bailouts as its government debt threatened the stability of the entire eurozone.",
+        "score": 1,
+        "shared": [
+          "entire"
+        ]
+      },
+      {
+        "name": "old-spice-man-your-man-could-smell-like",
+        "friendly_name": "The Man Your Man Could Smell Like",
+        "year": 2010,
+        "description": "A shirtless actor delivered a rapid, absurd pitch for body wash in a spot that became a viral hit.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 2012,
+    "title": "Curiosity Lands on Mars",
+    "candidates": [
+      {
+        "name": "mars-curiosity-landing",
+        "friendly_name": "Curiosity Lands on Mars",
+        "year": 2012,
+        "description": "NASA's Curiosity rover landed on Mars to search for signs of life.",
+        "score": 5,
+        "shared": [
+          "curiosity",
+          "lands",
+          "mars",
+          "nasa",
+          "rover"
+        ]
+      },
+      {
+        "name": "richard-iii-grave-found",
+        "friendly_name": "Richard III Found Under Car Park",
+        "year": 2012,
+        "description": "Archaeologists dug up a council car park in Leicester and found the lost grave of the last Plantagenet king of England.",
+        "score": 1,
+        "shared": [
+          "car"
+        ]
+      },
+      {
+        "name": "raspberry-pi-released",
+        "friendly_name": "Raspberry Pi Goes on Sale",
+        "year": 2012,
+        "description": "A credit-card-sized, cheap single-board computer was launched to teach programming and sold in millions.",
+        "score": 1,
+        "shared": [
+          "sized"
+        ]
+      },
+      {
+        "name": "sandy-hook-shooting",
+        "friendly_name": "Sandy Hook Shooting",
+        "year": 2012,
+        "description": "Gunman killed 26 people, including 20 children, at Sandy Hook Elementary School in Connecticut.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "costa-concordia",
+        "friendly_name": "Costa Concordia Disaster",
+        "year": 2012,
+        "description": "A cruise ship capsized off the Italian coast, killing 32 people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mers-outbreak",
+        "friendly_name": "MERS Outbreak",
+        "year": 2012,
+        "description": "A deadly coronavirus emerged in the Middle East.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 2014,
+    "title": "Philae Lands on a Comet",
+    "candidates": [
+      {
+        "name": "zika-outbreak",
+        "friendly_name": "Zika Virus Outbreak",
+        "year": 2015,
+        "year_end": 2016,
+        "description": "A mosquito-borne virus spread through the Americas, causing birth defects.",
+        "score": 1,
+        "shared": [
+          "through"
+        ]
+      },
+      {
+        "name": "consumer-3d-printing",
+        "friendly_name": "Consumer 3D Printing",
+        "year": 2013,
+        "description": "Affordable consumer 3D printers like MakerBot brought additive manufacturing into homes and small businesses.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "spacex-reusable-rocket",
+        "friendly_name": "SpaceX Lands Reusable Rocket",
+        "year": 2015,
+        "description": "SpaceX successfully landed a rocket booster for reuse for the first time.",
+        "score": 1,
+        "shared": [
+          "lands"
+        ]
+      },
+      {
+        "name": "european-migrant-crisis",
+        "friendly_name": "European Migrant Crisis",
+        "year": 2015,
+        "year_end": 2016,
+        "description": "Over a million refugees, many fleeing Syria, crossed the Mediterranean and Balkans to reach Europe.",
+        "score": 1,
+        "shared": [
+          "european"
+        ]
+      },
+      {
+        "name": "hatton-garden-vault-burglary",
+        "friendly_name": "Hatton Garden Vault Burglary",
+        "year": 2015,
+        "description": "A crew of elderly burglars drilled through a wall into a London safe deposit vault over a holiday weekend and cleared out dozens of boxes.",
+        "score": 1,
+        "shared": [
+          "through"
+        ]
+      },
+      {
+        "name": "francis-elected-first-latin-american-pope",
+        "friendly_name": "First Latin American Pope Elected",
+        "year": 2013,
+        "description": "A cardinal from Argentina was chosen days after the pope stepped down, the first Latin American to lead the Church.",
+        "score": 1,
+        "shared": [
+          "down"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 2015,
+    "title": "New Horizons Flies Past Pluto",
+    "candidates": [
+      {
+        "name": "new-horizons-pluto",
+        "friendly_name": "New Horizons Reaches Pluto",
+        "year": 2015,
+        "description": "NASA's probe made the first flyby of Pluto, revealing its surface.",
+        "score": 4,
+        "shared": [
+          "horizons",
+          "pluto",
+          "nasa",
+          "probe"
+        ]
+      },
+      {
+        "name": "iran-nuclear-deal",
+        "friendly_name": "Iran Nuclear Deal",
+        "year": 2015,
+        "description": "World powers reached an agreement to limit Iran's nuclear program.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "ledecky-1500-wr-2015",
+        "friendly_name": "Ledecky's 1500m Freestyle Record",
+        "year": 2015,
+        "description": "Katie Ledecky smashed the 1500m freestyle world record at the Kazan Worlds, extending her long-distance reign.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "solar-impulse-2-circles-globe",
+        "friendly_name": "Solar Impulse Circles the Globe",
+        "year": 2015,
+        "year_end": 2016,
+        "description": "Bertrand Piccard and Andre Borschberg flew a solar-powered plane around the world on sunlight alone, finishing in Abu Dhabi.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "hamilton-opens-broadway",
+        "friendly_name": "Hamilton Opens on Broadway",
+        "year": 2015,
+        "description": "A hip hop musical about an American founding father transferred to Broadway after an earlier off-Broadway run, becoming a cultural phenomenon.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "one-world-trade",
+        "friendly_name": "One World Trade Center Completed",
+        "year": 2014,
+        "description": "The tallest building in the Western Hemisphere opened on the WTC site.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "gotthard-base-tunnel",
+        "friendly_name": "Gotthard Base Tunnel Opens",
+        "year": 2016,
+        "description": "The world's longest railway tunnel opened through the Swiss Alps.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "panama-papers-leak",
+        "friendly_name": "Panama Papers Leaked",
+        "year": 2016,
+        "description": "A massive leak of financial documents exposed offshore tax havens used by world leaders and celebrities.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 2016,
+    "title": "Juno Enters Orbit Around Jupiter",
+    "candidates": [
+      {
+        "name": "solar-impulse-2-circles-globe",
+        "friendly_name": "Solar Impulse Circles the Globe",
+        "year": 2015,
+        "year_end": 2016,
+        "description": "Bertrand Piccard and Andre Borschberg flew a solar-powered plane around the world on sunlight alone, finishing in Abu Dhabi.",
+        "score": 3,
+        "shared": [
+          "around",
+          "solar",
+          "powered"
+        ]
+      },
+      {
+        "name": "new-horizons-pluto",
+        "friendly_name": "New Horizons Reaches Pluto",
+        "year": 2015,
+        "description": "NASA's probe made the first flyby of Pluto, revealing its surface.",
+        "score": 2,
+        "shared": [
+          "nasa",
+          "probe"
+        ]
+      },
+      {
+        "name": "biles-four-rio-golds-2016",
+        "friendly_name": "Biles Wins Four Rio Golds",
+        "year": 2016,
+        "description": "Simone Biles won four gymnastics gold medals at the Rio Olympics, taking the team, all-around, vault and floor titles.",
+        "score": 1,
+        "shared": [
+          "around"
+        ]
+      },
+      {
+        "name": "beyonce-lemonade-album",
+        "friendly_name": "Lemonade Released",
+        "year": 2016,
+        "description": "A visual album spanning many genres, built around themes of betrayal and healing, premiered as a film before its release.",
+        "score": 1,
+        "shared": [
+          "around"
+        ]
+      },
+      {
+        "name": "tesla-powerwall-unveiled",
+        "friendly_name": "Tesla Powerwall Unveiled",
+        "year": 2015,
+        "description": "A wall-mounted home battery was launched to store rooftop solar power and back up households during outages.",
+        "score": 1,
+        "shared": [
+          "solar"
+        ]
+      },
+      {
+        "name": "brexit-vote",
+        "friendly_name": "Brexit Referendum",
+        "year": 2016,
+        "description": "The United Kingdom voted to leave the European Union.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 2018,
+    "title": "InSight Lands on Mars",
+    "candidates": [
+      {
+        "name": "change-4-landing",
+        "friendly_name": "Chang'e 4 Lands on Far Side of Moon",
+        "year": 2019,
+        "description": "China's probe made the first soft landing on the far side of the Moon.",
+        "score": 2,
+        "shared": [
+          "lands",
+          "probe"
+        ]
+      },
+      {
+        "name": "khashoggi-murder",
+        "friendly_name": "Khashoggi Murder",
+        "year": 2018,
+        "description": "Saudi journalist Jamal Khashoggi was murdered and dismembered inside the Saudi consulate in Istanbul by a team linked to Crown Prince MBS.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "inter-korean-summit-2018",
+        "friendly_name": "Inter-Korean Summit",
+        "year": 2018,
+        "description": "Leaders of North and South Korea met for the first time in over a decade.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "us-north-korea-summit",
+        "friendly_name": "US-North Korea Summit",
+        "year": 2018,
+        "description": "Trump and Kim Jong Un held historic first meeting between US and North Korean leaders in Singapore.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "yellow-vest-protests",
+        "friendly_name": "Yellow Vest Protests",
+        "year": 2018,
+        "year_end": 2020,
+        "description": "French protests against fuel taxes and economic inequality spread nationwide, forcing government concessions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "camp-fire-paradise",
+        "friendly_name": "Camp Fire",
+        "year": 2018,
+        "description": "California's deadliest wildfire destroyed the town of Paradise.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 2019,
+    "title": "Chang'e 4 Lands on the Far Side",
+    "candidates": [
+      {
+        "name": "change-4-landing",
+        "friendly_name": "Chang'e 4 Lands on Far Side of Moon",
+        "year": 2019,
+        "description": "China's probe made the first soft landing on the far side of the Moon.",
+        "score": 5,
+        "shared": [
+          "chang",
+          "lands",
+          "far",
+          "side",
+          "moon"
+        ]
+      },
+      {
+        "name": "china-moon-samples",
+        "friendly_name": "Chang'e-5 Moon Sample Return",
+        "year": 2020,
+        "description": "China became the third country to return lunar samples to Earth.",
+        "score": 3,
+        "shared": [
+          "chang",
+          "moon",
+          "earth"
+        ]
+      },
+      {
+        "name": "he-jiankui-gene-edited-babies",
+        "friendly_name": "Gene-Edited Babies Announced",
+        "year": 2018,
+        "description": "A Chinese scientist claimed to have created twin girls with edited embryo DNA, prompting worldwide condemnation.",
+        "score": 1,
+        "shared": [
+          "chinese"
+        ]
+      },
+      {
+        "name": "boris-johnson-becomes-pm",
+        "friendly_name": "Boris Johnson Becomes PM",
+        "year": 2019,
+        "description": "Boris Johnson became Prime Minister pledging to deliver Brexit after Theresa May's resignation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "greta-thunberg-un-speech",
+        "friendly_name": "Greta Thunberg UN Speech",
+        "year": 2019,
+        "description": "Teenage climate activist addressed the UN, accusing world leaders of stealing her future with inaction.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "australia-bushfires",
+        "friendly_name": "Australia Bushfires",
+        "year": 2019,
+        "year_end": 2020,
+        "description": "Catastrophic bushfires burned 46 million acres and killed or displaced nearly three billion animals.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 2020,
+    "title": "OSIRIS-REx Touches Asteroid Bennu",
+    "candidates": [
+      {
+        "name": "china-moon-samples",
+        "friendly_name": "Chang'e-5 Moon Sample Return",
+        "year": 2020,
+        "description": "China became the third country to return lunar samples to Earth.",
+        "score": 2,
+        "shared": [
+          "sample",
+          "earth"
+        ]
+      },
+      {
+        "name": "parker-solar-probe",
+        "friendly_name": "Parker Solar Probe Touches Sun",
+        "year": 2021,
+        "description": "The probe became the first spacecraft to fly through the Sun's corona.",
+        "score": 2,
+        "shared": [
+          "touches",
+          "probe"
+        ]
+      },
+      {
+        "name": "change-4-landing",
+        "friendly_name": "Chang'e 4 Lands on Far Side of Moon",
+        "year": 2019,
+        "description": "China's probe made the first soft landing on the far side of the Moon.",
+        "score": 1,
+        "shared": [
+          "probe"
+        ]
+      },
+      {
+        "name": "james-webb-launched",
+        "friendly_name": "James Webb Telescope Launched",
+        "year": 2021,
+        "description": "NASA launched the most powerful space telescope ever built.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "perseverance-mars-landing",
+        "friendly_name": "Perseverance Lands on Mars",
+        "year": 2021,
+        "description": "NASA's Perseverance rover landed on Mars with the Ingenuity helicopter.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "gamestop-short-squeeze",
+        "friendly_name": "GameStop Short Squeeze",
+        "year": 2021,
+        "description": "Small online investors bid up GameStop shares, inflicting huge losses on hedge funds betting against it.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "samsung-galaxy-fold",
+        "friendly_name": "Foldable Smartphones",
+        "year": 2019,
+        "description": "A phone with a bendable screen that opens into a small tablet finally went on sale after delays and early screen failures.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 2021,
+    "title": "Perseverance Lands With Ingenuity",
+    "candidates": [
+      {
+        "name": "perseverance-mars-landing",
+        "friendly_name": "Perseverance Lands on Mars",
+        "year": 2021,
+        "description": "NASA's Perseverance rover landed on Mars with the Ingenuity helicopter.",
+        "score": 6,
+        "shared": [
+          "perseverance",
+          "lands",
+          "ingenuity",
+          "nasa",
+          "rover",
+          "helicopter"
+        ]
+      },
+      {
+        "name": "ingenuity-mars-flight",
+        "friendly_name": "First Mars Helicopter Flight",
+        "year": 2021,
+        "description": "Ingenuity became the first aircraft to fly on another planet.",
+        "score": 4,
+        "shared": [
+          "ingenuity",
+          "helicopter",
+          "flight",
+          "another"
+        ]
+      },
+      {
+        "name": "james-webb-launched",
+        "friendly_name": "James Webb Telescope Launched",
+        "year": 2021,
+        "description": "NASA launched the most powerful space telescope ever built.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "gamestop-short-squeeze",
+        "friendly_name": "GameStop Short Squeeze",
+        "year": 2021,
+        "description": "Small online investors bid up GameStop shares, inflicting huge losses on hedge funds betting against it.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "action-sports-olympic-debut-2021",
+        "friendly_name": "Action Sports Enter Olympics",
+        "year": 2021,
+        "description": "Skateboarding, surfing and sport climbing all made their Olympic debut at the Tokyo Games.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "dart-asteroid-impact",
+        "friendly_name": "DART Asteroid Impact",
+        "year": 2022,
+        "description": "NASA successfully deflected an asteroid for the first time in history.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "one-world-together-at-home",
+        "friendly_name": "One World: Together at Home",
+        "year": 2020,
+        "description": "Stars performed from their living rooms in a livestreamed charity broadcast during lockdowns, raising money for health workers.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 2022,
+    "title": "DART Strikes Asteroid Dimorphos",
+    "candidates": [
+      {
+        "name": "dart-asteroid-impact",
+        "friendly_name": "DART Asteroid Impact",
+        "year": 2022,
+        "description": "NASA successfully deflected an asteroid for the first time in history.",
+        "score": 3,
+        "shared": [
+          "dart",
+          "asteroid",
+          "nasa"
+        ]
+      },
+      {
+        "name": "james-webb-launched",
+        "friendly_name": "James Webb Telescope Launched",
+        "year": 2021,
+        "description": "NASA launched the most powerful space telescope ever built.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "perseverance-mars-landing",
+        "friendly_name": "Perseverance Lands on Mars",
+        "year": 2021,
+        "description": "NASA's Perseverance rover landed on Mars with the Ingenuity helicopter.",
+        "score": 1,
+        "shared": [
+          "nasa"
+        ]
+      },
+      {
+        "name": "parker-solar-probe",
+        "friendly_name": "Parker Solar Probe Touches Sun",
+        "year": 2021,
+        "description": "The probe became the first spacecraft to fly through the Sun's corona.",
+        "score": 1,
+        "shared": [
+          "spacecraft"
+        ]
+      },
+      {
+        "name": "gamestop-short-squeeze",
+        "friendly_name": "GameStop Short Squeeze",
+        "year": 2021,
+        "description": "Small online investors bid up GameStop shares, inflicting huge losses on hedge funds betting against it.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "russia-ukraine-invasion",
+        "friendly_name": "Russia Invades Ukraine",
+        "year": 2022,
+        "description": "Russia launched a full-scale invasion of Ukraine, starting a major European war.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 2023,
+    "title": "Chandrayaan-3 Lands on the Moon",
+    "candidates": [
+      {
+        "name": "titan-submersible-implosion",
+        "friendly_name": "Titan Submersible Implosion",
+        "year": 2023,
+        "description": "A carbon-fibre tourist submersible imploded on its way down to the Titanic wreck, killing all five people aboard.",
+        "score": 1,
+        "shared": [
+          "down"
+        ]
+      },
+      {
+        "name": "sudan-civil-war-2023",
+        "friendly_name": "Sudan Civil War",
+        "year": 2023,
+        "description": "Fighting erupted between Sudan's army and the Rapid Support Forces paramilitary, causing massive displacement and humanitarian crisis.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ai-rapid-advancement-gpt4",
+        "friendly_name": "AI Rapid Advancement (GPT-4)",
+        "year": 2023,
+        "description": "OpenAI released GPT-4, sparking global debate about AI capabilities, safety, and regulation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "turkey-syria-earthquake",
+        "friendly_name": "Turkey-Syria Earthquake",
+        "year": 2023,
+        "description": "A devastating earthquake killed over 50,000 people in Turkey and Syria.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lahaina-fire",
+        "friendly_name": "Lahaina Wildfire",
+        "year": 2023,
+        "description": "A devastating wildfire destroyed the historic Hawaiian town and killed 102 people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "svb-collapse",
+        "friendly_name": "SVB Collapse",
+        "year": 2023,
+        "description": "Silicon Valley Bank failed in the second-largest bank collapse in U.S. history, triggering fears of a broader banking crisis.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 2024,
+    "title": "Odysseus Makes Private Moon Landing",
+    "candidates": [
+      {
+        "name": "titan-submersible-implosion",
+        "friendly_name": "Titan Submersible Implosion",
+        "year": 2023,
+        "description": "A carbon-fibre tourist submersible imploded on its way down to the Titanic wreck, killing all five people aboard.",
+        "score": 1,
+        "shared": [
+          "down"
+        ]
+      },
+      {
+        "name": "google-willow-quantum-chip",
+        "friendly_name": "Google Unveils Willow Quantum Chip",
+        "year": 2024,
+        "description": "Google's 105-qubit chip showed error rates falling as qubits were added, a milestone for quantum error correction.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "notre-dame-paris-reopens",
+        "friendly_name": "Notre-Dame Reopens After Fire",
+        "year": 2024,
+        "description": "The Paris cathedral welcomed worshippers again after a devastating blaze and a painstaking restoration of its roof and spire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sudan-civil-war-2023",
+        "friendly_name": "Sudan Civil War",
+        "year": 2023,
+        "description": "Fighting erupted between Sudan's army and the Rapid Support Forces paramilitary, causing massive displacement and humanitarian crisis.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ai-rapid-advancement-gpt4",
+        "friendly_name": "AI Rapid Advancement (GPT-4)",
+        "year": 2023,
+        "description": "OpenAI released GPT-4, sparking global debate about AI capabilities, safety, and regulation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "turkey-syria-earthquake",
+        "friendly_name": "Turkey-Syria Earthquake",
+        "year": 2023,
+        "description": "A devastating earthquake killed over 50,000 people in Turkey and Syria.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]

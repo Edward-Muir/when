@@ -1,0 +1,20 @@
+{
+  "slug": "mariner-2-venus-flyby",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "6d77c73a06fdf1c70b922516caabf558779b5721c355431b4e7247dc26c17e28",
+  "dhash": "e4f1f7fdfcf4b061",
+  "nearest": {
+    "deck": {
+      "slug": "mariner-9-mars-orbit",
+      "distance": 23
+    },
+    "catalogue": {
+      "slug": "fuel-cell",
+      "distance": 13
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

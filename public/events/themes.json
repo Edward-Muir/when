@@ -27380,5 +27380,292 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "luna-2-hits-moon",
+    "friendly_name": "Luna 2 Hits the Moon",
+    "year": 1959,
+    "category": "science",
+    "description": "A Soviet probe crashed deliberately into the lunar surface, the first human-made object to reach another world.",
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/luna-2-hits-moon_cp0ydg?_a=BAMAMikS0",
+    "color": "#212120",
+    "text_color": "light"
+  },
+  {
+    "name": "mariner-2-venus-flyby",
+    "friendly_name": "Mariner 2 Flies Past Venus",
+    "year": 1962,
+    "category": "science",
+    "description": "An American probe passed close to Venus and sent back the first successful data from another planet.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/mariner-2-venus-flyby_97aa3l?_a=BAMAMikS0",
+    "color": "#22211d",
+    "text_color": "light"
+  },
+  {
+    "name": "mariner-4-mars-flyby",
+    "friendly_name": "Mariner 4 Flies Past Mars",
+    "year": 1965,
+    "category": "science",
+    "description": "A NASA probe sent back the first close-up photographs of the Martian surface, showing a cratered, barren world.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/mariner-4-mars-flyby_m97ufv?_a=BAMAMikS0",
+    "color": "#212120",
+    "text_color": "light"
+  },
+  {
+    "name": "apollo-8-moon-orbit",
+    "friendly_name": "Apollo 8 Orbits the Moon",
+    "year": 1968,
+    "category": "science",
+    "description": "Three astronauts became the first humans to leave Earth's influence and circle the Moon, photographing Earthrise.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/apollo-8-moon-orbit_kpwzik?_a=BAMAMikS0",
+    "color": "#202122",
+    "text_color": "light"
+  },
+  {
+    "name": "mariner-9-mars-orbit",
+    "friendly_name": "Mariner 9 Orbits Mars",
+    "year": 1971,
+    "category": "science",
+    "description": "A NASA probe became the first spacecraft to circle another planet, mapping Mars and revealing giant volcanoes and canyons.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/mariner-9-mars-orbit_pm0626?_a=BAMAMikS0",
+    "color": "#27201a",
+    "text_color": "light"
+  },
+  {
+    "name": "pioneer-10-jupiter-flyby",
+    "friendly_name": "Pioneer 10 Reaches Jupiter",
+    "year": 1973,
+    "category": "science",
+    "description": "A NASA probe crossed the asteroid belt and became the first to reach the giant planet, sending back close images.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/pioneer-10-jupiter-flyby_3z2mip?_a=BAMAMikS0",
+    "color": "#24211b",
+    "text_color": "light"
+  },
+  {
+    "name": "voyager-1-jupiter-flyby",
+    "friendly_name": "Voyager 1 Flies Past Jupiter",
+    "year": 1979,
+    "category": "science",
+    "description": "A NASA probe revealed volcanoes erupting on the moon Io and faint rings around the largest planet.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/voyager-1-jupiter-flyby_zm5jcv?_a=BAMAMikS0",
+    "color": "#22211e",
+    "text_color": "light"
+  },
+  {
+    "name": "voyager-1-saturn-flyby",
+    "friendly_name": "Voyager 1 Flies Past Saturn",
+    "year": 1980,
+    "category": "science",
+    "description": "The probe returned detailed views of the ringed planet and the thick orange haze of its moon Titan.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/voyager-1-saturn-flyby_njtyix?_a=BAMAMikS0",
+    "color": "#23211b",
+    "text_color": "light"
+  },
+  {
+    "name": "voyager-2-uranus-flyby",
+    "friendly_name": "Voyager 2 Flies Past Uranus",
+    "year": 1986,
+    "category": "science",
+    "description": "The only probe ever to visit the tilted ice giant revealed new moons, rings and a strangely angled magnetic field.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/voyager-2-uranus-flyby_f4kl6u?_a=BAMAMikS0",
+    "color": "#212120",
+    "text_color": "light"
+  },
+  {
+    "name": "galileo-gaspra-flyby",
+    "friendly_name": "Galileo Flies Past Asteroid Gaspra",
+    "year": 1991,
+    "category": "science",
+    "description": "On its way to Jupiter, a NASA probe made the first close encounter with an asteroid, imaging its irregular shape.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/galileo-gaspra-flyby_zsc3bt?_a=BAMAMikS0",
+    "color": "#21211e",
+    "text_color": "light"
+  },
+  {
+    "name": "galileo-jupiter-arrival",
+    "friendly_name": "Galileo Arrives at Jupiter",
+    "year": 1995,
+    "category": "science",
+    "description": "The first spacecraft to orbit a giant planet also dropped a probe into its turbulent atmosphere.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/galileo-jupiter-arrival_wfknc5?_a=BAMAMikS0",
+    "color": "#22211d",
+    "text_color": "light"
+  },
+  {
+    "name": "mars-pathfinder-sojourner",
+    "friendly_name": "Pathfinder Lands Sojourner",
+    "year": 1997,
+    "category": "science",
+    "description": "A cushioned landing delivered a small wheeled rover that drove across the red planet and beamed images home.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/mars-pathfinder-sojourner_n8fl57?_a=BAMAMikS0",
+    "color": "#523424",
+    "text_color": "light"
+  },
+  {
+    "name": "huygens-titan-landing",
+    "friendly_name": "Huygens Lands on Titan",
+    "year": 2005,
+    "category": "science",
+    "description": "A European probe parachuted through orange haze to the surface of Saturn's largest moon, the farthest landing yet.",
+    "difficulty": "easy",
+    "regions": [
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/huygens-titan-landing_0lynbd?_a=BAMAMikS0",
+    "color": "#4f3118",
+    "text_color": "light"
+  },
+  {
+    "name": "phoenix-mars-landing",
+    "friendly_name": "Phoenix Lands in Martian Arctic",
+    "year": 2008,
+    "category": "science",
+    "description": "A NASA lander dug into the polar soil of Mars and confirmed that water ice lies just beneath the surface.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/phoenix-mars-landing_291mc4?_a=BAMAMikS0",
+    "color": "#281f18",
+    "text_color": "light"
+  },
+  {
+    "name": "hayabusa-asteroid-sample-return",
+    "friendly_name": "Hayabusa Returns Asteroid Dust",
+    "year": 2010,
+    "category": "science",
+    "description": "A Japanese capsule came back to Earth with grains from an asteroid, the first sample returned from such a body.",
+    "difficulty": "easy",
+    "regions": [
+      "Australia",
+      "Japan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hayabusa-asteroid-sample-return_ef2vwf?_a=BAMAMikS0",
+    "color": "#1e2225",
+    "text_color": "light"
+  },
+  {
+    "name": "philae-comet-landing",
+    "friendly_name": "Philae Lands on a Comet",
+    "year": 2014,
+    "category": "science",
+    "description": "A small European lander bounced down onto a comet speeding through space, the first touchdown on such a body.",
+    "difficulty": "easy",
+    "regions": [
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/philae-comet-landing_0o3xwm?_a=BAMAMikS0",
+    "color": "#21211f",
+    "text_color": "light"
+  },
+  {
+    "name": "juno-jupiter-orbit",
+    "friendly_name": "Juno Enters Orbit Around Jupiter",
+    "year": 2016,
+    "category": "science",
+    "description": "A solar-powered NASA probe slipped into a looping polar orbit to study the giant planet's interior and storms.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/juno-jupiter-orbit_dsv9x4?_a=BAMAMikS0",
+    "color": "#1e2223",
+    "text_color": "light"
+  },
+  {
+    "name": "chandrayaan-3-moon-landing",
+    "friendly_name": "Chandrayaan-3 Lands on the Moon",
+    "year": 2023,
+    "category": "science",
+    "description": "An Indian lander and rover touched down near the Moon's southern pole, making India the fourth nation to land there.",
+    "difficulty": "easy",
+    "regions": [
+      "India"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/chandrayaan-3-moon-landing_zt7r4m?_a=BAMAMikS0",
+    "color": "#21211f",
+    "text_color": "light"
+  },
+  {
+    "name": "odysseus-private-moon-landing",
+    "friendly_name": "Odysseus Makes Private Moon Landing",
+    "year": 2024,
+    "category": "science",
+    "description": "A commercial lander built by a private company touched down near the lunar south pole, tipping onto its side.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/odysseus-private-moon-landing_vwawbo?_a=BAMAMikS0",
+    "color": "#21211f",
+    "text_color": "light"
   }
 ]

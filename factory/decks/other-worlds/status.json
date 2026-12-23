@@ -1,0 +1,164 @@
+{
+  "deck": "other-worlds",
+  "name": "Other Worlds",
+  "stage": "pr-open",
+  "created_at": "2026-12-20T23:17:43.425Z",
+  "updated_at": "2026-12-21T08:09:05.501Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-20T23:17:43.425Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-21T02:10:58.750Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-21T07:07:12.444Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-21T08:07:02.039Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-21T08:09:05.501Z"
+    }
+  ],
+  "slugs": {
+    "luna-2-hits-moon": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "309231665e9e0780cab592f39ac25952ec6523d3c9d963e12f9cdbfa795d0803",
+      "updated_at": "2026-12-21T03:07:45.403Z"
+    },
+    "mariner-2-venus-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6d77c73a06fdf1c70b922516caabf558779b5721c355431b4e7247dc26c17e28",
+      "updated_at": "2026-12-21T03:07:45.436Z"
+    },
+    "mariner-4-mars-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e7e14cff7eef6f86b53156865554d935696de8a2523da9e274a217ab3ed440be",
+      "updated_at": "2026-12-21T03:07:45.466Z"
+    },
+    "apollo-8-moon-orbit": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "96bb2acf17fa4cfde46098ff2ddaa5a97da255ecff34f07c8e206804b91b0a83",
+      "updated_at": "2026-12-21T03:07:45.498Z"
+    },
+    "mariner-9-mars-orbit": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "2c4b70cca11808d6889b83d158d0e6d51236bd0cdb8a7bf9f98b0408ca2a3e8d",
+      "updated_at": "2026-12-21T03:07:45.529Z"
+    },
+    "pioneer-10-jupiter-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "964fe76dd3303cad689f1e43c0513aa28b96977900a8745c891390a794f67a4e",
+      "updated_at": "2026-12-21T03:07:45.560Z"
+    },
+    "voyager-1-jupiter-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3fa3a91500ebfaea739883395e8487b942f3f5dde71aa354e906b512b53dda0e",
+      "updated_at": "2026-12-21T03:07:45.590Z"
+    },
+    "voyager-1-saturn-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "afed08c35731e7fffe2a6101cf49d3225522f0a692cf35e9a1e6e0dccdfa95fe",
+      "updated_at": "2026-12-21T03:07:45.624Z"
+    },
+    "voyager-2-uranus-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "aae4b02eec67bc7facf18c1076dbd7edf4a8328308a3e01c77fc5706ab78c125",
+      "updated_at": "2026-12-21T03:07:45.656Z"
+    },
+    "galileo-gaspra-flyby": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3a49aad92c8f2163d81f4d9bc21cc9a39d1cd9639f20bb9ec3a72c90c23c76e7",
+      "updated_at": "2026-12-21T03:07:45.688Z"
+    },
+    "galileo-jupiter-arrival": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c2b13d88200224ab8d6788476875fcb87336a2e2cb12900abd6d1178bc5be6a6",
+      "updated_at": "2026-12-21T05:06:51.830Z"
+    },
+    "mars-pathfinder-sojourner": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "539bcbf8c26966f72b01ccca92d1178226bd0bd6027d4d4cf855fc7c8f42b18e",
+      "updated_at": "2026-12-21T05:06:51.861Z"
+    },
+    "huygens-titan-landing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8d81fbd5c3fe74570cbb8b86b52f615ab8f70078c09223a49c93cbb9d01af2f4",
+      "updated_at": "2026-12-21T07:07:12.248Z"
+    },
+    "phoenix-mars-landing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "aa97b9914e7f892b04cfbf7f5be3c7fe688fa37fcacc2201caa96a603225f82c",
+      "updated_at": "2026-12-21T07:07:12.282Z"
+    },
+    "hayabusa-asteroid-sample-return": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f1ac21cf29fe60c785cb4e77ef0ecf05cc0bc87cec8de14a633d1336edd3bb2c",
+      "updated_at": "2026-12-21T07:07:12.315Z"
+    },
+    "philae-comet-landing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c9a0655e07b4db313d4bc3c117370e54fd90547cb13ac3c6ef5b3c544f6f15a0",
+      "updated_at": "2026-12-21T07:07:12.346Z"
+    },
+    "juno-jupiter-orbit": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8dd660e79d8a636e692c4baa73bab8565a5962e93d4ef97ff13abb097eb6d184",
+      "updated_at": "2026-12-21T07:07:12.378Z"
+    },
+    "chandrayaan-3-moon-landing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a466c869858013a9d4ecba6bcbdbf6a94240a4b25c0108cf1ba577dfde9eb9a5",
+      "updated_at": "2026-12-21T07:07:12.410Z"
+    },
+    "odysseus-private-moon-landing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "983f78dd546931411cfda43b669885afe721d123f708d46b943cf52201ca040d",
+      "updated_at": "2026-12-21T07:07:12.444Z"
+    }
+  }
+}
