@@ -1,0 +1,15 @@
+{
+  "slug": "brother-can-you-spare-a-dime",
+  "description": "A painted scene of a man in a worn fedora and dark overcoat, snow falling, holding one hand out palm-up in a pleading gesture with a sad expression. Behind him, a row of men in flat caps and long coats stands in a snowy brick alley with fire escapes and an elevated iron structure. No visible text, and the painting fills the frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -27380,5 +27380,449 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "rule-britannia-first-performed",
+    "friendly_name": "Rule, Britannia! First Performed",
+    "year": 1740,
+    "category": "art",
+    "description": "A patriotic ode about British command of the seas was sung in a masque at a royal garden party.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/rule-britannia-first-performed_21qa0o?_a=BAMAMikS0",
+    "color": "#26201a",
+    "text_color": "light"
+  },
+  {
+    "name": "god-save-the-king-first-performed",
+    "friendly_name": "God Save the King First Performed",
+    "year": 1745,
+    "category": "art",
+    "description": "A loyal song was sung on a London stage in a time of rebellion and became Britain's national anthem.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/god-save-the-king-first-performed_cb7tm6?_a=BAMAMikS0",
+    "color": "#49311e",
+    "text_color": "light"
+  },
+  {
+    "name": "la-marseillaise-composed",
+    "friendly_name": "La Marseillaise Is Composed",
+    "year": 1792,
+    "category": "art",
+    "description": "An army officer wrote a rousing war song for troops in Strasbourg, and volunteers carried it to Paris.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/la-marseillaise-composed_idzqjn?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "star-spangled-banner-written",
+    "friendly_name": "The Star-Spangled Banner Written",
+    "year": 1814,
+    "category": "art",
+    "description": "A lawyer watching the night bombardment of a Baltimore fort wrote a poem later set to a popular tune.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/star-spangled-banner-written_8naben?_a=BAMAMikS0",
+    "color": "#755340",
+    "text_color": "light"
+  },
+  {
+    "name": "il-canto-degli-italiani-written",
+    "friendly_name": "Il Canto degli Italiani Written",
+    "year": 1847,
+    "category": "art",
+    "description": "A young poet-patriot wrote verses on the eve of an uprising; a composer set them, creating Italy's national hymn.",
+    "difficulty": "medium",
+    "regions": [
+      "Italy"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/il-canto-degli-italiani-written_uz2ttc?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-hymn-republic-written",
+    "friendly_name": "Battle Hymn of the Republic Written",
+    "year": 1861,
+    "category": "art",
+    "description": "A poet wrote new words to a marching tune after visiting army camps near the capital, giving the Union its hymn.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-hymn-republic-written_8tdlp7?_a=BAMAMikS0",
+    "color": "#23211f",
+    "text_color": "light"
+  },
+  {
+    "name": "internationale-set-to-music",
+    "friendly_name": "The Internationale Is Set to Music",
+    "year": 1888,
+    "category": "art",
+    "description": "A Lille worker composed the melody for a revolutionary poem, creating a worldwide anthem of socialist movements.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/internationale-set-to-music_fnddpi?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "nkosi-sikelel-iafrika-composed",
+    "friendly_name": "Nkosi Sikelel' iAfrika Composed",
+    "year": 1897,
+    "category": "art",
+    "description": "A mission-school teacher wrote a hymn asking God to bless Africa, later a rallying song against white minority rule.",
+    "difficulty": "medium",
+    "regions": [
+      "South Africa"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/nkosi-sikelel-iafrika-composed_rkcx1t?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "lift-every-voice-and-sing-performed",
+    "friendly_name": "Lift Every Voice and Sing Performed",
+    "year": 1900,
+    "category": "art",
+    "description": "Schoolchildren in Jacksonville sang a hymn of Black pride and perseverance, later called the Black national anthem.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/lift-every-voice-and-sing-performed_h5sl1k?_a=BAMAMikS0",
+    "color": "#442e1e",
+    "text_color": "light"
+  },
+  {
+    "name": "jana-gana-mana-first-sung",
+    "friendly_name": "Jana Gana Mana First Sung",
+    "year": 1911,
+    "category": "art",
+    "description": "A Nobel-winning poet's hymn was sung at a political congress in Calcutta and later became a nation's anthem.",
+    "difficulty": "medium",
+    "regions": [
+      "India"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/jana-gana-mana-first-sung_z07f7o?_a=BAMAMikS0",
+    "color": "#2a1f14",
+    "text_color": "light"
+  },
+  {
+    "name": "jerusalem-hymn-first-performed",
+    "friendly_name": "Jerusalem Is First Performed",
+    "year": 1916,
+    "category": "art",
+    "description": "A composer set a visionary poem to music for a campaign rally; the hymn became an anthem of votes for women.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/jerusalem-hymn-first-performed_bybaaw?_a=BAMAMikS0",
+    "color": "#2a1e16",
+    "text_color": "light"
+  },
+  {
+    "name": "brother-can-you-spare-a-dime",
+    "friendly_name": "Brother, Can You Spare a Dime?",
+    "year": 1932,
+    "category": "art",
+    "description": "A song voiced by a once-proud working man turned beggar became the anthem of a global economic collapse.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/brother-can-you-spare-a-dime_7bavu3?_a=BAMAMikS0",
+    "color": "#21211f",
+    "text_color": "light"
+  },
+  {
+    "name": "holiday-records-strange-fruit",
+    "friendly_name": "Holiday Records Strange Fruit",
+    "year": 1939,
+    "category": "art",
+    "description": "A jazz singer recorded a haunting protest song about lynching in the American South despite fear of backlash.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/holiday-records-strange-fruit_097h59?_a=BAMAMikS0",
+    "color": "#23211b",
+    "text_color": "light"
+  },
+  {
+    "name": "this-land-is-your-land-written",
+    "friendly_name": "This Land Is Your Land Written",
+    "year": 1940,
+    "category": "art",
+    "description": "A folk singer wrote a reply to a patriotic hymn, celebrating shared ownership of the country after weary travels.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/this-land-is-your-land-written_k7ahwt?_a=BAMAMikS0",
+    "color": "#252018",
+    "text_color": "light"
+  },
+  {
+    "name": "chant-des-partisans-composed",
+    "friendly_name": "Chant des Partisans Composed",
+    "year": 1943,
+    "category": "art",
+    "description": "A haunting marching song written in exile in London became the anthem of the French Resistance.",
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/chant-des-partisans-composed_0dluul?_a=BAMAMikS0",
+    "color": "#242119",
+    "text_color": "light"
+  },
+  {
+    "name": "blowin-in-the-wind-released",
+    "friendly_name": "Blowin' in the Wind Released",
+    "year": 1963,
+    "category": "art",
+    "description": "A young folk singer's questions about peace and freedom became an anthem of the civil rights and anti-war movements.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/blowin-in-the-wind-released_fbbqgg?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "give-peace-a-chance-recorded",
+    "friendly_name": "Give Peace a Chance Recorded in Bed",
+    "year": 1969,
+    "category": "art",
+    "description": "A former Beatle recorded a simple chant during a hotel-room protest, soon sung by crowds against a war.",
+    "difficulty": "easy",
+    "regions": [
+      "Canada"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/give-peace-a-chance-recorded_p6djt5?_a=BAMAMikS0",
+    "color": "#252018",
+    "text_color": "light"
+  },
+  {
+    "name": "imagine-released",
+    "friendly_name": "Imagine Released",
+    "year": 1971,
+    "category": "art",
+    "description": "A former Beatle's gentle piano ballad asked listeners to picture a world without borders, possessions or religion.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/imagine-released_h1tibe?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "el-pueblo-unido-composed",
+    "friendly_name": "El Pueblo Unido Jamas Sera Vencido",
+    "year": 1973,
+    "category": "art",
+    "description": "A Chilean group's rallying song for a left-wing coalition became a worldwide protest chant of solidarity.",
+    "difficulty": "medium",
+    "regions": [
+      "Chile"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/el-pueblo-unido-composed_s4764o?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "biko-peter-gabriel-released",
+    "friendly_name": "Biko Released by Peter Gabriel",
+    "year": 1980,
+    "category": "art",
+    "description": "A rock singer's mournful song about an anti-apartheid activist who died in police custody ends with a funeral chant.",
+    "difficulty": "easy",
+    "regions": [
+      "South Africa",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/biko-peter-gabriel-released_dsb0g9?_a=BAMAMikS0",
+    "color": "#25211a",
+    "text_color": "light"
+  },
+  {
+    "name": "do-they-know-its-christmas",
+    "friendly_name": "Do They Know It's Christmas?",
+    "year": 1984,
+    "category": "art",
+    "description": "A supergroup of British and Irish pop stars recorded a charity single to raise money for famine victims.",
+    "difficulty": "easy",
+    "regions": [
+      "Ethiopia",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/do-they-know-its-christmas_b96vj6?_a=BAMAMikS0",
+    "color": "#25201a",
+    "text_color": "light"
+  },
+  {
+    "name": "we-are-the-world-recorded",
+    "friendly_name": "We Are the World Recorded",
+    "year": 1985,
+    "category": "art",
+    "description": "Dozens of American stars gathered in one night after an awards ceremony to record a charity single for famine relief.",
+    "difficulty": "easy",
+    "regions": [
+      "Ethiopia",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/we-are-the-world-recorded_zu5nc8?_a=BAMAMikS0",
+    "color": "#382617",
+    "text_color": "light"
+  },
+  {
+    "name": "wind-of-change-scorpions",
+    "friendly_name": "Wind of Change Written",
+    "year": 1990,
+    "category": "art",
+    "description": "A German rock band wrote a ballad inspired by a walk through a Moscow park, a soundtrack for a reuniting continent.",
+    "difficulty": "easy",
+    "regions": [
+      "Germany",
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/wind-of-change-scorpions_3wxibg?_a=BAMAMikS0",
+    "color": "#23211e",
+    "text_color": "light"
+  },
+  {
+    "name": "zombie-cranberries-released",
+    "friendly_name": "Zombie Released by The Cranberries",
+    "year": 1994,
+    "category": "art",
+    "description": "An Irish band's furious song, written after children were killed by a bomb in a Cheshire town, condemned the Troubles.",
+    "difficulty": "easy",
+    "regions": [
+      "Ireland",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/zombie-cranberries-released_q5nmpg?_a=BAMAMikS0",
+    "color": "#23211d",
+    "text_color": "light"
+  },
+  {
+    "name": "candle-in-the-wind-1997",
+    "friendly_name": "Candle in the Wind Is Reworked",
+    "year": 1997,
+    "category": "art",
+    "description": "A pop star rewrote his old song as a farewell to a beloved princess; record sales raised money for her charities.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/candle-in-the-wind-1997_9vojy1?_a=BAMAMikS0",
+    "color": "#4e3d26",
+    "text_color": "light"
+  },
+  {
+    "name": "where-is-the-love-released",
+    "friendly_name": "Where Is the Love? Released",
+    "year": 2003,
+    "category": "art",
+    "description": "A hip-hop group joined a pop singer for a plea against war, racism and intolerance as a new global conflict began.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/where-is-the-love-released_i4ltv2?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "wavin-flag-charity-remake",
+    "friendly_name": "Wavin' Flag Charity Remake Released",
+    "year": 2010,
+    "category": "art",
+    "description": "A coalition of Canadian artists remade a Somali-Canadian rapper's hit to raise money for earthquake victims.",
+    "difficulty": "medium",
+    "regions": [
+      "Canada",
+      "Haiti"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/wavin-flag-charity-remake_nvplcl?_a=BAMAMikS0",
+    "color": "#26201b",
+    "text_color": "light"
+  },
+  {
+    "name": "alright-kendrick-lamar-released",
+    "friendly_name": "Alright by Kendrick Lamar Released",
+    "year": 2015,
+    "category": "art",
+    "description": "A rapper's hopeful chorus became the chant of protesters marching against police violence across the country.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/alright-kendrick-lamar-released_lc4vhb?_a=BAMAMikS0",
+    "color": "#25201b",
+    "text_color": "light"
+  },
+  {
+    "name": "this-is-america-released",
+    "friendly_name": "This Is America Released",
+    "year": 2018,
+    "category": "art",
+    "description": "A rapper's video, with sudden bursts of violence behind dancing, delivered a stark comment on race and guns.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/this-is-america-released_b1ni85?_a=BAMAMikS0",
+    "color": "#252118",
+    "text_color": "light"
   }
 ]

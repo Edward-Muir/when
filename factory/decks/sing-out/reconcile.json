@@ -1,0 +1,227 @@
+{
+ "beats": [
+  {
+   "beat": 0,
+   "decision": "new",
+   "slug": "rule-britannia-first-performed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 1,
+   "decision": "new",
+   "slug": "god-save-the-king-first-performed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 2,
+   "decision": "new",
+   "slug": "la-marseillaise-composed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 3,
+   "decision": "new",
+   "slug": "star-spangled-banner-written",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 4,
+   "decision": "reuse",
+   "slug": "beethoven-ninth",
+   "why": "Same event: the Ninth Symphony premiere containing the Ode to Joy, 1824"
+  },
+  {
+   "beat": 5,
+   "decision": "cut",
+   "slug": "",
+   "why": "Fame 2; 1840s held three anthems, thinned for crowding"
+  },
+  {
+   "beat": 6,
+   "decision": "cut",
+   "slug": "",
+   "why": "Fame 2; 1840s crowding"
+  },
+  {
+   "beat": 7,
+   "decision": "new",
+   "slug": "il-canto-degli-italiani-written",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 8,
+   "decision": "new",
+   "slug": "battle-hymn-republic-written",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 9,
+   "decision": "new",
+   "slug": "internationale-set-to-music",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 10,
+   "decision": "cut",
+   "slug": "",
+   "why": "Fame 2; adjacent to Internationale, 1888-89 crowding"
+  },
+  {
+   "beat": 11,
+   "decision": "new",
+   "slug": "nkosi-sikelel-iafrika-composed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 12,
+   "decision": "new",
+   "slug": "lift-every-voice-and-sing-performed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 13,
+   "decision": "new",
+   "slug": "jana-gana-mana-first-sung",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 14,
+   "decision": "cut",
+   "slug": "",
+   "why": "Fame 2; near Jerusalem and Jana Gana Mana, thinned"
+  },
+  {
+   "beat": 15,
+   "decision": "new",
+   "slug": "jerusalem-hymn-first-performed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 16,
+   "decision": "new",
+   "slug": "brother-can-you-spare-a-dime",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 17,
+   "decision": "new",
+   "slug": "holiday-records-strange-fruit",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 18,
+   "decision": "new",
+   "slug": "this-land-is-your-land-written",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 19,
+   "decision": "new",
+   "slug": "chant-des-partisans-composed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 20,
+   "decision": "cut",
+   "slug": "",
+   "why": "Fame 2; weakest fame in the mid-century stretch"
+  },
+  {
+   "beat": 21,
+   "decision": "new",
+   "slug": "blowin-in-the-wind-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 22,
+   "decision": "new",
+   "slug": "give-peace-a-chance-recorded",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 23,
+   "decision": "new",
+   "slug": "imagine-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 24,
+   "decision": "new",
+   "slug": "el-pueblo-unido-composed",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 25,
+   "decision": "new",
+   "slug": "biko-peter-gabriel-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 26,
+   "decision": "new",
+   "slug": "do-they-know-its-christmas",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 27,
+   "decision": "new",
+   "slug": "we-are-the-world-recorded",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 28,
+   "decision": "new",
+   "slug": "wind-of-change-scorpions",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 29,
+   "decision": "new",
+   "slug": "zombie-cranberries-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 30,
+   "decision": "new",
+   "slug": "candle-in-the-wind-1997",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 31,
+   "decision": "new",
+   "slug": "where-is-the-love-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 32,
+   "decision": "new",
+   "slug": "wavin-flag-charity-remake",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 33,
+   "decision": "new",
+   "slug": "alright-kendrick-lamar-released",
+   "why": "No catalogue card for this song"
+  },
+  {
+   "beat": 34,
+   "decision": "new",
+   "slug": "this-is-america-released",
+   "why": "No catalogue card for this song"
+  }
+ ],
+ "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 5/8               (advisory, 6+ is spread)\n  PASS  band 0 9               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1932-1940 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (crowd-roars) (want 4 or fewer with any one theme)",
+ "overlap": "Overlap against 106 earlier themes:\n        1  crowd-roars            beethoven-ninth\n        1  great-composers        beethoven-ninth",
+ "footholds": [
+  "god-save-the-king-first-performed",
+  "la-marseillaise-composed",
+  "star-spangled-banner-written",
+  "beethoven-ninth",
+  "battle-hymn-republic-written",
+  "internationale-set-to-music",
+  "holiday-records-strange-fruit",
+  "this-land-is-your-land-written",
+  "candle-in-the-wind-1997"
+ ]
+}

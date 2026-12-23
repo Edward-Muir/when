@@ -1,0 +1,234 @@
+{
+  "deck": "sing-out",
+  "name": "Sing Out!",
+  "stage": "pr-open",
+  "created_at": "2026-12-18T23:01:55.005Z",
+  "updated_at": "2026-12-20T22:09:01.399Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-18T23:01:55.005Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-18T23:06:29.345Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-20T21:05:25.660Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-20T22:06:59.534Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-20T22:09:01.399Z"
+    }
+  ],
+  "slugs": {
+    "rule-britannia-first-performed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "aafdbf5b5097c53742b7be493aad359b5536f9889532e1c7ef69eb0f0a2dd824",
+      "updated_at": "2026-12-19T06:20:46.153Z"
+    },
+    "god-save-the-king-first-performed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "90dcb5a366e1382ec52d2f123ab8fd798542d67481eb49c99f75af1888a83e86",
+      "updated_at": "2026-12-19T06:20:46.185Z"
+    },
+    "la-marseillaise-composed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a904efc5052703785ebdc58391bc0a1ddc6f259b0c733ea0e9ad51efabd6fe4b",
+      "updated_at": "2026-12-19T06:20:46.218Z"
+    },
+    "star-spangled-banner-written": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fe1d1b9458f2d48018db4b0d59d680ee70c76c0b70ae540bc932ddc49f9154b9",
+      "updated_at": "2026-12-19T06:20:46.251Z"
+    },
+    "il-canto-degli-italiani-written": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "62c34577db21211b88c47389e545ff88bf34badc64927459f03361767edfef40",
+      "updated_at": "2026-12-19T06:20:46.284Z"
+    },
+    "battle-hymn-republic-written": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "78dd5077be06cc556a4fe8ed5ca8fa968d26f3d7c903355c2edbf3dbd8cb9f31",
+      "updated_at": "2026-12-19T06:20:46.315Z"
+    },
+    "internationale-set-to-music": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4d63239c7d56d441a1c0b561b9a4195be16baad79fb927e1d0f70205833c7ce8",
+      "updated_at": "2026-12-19T06:20:46.347Z"
+    },
+    "nkosi-sikelel-iafrika-composed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0b679a24f01fb8afeaf20d87bcf9d09d623d6ff144311d055878196e0851fb1e",
+      "updated_at": "2026-12-19T06:20:46.378Z"
+    },
+    "lift-every-voice-and-sing-performed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "40b046d429bac40d97d2af26b99697479b007f23e9b2e2e8191af4985bab6dcb",
+      "updated_at": "2026-12-20T17:27:11.788Z"
+    },
+    "jana-gana-mana-first-sung": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ec3951ec2066c3418095d4818b8912d22e5a582cb3e31e4ad73fe933ffd3bd0a",
+      "updated_at": "2026-12-20T17:27:11.819Z"
+    },
+    "jerusalem-hymn-first-performed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "eeddecb5271f5fbf76614496e7aa48b8ba8ef59a5b64ccd58faae3f31ebf296f",
+      "updated_at": "2026-12-20T19:07:38.008Z"
+    },
+    "brother-can-you-spare-a-dime": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5d8a10d3ebfc1929687dc87b0a19084c9fde8f60c6c84a0c0960b8498e979d66",
+      "updated_at": "2026-12-20T19:07:38.039Z"
+    },
+    "holiday-records-strange-fruit": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f436fb465a318fe7df7ab507b7bdce6ca8774b5ca53b6af009bd98fda114d18f",
+      "updated_at": "2026-12-20T19:07:38.070Z"
+    },
+    "this-land-is-your-land-written": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1efb1964fd30432f57bc23ef015abe602cbd9bb7e3e38d715d98a277ea4b000a",
+      "updated_at": "2026-12-20T19:07:38.100Z"
+    },
+    "chant-des-partisans-composed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d51947d276a6ae6c5b8515e22c18d0613c660f7843606e8c14ec92887f78bfad",
+      "updated_at": "2026-12-20T19:07:38.131Z"
+    },
+    "blowin-in-the-wind-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ba29e4693d7b154d9889b865ae89b06e63b9f68b1e7b2c6aa0f39ff54e484e1a",
+      "updated_at": "2026-12-20T19:07:38.161Z"
+    },
+    "give-peace-a-chance-recorded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "232353f52cfb26b31336583cad200d72b1e699ed6daef101fabacbdeb61923f9",
+      "updated_at": "2026-12-20T19:07:38.191Z"
+    },
+    "imagine-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cb06f459ea24f7719e956a8c24c861a98dbcad52bf99f0f1dde89866724ad488",
+      "updated_at": "2026-12-20T19:07:38.221Z"
+    },
+    "el-pueblo-unido-composed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1c42f7ec443c9e0ace0a7ed4147530205a39be106e41272a1c4556aefbc95847",
+      "updated_at": "2026-12-20T19:07:38.251Z"
+    },
+    "biko-peter-gabriel-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c03fc32f29ecf8ced0b184f11c29fd934ca645ca70c03eb734ece128006e524f",
+      "updated_at": "2026-12-20T19:07:38.282Z"
+    },
+    "do-they-know-its-christmas": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "246c7a0090f24ad5363182f7c85f516ddd203bd3fb00ef8187ade09eb7bb1353",
+      "updated_at": "2026-12-20T21:05:25.418Z"
+    },
+    "we-are-the-world-recorded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "da0d849777a5073a91c804aa782b8c878e5bfacd431a04c050e21b65201f806e",
+      "updated_at": "2026-12-20T21:05:25.449Z"
+    },
+    "wind-of-change-scorpions": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fa581c0349a857652ab00776f8dc44b94c3a8ae340e060e55d70ddd553fe3f9b",
+      "updated_at": "2026-12-20T21:05:25.479Z"
+    },
+    "zombie-cranberries-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5bdf2cd8c3be37b6bc1eaafca310b9e5b547cf42d3b9524f2824747e18a7838d",
+      "updated_at": "2026-12-20T21:05:25.509Z"
+    },
+    "candle-in-the-wind-1997": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "95403d6f9cab2d2e63c3541eee028c8d1c030a89512eef84dda594e3ed76e3e5",
+      "updated_at": "2026-12-20T21:05:25.539Z"
+    },
+    "where-is-the-love-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cffad05ac0356f57b22a13fac220e2852019124ddc97549cdc64d88496d9bb22",
+      "updated_at": "2026-12-20T21:05:25.569Z"
+    },
+    "wavin-flag-charity-remake": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "03dc85b7b49fae0e43298c82b489fced53189620050a6cb8afde07524684d655",
+      "updated_at": "2026-12-20T21:05:25.599Z"
+    },
+    "alright-kendrick-lamar-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8aa6db0d38b9a96c6afa69080da5fced7da9ec5c4ddf3ddd752486ec010f7acc",
+      "updated_at": "2026-12-20T21:05:25.630Z"
+    },
+    "this-is-america-released": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "625017a9e68ecec9acd09d9881456eff438540fd756ed2b2494fbb691eb6f62c",
+      "updated_at": "2026-12-20T21:05:25.660Z"
+    }
+  }
+}
