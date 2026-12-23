@@ -1,14 +1,14 @@
-import { HistoricalEvent, WhenGameState } from '../types';
-import { getDailyTheme, getThemeDisplayName } from './dailyTheme';
+import { WhenGameState } from '../types';
 import { getDailyPuzzleNumber, getLocalDateString } from './puzzleDate';
-import { shuffleArraySeeded } from './gameLogic';
-import { renderShareFile, ShareCardSpec } from './shareImage';
 
 /**
  * The game's name carries its question mark — the home-screen H1, the manifest, the page
- * title and the OG tags all say "When?". The share text and the story card must match.
+ * title and the OG tags all say "When?". The share text must match.
  */
 const BRAND = 'When?';
+
+/** The share sheet's title. Some targets use it as a subject line; the link is never in it. */
+const SHARE_TITLE = 'When? - The Timeline Game';
 
 /**
  * What a recipient is being asked, on any share that reports a result.
@@ -40,8 +40,7 @@ const CHALLENGE_PROMISE = 'Same cards, same order.';
  * Every separator in a share string.
  *
  * Explicitly not an em dash — that is a standing instruction, and a test enforces it rather
- * than trusting this to stay applied. The middle dot is what the app and the card already
- * use ("DAILY #49 · EVERYTHING", "When? · 2 players").
+ * than trusting this to stay applied. The middle dot is what the app already uses.
  */
 const SEP = ' · ';
 
@@ -49,13 +48,11 @@ const SEP = ' · ';
 export const CHALLENGE_URL = 'https://www.play-when.com/challenge';
 
 /**
- * Bare domains for the share *text*. Every major target (WhatsApp, iMessage, Signal,
- * Instagram, Slack, X) linkifies these, and they read far better than a full origin in
- * a three-line message. The `https://` forms above are still used where the string is a
- * link rather than prose.
+ * Links in the share text carry their scheme. Most targets linkify a bare `play-when.com`,
+ * but not all of them do (Discord is one), and a link nobody can tap defeats the share.
  */
-const DISPLAY_URL = 'play-when.com';
-const DISPLAY_DAILY_URL = 'play-when.com/daily';
+const SITE_URL = 'https://play-when.com';
+const DAILY_URL = `${SITE_URL}/daily`;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -103,38 +100,6 @@ function composeShareText(headline: string, lines: string[], url: string): strin
   return body ? `${headline}\n${body}\n\n${url}` : `${headline}\n\n${url}`;
 }
 
-/**
- * The two forms every share needs.
- *
- * The card and the caption split the job: the image is the receipt (date, score, rank and
- * URL are burned into it), the caption is identity plus the link. Repeating the receipt in
- * the caption would do no work at all.
- *
- * That split only holds while the image actually travels. `shareContent`'s lower tiers
- * fall back to text alone and then to the clipboard, and on those paths a stats-free
- * caption would send a bare invite with the player's result missing entirely — so
- * `textOnly` keeps the stat line. Callers hand both to `shareContent`, which picks.
- */
-export interface ShareMessage {
-  /** Caption for when the story card travels alongside it. Carries no stats. */
-  withCard: string;
-  /** Used when there is no card, so the stat line has to survive in the text. */
-  textOnly: string;
-}
-
-/**
- * `Daily #49 · Everything` — the card's line under the wordmark.
- *
- * This printed the date until 2026-08. A shared image is a forwardable object, so "Aug 15"
- * went stale overnight and duplicated the timestamp the chat app already stamps on the
- * bubble. `getDailyPuzzleNumber` explains why a number is the better identifier; the
- * numberless form is the fallback if the date is unparseable.
- */
-function dailyEyebrow(date: string, theme: string): string {
-  const puzzleNumber = getDailyPuzzleNumber(date);
-  return puzzleNumber ? `Daily #${puzzleNumber} · ${theme}` : `Daily · ${theme}`;
-}
-
 /** `When? #49 · Can you make a longer timeline?`, or the numberless form for a junk date. */
 function dailyHeadline(date: string): string {
   const puzzleNumber = getDailyPuzzleNumber(date);
@@ -148,7 +113,7 @@ export interface DailyShareFacts {
 }
 
 /** The daily message, shared by the game-over screen and the home screen's result card. */
-export function generateDailyShareText(facts: DailyShareFacts): ShareMessage {
+export function generateDailyShareText(facts: DailyShareFacts): string {
   const { date, correctCount, leaderboardRank } = facts;
   // +1 for the seed card the timeline starts with, matching the on-screen count.
   const timelineLength = correctCount + 1;
@@ -160,10 +125,7 @@ export function generateDailyShareText(facts: DailyShareFacts): ShareMessage {
     .filter(Boolean)
     .join(SEP);
 
-  return {
-    withCard: composeShareText(headline, [], DISPLAY_DAILY_URL),
-    textOnly: composeShareText(headline, [stats], DISPLAY_DAILY_URL),
-  };
+  return composeShareText(headline, [stats], DAILY_URL);
 }
 
 /**
@@ -174,7 +136,7 @@ export function generateDailyShareText(facts: DailyShareFacts): ShareMessage {
  * name never surfaces, and a mode word would imply a choice of rule-sets the game does not
  * offer. Do not add one here.
  */
-export function generateShareText(state: WhenGameState): ShareMessage {
+export function generateShareText(state: WhenGameState): string {
   const { gameMode, placementHistory, lastConfig, players, winners, roundNumber } = state;
   const playerCount = players.length;
   const correctCount = placementHistory.filter((p) => p).length;
@@ -185,9 +147,8 @@ export function generateShareText(state: WhenGameState): ShareMessage {
   }
 
   const challengeCode = lastConfig?.challengeCode;
-  const url = challengeCode ? `${DISPLAY_URL}/challenge/${challengeCode}` : DISPLAY_URL;
-  // A challenge link replays the identical deck, which is the whole reason to follow it —
-  // a plain fact about the link, so it rides along even on the stats-free caption.
+  const url = challengeCode ? `${SITE_URL}/challenge/${challengeCode}` : SITE_URL;
+  // A challenge link replays the identical deck, which is the whole reason to follow it.
   const promise = challengeCode ? CHALLENGE_PROMISE : '';
 
   if (playerCount > 1) {
@@ -198,87 +159,43 @@ export function generateShareText(state: WhenGameState): ShareMessage {
     const stats = [winnerNames ? `${winnerNames} wins` : 'No winner', `${roundNumber} rounds`].join(
       SEP
     );
-    return {
-      withCard: composeShareText(headline, [promise], url),
-      textOnly: composeShareText(headline, [stats, promise], url),
-    };
+    return composeShareText(headline, [stats, promise], url);
   }
 
   const headline = [BRAND, SCORE_CTA].join(SEP);
-  return {
-    withCard: composeShareText(headline, [promise], url),
-    textOnly: composeShareText(headline, [`Timeline of ${correctCount}`, promise], url),
-  };
+  return composeShareText(headline, [`Timeline of ${correctCount}`, promise], url);
 }
 
 /**
  * Share content using the Web Share API, falling back to the clipboard.
  *
- * When a `file` is supplied it is offered first, because **Instagram only accepts image
- * and video payloads** — a text-only share never lists it as a target at all. Three tiers,
- * in order:
- *
- *  1. file + text — the full experience. Keeps the tappable link for WhatsApp/Messages.
- *  2. file alone — some image-first targets (Instagram, Snapchat, Pinterest are the
- *     reported ones) drop out of the sheet when `text`/`url` travel alongside `files`.
- *     Trying files-only next is the known workaround. The URL is burned into the image
- *     itself, so nothing is lost when the text is dropped.
- *  3. text alone, then the clipboard.
+ * **Never attach a file, and never move the link out of `text`.** iOS hands each part of the
+ * payload to the share sheet as a separate item, and the target picks which ones it keeps.
+ * With an image attached, the sheet's own Copy pasted the picture alone, so the share had no
+ * link to the game, which is the point of sharing. One string is the only payload every
+ * target delivers whole. See docs/sharing-challenges/index.md.
  *
  * Returns true if the caller should show the "copied to clipboard" toast.
  */
-export async function shareContent(
-  message: string | ShareMessage,
-  title: string,
-  file?: File | null
-): Promise<boolean> {
-  const canShareFiles =
-    !!file && typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] });
-
-  // The caption drops the stats only because the card is carrying them, so the form is
-  // chosen per tier rather than once: tiers 1-2 ship the card, tier 3 and the clipboard do
-  // not, and on those a stats-free caption would send a bare invite with the player's
-  // result missing. Tier 3 is reached both when there was never a file and when both file
-  // payloads failed, which is why this is not a single up-front decision.
-  const { withCard, textOnly } =
-    typeof message === 'string' ? { withCard: message, textOnly: message } : message;
-
-  if (canShareFiles && navigator.share) {
-    const payloads: ShareData[] = [
-      { text: withCard, files: [file as File] },
-      { files: [file as File] },
-    ];
-    for (const payload of payloads) {
-      try {
-        await navigator.share(payload);
-        return false;
-      } catch (err) {
-        // A cancel is a decision, not a failure — do not retry it as a different payload.
-        if ((err as Error).name === 'AbortError') return false;
-      }
-    }
-  }
-
+export async function shareContent(text: string, title: string): Promise<boolean> {
   if (navigator.share) {
     try {
-      await navigator.share({ title, text: textOnly });
+      await navigator.share({ title, text });
       return false; // Native share handled it, no toast needed
     } catch (err) {
-      // User cancelled or share failed, fall through to clipboard
-      if ((err as Error).name === 'AbortError') {
-        return false; // User cancelled, no toast
-      }
+      // A cancel is a decision, not a failure: no clipboard, no toast.
+      if ((err as Error).name === 'AbortError') return false;
     }
   }
 
   // Fallback: copy to clipboard
   try {
-    await navigator.clipboard.writeText(textOnly);
+    await navigator.clipboard.writeText(text);
     return true; // Show toast
   } catch (err) {
     // Final fallback for older browsers
     const textArea = document.createElement('textarea');
-    textArea.value = textOnly;
+    textArea.value = text;
     textArea.style.position = 'fixed';
     textArea.style.left = '-9999px';
     document.body.appendChild(textArea);
@@ -290,40 +207,6 @@ export async function shareContent(
 }
 
 /**
- * The unit that sits beside the big number on the card.
- *
- * Deliberately just "events" on both card types. It is the only wording true of each:
- * the daily's number counts the whole timeline *including* the pre-placed seed card, so
- * "events placed" would be one too many there, while a custom game's number really is a
- * placement count. One word sidesteps the difference and matches the share text's
- * "Timeline of N".
- */
-function scoreUnit(count: number): string {
-  return count === 1 ? 'event' : 'events';
-}
-
-/**
- * The cards a share's collage shows: the timeline, **shuffled**.
- *
- * The timeline is kept in date order, and the Daily deals everyone the same cards (so does a
- * challenge link), so drawing it as it stands would hand the day's answer to anyone who sees
- * the share before playing. The shuffle's seed is `seedKey` and nothing else, so the order
- * carries no trace of the dates, and it is the same every time: the game-over share, the
- * bottom bar's and the home screen's all draw one image. Missed cards are not on the
- * timeline, so they are not here either.
- *
- * See the header of `shareImage.ts` and docs/sharing-challenges/index.md.
- */
-export function shareTiles(timeline: HistoricalEvent[], seedKey: string): HistoricalEvent[] {
-  return shuffleArraySeeded(timeline, `share:${seedKey}`);
-}
-
-/** Build the story card, or null if the browser cannot produce one. */
-async function buildShareFile(spec: ShareCardSpec, slug: string): Promise<File | null> {
-  return renderShareFile(spec, `when-${slug}.jpg`);
-}
-
-/**
  * Share game results using Web Share API or fallback to clipboard
  * Returns true if copied to clipboard (toast should be shown)
  */
@@ -332,54 +215,27 @@ export async function shareResults(
   options: { leaderboardRank?: number } = {}
 ): Promise<boolean> {
   const { leaderboardRank } = options;
-  const { gameMode, placementHistory, lastConfig, timeline, seedEventName } = state;
-  const correctCount = placementHistory.filter((p) => p).length;
-
-  // The seed card colours the card, and is its art when nothing was placed. `timeline` is
-  // kept in year order, so the seed is not necessarily its first entry.
-  const seedEvent = timeline.find((event) => event.name === seedEventName) ?? null;
-
-  const isDaily = gameMode === 'daily';
-  const date = lastConfig?.dailySeed || getLocalDateString();
+  const { gameMode, placementHistory, lastConfig } = state;
 
   // The rank only exists once the player has submitted, and only the daily has one. Passing
-  // it here is what stops a game-over share being weaker than the home screen's: without it
-  // this path would produce a rankless card even while the popup on screen shows
-  // "#22 globally".
-  const shareText = isDaily
-    ? generateDailyShareText({ date, correctCount, leaderboardRank })
-    : generateShareText(state);
+  // it here keeps a game-over share in step with the popup's "#22 globally" and with the home
+  // screen's share.
+  const text =
+    gameMode === 'daily'
+      ? generateDailyShareText({
+          date: lastConfig?.dailySeed || getLocalDateString(),
+          correctCount: placementHistory.filter((p) => p).length,
+          leaderboardRank,
+        })
+      : generateShareText(state);
 
-  const spec: ShareCardSpec = isDaily
-    ? {
-        event: seedEvent,
-        tiles: shareTiles(timeline, date),
-        eyebrow: dailyEyebrow(date, getThemeDisplayName(getDailyTheme(date))),
-        score: String(correctCount + 1),
-        scoreLabel: scoreUnit(correctCount + 1),
-        detail: leaderboardRank ? formatRank(leaderboardRank) : undefined,
-        url: DISPLAY_DAILY_URL,
-      }
-    : {
-        // No eyebrow: a non-daily game has no mode to name (see `generateShareText`).
-        event: seedEvent,
-        tiles: shareTiles(timeline, `${seedEventName ?? ''}:${timeline.length}`),
-        score: String(correctCount),
-        scoreLabel: scoreUnit(correctCount),
-        url: lastConfig?.challengeCode
-          ? `${DISPLAY_URL}/challenge/${lastConfig.challengeCode}`
-          : DISPLAY_URL,
-      };
-
-  const file = await buildShareFile(spec, isDaily ? date : 'custom');
-  return shareContent(shareText, 'When? - The Timeline Game', file);
+  return shareContent(text, SHARE_TITLE);
 }
 
 /**
  * The Custom page's challenge invite, sent *before* a game is played.
  *
- * There is no result to report, so this has no stats form — unlike the post-game shares it
- * is the same string on every tier.
+ * There is no result to report, so it carries no stat line.
  */
 export function generateChallengeInviteText(url: string): string {
   return composeShareText([BRAND, DESCRIPTOR].join(SEP), [CHALLENGE_PROMISE], url);
@@ -390,43 +246,14 @@ export function generateChallengeInviteText(url: string): string {
  * Returns true if copied to clipboard (toast should be shown)
  */
 export async function shareApp(): Promise<boolean> {
-  const text = composeShareText([BRAND, DESCRIPTOR].join(SEP), [], DISPLAY_URL);
-  return shareContent(text, 'When? - The Timeline Game');
+  const text = composeShareText([BRAND, DESCRIPTOR].join(SEP), [], SITE_URL);
+  return shareContent(text, SHARE_TITLE);
 }
 
 /**
  * Share daily result from stored data (for a completed daily on the home screen).
- *
- * `timeline` is the day's finished timeline, from the stored board, and becomes the same
- * collage the game-over share drew. `seedEvent` is today's pre-placed card — the same one the
- * home screen previews — and is the art when there is no stored board to draw from. Returns
- * true if copied to clipboard (toast should be shown).
+ * Returns true if copied to clipboard (toast should be shown)
  */
-export async function shareDailyResult(
-  date: string,
-  theme: string,
-  correctCount: number,
-  options: {
-    leaderboardRank?: number;
-    seedEvent?: HistoricalEvent | null;
-    timeline?: HistoricalEvent[];
-  } = {}
-): Promise<boolean> {
-  const { leaderboardRank, seedEvent, timeline } = options;
-  const text = generateDailyShareText({ date, correctCount, leaderboardRank });
-
-  const file = await buildShareFile(
-    {
-      event: seedEvent,
-      tiles: timeline ? shareTiles(timeline, date) : undefined,
-      eyebrow: dailyEyebrow(date, theme),
-      score: String(correctCount + 1),
-      scoreLabel: scoreUnit(correctCount + 1),
-      detail: leaderboardRank ? formatRank(leaderboardRank) : undefined,
-      url: DISPLAY_DAILY_URL,
-    },
-    date
-  );
-
-  return shareContent(text, 'When? - The Timeline Game', file);
+export async function shareDailyResult(facts: DailyShareFacts): Promise<boolean> {
+  return shareContent(generateDailyShareText(facts), SHARE_TITLE);
 }
