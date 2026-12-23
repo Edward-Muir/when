@@ -1,0 +1,221 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "birds-of-paradise-reach-europe",
+      "why": "new event"
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "dutch-sailors-meet-the-dodo",
+      "why": "new event"
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "tulp-illustrates-man-like-ape",
+      "why": "new event"
+    },
+    {
+      "beat": 3,
+      "decision": "cut",
+      "slug": null,
+      "why": "fame 1, weakest on fame; thin as an event"
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "steller-finds-giant-sea-cow",
+      "why": "new event"
+    },
+    {
+      "beat": 5,
+      "decision": "new",
+      "slug": "kangaroo-seen-on-cook-voyage",
+      "why": "new event"
+    },
+    {
+      "beat": 6,
+      "decision": "new",
+      "slug": "aye-aye-described",
+      "why": "new event"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "platypus-reaches-britain",
+      "why": "new event"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "thylacine-formally-described",
+      "why": "new event"
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "koala-described-to-science",
+      "why": "new event"
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "red-panda-described",
+      "why": "new event"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "whale-shark-described",
+      "why": "new event"
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "gorillas-discovered",
+      "why": "Same event, same year (1847): Gorilla Described to Science"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "giant-panda-described",
+      "why": "new event"
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "przewalskis-horse-described",
+      "why": "new event"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "egg-laying-mammals-confirmed",
+      "why": "new event"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "okapi-identified",
+      "why": "new event"
+    },
+    {
+      "beat": 17,
+      "decision": "new",
+      "slug": "mountain-gorilla-discovered",
+      "why": "new event"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "komodo-dragon-reported",
+      "why": "new event"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "bonobo-recognised-new-ape",
+      "why": "new event"
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "congo-peacock-identified",
+      "why": "new event"
+    },
+    {
+      "beat": 21,
+      "decision": "reuse",
+      "slug": "tutankhamun-fossil-coelacanth",
+      "why": "Same event, same year (1938): Coelacanth Caught Alive"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "takahe-rediscovered",
+      "why": "new event"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "mountain-pygmy-possum-found-alive",
+      "why": "new event"
+    },
+    {
+      "beat": 24,
+      "decision": "cut",
+      "slug": null,
+      "why": "fame 1 obscure peccary; cut to reach 30"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "megamouth-shark-found",
+      "why": "new event"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "black-footed-ferret-rediscovered",
+      "why": "new event"
+    },
+    {
+      "beat": 27,
+      "decision": "cut",
+      "slug": null,
+      "why": "fame 1; cut to reach 30"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "saola-found-in-vietnam",
+      "why": "new event"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "lord-howe-stick-insect-found-alive",
+      "why": "new event"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "laotian-rock-rat-revealed",
+      "why": "new event"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "slug": null,
+      "why": "fame 1; cut to reach 30"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "olinguito-announced",
+      "why": "new event"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "tapanuli-orangutan-described",
+      "why": "new event"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 5/8               (advisory, 6+ is spread)\n  PASS  band 0 9               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1901-1910 (want 3 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)\n\n",
+  "overlap": "Overlap against 109 earlier themes:\n  no card is shared with any earlier theme\n\n",
+  "footholds": [
+    "dutch-sailors-meet-the-dodo",
+    "kangaroo-seen-on-cook-voyage",
+    "platypus-reaches-britain",
+    "thylacine-formally-described",
+    "koala-described-to-science",
+    "whale-shark-described",
+    "giant-panda-described",
+    "okapi-identified",
+    "komodo-dragon-reported"
+  ]
+}
