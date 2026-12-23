@@ -1,0 +1,98 @@
+[
+  {
+    "name": "archimedes-screw-water-lift",
+    "friendly_name": "Archimedes Screw Lifts Water",
+    "year": -250,
+    "category": "invention",
+    "description": "A Greek inventor devised a screw turning inside a tube that raised water uphill for irrigation and for draining ships.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "gutenberg-printing-press-built",
+    "friendly_name": "Gutenberg Builds the Printing Press",
+    "year": 1450,
+    "category": "invention",
+    "description": "A German goldsmith combined movable metal type with a screw press, making books far faster and cheaper to produce.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "maudslay-screw-cutting-lathe",
+    "friendly_name": "Maudslay's Screw-Cutting Lathe",
+    "year": 1800,
+    "category": "invention",
+    "description": "Henry Maudslay built an all-metal lathe that cut precise, uniform screw threads, founding modern machine-tool making.",
+    "difficulty": "medium"
+  },
+  {
+    "name": "portsmouth-block-mills",
+    "friendly_name": "Portsmouth Block Mills Mass-Produce",
+    "year": 1803,
+    "category": "craft",
+    "description": "Steam-driven machines designed by Marc Brunel turned out pulley blocks for the Royal Navy, the first mass production by machine.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "francis-water-turbine-perfected",
+    "friendly_name": "Francis Perfects the Water Turbine",
+    "year": 1848,
+    "category": "invention",
+    "description": "James Francis refined an inward-flow water turbine at Lowell, a design still used in most large hydroelectric plants.",
+    "difficulty": "medium"
+  },
+  {
+    "name": "diesel-first-working-engine",
+    "friendly_name": "Diesel's First Working Engine",
+    "year": 1893,
+    "category": "invention",
+    "description": "Rudolf Diesel ran a prototype that ignited fuel by compressing air alone, giving an engine far more efficient than steam.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "olds-curved-dash-assembly-line",
+    "friendly_name": "Olds Starts a Car Assembly Line",
+    "year": 1901,
+    "category": "commerce",
+    "description": "Ransom Olds had cars built in stages at fixed stations, mass-producing the Curved Dash runabout before Ford did.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "taylor-scientific-management",
+    "friendly_name": "Taylor's Scientific Management",
+    "year": 1911,
+    "category": "commerce",
+    "description": "Frederick Taylor published his method of timing and breaking down factory tasks to raise output, shaping modern industry.",
+    "difficulty": "medium"
+  },
+  {
+    "name": "whittle-jet-engine-first-run",
+    "friendly_name": "Whittle's Jet Engine Runs",
+    "year": 1937,
+    "category": "invention",
+    "description": "Frank Whittle's turbojet ran on a test bed for the first time, powering the jet age that followed.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "first-numerically-controlled-mill",
+    "friendly_name": "First Numerically Controlled Mill",
+    "year": 1952,
+    "category": "invention",
+    "description": "An MIT-built milling machine followed instructions on punched tape, the start of computer-driven machine tools.",
+    "difficulty": "easy"
+  },
+  {
+    "name": "wankel-rotary-engine-runs",
+    "friendly_name": "Wankel's Rotary Engine Runs",
+    "year": 1957,
+    "category": "invention",
+    "description": "Felix Wankel's engine used a triangular rotor spinning in an oval housing instead of pistons moving up and down.",
+    "difficulty": "medium"
+  },
+  {
+    "name": "first-programmable-logic-controller",
+    "friendly_name": "First Programmable Logic Controller",
+    "year": 1968,
+    "category": "invention",
+    "description": "A rugged programmable computer was specified to replace relay panels, letting factories reprogram their machines with ease.",
+    "difficulty": "medium"
+  }
+]

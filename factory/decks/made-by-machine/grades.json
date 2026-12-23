@@ -1,0 +1,14 @@
+{
+  "archimedes-screw-water-lift": {"recognition": "high", "inferability": "high", "anchors": ["Archimedes", "Greek", "ships"], "why": "Archimedes and 'Greek inventor' place it in antiquity"},
+  "gutenberg-printing-press-built": {"recognition": "high", "inferability": "high", "anchors": ["Gutenberg", "movable type", "goldsmith"], "why": "Gutenberg and the printing press are taught everywhere; late medieval"},
+  "maudslay-screw-cutting-lathe": {"recognition": "low", "inferability": "medium", "anchors": ["all-metal lathe", "machine-tool"], "why": "Maudslay is little known; all-metal machine tools point to the industrial era"},
+  "portsmouth-block-mills": {"recognition": "low", "inferability": "high", "anchors": ["steam-driven", "Marc Brunel", "Royal Navy", "mass production"], "why": "steam, Royal Navy and early mass production place it in the early industrial era"},
+  "francis-water-turbine-perfected": {"recognition": "low", "inferability": "medium", "anchors": ["Lowell", "hydroelectric", "turbine"], "why": "Lowell mills and turbines suggest 19th century industrial America, but hydroelectric could mislead"},
+  "diesel-first-working-engine": {"recognition": "medium", "inferability": "high", "anchors": ["Rudolf Diesel", "steam comparison"], "why": "Diesel engine is well known and efficiency over steam places it in the late 19th century"},
+  "olds-curved-dash-assembly-line": {"recognition": "medium", "inferability": "high", "anchors": ["cars", "Ford", "assembly line", "runabout"], "why": "early car assembly line before Ford points to the early 1900s"},
+  "taylor-scientific-management": {"recognition": "medium", "inferability": "medium", "anchors": ["factory", "modern industry"], "why": "factory efficiency implies the industrial era, narrower date is unclear"},
+  "whittle-jet-engine-first-run": {"recognition": "medium", "inferability": "high", "anchors": ["Whittle", "turbojet", "jet age"], "why": "the jet engine and the jet age that followed point to the mid 20th century"},
+  "first-numerically-controlled-mill": {"recognition": "low", "inferability": "high", "anchors": ["MIT", "punched tape", "computer-driven"], "why": "punched tape and computer-driven tools mean mid 20th century"},
+  "wankel-rotary-engine-runs": {"recognition": "medium", "inferability": "medium", "anchors": ["rotor", "pistons", "engine"], "why": "internal combustion engine implies 20th century but no firm anchor"},
+  "first-programmable-logic-controller": {"recognition": "low", "inferability": "medium", "anchors": ["programmable computer", "relay panels", "factories"], "why": "computers replacing relays suggest the 1960s-70s, but the era is not firm"}
+}

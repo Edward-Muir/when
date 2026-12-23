@@ -1,0 +1,256 @@
+{
+ "beats": [
+  {
+   "beat": 0,
+   "decision": "new",
+   "slug": "archimedes-screw-water-lift",
+   "why": "written new"
+  },
+  {
+   "beat": 1,
+   "decision": "reuse",
+   "slug": "hero-steam-engine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 2,
+   "decision": "cut",
+   "slug": "",
+   "why": "weakest fame, spare"
+  },
+  {
+   "beat": 3,
+   "decision": "reuse",
+   "slug": "al-jazari-mechanical-art",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 4,
+   "decision": "new",
+   "slug": "gutenberg-printing-press-built",
+   "why": "written new"
+  },
+  {
+   "beat": 5,
+   "decision": "cut",
+   "slug": "",
+   "why": "treatise, not a machine"
+  },
+  {
+   "beat": 6,
+   "decision": "reuse",
+   "slug": "steam-powered-water-pump",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 7,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1, 1700s crowd"
+  },
+  {
+   "beat": 8,
+   "decision": "reuse",
+   "slug": "newcomen-steam-engine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 9,
+   "decision": "reuse",
+   "slug": "steam-engine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 10,
+   "decision": "reuse",
+   "slug": "boring-machine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 11,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1"
+  },
+  {
+   "beat": 12,
+   "decision": "new",
+   "slug": "maudslay-screw-cutting-lathe",
+   "why": "written new"
+  },
+  {
+   "beat": 13,
+   "decision": "new",
+   "slug": "portsmouth-block-mills",
+   "why": "written new"
+  },
+  {
+   "beat": 14,
+   "decision": "reuse",
+   "slug": "steam-locomotive",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 15,
+   "decision": "reuse",
+   "slug": "railway-locomotive-stephenson",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 16,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1"
+  },
+  {
+   "beat": 17,
+   "decision": "reuse",
+   "slug": "steam-hammer",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 18,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1 standard"
+  },
+  {
+   "beat": 19,
+   "decision": "new",
+   "slug": "francis-water-turbine-perfected",
+   "why": "written new"
+  },
+  {
+   "beat": 20,
+   "decision": "reuse",
+   "slug": "bessemer-steel-process",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 21,
+   "decision": "reuse",
+   "slug": "internal-combustion-engine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 22,
+   "decision": "reuse",
+   "slug": "four-stroke-engine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 23,
+   "decision": "reuse",
+   "slug": "steam-turbine",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 24,
+   "decision": "reuse",
+   "slug": "automobile",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 25,
+   "decision": "new",
+   "slug": "diesel-first-working-engine",
+   "why": "written new"
+  },
+  {
+   "beat": 26,
+   "decision": "new",
+   "slug": "olds-curved-dash-assembly-line",
+   "why": "written new"
+  },
+  {
+   "beat": 27,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1"
+  },
+  {
+   "beat": 28,
+   "decision": "new",
+   "slug": "taylor-scientific-management",
+   "why": "written new"
+  },
+  {
+   "beat": 29,
+   "decision": "reuse",
+   "slug": "ford-assembly-line",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 30,
+   "decision": "reuse",
+   "slug": "goddard-liquid-rocket",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 31,
+   "decision": "new",
+   "slug": "whittle-jet-engine-first-run",
+   "why": "written new"
+  },
+  {
+   "beat": 32,
+   "decision": "new",
+   "slug": "first-numerically-controlled-mill",
+   "why": "written new"
+  },
+  {
+   "beat": 33,
+   "decision": "new",
+   "slug": "wankel-rotary-engine-runs",
+   "why": "written new"
+  },
+  {
+   "beat": 34,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1"
+  },
+  {
+   "beat": 35,
+   "decision": "new",
+   "slug": "first-programmable-logic-controller",
+   "why": "written new"
+  },
+  {
+   "beat": 36,
+   "decision": "reuse",
+   "slug": "stereolithography-3d-printing",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 37,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1, 3D printing duplicate theme"
+  },
+  {
+   "beat": 38,
+   "decision": "reuse",
+   "slug": "eurotunnel-boring",
+   "why": "same event, same year"
+  },
+  {
+   "beat": 39,
+   "decision": "cut",
+   "slug": "",
+   "why": "fame 1"
+  }
+ ],
+ "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 8               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1800-1804 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (automata)    (want 4 or fewer with any one theme)",
+ "overlap": "Overlap against 104 earlier themes:\n        1  automata               al-jazari-mechanical-art\n        1  skyline                bessemer-steel-process\n        1  material-world         bessemer-steel-process\n        1  pedal-and-petrol       automobile",
+ "footholds": [
+  "archimedes-screw-water-lift",
+  "gutenberg-printing-press-built",
+  "newcomen-steam-engine",
+  "steam-engine",
+  "railway-locomotive-stephenson",
+  "bessemer-steel-process",
+  "automobile",
+  "ford-assembly-line"
+ ]
+}
