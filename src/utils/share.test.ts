@@ -3,17 +3,12 @@ import {
   generateChallengeInviteText,
   generateDailyShareText,
   generateShareText,
+  shareApp,
+  shareContent,
   shareDailyResult,
   shareResults,
-  shareTiles,
 } from './share';
-import { renderShareFile, ShareCardSpec } from './shareImage';
-import { FailedPlacement, HistoricalEvent, WhenGameState } from '../types';
-
-// The canvas renderer is irrelevant to the text format and unavailable under jsdom.
-jest.mock('./shareImage', () => ({
-  renderShareFile: jest.fn().mockResolvedValue(null),
-}));
+import { WhenGameState } from '../types';
 
 function makeState(overrides: Partial<WhenGameState> = {}): WhenGameState {
   return {
@@ -63,108 +58,48 @@ describe('formatShareDate', () => {
 });
 
 describe('generateDailyShareText', () => {
-  it('is identity, question and link, with no stats, when the card travels with it', () => {
-    const { withCard } = generateDailyShareText({ date: '2026-08-15', correctCount: 10 });
-    expect(withCard).toBe('When? #49 · Can you make a longer timeline?\n\nplay-when.com/daily');
-  });
+  const facts = { date: '2026-08-15', correctCount: 10 };
 
-  it('keeps the stat line on the form that ships without the card', () => {
-    const { textOnly } = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 10,
-      leaderboardRank: 47,
-    });
-    expect(textOnly).toBe(
-      'When? #49 · Can you make a longer timeline?\nTimeline of 11 · #47 globally\n\nplay-when.com/daily'
+  it('is identity, question, result and link', () => {
+    expect(generateDailyShareText({ ...facts, leaderboardRank: 47 })).toBe(
+      'When? #49 · Can you make a longer timeline?\nTimeline of 11 · #47 globally\n\nhttps://play-when.com/daily'
     );
   });
 
-  it('never repeats in the caption what the card already shows', () => {
-    // The card carries the score, the rank and the puzzle identity. The caption repeating
-    // all three is the redundancy this format was rewritten to remove.
-    const { withCard } = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 10,
-      leaderboardRank: 47,
-    });
-    expect(withCard).not.toContain('Timeline of');
-    expect(withCard).not.toContain('globally');
+  it('leaves the rank out until there is one', () => {
+    expect(generateDailyShareText(facts)).toBe(
+      'When? #49 · Can you make a longer timeline?\nTimeline of 11\n\nhttps://play-when.com/daily'
+    );
   });
 
   it('identifies the puzzle by number, never by date', () => {
-    const { withCard, textOnly } = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 10,
-    });
-    for (const text of [withCard, textOnly]) {
-      expect(text).toContain('#49');
-      expect(text).not.toContain('Aug 15');
-      expect(text).not.toContain('Aug');
-    }
+    expect(generateDailyShareText(facts)).toContain('#49');
+    expect(generateDailyShareText(facts)).not.toContain('Aug');
   });
 
   it('falls back to a numberless headline for a pre-epoch or junk date', () => {
-    expect(generateDailyShareText({ date: 'tomorrow', correctCount: 3 }).withCard).toBe(
-      'When? · Can you make a longer timeline?\n\nplay-when.com/daily'
+    expect(generateDailyShareText({ date: 'tomorrow', correctCount: 3 })).toBe(
+      'When? · Can you make a longer timeline?\nTimeline of 4\n\nhttps://play-when.com/daily'
     );
-    expect(generateDailyShareText({ date: '2020-01-01', correctCount: 3 }).withCard).not.toContain(
-      '#'
-    );
-  });
-
-  it('keeps the question mark the rest of the app brands with', () => {
-    const { withCard } = generateDailyShareText({ date: '2026-08-15', correctCount: 4 });
-    expect(withCard.startsWith('When?')).toBe(true);
+    expect(generateDailyShareText({ date: '2020-01-01', correctCount: 3 })).not.toContain('#');
   });
 
   it('counts the seed card in the timeline length', () => {
-    expect(generateDailyShareText({ date: '2026-08-15', correctCount: 0 }).textOnly).toContain(
-      'Timeline of 1'
-    );
+    expect(generateDailyShareText({ ...facts, correctCount: 0 })).toContain('Timeline of 1\n');
   });
 
   it('spends its one emoji on the top spot and nowhere else', () => {
-    const top = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 20,
-      leaderboardRank: 1,
-    }).textOnly;
+    const top = generateDailyShareText({ ...facts, leaderboardRank: 1 });
     expect(top).toContain('#1 globally 👑');
     expect([...top].filter((c) => EMOJI.test(c))).toHaveLength(1);
-
-    const runnerUp = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 20,
-      leaderboardRank: 2,
-    }).textOnly;
-    expect(runnerUp).not.toMatch(EMOJI);
-  });
-
-  it('carries no red/green grid', () => {
-    const { withCard, textOnly } = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 10,
-    });
-    expect(withCard).not.toMatch(/🟩|🟥/);
-    expect(textOnly).not.toMatch(/🟩|🟥/);
-  });
-
-  it('ends with exactly one URL, so link previews are unambiguous', () => {
-    const { withCard, textOnly } = generateDailyShareText({
-      date: '2026-08-15',
-      correctCount: 10,
-      leaderboardRank: 3,
-    });
-    for (const text of [withCard, textOnly]) {
-      expect(text.match(/play-when\.com/g)).toHaveLength(1);
-      expect(text.split('\n').pop()).toBe('play-when.com/daily');
-    }
+    // No crown, and no red/green grid either.
+    expect(generateDailyShareText({ ...facts, leaderboardRank: 2 })).not.toMatch(EMOJI);
   });
 });
 
 describe('generateShareText', () => {
   it('routes daily games through the daily format', () => {
-    const { withCard, textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({
         gameMode: 'daily',
         placementHistory: [true, true, false, true],
@@ -178,39 +113,38 @@ describe('generateShareText', () => {
         },
       })
     );
-    expect(withCard).toBe('When? #49 · Can you make a longer timeline?\n\nplay-when.com/daily');
-    expect(textOnly).toContain('Timeline of 4');
+    expect(text).toBe(
+      'When? #49 · Can you make a longer timeline?\nTimeline of 4\n\nhttps://play-when.com/daily'
+    );
   });
 
   it('names no mode for a custom game, and drops the seed bonus', () => {
-    const { withCard, textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({ placementHistory: [true, true, true, false], bestStreak: 3 })
     );
-    expect(withCard).toBe('When? · Can you make a longer timeline?\n\nplay-when.com');
-    expect(textOnly).toBe(
-      'When? · Can you make a longer timeline?\nTimeline of 3\n\nplay-when.com'
+    expect(text).toBe(
+      'When? · Can you make a longer timeline?\nTimeline of 3\n\nhttps://play-when.com'
     );
   });
 
   it('never labels a game "Marathon" or "Sudden Death"', () => {
     const custom = generateShareText(makeState({ placementHistory: [true, true] }));
     const daily = generateShareText(makeState({ gameMode: 'daily', placementHistory: [true] }));
-    for (const { withCard, textOnly } of [custom, daily]) {
-      expect(withCard).not.toMatch(/marathon|sudden death/i);
-      expect(textOnly).not.toMatch(/marathon|sudden death/i);
+    for (const text of [custom, daily]) {
+      expect(text).not.toMatch(/marathon|sudden death/i);
     }
   });
 
   it('never mentions a best run', () => {
-    const { textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({ placementHistory: [true, true, true], bestStreak: 7 })
     );
-    expect(textOnly).not.toMatch(/best run/i);
-    expect(textOnly).not.toContain('7');
+    expect(text).not.toMatch(/best run/i);
+    expect(text).not.toContain('7');
   });
 
   it('swaps in the challenge link when the game came from a code, and says what it does', () => {
-    const { withCard, textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({
         placementHistory: [true, true],
         lastConfig: {
@@ -222,15 +156,14 @@ describe('generateShareText', () => {
         },
       })
     );
-    for (const text of [withCard, textOnly]) {
-      expect(text.split('\n').pop()).toBe('play-when.com/challenge/able-baker-cane-dog-echo-fox');
-      expect(text.match(/play-when\.com/g)).toHaveLength(1);
-      expect(text).toContain('Same cards, same order.');
-    }
+    expect(text.split('\n').pop()).toBe(
+      'https://play-when.com/challenge/able-baker-cane-dog-echo-fox'
+    );
+    expect(text).toContain('Same cards, same order.');
   });
 
   it('names the winner in a multiplayer game', () => {
-    const { withCard, textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({
         players: [
           { id: 0, name: 'Ada', hand: [], hasWon: true, placementHistory: [] },
@@ -240,20 +173,16 @@ describe('generateShareText', () => {
         roundNumber: 12,
       })
     );
-    expect(withCard).toBe('When? · 2 players · Make the longest timeline.\n\nplay-when.com');
-    expect(textOnly).toBe(
-      'When? · 2 players · Make the longest timeline.\nAda wins · 12 rounds\n\nplay-when.com'
+    expect(text).toBe(
+      'When? · 2 players · Make the longest timeline.\nAda wins · 12 rounds\n\nhttps://play-when.com'
     );
   });
 
   it('never emits the emoji grid', () => {
-    const { withCard, textOnly } = generateShareText(
+    const text = generateShareText(
       makeState({ placementHistory: [true, false, true, true, false], bestStreak: 2 })
     );
-    for (const text of [withCard, textOnly]) {
-      expect(text).not.toMatch(/🟩|🟥/);
-      expect(text).not.toMatch(EMOJI);
-    }
+    expect(text).not.toMatch(EMOJI);
   });
 });
 
@@ -286,9 +215,8 @@ describe('the line every share carries', () => {
       generateDailyShareText({ date: '2026-08-15', correctCount: 10, leaderboardRank: 47 }),
       generateShareText(makeState({ placementHistory: [true, true] })),
     ];
-    for (const { withCard, textOnly } of withResult) {
-      expect(withCard).toContain(CTA);
-      expect(textOnly).toContain(CTA);
+    for (const text of withResult) {
+      expect(text).toContain(CTA);
     }
   });
 
@@ -297,8 +225,8 @@ describe('the line every share carries', () => {
     // belongs to whoever won, so "a longer timeline" than whose is ambiguous.
     expect(generateChallengeInviteText('play-when.com/challenge/x')).toContain(DESCRIPTOR);
     expect(generateChallengeInviteText('play-when.com/challenge/x')).not.toContain(CTA);
-    expect(multiplayer().withCard).toContain(DESCRIPTOR);
-    expect(multiplayer().withCard).not.toContain(CTA);
+    expect(multiplayer()).toContain(DESCRIPTOR);
+    expect(multiplayer()).not.toContain(CTA);
   });
 
   it('never uses an em dash', () => {
@@ -321,8 +249,8 @@ describe('the line every share carries', () => {
           },
         })
       ),
-    ].flatMap(({ withCard, textOnly }) => [withCard, textOnly]);
-    strings.push(generateChallengeInviteText('play-when.com/challenge/x'));
+      generateChallengeInviteText('play-when.com/challenge/x'),
+    ];
 
     for (const text of strings) {
       expect(text).not.toContain('—');
@@ -331,102 +259,94 @@ describe('the line every share carries', () => {
 });
 
 /**
- * The card's art is the timeline as a collage. What has to hold is what the collage must
- * never do: show the cards in date order. The Daily deals everyone the same deck, so a grid in
- * timeline order is the day's answer, posted to friends who have not played. See the header of
- * `shareImage.ts`.
+ * iOS hands each part of a share to the sheet as its own item, and the target keeps the ones it
+ * likes. With an image attached, Copy pasted the image alone and the link was gone. So every
+ * route must send one string, with the link in it, and nothing beside it.
  */
-describe('the collage a share shows', () => {
-  const mockedRender = renderShareFile as jest.MockedFunction<typeof renderShareFile>;
-  const card = (year: number): HistoricalEvent =>
-    ({ name: `event-${year}`, friendly_name: `Event ${year}`, year }) as HistoricalEvent;
+describe('what reaches the share sheet', () => {
+  const daily = makeState({
+    gameMode: 'daily',
+    placementHistory: [true, true, false],
+    lastConfig: { mode: 'daily', dailySeed: '2026-08-15' } as WhenGameState['lastConfig'],
+  });
+  const custom = makeState({ placementHistory: [true, true, false] });
+  const challenge = makeState({
+    placementHistory: [true, false],
+    lastConfig: {
+      mode: 'suddenDeath',
+      challengeCode: 'able-baker-cane',
+    } as WhenGameState['lastConfig'],
+  });
+  const routes: [string, () => Promise<boolean>, string][] = [
+    [
+      'the daily, from game over',
+      () => shareResults(daily, { leaderboardRank: 3 }),
+      'https://play-when.com/daily',
+    ],
+    [
+      'the daily, from the home screen',
+      () => shareDailyResult({ date: '2026-08-15', correctCount: 2, leaderboardRank: 3 }),
+      'https://play-when.com/daily',
+    ],
+    ['a custom game', () => shareResults(custom), 'https://play-when.com'],
+    [
+      'a challenge game',
+      () => shareResults(challenge),
+      'https://play-when.com/challenge/able-baker-cane',
+    ],
+    ['the app', () => shareApp(), 'https://play-when.com'],
+    [
+      'a challenge invite',
+      () =>
+        shareContent(generateChallengeInviteText('https://www.play-when.com/challenge/x'), 'When?'),
+      'https://www.play-when.com/challenge/x',
+    ],
+  ];
 
-  // Fifteen cards in date order, as `timeline` is always kept.
-  const timeline = Array.from({ length: 15 }, (_, i) => card(1000 + i * 50));
-  const missed: FailedPlacement[] = [{ event: card(1025), attemptedPosition: 0, seq: 3 }];
-  const names = (events: HistoricalEvent[] = []) => events.map((event) => event.name);
-  const sorted = (events: HistoricalEvent[] = []) => [...names(events)].sort();
-  const lastSpec = (): ShareCardSpec =>
-    mockedRender.mock.calls[mockedRender.mock.calls.length - 1][0];
+  const share = jest.fn();
+  const writeText = jest.fn();
 
   beforeEach(() => {
-    mockedRender.mockClear();
-    // Take the share sheet's place, so nothing falls through to the clipboard.
-    Object.assign(navigator, { share: jest.fn().mockResolvedValue(undefined) });
+    share.mockReset().mockResolvedValue(undefined);
+    writeText.mockReset().mockResolvedValue(undefined);
+    Object.assign(navigator, { share, clipboard: { writeText } });
   });
 
-  describe('shareTiles', () => {
-    it('keeps every card and loses the order', () => {
-      const tiles = shareTiles(timeline, '2026-11-11');
-      expect(sorted(tiles)).toEqual(sorted(timeline));
-      expect(names(tiles)).not.toEqual(names(timeline));
-      // Not merely reversed either.
-      expect(names(tiles)).not.toEqual(names(timeline).reverse());
-    });
+  it.each(routes)('sends %s as text ending in its one link', async (_name, send, link) => {
+    await expect(send()).resolves.toBe(false);
 
-    it('is the same every time for one game, so every share route draws one image', () => {
-      expect(names(shareTiles(timeline, '2026-11-11'))).toEqual(
-        names(shareTiles(timeline, '2026-11-11'))
-      );
-    });
-
-    it('changes with the game', () => {
-      expect(names(shareTiles(timeline, '2026-11-11'))).not.toEqual(
-        names(shareTiles(timeline, '2026-11-12'))
-      );
-    });
-
-    it('does not reorder the timeline it was given', () => {
-      const before = names(timeline);
-      shareTiles(timeline, '2026-11-11');
-      expect(names(timeline)).toEqual(before);
-    });
+    expect(share).toHaveBeenCalledTimes(1);
+    const payload: ShareData = share.mock.calls[0][0];
+    expect(Object.keys(payload).sort()).toEqual(['text', 'title']);
+    expect(payload.text?.split('\n').pop()).toBe(link);
+    expect(payload.text?.match(/play-when\.com/g)).toHaveLength(1);
   });
 
-  it('gives the daily card the timeline, shuffled, without the missed cards', async () => {
-    await shareResults(
-      makeState({
-        gameMode: 'daily',
-        timeline,
-        seedEventName: timeline[4].name,
-        failedPlacements: missed,
-        placementHistory: [...Array(14).fill(true), false],
-        lastConfig: { mode: 'daily', dailySeed: '2026-11-11' } as WhenGameState['lastConfig'],
-      })
-    );
+  it.each(routes)(
+    'copies %s with its link when there is no share sheet',
+    async (_n, send, link) => {
+      Object.assign(navigator, { share: undefined });
+      await expect(send()).resolves.toBe(true);
+      expect(writeText.mock.calls[0][0].split('\n').pop()).toBe(link);
+    }
+  );
 
-    const spec = lastSpec();
-    expect(sorted(spec.tiles)).toEqual(sorted(timeline));
-    expect(names(spec.tiles)).not.toEqual(names(timeline));
-    expect(names(spec.tiles)).not.toContain(missed[0].event.name);
-    // One painting per event counted: the daily's number includes the starting card.
-    expect(spec.tiles).toHaveLength(Number(spec.score));
-    expect(spec.event?.name).toBe(timeline[4].name);
+  it('says the same thing from game over and from the home screen', async () => {
+    await routes[0][1]();
+    await routes[1][1]();
+    expect(share.mock.calls[0][0]).toEqual(share.mock.calls[1][0]);
   });
 
-  it('gives a custom card the same treatment', async () => {
-    await shareResults(
-      makeState({
-        timeline,
-        seedEventName: timeline[0].name,
-        failedPlacements: missed,
-        placementHistory: Array(14).fill(true),
-      })
-    );
-
-    const spec = lastSpec();
-    expect(sorted(spec.tiles)).toEqual(sorted(timeline));
-    expect(names(spec.tiles)).not.toEqual(names(timeline));
+  it('does nothing more when the player cancels', async () => {
+    share.mockRejectedValue(Object.assign(new Error('cancelled'), { name: 'AbortError' }));
+    await expect(shareApp()).resolves.toBe(false);
+    expect(share).toHaveBeenCalledTimes(1);
+    expect(writeText).not.toHaveBeenCalled();
   });
 
-  it("draws the home screen's share of the day from the same shuffle as game over", async () => {
-    await shareDailyResult('2026-11-11', 'China', 14, { seedEvent: timeline[4], timeline });
-    expect(names(lastSpec().tiles)).toEqual(names(shareTiles(timeline, '2026-11-11')));
-  });
-
-  it('falls back to the starting card alone when there is no stored board', async () => {
-    await shareDailyResult('2026-11-11', 'China', 14, { seedEvent: timeline[4] });
-    expect(lastSpec().tiles).toBeUndefined();
-    expect(lastSpec().event?.name).toBe(timeline[4].name);
+  it('copies the message when the sheet fails to open', async () => {
+    share.mockRejectedValue(Object.assign(new Error('no'), { name: 'NotAllowedError' }));
+    await expect(shareApp()).resolves.toBe(true);
+    expect(writeText).toHaveBeenCalledWith(share.mock.calls[0][0].text);
   });
 });

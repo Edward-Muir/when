@@ -17,10 +17,6 @@ import NextDailyCountdown from './NextDailyCountdown';
  * "come back tomorrow" beat, so they belong on the last screen rather than three screens
  * earlier.
  *
- * No preview of the story card: rendering it would mean a `renderShareCard` canvas pass on
- * every single game over rather than only when someone actually taps Share, and this surface
- * has real Cloudinary cost discipline behind it (docs/cloudinary-cost-controls.md).
- *
  * Shell is `ui/Modal` on the `reveal` layer, the same as `MilestonePopup` / `AchievementUnlock`,
  * so it sits above the game-over popup's `modal` layer — and like them it advances on a tap
  * anywhere. The Share button and the reminder prompt stop their own clicks so that using them
@@ -38,7 +34,7 @@ const ShareStepPopup: React.FC<{
   const isDaily = gameState.gameMode === 'daily';
   const isChallenge = !!gameState.lastConfig?.challengeCode;
   const correctCount = gameState.placementHistory.filter(Boolean).length;
-  // The daily counts the pre-placed seed card, matching the share text and the story card.
+  // The daily counts the pre-placed seed card, matching the share text.
   const timelineLength = isDaily ? correctCount + 1 : correctCount;
 
   // In tap-advance the card no longer swallows clicks, so anything interactive has to stop its
