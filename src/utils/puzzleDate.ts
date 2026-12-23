@@ -56,7 +56,7 @@ const ISO_DATE = /^(\d{4})-(\d{2})-(\d{2})$/;
 /**
  * "2026-08-15" -> 49. The share's puzzle identifier, printed instead of the date.
  *
- * A number rather than a date because a shared image is a forwardable object: "Aug 15" is
+ * A number rather than a date because a shared message gets forwarded: "Aug 15" is
  * stale by the next morning and duplicates the timestamp the chat app already stamps on
  * the bubble, while "#49" is a reference point two players can compare with no shelf life.
  * Same reasoning as `Connections #768`.
