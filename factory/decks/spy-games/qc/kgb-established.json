@@ -1,0 +1,15 @@
+{
+  "slug": "kgb-established",
+  "description": "A large, heavy stone building with rows of windows, many lit, at night in snow under a dark sky. Its arched gate is at the lower centre, with a lone figure in a long coat standing at the left of the entrance. A dark 1950s-style sedan with its lights on pulls up at the right, throwing up snow. The painting fills the whole frame, with no text or border visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

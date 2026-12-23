@@ -1,0 +1,15 @@
+{
+  "slug": "glomar-explorer-submarine-lift",
+  "description": "A painted night scene of a large offshore drilling ship on a stormy dark sea, lit by a bright central tower. A long pipe string descends from its derrick to the seabed, where a big metal claw grips a rusted, broken submarine hull in murky light. No visible text, frame or border; the painting fills the image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
