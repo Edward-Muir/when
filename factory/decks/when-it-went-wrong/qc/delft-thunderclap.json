@@ -1,0 +1,15 @@
+{
+  "slug": "delft-thunderclap",
+  "description": "A painted scene of a huge black-and-orange explosion erupting over a row of brick gabled houses in a canal town. Debris and roof tiles fly through the smoke. On the left, a brick canal bridge with a railing carries people in dark and light clothing, some running. In the foreground, a man in a broad hat and dark coat is thrown off balance, a woman in a white cap and red skirt raises her arms, and a figure lies on the cobbles. A church tower stands on the right under a dark sky. No visible text, no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

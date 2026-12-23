@@ -1,0 +1,205 @@
+{
+  "beats": [
+    { "beat": 0, "decision": "new", "slug": "fidenae-amphitheatre-collapse" },
+    { "beat": 1, "decision": "new", "slug": "hagia-sophia-dome-collapse" },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "pisa-tower-starts-to-lean",
+      "why": "leaning-tower-pisa is the start of construction in a different year, not the onset of the lean."
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "beauvais-choir-vault-collapse",
+      "why": "beauvais-cathedral-collapse is the later fall of the central tower, not the choir vault."
+    },
+    {
+      "beat": 4,
+      "decision": "cut",
+      "slug": "lincoln-spire-collapses",
+      "why": "A gale blowing down a spire is the weakest on the industrial or engineering disaster rule."
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "vasa-sinking",
+      "why": "The same warship sinking on its maiden voyage, same year."
+    },
+    { "beat": 6, "decision": "new", "slug": "delft-thunderclap" },
+    {
+      "beat": 7,
+      "decision": "cut",
+      "why": "A lightning strike on a powder store; one of four similar gunpowder blasts and a little-known one."
+    },
+    {
+      "beat": 8,
+      "decision": "cut",
+      "why": "One of four similar gunpowder blasts, close in time to Leiden."
+    },
+    { "beat": 9, "decision": "new", "slug": "leiden-gunpowder-ship-explosion" },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "london-beer-flood",
+      "why": "The same brewery vat burst, same year."
+    },
+    { "beat": 11, "decision": "new", "slug": "versailles-rail-disaster" },
+    {
+      "beat": 12,
+      "decision": "cut",
+      "why": "Little known, and in the crowded 1860-1870 stretch beside Sultana."
+    },
+    { "beat": 13, "decision": "new", "slug": "sultana-steamboat-explosion" },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "why": "Little known, and in the crowded 1860-1870 stretch beside Sultana."
+    },
+    { "beat": 15, "decision": "new", "slug": "washburn-flour-mill-explosion" },
+    {
+      "beat": 16,
+      "decision": "cut",
+      "why": "Little-known rail crash; the deck already has a railway failure in Versailles."
+    },
+    {
+      "beat": 17,
+      "decision": "reuse",
+      "slug": "courrieres-mine",
+      "why": "The same mine disaster, same year."
+    },
+    {
+      "beat": 18,
+      "decision": "reuse",
+      "slug": "titanic-disaster",
+      "why": "The same sinking, same year."
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "halifax-explosion",
+      "why": "The same harbour explosion, same year."
+    },
+    {
+      "beat": 20,
+      "decision": "reuse",
+      "slug": "boston-molasses-flood",
+      "why": "The same tank rupture, same year."
+    },
+    { "beat": 21, "decision": "new", "slug": "r101-airship-crash" },
+    {
+      "beat": 22,
+      "decision": "reuse",
+      "slug": "hindenburg-disaster",
+      "why": "The same airship disaster, same year."
+    },
+    {
+      "beat": 23,
+      "decision": "cut",
+      "why": "Little known wartime loading blast, near Texas City which covers ship cargo explosions."
+    },
+    {
+      "beat": 24,
+      "decision": "reuse",
+      "slug": "texas-city-disaster",
+      "why": "The same ship cargo explosion, same year."
+    },
+    { "beat": 25, "decision": "new", "slug": "comet-jetliner-breakups" },
+    {
+      "beat": 26,
+      "decision": "cut",
+      "slug": "minamata-disease",
+      "why": "Slow pollution poisoning is weaker on the disaster rule than a sudden failure, and the stretch is dense."
+    },
+    {
+      "beat": 27,
+      "decision": "reuse",
+      "slug": "vajont-dam",
+      "why": "The same dam disaster, same year."
+    },
+    {
+      "beat": 28,
+      "decision": "reuse",
+      "slug": "aberfan-disaster",
+      "why": "The same spoil tip collapse, same year."
+    },
+    {
+      "beat": 29,
+      "decision": "cut",
+      "why": "A failure the whole crew survived, so weaker on the disaster rule, in a dense stretch."
+    },
+    { "beat": 30, "decision": "new", "slug": "flixborough-chemical-plant-blast" },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "why": "Second chemical plant accident two years after Flixborough, in a dense decade."
+    },
+    {
+      "beat": 32,
+      "decision": "cut",
+      "why": "Little known, in the dense 1977-1986 stretch."
+    },
+    {
+      "beat": 33,
+      "decision": "reuse",
+      "slug": "bhopal-gas-disaster",
+      "why": "The same pesticide plant gas leak, same year."
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "challenger-disaster",
+      "why": "The same shuttle loss, same year."
+    },
+    { "beat": 35, "decision": "new", "slug": "sampoong-store-collapse" },
+    {
+      "beat": 36,
+      "decision": "reuse",
+      "slug": "concorde-crash",
+      "why": "The same airliner crash, same year."
+    },
+    {
+      "beat": 37,
+      "decision": "reuse",
+      "slug": "space-shuttle-columbia-disaster",
+      "why": "The same shuttle break-up, same year."
+    },
+    {
+      "beat": 38,
+      "decision": "reuse",
+      "slug": "rana-plaza-collapse",
+      "why": "The same garment factory building collapse, same year."
+    },
+    {
+      "beat": 39,
+      "decision": "reuse",
+      "slug": "beirut-explosion",
+      "why": "The same port explosion, same year."
+    },
+    {
+      "beat": 40,
+      "decision": "cut",
+      "why": "In the densest recent stretch, with four better-known cards around it."
+    },
+    {
+      "beat": 41,
+      "decision": "reuse",
+      "slug": "titan-submersible-implosion",
+      "why": "The same submersible implosion, same year."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 10              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1912-1919 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (the-deep)    (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 99 earlier themes:\n        1  the-deep               titan-submersible-implosion\n        1  flight                 hindenburg-disaster",
+  "footholds": [
+    "fidenae-amphitheatre-collapse",
+    "hagia-sophia-dome-collapse",
+    "sultana-steamboat-explosion",
+    "titanic-disaster",
+    "r101-airship-crash",
+    "hindenburg-disaster",
+    "comet-jetliner-breakups",
+    "challenger-disaster",
+    "space-shuttle-columbia-disaster",
+    "titan-submersible-implosion"
+  ]
+}
