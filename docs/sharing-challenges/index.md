@@ -6,139 +6,41 @@ the identical game).
 
 ## The share payload
 
-`src/utils/share.ts` builds the message; `src/utils/shareImage.ts` renders a 1080x1350
-card that travels with it as a `File`. `/share-preview` (unlinked, local dev only) renders
-both side by side and can fire a real share sheet.
+`src/utils/share.ts` builds one string and hands it to the share sheet, or to the clipboard
+where there is no sheet. All five share buttons (end-of-game step, bottom bar, home Daily card,
+Custom tab, Menu) go through `shareContent`.
 
-### The frame is 4:5 because WhatsApp crops
+### Every share is one string, and the link is in it
 
-WhatsApp **center-crops a tall image in chat** to roughly a 1:1.41 slice, so a 1080x1920 card
-loses about 200px from the top and the bottom, exactly where the wordmark and the URL sit.
-Losing the URL is the serious half: the files-only share tier (below) drops the message text
-entirely, so the burned-in URL is the only thing telling a viewer where to play. Instagram DMs
-show a full 9:16; WhatsApp is the one that mangles it.
+**The share must link to the game; that is the point of it.** So the payload is
+`{ title, text }` with the link as the last line of `text`: no `files`, and no separate `url`.
 
-1080x1350 sits inside that threshold and is also the native max-portrait size for an
-Instagram feed post. The cost is that a Story shows it centred with bars rather than
-full-bleed — accepted, because chat is where most sharing happens.
-`shareImage.test.ts` pins the ratio at <= 1.41. A 9:16 card with the content pulled into a
-safe band does not help: WhatsApp still crops the edges, so everything moves inward and the
-type gets _smaller_.
+iOS is the reason. WebKit adds the text, the url and each file to the share sheet as **separate
+items** (`WKShareSheet.mm`), and the target keeps the ones it wants. A page cannot tell which
+target was picked or change what the sheet's own actions do. One string is the only payload
+every target takes whole.
 
-### Type is sized for a chat bubble, not a phone screen
+From August to December 2026 a result travelled with a rendered 4:5 picture of the timeline. On
+an iPhone the sheet's **Copy** then pasted the picture with no link, and so could any target that
+takes only images. The retry for a failed share sent the picture alone, which dropped the link
+everywhere. The URL printed on the picture was no substitute, since nobody can tap it.
 
-The binding constraint is **width**, not height: a bubble is ~400 CSS px wide, so the
-1080px canvas renders at ~0.37x and a 34px label lands at ~12px. Every size in the
-renderer is the intended on-screen size divided by 0.37, which is why they look
-oversized in a full-resolution render. This surface cannot be reviewed at its native
-resolution: `/share-preview` shows the card at 400px for exactly this reason — judge it
-there.
+**Do not attach the picture again.** What it cost to remove, accepted knowingly:
 
-The same arithmetic governs the art: its apparent size is purely its width as a fraction of
-1080, so shortening the canvas does nothing for it. The collage is 928px wide, 86% of the
-card, against 63% for the single painting it replaced.
+- **Instagram is not in the sheet.** It takes images and video only. It also discards the
+  message text, and a photo in a DM cannot carry a link, so a share there never linked to the
+  game anyway.
+- **Chats show the site's standard preview image**, from the OG tags, rather than the player's
+  own timeline. See [Not done yet](#not-done-yet).
 
-### Margins are sized for the bubble too
+If a picture ever returns it must be a separate, clearly named action, never part of Share. The
+renderer is in git history (`src/utils/shareImage.ts`). Its one content rule still holds: the
+Daily deals everyone the same cards, so a picture **must never show the timeline in date order**.
 
-The first collage card had the art at 93% of the width, 40px from each side, with the
-wordmark and the URL about as close to the top and bottom. At 0.37x that is 15px of margin and
-3px between paintings, and in a real WhatsApp bubble it read as cramped. The card now keeps
-72px clear at the top and bottom and 76px at the sides (about 27px on screen), and 14px
-between paintings. The 7% of width that cost is the right trade: the art is still far larger
-than the single painting was.
+### The message carries the result
 
-The other half of the fix is **where the spare height goes**. A collage's height depends on
-the number of cards (fifteen fill their box, seventeen do not), and on fixed baselines the
-difference pooled as two empty bands right beside the paintings while the edges stayed tight.
-The collage card is therefore laid out as a flow (`shareCardLayout` in `shareImage.ts`):
-header, collage, result, URL, with fixed outer margins and **three equal gaps** that take up
-whatever the collage does not use. The rank sits tight under the score so the two read as one
-result, and the URL stands apart from them. Keep the gaps equal when retuning; a test pins it.
-
-### Why there is an image at all
-
-**Instagram never appears in a share sheet for a text-only payload** — it accepts image
-and video only. Attaching a file is the sole route to Instagram from the web, and it makes
-WhatsApp and Messages shares far more eye-catching too. `shareContent()` therefore tries
-three payloads in order:
-
-1. `{ text, files }` — keeps the tappable link.
-2. `{ files }` alone — Instagram, Snapchat and Pinterest are reported to drop out of the
-   sheet when `text`/`url` travel alongside `files`. Files-only is the known workaround.
-3. `{ title, text }`, then the clipboard.
-
-An `AbortError` is a user cancelling, not a failure — it must **not** fall through to the
-next payload, or cancelling once re-opens the sheet.
-
-Because tier 2 can drop the text entirely, **the URL is burned into the image**. It is not
-decoration; it is the only thing telling a viewer where to play.
-
-### The paintings, never their order
-
-The art is the player's timeline as a collage: every card they placed, plus the starting
-card. It is the same set of paintings as the game-over gallery
-([../gameplay-feel/](../gameplay-feel/index.md#the-game-over-gallery)), and deliberately not
-the same picture.
-
-This used to be the starting card alone, on the rule that a share must never show placed
-cards. The rule that matters is narrower: **a share must never show the order.** The Daily
-deals everyone the same cards, and so does a challenge link, so the gallery's date-ordered
-grid would hand the day's answer to a friend who has not played yet. Hence:
-
-- **The tiles are shuffled** (`shareTiles` in `share.ts`), with a seed that has nothing to do
-  with the dates: the puzzle date on the Daily, the starting card and timeline length
-  otherwise. The same game always shuffles the same way, so the share step, the bottom bar and
-  the home screen all send one image.
-- **Missed cards are left out.** A grey tile in its true place is a date.
-- **No names and no years on the tiles.**
-
-What a viewer does learn is which paintings are in the deck, which the first cards of their
-own game will show them anyway. Do not "restore" the timeline order, and do not grey the
-misses in place: either one is the answer.
-
-With fewer than two tiles (nothing placed) there is no collage to make, and the card shows
-the starting card alone with its name, as before. That card is on the board before the first
-move and gives nothing away.
-
-**Tiles are not always square.** Square tiles left the box half empty (fifteen are a strip
-across the middle), so a tile takes its cell's shape up to 4:3 either way, and the layout
-picks the column count that covers the most of the box, marked down for a stray tile on the
-last row (`shareGridLayout` in `shareImage.ts`). A short last row is centred.
-
-### Cost
-
-Collage tiles are fetched through the existing **`thumbnail`** rung
-(`getImageUrl(url, 'thumbnail')`), the size the board already loaded, not a new transform
-string. With two to four tiles one is drawn up to about 610px tall from a 400px source, a
-soft upscale accepted for games that short; from five tiles up they are drawn at or below
-source size. The single-card fallback uses **`detail`**, because it is drawn at 680px.
-
-Reusing existing rungs is the load-bearing part. A bespoke size for this surface would mint
-a third rung, roughly 13,000 transformations across the catalogue, about half a month's
-free-plan allowance; see [cloudinary-cost-controls.md](../cloudinary-cost-controls.md).
-
-The one deviation is `crossOrigin = 'anonymous'`, which is mandatory (an untagged image
-taints the canvas and `toBlob()` throws) and is a different HTTP cache key from the game's
-plain `<img>` tags. The service worker's image cache stores CORS copies of the board's
-thumbnails, so a collage is normally drawn from cache. Without it the worst case is one
-re-fetch per tile of an already-derived asset: bandwidth, never a transformation.
-
-### The image is the receipt; the caption is not a second copy of it
-
-**The caption repeats nothing the card shows.** With date, score, rank and URL in both, the
-message is two voices saying the same thing, neither addressed to the person reading it. They
-split the job:
-
-- **The card** carries the puzzle identity, the score, the rank and the URL.
-- **The caption** carries identity, one line addressed to the reader, and the link. No stats.
-
-`generateDailyShareText` and `generateShareText` therefore return a `ShareMessage` with two
-forms rather than a single string. `withCard` is the stats-free caption; `textOnly` keeps
-the stat line, because `shareContent`'s tier-3 and clipboard paths ship no image and a
-stats-free caption there would send a bare invite with the player's result missing. The
-choice is made **per tier inside `shareContent`**, not once up front — tier 3 is reached
-both when there was never a file and when both file payloads failed, so deciding once from
-`canShareFiles` silently drops the stats in the second case.
+Identity, a question for the reader, the result (timeline length, and rank once there is one),
+then the link. The result has to be in the words, because nothing else travels with them.
 
 ### The caption asks a question — and why the Wordle argument does not apply
 
@@ -161,26 +63,23 @@ vocabulary with the `Timeline of N` stat line and with the How to Play modal (me
 says _Build the longest timeline!_ The question is one fixed line, never score-adaptive or
 exhorting: `your turn` and `can you beat 5?` read as cringe.
 
-The genuinely transferable piece of Wordle is **withholding** — see the seed-year note
-below — not the absence of a CTA. Its `4/6` denominator does not transfer either: a run ends
-when the hand empties, so wrong placements nearly always equal the hand size and a `5/8`
-would be arithmetic rather than information. The only scaling stat available is the rank.
+Wordle's `4/6` denominator does not transfer either: a run ends when the hand empties, so wrong
+placements nearly always equal the hand size and a `5/8` would be arithmetic rather than
+information. The only scaling stat available is the rank.
 
 ### No em dashes
 
-A standing instruction. Every separator in a share string is the middle dot `·` the app and
-the card already use (`DAILY #49 · EVERYTHING`, `When? · 2 players`) — `SEP` in `share.ts`.
-A test asserts no share string contains `—`, because "applied once" and "enforced" are
+A standing instruction. Every separator in a share string is the middle dot `·` the app
+already uses (`When? · 2 players`), `SEP` in `share.ts`. A test asserts no share string contains `—`, because "applied once" and "enforced" are
 different things.
 
 ### Decisions in force on the message
 
 - **The brand keeps its question mark.** "When?", matching the home-screen H1, the
-  manifest, the page title and the OG tags. `BRAND` in `share.ts` is the single source; the
-  story card's wordmark matches.
+  manifest, the page title and the OG tags. `BRAND` in `share.ts` is the single source.
 - **The puzzle is identified by number, not date.** `Daily #49`, from
   `getDailyPuzzleNumber` in `puzzleDate.ts` (epoch `2026-06-28` = #1, immutable — moving it
-  renumbers every puzzle retroactively). A shared image is a forwardable object, so a date
+  renumbers every puzzle retroactively). A shared message gets forwarded, so a date
   goes stale overnight and duplicates the timestamp the chat app already stamps on the
   bubble. Same reasoning as `Connections #768`. It delegates to `dayDiff`, which reads both
   operands as UTC midnight — hand-rolled local-date arithmetic breaks on the two DST days a
@@ -188,57 +87,29 @@ different things.
   than printing `#NaN`. DST cases in its tests must sit after the epoch (the spring-forward
   case is the 2027 transition), or `getDailyPuzzleNumber` correctly returns `null` and the
   test fails on its own bug.
-- **The shared card omits the seed card's year** (the single-card layout; the collage carries
-  no names or years at all). With it the whole share is legible —
-  score, rank, event, year, link — so a recipient can read it all and has no reason to ask
-  about any of it. Withholding one fact is the only lever this card has on Wordle's actual
-  mechanism. **The in-game seed card still shows its year**; only this render omits it. A
-  gold `?` in its place is rejected: it draws attention to the absence and reads as a UI
-  element rather than a withheld fact.
 - **No emoji grid.** Unlike Wordle's 2D narrative, ours would be a 1D run of greens with at
   most `handSize` reds, restating the number on the line below it and growing _longer_ the
   better you played. `generateEmojiGrid()` exists because the daily result stores the grid
   and the leaderboard submission is validated against it.
 - **No mode label on a non-daily game.** Naming a mode implies a choice of rule-sets the
-  UI does not offer; everything that is not the Daily is a Custom game or an Archive replay,
-  and the card omits its eyebrow. Guarded by a test. See CLAUDE.md on game modes.
+  UI does not offer; everything that is not the Daily is a Custom game or an Archive replay.
+  Guarded by a test. See CLAUDE.md on game modes.
 - **One number, no best-streak line.** The daily share's number is the timeline length,
   `correctCount + 1` (the seed card included, matching the on-screen timeline); a Custom
   share's number is `correctCount`. The game-over popup and the leaderboard report events
   placed (`correctCount`). `bestStreak` is still tracked in game state and on the stored
   daily result.
 - **A challenge link states what it does.** `Same cards, same order.` is a fact about the
-  link, and it rides on both message forms. It is `generateChallengeInviteText` in
-  `share.ts`, not an inline literal.
+  link. It is `generateChallengeInviteText` in `share.ts`, not an inline literal.
 - **A game-over share carries the rank.** `shareResults` takes it as an option, so the
   game-over share agrees with the popup's "#22 globally" and with the home screen's share:
   the popup passes the rank up from `LeaderboardSubmit` via `onRankResolved`, and the bottom
   bar reads it from the stored daily result.
-- **The card is single-line everywhere.** The collage card is a flow of blocks and the
-  single-card layout is fixed baselines, and in both every element is one line, so a second
-  line anywhere would push into whatever sits below. `fittedCenteredText` shrinks to fit
-  instead; the 35-char `MAX_FRIENDLY_NAME_LENGTH` cap is what makes that safe for the
-  single card's name (the longest real names settle at ~50px against a 42px floor). Do not
-  introduce wrapping without giving the wrapped block a measured height in the flow.
-- **The unit sits beside the number, not under it.** `drawScoreWithUnit` measures the
-  numeral and the word, sums them and centres the pair — centring the numeral alone and
-  hanging the label off it puts the group visibly off-centre. They share a baseline, so
-  Playfair Display's old-style descenders on `3 4 5 7 9` land _beside_ the word rather than
-  on top of it; a stacked label collides with `23` while looking fine against `11`. The rank
-  gets its own muted line below.
-- **The unit is "events" on both card types.** Not "events placed": the daily's number
-  counts the whole timeline _including_ the pre-placed seed card, so a placement count
-  would be one too many there, while a custom game's number really is one. One word is
-  true of both and matches the share text's "Timeline of N". See `scoreUnit` in
-  `share.ts`.
-- **The URL is full-strength ink; the stat line above it is muted.** At equal weight the
-  two read as a single block. The URL is the line that has to survive being read off a
-  phone screen.
 - **One emoji, reserved for `#1 globally`.** Everything else is plain text.
 - **Exactly one URL, always last.** WhatsApp and iMessage preview the _first_ URL they
   find, so a second one upstream would silently change which page gets the preview card.
-- **Bare domains** (`play-when.com/daily`, no scheme) in the text. Every major target
-  linkifies them and they read better in a three-line message.
+- **Links carry `https://`.** Most targets make a bare `play-when.com` tappable, but not all do
+  (Discord is one).
 - **Dates are split, never re-parsed.** `new Date('2026-08-15')` is UTC midnight rendered
   in local time, which prints the previous day west of Greenwich. `formatShareDate()`
   regex-splits the string the puzzle day already got right.
@@ -280,25 +151,12 @@ Constraints holding the current shape together:
 - **The bottom-bar Share hides for the whole sequence**, not just while the popup is open —
   `isBottomBarShareVisible(pendingPopup, endStep)`. It is the post-sequence fallback only;
   showing both puts two identical Share buttons on screen at once.
-- **No story-card preview on the share step.** It would mean a `renderShareCard` canvas pass
-  on every game over instead of only when someone taps Share.
 
 **Trap, and the reason the sequence exists rather than more hand-wiring:** `MilestonePopup` and
 `AchievementUnlock` must not call `onDismiss()` from inside a `setIndex` updater. Updaters must
 be pure — StrictMode double-invokes them — so `onDismiss` fires twice, and with dismissal
 advancing a queue the next step (the share step) is popped without ever rendering. Any future
 step must keep side effects out of updaters.
-
-### Reviewing the card
-
-This surface has to be looked at, not reasoned about: both of its real layout defects were
-invisible in a full-resolution render and obvious in a phone screenshot. `/share-preview`
-has no `vercel.json` rewrite, so it 404s on a deployment, like the other maintainer tools.
-Screenshotting it with Playwright needs **both** `--ssl-version-max=tls1.2` and
-`proxy.bypass: 'localhost,127.0.0.1'`, and must not abort Cloudinary requests (the runbook's
-boilerplate does): without the art the page silently renders the no-art fallback, a
-plausible card that is not the real one. The tell is file size, ~200 KB with art and far
-smaller without. See [../driving-the-app-with-playwright.md](../driving-the-app-with-playwright.md).
 
 ### Not done yet
 
@@ -307,35 +165,6 @@ The OG tags in `public/index.html` are static, so a `/daily` result and a
 Satori) is the obvious next win. Constraints if picked up: ~1200x630, **under 600 KB**,
 JPG/PNG/WebP only, and WhatsApp caches previews for days with no refresh mechanism, so
 iterating needs a cache-busting query param.
-
-**Be clear about what it buys, though.** WhatsApp renders **no link preview at all** for a
-URL sitting in an image caption — which is the shape of every share that carries the card,
-i.e. the common case. The URL stays tappable, but `og-image.png` never appears there. A
-per-route OG image only helps the text-only tier, pasted links, and non-chat surfaces. It
-is not a fix for how a shared result looks in WhatsApp.
-
-A one-tap "Add to Story" needs the native `instagram-stories://share` scheme plus the
-`com.instagram.sharedSticker.backgroundImage` pasteboard key and a Meta App ID. That is
-reachable from the Capacitor shell only — the web cannot do it.
-
-### Instagram: a tappable link is not available
-
-Closed; do not re-open. The ask is "tap the shared image, land on the site":
-
-- **There is no mechanism for it in an Instagram DM.** A photo in a DM is a photo; nothing
-  in the format attaches a destination URL to it. Nothing we can send changes that. The
-  same is true of a WhatsApp image, which is why the link rides in the message text there.
-- **Instagram discards developer-supplied text by policy** — an explicit stance that users
-  should post their own words, not an app's. So the message never arrives alongside an
-  Instagram share regardless of payload. This is also why our tier-2 files-only fallback
-  exists at all.
-- The only place the tap-to-open effect exists is an **Instagram Story link sticker**, and
-  only the sticker itself is tappable, not the image. Pre-filling one needs the native
-  scheme above and would cover iOS-app users only.
-
-Decision: leave the printed URL on the card. It is short, set in full-strength ink, and
-nothing on offer justifies its cost. Also rejected: a QR code (a recipient reading on their
-phone cannot scan a code on that same phone) and copying the link to the clipboard on share.
 
 ## The challenge code
 
