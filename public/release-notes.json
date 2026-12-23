@@ -1,6 +1,8 @@
 {
   "documentedFrom": "1.24.0",
-  "unreleased": [],
+  "unreleased": [
+    "Sharing a result now always sends a link to the game, including when it is copied."
+  ],
   "releases": [
     {
       "version": "1.43.1",
