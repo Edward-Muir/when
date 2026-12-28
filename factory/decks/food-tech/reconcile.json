@@ -1,0 +1,243 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "cheese",
+      "why": "cheese: same event, same year"
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "sicily-dried-pasta-export",
+      "why": "written new"
+    },
+    {
+      "beat": 2,
+      "decision": "cut",
+      "slug": null,
+      "why": "outside scope; sugar is a sweet, closer to Sweet Tooth"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "french-food-preservation-prize",
+      "why": "written new"
+    },
+    {
+      "beat": 4,
+      "decision": "cut",
+      "slug": null,
+      "why": "beet sugar is a sweet; crowded decade"
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "slug": null,
+      "why": "same event as the 1810 canning card, which the deck reuses"
+    },
+    {
+      "beat": 6,
+      "decision": "reuse",
+      "slug": "canning-food-preservation",
+      "why": "existing canning card at 1810 names Appert and the tin can patent; used for the Durand beat"
+    },
+    {
+      "beat": 7,
+      "decision": "cut",
+      "slug": null,
+      "why": "densest decade, least famous"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "borden-condensed-milk-patent",
+      "why": "written new"
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "pasteur-pasteurisation-process",
+      "why": "written new"
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "liebig-meat-extract-fray-bentos",
+      "why": "written new"
+    },
+    {
+      "beat": 11,
+      "decision": "reuse",
+      "slug": "margarine-invented",
+      "why": "margarine invented, same year"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "le-frigorifique-refrigerated-ship",
+      "why": "written new"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "dunedin-frozen-mutton-shipment",
+      "why": "written new"
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "slug": null,
+      "why": "crowds the 1870s-80s preserved-food cluster"
+    },
+    {
+      "beat": 15,
+      "decision": "reuse",
+      "slug": "first-breakfast-cereal",
+      "why": "corn flakes/cereal, same year"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "campbell-condensed-soup",
+      "why": "written new"
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "slug": null,
+      "why": "least famous; nearby fat cards kept"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "ikeda-msg-isolated",
+      "why": "written new"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "crisco-launched",
+      "why": "written new"
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "kraft-processed-cheese-patent",
+      "why": "written new"
+    },
+    {
+      "beat": 21,
+      "decision": "reuse",
+      "slug": "frozen-food-flash-freezing",
+      "why": "Birdseye quick-freezing, same year"
+    },
+    {
+      "beat": 22,
+      "decision": "reuse",
+      "slug": "sliced-bread-sold",
+      "why": "sliced bread, same year"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "spam-launched",
+      "why": "written new"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "nescafe-instant-coffee",
+      "why": "written new"
+    },
+    {
+      "beat": 25,
+      "decision": "cut",
+      "slug": null,
+      "why": "crop breeding, weakest on scope"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "tetra-pak-carton",
+      "why": "written new"
+    },
+    {
+      "beat": 27,
+      "decision": "reuse",
+      "slug": "tv-dinner-launched",
+      "why": "TV dinner, same year"
+    },
+    {
+      "beat": 28,
+      "decision": "reuse",
+      "slug": "instant-noodles-invented",
+      "why": "instant noodles, same year"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "cup-noodles-launched",
+      "why": "written new"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "sous-vide-developed",
+      "why": "written new"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "slug": null,
+      "why": "sweetener, weakest on scope"
+    },
+    {
+      "beat": 32,
+      "decision": "reuse",
+      "slug": "genetically-modified-crop",
+      "why": "Flavr Savr tomato, same year"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "roundup-ready-soybeans",
+      "why": "written new"
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "lab-grown-burger",
+      "why": "lab-grown burger, same year"
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "impossible-burger-debut",
+      "why": "written new"
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "singapore-cultivated-chicken-approval",
+      "why": "written new"
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "us-cultivated-meat-approval",
+      "why": "written new"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 6/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1856-1865 (want 3 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 111 earlier themes:\n  no card is shared with any earlier theme",
+  "footholds": [
+    "cheese",
+    "first-breakfast-cereal",
+    "spam-launched",
+    "cup-noodles-launched",
+    "pasteur-pasteurisation-process",
+    "impossible-burger-debut",
+    "tetra-pak-carton"
+  ]
+}
