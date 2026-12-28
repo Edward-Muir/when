@@ -27387,7 +27387,10 @@
     "year": 1154,
     "category": "commerce",
     "description": "An Arab geographer described a Sicilian town shipping crates of dried strand pasta across the Mediterranean.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Italy"
+    ]
   },
   {
     "name": "french-food-preservation-prize",
@@ -27395,7 +27398,10 @@
     "year": 1795,
     "category": "commerce",
     "description": "A revolutionary government promised a large cash reward to anyone who could keep food fresh for its armies.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "borden-condensed-milk-patent",
@@ -27403,7 +27409,10 @@
     "year": 1856,
     "category": "invention",
     "description": "An American inventor won a patent for concentrating milk by vacuum evaporation, making dairy that kept without ice.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "pasteur-pasteurisation-process",
@@ -27411,7 +27420,10 @@
     "year": 1862,
     "category": "science",
     "description": "A French chemist showed that gentle heating killed the microbes that spoil wine and other foods without ruining them.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "liebig-meat-extract-fray-bentos",
@@ -27419,7 +27431,10 @@
     "year": 1865,
     "category": "commerce",
     "description": "A South American factory turned cattle carcasses into concentrated meat paste, a cheap and long-lasting protein.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Uruguay"
+    ]
   },
   {
     "name": "le-frigorifique-refrigerated-ship",
@@ -27427,7 +27442,11 @@
     "year": 1876,
     "category": "invention",
     "description": "A French steamer fitted with cold-air machinery tested shipping fresh meat across the ocean from Argentina.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Argentina",
+      "France"
+    ]
   },
   {
     "name": "dunedin-frozen-mutton-shipment",
@@ -27435,7 +27454,11 @@
     "year": 1882,
     "category": "trade",
     "description": "A refrigerated sailing ship delivered frozen lamb carcasses to London, launching a long-distance meat export trade.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "New Zealand",
+      "United Kingdom"
+    ]
   },
   {
     "name": "campbell-condensed-soup",
@@ -27443,7 +27466,10 @@
     "year": 1897,
     "category": "invention",
     "description": "A chemist at a New Jersey firm removed the water from soup, making a cheap and compact canned product.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "ikeda-msg-isolated",
@@ -27451,7 +27477,10 @@
     "year": 1908,
     "category": "science",
     "description": "A Tokyo chemist identified the compound behind the savoury taste of kelp broth and soon sold it as a seasoning.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Japan"
+    ]
   },
   {
     "name": "crisco-launched",
@@ -27459,7 +27488,10 @@
     "year": 1911,
     "category": "commerce",
     "description": "A Cincinnati company introduced the first all-vegetable shortening, a solid fat made from cottonseed oil.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "kraft-processed-cheese-patent",
@@ -27467,7 +27499,10 @@
     "year": 1916,
     "category": "invention",
     "description": "A Chicago cheese dealer patented a way to heat and blend cheese so that it would not spoil in the tin.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "spam-launched",
@@ -27475,7 +27510,10 @@
     "year": 1937,
     "category": "commerce",
     "description": "A Minnesota meatpacker introduced a canned pork product that needed no refrigeration and later fed whole armies.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "nescafe-instant-coffee",
@@ -27483,7 +27521,10 @@
     "year": 1938,
     "category": "invention",
     "description": "A Swiss company launched a soluble coffee powder after years of research, meant to absorb Brazil's coffee surplus.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Switzerland"
+    ]
   },
   {
     "name": "tetra-pak-carton",
@@ -27491,7 +27532,10 @@
     "year": 1952,
     "category": "invention",
     "description": "A Swedish company delivered its first machine for sealed paper packs, first filled with cream for a dairy.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Sweden"
+    ]
   },
   {
     "name": "cup-noodles-launched",
@@ -27499,7 +27543,10 @@
     "year": 1971,
     "category": "invention",
     "description": "The inventor of instant noodles packed them in a foam cup that doubled as the bowl, and sold them in Japan.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Japan"
+    ]
   },
   {
     "name": "sous-vide-developed",
@@ -27507,7 +27554,10 @@
     "year": 1974,
     "category": "invention",
     "description": "A French chef found that foie gras sealed in a vacuum bag and cooked slowly lost less fat and kept its texture.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "roundup-ready-soybeans",
@@ -27515,7 +27565,10 @@
     "year": 1996,
     "category": "agriculture",
     "description": "Farmers sowed the first big crop of soybeans engineered to survive a weedkiller, spreading biotech crops across farmland.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "impossible-burger-debut",
@@ -27523,7 +27576,10 @@
     "year": 2016,
     "category": "commerce",
     "description": "A California startup launched a plant-based patty that used a yeast-made heme protein to mimic the taste of beef.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "singapore-cultivated-chicken-approval",
@@ -27531,7 +27587,10 @@
     "year": 2020,
     "category": "law",
     "description": "Singapore became the first country to allow lab-grown chicken nuggets to be sold in restaurants.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Singapore"
+    ]
   },
   {
     "name": "us-cultivated-meat-approval",
@@ -27539,6 +27598,9 @@
     "year": 2023,
     "category": "law",
     "description": "American regulators gave the green light to cultivated chicken from two companies, opening the way to sales.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   }
 ]
