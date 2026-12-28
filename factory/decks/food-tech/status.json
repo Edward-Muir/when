@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T16:12:44.223Z",
+  "updated_at": "2026-12-28T16:15:28.311Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-28T16:12:44.223Z"
     },
     "borden-condensed-milk-patent": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9b5973d5c63e8a20def3ec08a2738166ac2e6cfb695832334c7de91ad17e8515",
+      "updated_at": "2026-12-28T16:15:28.311Z"
     },
     "pasteur-pasteurisation-process": {
       "state": "pending",
