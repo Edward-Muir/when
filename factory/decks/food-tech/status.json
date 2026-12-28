@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:34:00.045Z",
+  "updated_at": "2026-12-28T18:37:10.616Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-28T18:34:00.045Z"
     },
     "nescafe-instant-coffee": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "e1f002abd4d0cf30478fdb6797d2ee166264027ee73096bc0fce4482e0c52ecc",
+      "updated_at": "2026-12-28T18:37:10.616Z"
     },
     "tetra-pak-carton": {
       "state": "pending",
