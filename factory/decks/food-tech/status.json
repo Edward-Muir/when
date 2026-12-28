@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:21:22.450Z",
+  "updated_at": "2026-12-28T18:27:48.768Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-28T18:21:22.450Z"
     },
     "kraft-processed-cheese-patent": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "83483afa50c350b50abdf8f45346518928b284bfe425732250e0a09768c5f05a",
+      "updated_at": "2026-12-28T18:27:48.768Z"
     },
     "spam-launched": {
       "state": "pending",
