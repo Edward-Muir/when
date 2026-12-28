@@ -1,9 +1,9 @@
 {
   "deck": "unveiled",
   "name": "Unveiled!",
-  "stage": "art-in-progress",
+  "stage": "ready-to-ship",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T08:17:01.008Z",
+  "updated_at": "2026-12-28T13:59:29.463Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -12,6 +12,10 @@
     {
       "stage": "art-in-progress",
       "at": "2026-12-22T21:13:22.950Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-28T13:59:29.463Z"
     }
   ],
   "slugs": {
@@ -107,11 +111,11 @@
       "updated_at": "2026-12-28T07:08:24.664Z"
     },
     "iwo-jima-memorial-dedicated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0b951774627055c1ce8a8b19c5efb5303ac7e156c628db71536877a04a4ef6d0",
-      "updated_at": "2026-12-28T08:09:03.049Z"
+      "updated_at": "2026-12-28T13:59:29.358Z"
     },
     "motherland-calls-unveiled": {
       "state": "qc-pass",
@@ -135,25 +139,25 @@
       "updated_at": "2026-12-28T07:08:24.767Z"
     },
     "national-wwii-memorial-opens": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "470b4a2fb509a8c68f0ff6d560cd745c48954f17afa8a13a28a95da29b21e164",
-      "updated_at": "2026-12-28T08:11:38.555Z"
+      "updated_at": "2026-12-28T13:59:29.400Z"
     },
     "genghis-khan-equestrian-statue-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "358390fe17f9ecab487222c647d8ec424f09e14f8d18be7e3f7561a13d42264c",
-      "updated_at": "2026-12-28T08:14:18.725Z"
+      "updated_at": "2026-12-28T13:59:29.432Z"
     },
     "mlk-memorial-opens-washington": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fe563b3d2ca4b4ad4592bbd5192a44d848d3d391830f04feeac22c3d0c347f34",
-      "updated_at": "2026-12-28T08:17:01.008Z"
+      "updated_at": "2026-12-28T13:59:29.463Z"
     }
   }
 }
