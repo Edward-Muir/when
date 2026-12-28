@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T06:24:44.400Z",
+  "updated_at": "2026-12-28T06:27:25.869Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -127,10 +127,11 @@
       "updated_at": "2026-12-28T06:24:44.400Z"
     },
     "angel-of-the-north-installed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "2c97cc50a457b80c3e72eb54633d04bd18840edb28cd33b2eb7b1d5af140eb98",
+      "updated_at": "2026-12-28T06:27:25.869Z"
     },
     "national-wwii-memorial-opens": {
       "state": "pending",
