@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T16:09:59.469Z",
+  "updated_at": "2026-12-28T16:12:44.223Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-28T16:09:59.469Z"
     },
     "french-food-preservation-prize": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "72c0f6060b389371076e40fa20a634422f7370c9e84393f950ccc73c4625a25a",
+      "updated_at": "2026-12-28T16:12:44.223Z"
     },
     "borden-condensed-milk-patent": {
       "state": "pending",
