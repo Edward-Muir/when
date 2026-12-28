@@ -1,0 +1,20 @@
+{
+  "slug": "dunedin-frozen-mutton-shipment",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "34a8160a451128f3a75d32eff03d47341d77114d11f8c9d70498defaa5fa4b9c",
+  "dhash": "14d4f0f9e3f4e5f9",
+  "nearest": {
+    "deck": {
+      "slug": "le-frigorifique-refrigerated-ship",
+      "distance": 20
+    },
+    "catalogue": {
+      "slug": "aztec-empire",
+      "distance": 15
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

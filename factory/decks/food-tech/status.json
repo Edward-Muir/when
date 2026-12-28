@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T16:30:12.569Z",
+  "updated_at": "2026-12-28T17:07:51.640Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,32 +16,32 @@
   ],
   "slugs": {
     "sicily-dried-pasta-export": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8cc3d069fb0ef9475638a91564d64c4f34cd8eda4fcf82087317124c34d5420b",
-      "updated_at": "2026-12-28T16:09:59.469Z"
+      "updated_at": "2026-12-28T17:07:51.465Z"
     },
     "french-food-preservation-prize": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "72c0f6060b389371076e40fa20a634422f7370c9e84393f950ccc73c4625a25a",
-      "updated_at": "2026-12-28T16:12:44.223Z"
+      "updated_at": "2026-12-28T17:07:51.498Z"
     },
     "borden-condensed-milk-patent": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9b5973d5c63e8a20def3ec08a2738166ac2e6cfb695832334c7de91ad17e8515",
-      "updated_at": "2026-12-28T16:15:28.311Z"
+      "updated_at": "2026-12-28T17:07:51.533Z"
     },
     "pasteur-pasteurisation-process": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "788890ce22faa021875cc2cd0a439b9ecff0df32a4fbe06c6b0b65591388312d",
-      "updated_at": "2026-12-28T16:18:34.534Z"
+      "updated_at": "2026-12-28T17:07:51.568Z"
     },
     "liebig-meat-extract-fray-bentos": {
       "state": "pending",
@@ -50,18 +50,18 @@
       "sha256": null
     },
     "le-frigorifique-refrigerated-ship": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "89a4d0becf1f9b0f0c797e51be69d0a310d0d009cce52a6d70da8405064682a9",
-      "updated_at": "2026-12-28T16:26:52.386Z"
+      "updated_at": "2026-12-28T17:07:51.603Z"
     },
     "dunedin-frozen-mutton-shipment": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "34a8160a451128f3a75d32eff03d47341d77114d11f8c9d70498defaa5fa4b9c",
-      "updated_at": "2026-12-28T16:30:12.569Z"
+      "updated_at": "2026-12-28T17:07:51.640Z"
     },
     "campbell-condensed-soup": {
       "state": "pending",
