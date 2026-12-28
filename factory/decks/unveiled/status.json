@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T07:08:24.767Z",
+  "updated_at": "2026-12-28T08:09:03.049Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,10 +107,11 @@
       "updated_at": "2026-12-28T07:08:24.664Z"
     },
     "iwo-jima-memorial-dedicated": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0b951774627055c1ce8a8b19c5efb5303ac7e156c628db71536877a04a4ef6d0",
+      "updated_at": "2026-12-28T08:09:03.049Z"
     },
     "motherland-calls-unveiled": {
       "state": "qc-pass",
