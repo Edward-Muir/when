@@ -1,0 +1,15 @@
+{
+  "slug": "little-mermaid-statue-unveiled",
+  "description": "A bronze, green-patinated sculpture of a seated female figure with a fish tail sits on a large rough rock at the edge of dark, choppy water. Behind it are a harbour shoreline, two or three sailing ships with masts, and a stormy sky with shafts of light breaking through the clouds. The figure's bare breasts are visible. A small green mark sits in the bottom-right corner. No frame or border is visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The statue is shown nude, with bare breasts visible. The card is a sculpture of a sea maiden, and the painting should be clothed or cropped so no nudity shows."
+}

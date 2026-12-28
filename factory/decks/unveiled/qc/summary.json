@@ -63,11 +63,11 @@
     "description": "A huge white marble building with a long colonnade and a tall bronze equestrian statue on a central pedestal, with winged bronze chariot groups on the two corner roofs. Dark dramatic clouds fill the sky. In the foreground, horse-drawn carriages and people in dark dress stand in an open plaza at dusk, with gas-style street lamps."
   },
   "little-mermaid-statue-unveiled": {
-    "state": "qc-fail",
-    "reason": "precheck: near-duplicate of brother-can-you-spare-a-dime in the catalogue (dHash distance 6)",
-    "by": "precheck",
-    "attempts": 1,
-    "description": null
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 2,
+    "description": "A green-patinated bronze statue of a seated young woman with a fish tail sits on a large boulder in dark harbour water, with small waves breaking at its base. Behind are tall sailing ships and a shoreline under a stormy sky with a shaft of light. It is an oil-painting style with no frame, border or text; a tiny green square sits in the bottom-right corner. The bronze figure is unclothed in the way of the real landmark, with no sexual or graphic detail."
   },
   "cenotaph-whitehall-unveiled": {
     "state": "qc-pass",
@@ -75,5 +75,33 @@
     "by": "review",
     "attempts": 1,
     "description": "A tall pale stone obelisk-like monument with a carved wreath on its face and a folded Union flag draped over its top, standing on a stepped base piled with red poppy wreaths. Behind it are large classical stone government-style buildings with columns and arched windows under a dark stormy sky, with a wet street in the foreground. No visible text, figures or frame."
+  },
+  "christ-the-redeemer-completed": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A huge white robed statue with both arms stretched wide stands on a stone pedestal on a rocky hilltop, with dramatic storm clouds overhead, smoke or mist curling around the rock, and a bay with a conical mountain and a dense city far below in the lower right. Painterly, dark and moody. No visible text, frame or border; the painting fills the image edge to edge."
+  },
+  "motherland-calls-unveiled": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A large weathered stone statue of a woman with a sword raised high in one hand and her other arm stretched out, her cape billowing behind her. She stands on a grassy hilltop under dramatic storm clouds, with shafts of light breaking through. No text, frame or people are visible; the painting fills the whole image edge to edge."
+  },
+  "vietnam-veterans-memorial-dedicated": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A long, dark, glossy black wall runs diagonally across the frame, covered in tiny engraved marks, with bare trees and a dusky sky reflected in it. A man in an olive jacket and cap stands at the lower left touching the wall, with a faint shadow beside him. Red and white flowers lie in a row along the base on a dirt path, lit by low warm light."
+  },
+  "angel-of-the-north-installed": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A large weathered rust-brown metal humanoid figure with a grid-lattice pattern covering its body and two broad flat wings stretched out sideways stands on a grassy hilltop. Below, a dual carriageway curves through green countryside with a few cars, and a town sits on the far horizon. The sky is dark and stormy with heavy clouds, painted in thick oil brushwork. No visible text, frame or border."
   }
 }

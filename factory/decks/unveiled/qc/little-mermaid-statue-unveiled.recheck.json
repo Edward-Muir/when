@@ -1,0 +1,15 @@
+{
+  "slug": "little-mermaid-statue-unveiled",
+  "description": "A green-patinated bronze statue of a seated young woman with a fish tail sits on a large boulder in dark harbour water, with small waves breaking at its base. Behind are tall sailing ships and a shoreline under a stormy sky with a shaft of light. It is an oil-painting style with no frame, border or text; a tiny green square sits in the bottom-right corner. The bronze figure is unclothed in the way of the real landmark, with no sexual or graphic detail.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
