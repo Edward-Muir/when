@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T06:13:22.821Z",
+  "updated_at": "2026-12-28T06:22:02.515Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -113,10 +113,11 @@
       "sha256": null
     },
     "motherland-calls-unveiled": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1cb572db161fe7c92bdbe424673730a6164d75ec02ca87a2b8f88ffec3b2d029",
+      "updated_at": "2026-12-28T06:22:02.515Z"
     },
     "vietnam-veterans-memorial-dedicated": {
       "state": "pending",
