@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T08:09:03.049Z",
+  "updated_at": "2026-12-28T08:11:38.555Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-28T07:08:24.767Z"
     },
     "national-wwii-memorial-opens": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "470b4a2fb509a8c68f0ff6d560cd745c48954f17afa8a13a28a95da29b21e164",
+      "updated_at": "2026-12-28T08:11:38.555Z"
     },
     "genghis-khan-equestrian-statue-unveiled": {
       "state": "pending",
