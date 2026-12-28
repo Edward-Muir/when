@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:44:13.241Z",
+  "updated_at": "2026-12-28T18:47:33.690Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-12-28T18:44:13.241Z"
     },
     "sous-vide-developed": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "bd4595625c2b94e740c9d5ac5d955b4cb8e2fc2f719c017bb35be6e7cafedc3a",
+      "updated_at": "2026-12-28T18:47:33.690Z"
     },
     "roundup-ready-soybeans": {
       "state": "pending",
