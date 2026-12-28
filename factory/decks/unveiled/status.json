@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T04:31:35.556Z",
+  "updated_at": "2026-12-28T05:07:58.025Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,32 +72,32 @@
       "updated_at": "2026-12-28T01:07:00.212Z"
     },
     "albert-memorial-opens": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bb76ae53d5cf0d39192373c17e3abfc99358866ef4130d62b655d51b43de4b10",
-      "updated_at": "2026-12-28T04:13:33.057Z"
+      "updated_at": "2026-12-28T05:07:57.910Z"
     },
     "vittoriano-inaugurated-rome": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ae1b045ba880b8edd56ea8ac8e93c43c066e9edf3152b50d62479022ca36b963",
-      "updated_at": "2026-12-28T04:17:37.122Z"
+      "updated_at": "2026-12-28T05:07:57.955Z"
     },
     "little-mermaid-statue-unveiled": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "precheck: near-duplicate of brother-can-you-spare-a-dime in the catalogue (dHash distance 6)",
       "sha256": "2a092201431899c3159775d46acc85b969d173cdab3b7914deea7d3a3a084483",
-      "updated_at": "2026-12-28T04:23:50.755Z"
+      "updated_at": "2026-12-28T05:07:57.989Z"
     },
     "cenotaph-whitehall-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "14ac0a152461f7fb362d70c4c3f71002e44874401f7fcf936139777e1ed231ef",
-      "updated_at": "2026-12-28T04:31:35.556Z"
+      "updated_at": "2026-12-28T05:07:58.025Z"
     },
     "christ-the-redeemer-completed": {
       "state": "pending",

@@ -47,5 +47,33 @@
     "by": "review",
     "attempts": 1,
     "description": "Dark, stormy painted scene. A tall fluted stone column with a leafy capital rises from a stepped plinth with bronze relief panels, topped by a small figure in a cocked hat. Bronze lions lie at its base, with a fountain with splashing water at the right edge. Small figures in dark coats stand at the left. Sky is heavy with clouds, lit by a glow behind the column. No visible text, no frame."
+  },
+  "albert-memorial-opens": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A tall, ornate Gothic Revival canopy monument with a gilded spire and a gilt seated figure under an arch, set on a stepped granite base with white marble figure reliefs. It stands on wide stone steps under a dark, stormy sky, with trees on both sides. There is a tiny mark in the bottom-right corner, and no frame or border is visible; the painting runs edge to edge."
+  },
+  "vittoriano-inaugurated-rome": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A huge white marble building with a long colonnade and a tall bronze equestrian statue on a central pedestal, with winged bronze chariot groups on the two corner roofs. Dark dramatic clouds fill the sky. In the foreground, horse-drawn carriages and people in dark dress stand in an open plaza at dusk, with gas-style street lamps."
+  },
+  "little-mermaid-statue-unveiled": {
+    "state": "qc-fail",
+    "reason": "precheck: near-duplicate of brother-can-you-spare-a-dime in the catalogue (dHash distance 6)",
+    "by": "precheck",
+    "attempts": 1,
+    "description": null
+  },
+  "cenotaph-whitehall-unveiled": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A tall pale stone obelisk-like monument with a carved wreath on its face and a folded Union flag draped over its top, standing on a stepped base piled with red poppy wreaths. Behind it are large classical stone government-style buildings with columns and arched windows under a dark stormy sky, with a wet street in the foreground. No visible text, figures or frame."
   }
 }

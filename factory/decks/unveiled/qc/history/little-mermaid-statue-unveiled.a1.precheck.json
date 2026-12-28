@@ -1,0 +1,22 @@
+{
+  "slug": "little-mermaid-statue-unveiled",
+  "problems": [
+    "near-duplicate of brother-can-you-spare-a-dime in the catalogue (dHash distance 6)"
+  ],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "2a092201431899c3159775d46acc85b969d173cdab3b7914deea7d3a3a084483",
+  "dhash": "71d3f1f0f3dc7434",
+  "nearest": {
+    "deck": {
+      "slug": "great-buddha-kamakura-cast",
+      "distance": 19
+    },
+    "catalogue": {
+      "slug": "brother-can-you-spare-a-dime",
+      "distance": 6
+    }
+  },
+  "ok": false,
+  "attempt": 1
+}
