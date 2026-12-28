@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:17:24.710Z",
+  "updated_at": "2026-12-28T18:21:22.450Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-28T18:17:24.710Z"
     },
     "crisco-launched": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fba81435e3332723c4a9b6957224afebb88f8221c0c416851c9ac99946e88c58",
+      "updated_at": "2026-12-28T18:21:22.450Z"
     },
     "kraft-processed-cheese-patent": {
       "state": "pending",
