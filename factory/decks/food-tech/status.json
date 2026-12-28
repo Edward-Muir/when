@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:09:26.543Z",
+  "updated_at": "2026-12-28T18:13:21.437Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-28T17:07:51.640Z"
     },
     "campbell-condensed-soup": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7b06a3b7dc18b51d067127314d6fb6a201491940504d2c9b28f23e81bf1bdf85",
+      "updated_at": "2026-12-28T18:13:21.437Z"
     },
     "ikeda-msg-isolated": {
       "state": "pending",
