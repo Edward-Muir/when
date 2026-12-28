@@ -3,7 +3,7 @@
   "name": "Unveiled!",
   "stage": "art-in-progress",
   "created_at": "2026-12-22T20:18:05.465Z",
-  "updated_at": "2026-12-28T04:13:33.057Z",
+  "updated_at": "2026-12-28T04:17:37.122Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-28T04:13:33.057Z"
     },
     "vittoriano-inaugurated-rome": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ae1b045ba880b8edd56ea8ac8e93c43c066e9edf3152b50d62479022ca36b963",
+      "updated_at": "2026-12-28T04:17:37.122Z"
     },
     "little-mermaid-statue-unveiled": {
       "state": "pending",
