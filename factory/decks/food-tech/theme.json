@@ -1,0 +1,42 @@
+{
+  "id": "food-tech",
+  "name": "Food Tech",
+  "scope": "Yes if it is a way of preserving or mass-producing food",
+  "boundary": "Food Tech: food from the factory; dishes from the kitchen go to Born in a Kitchen, sweets to Sweet Tooth, pasteurised drinks to What We Drink, fridges and microwaves to Household Gadgets.",
+  "neighbours": [
+    "born-in-a-kitchen",
+    "sweet-tooth",
+    "household-gadgets"
+  ],
+  "grid": {
+    "categories": [
+      "invention",
+      "agriculture",
+      "commerce"
+    ],
+    "eras": [
+      "industrial",
+      "worldWars",
+      "coldWar"
+    ],
+    "regions": [
+      "Global",
+      "North America",
+      "Europe"
+    ]
+  },
+  "example_beats": [
+    "Appert invents canning (1809)",
+    "Borden's condensed milk (1856)",
+    "Pasteurisation developed (1862)",
+    "Margarine invented (1869)",
+    "Birdseye's frozen foods (1924)",
+    "Sliced bread sold (1928)",
+    "Spam launched (1937)",
+    "Kellogg's Corn Flakes (1894)",
+    "TV dinner introduced (1953)",
+    "Instant noodles invented (1958)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
