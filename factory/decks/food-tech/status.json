@@ -1,21 +1,26 @@
 {
   "deck": "food-tech",
   "name": "Food Tech",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T14:21:56.732Z",
+  "updated_at": "2026-12-28T16:09:59.469Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-28T14:21:56.732Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-28T16:09:59.469Z"
     }
   ],
   "slugs": {
     "sicily-dried-pasta-export": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8cc3d069fb0ef9475638a91564d64c4f34cd8eda4fcf82087317124c34d5420b",
+      "updated_at": "2026-12-28T16:09:59.469Z"
     },
     "french-food-preservation-prize": {
       "state": "pending",
