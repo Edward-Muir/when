@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.45.0](https://github.com/Edward-Muir/when/compare/v1.44.1...v1.45.0) (2026-12-29)
+
+
+### Features
+
+* **game-over:** put Share on the game-over screen ([#183](https://github.com/Edward-Muir/when/issues/183)) ([5a858dc](https://github.com/Edward-Muir/when/commit/5a858dcd93163e3cd182c503861808963c6f7509))
+
 ## [1.44.1](https://github.com/Edward-Muir/when/compare/v1.44.0...v1.44.1) (2026-12-29)
 
 

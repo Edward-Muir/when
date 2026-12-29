@@ -5,8 +5,15 @@
     <link>https://play-when.com</link>
     <description>Version releases and updates for When? - The Timeline Game</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:55:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:21:50 GMT</lastBuildDate>
     <atom:link href="https://play-when.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When? v1.45.0</title>
+      <link>https://play-when.com</link>
+      <guid isPermaLink="false">when-v1.45.0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<h3>Features</h3><br/><br/><ul><li>**game-over:** put Share on the game-over screen (<a href="https://github.com/Edward-Muir/when/issues/183">#183</a>) (<a href="https://github.com/Edward-Muir/when/commit/5a858dcd93163e3cd182c503861808963c6f7509">5a858dc</a>)</li></ul>]]></description>
+    </item>
     <item>
       <title>When? v1.44.1</title>
       <link>https://play-when.com</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="false">when-v1.38.0</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<h3>Features</h3><br/><br/><ul><li>**cards:** square hand card and art that bleeds across each card (<a href="https://github.com/Edward-Muir/when/issues/133">#133</a>) (<a href="https://github.com/Edward-Muir/when/commit/a46cddc8caec415375a3463aac4e197211eadfcc">a46cddc</a>)</li></ul>]]></description>
-    </item>
-    <item>
-      <title>When? v1.37.0</title>
-      <link>https://play-when.com</link>
-      <guid isPermaLink="false">when-v1.37.0</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<h3>Features</h3><br/><br/><ul><li>**themes:** open curated themes with an intro popup (<a href="https://github.com/Edward-Muir/when/issues/113">#113</a>) (<a href="https://github.com/Edward-Muir/when/commit/08f638ea056d4f53aca864df6547b40e4f670123">08f638e</a>)</li></ul>]]></description>
     </item>
   </channel>
 </rss>

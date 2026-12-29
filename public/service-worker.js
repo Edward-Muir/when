@@ -1,6 +1,6 @@
-const CACHE_NAME = 'when-v1.44.1';
-const STATIC_CACHE = 'when-static-v1.44.1';
-const DYNAMIC_CACHE = 'when-dynamic-v1.44.1';
+const CACHE_NAME = 'when-v1.45.0';
+const STATIC_CACHE = 'when-static-v1.45.0';
+const DYNAMIC_CACHE = 'when-dynamic-v1.45.0';
 
 // Deliberately UNVERSIONED, and must stay that way: `activate` deletes every cache not
 // named here, and scripts/inject-version.js rewrites the versioned names above on each
