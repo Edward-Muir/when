@@ -162,7 +162,9 @@ const CountryPickerModal: React.FC<CountryPickerModalProps> = ({
       scroll="body"
       // Not `vh`: iOS Safari measures vh as if its toolbars were hidden, so an expanded list
       // spilled off both ends. 100% of the backdrop is the visible screen, minus its padding.
-      maxHeightClass="max-h-full"
+      // In the native app that screen runs under the status bar and home indicator, so the
+      // larger inset comes off twice: the card is centred, and this clears both ends.
+      maxHeightClass="max-h-[calc(100%-2*max(env(safe-area-inset-top),env(safe-area-inset-bottom)))]"
       labelledBy="country-picker-title"
       header={
         <div className="space-y-3">

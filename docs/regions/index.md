@@ -124,7 +124,8 @@ the change.
 **Countries** row (`CountryRefine.tsx`) summarising what is on, which opens a popup
 (`CountryPickerModal.tsx`) with a search box and every region's countries grouped by region.
 The card never grows; the popup's Done button carries the live event count, since it hides the
-Play button.
+Play button. The popup fills the screen, so its height cap subtracts the safe-area insets: without
+that its title sat under the clock in the iOS app, where the page runs beneath the status bar.
 
 **Exclusion, not inclusion.** In every other group a selected chip means in the deck, so the
 picker works the same way. An inclusion-only picker reads wrong: picking United Kingdom with every
