@@ -1,9 +1,6 @@
 {
   "documentedFrom": "1.24.0",
-  "unreleased": [
-    "Hold a card near the top or bottom of the timeline and it now scrolls, so one drag can reach any gap.",
-    "The preview of where a card will land now stays centred under the finger."
-  ],
+  "unreleased": ["The timeline now scrolls while a card is held."],
   "releases": [
     {
       "version": "1.43.1",
