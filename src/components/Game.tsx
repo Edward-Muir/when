@@ -38,7 +38,6 @@ import ThemeIntroPopup from './ThemeIntroPopup';
 import GameOverControls from './GameOverControls';
 import ActiveCardDisplay from './ActiveCardDisplay';
 import AchievementUnlock from './AchievementUnlock';
-import ShareStepPopup from './ShareStepPopup';
 import MilestonePopup from './MilestonePopup';
 import { useEndOfGameSequence, EndOfGameStep } from '../hooks/useEndOfGameSequence';
 import { useDailyLeaderboard } from '../hooks/useDailyLeaderboard';
@@ -111,8 +110,8 @@ function shouldShowYearInPopup(pendingPopup: GamePopupData | null, state: WhenGa
 
 /**
  * The bottom bar's Share button is the fallback route, for once every end-of-game screen is
- * gone. While the game-over popup or any sequence step is up, one of those owns the share and
- * showing this too would be a second, redundant button.
+ * gone. The game-over popup carries its own, so showing this too would be a second, redundant
+ * button; and it waits out the personal bests and badges rather than appearing behind them.
  *
  * Extracted rather than inlined because `Game` sits on ESLint's complexity ceiling of 15 —
  * same reason `shouldShowYearInPopup` above is a function.
@@ -233,18 +232,17 @@ const Game: React.FC<GameProps> = ({
     );
   }, [unlockedDefs, eventsByName]);
 
-  // The daily leaderboard, owned here because three screens want it: the game-over popup shows
-  // the board and the submit form, the popup's dismiss gate depends on whether the score is on
-  // it, and the share step prints the rank. One instance, read directly, rather than owned by
+  // The daily leaderboard, owned here because the game-over popup wants it three ways: it shows
+  // the board and the submit form, its dismiss gate depends on whether the score is on the
+  // board, and its share carries the rank. One instance, read directly, rather than owned by
   // LeaderboardSubmit and reported upward through callbacks that could fall out of sync.
   // A board being re-read has nothing to submit: its score is already on the board (or was
   // declined), so no result means `useDailyLeaderboard` stays idle.
   const dailyResult = useMemo(() => (state.isReview ? null : buildDailyResult(state)), [state]);
   const leaderboard = useDailyLeaderboard(dailyResult);
 
-  // The end-of-game screens after the game-over popup, in order: milestones (if any),
-  // achievements (if any), then always the share. See the hook for why the game-over popup
-  // itself stays outside the queue.
+  // The screens after the game-over popup, in order: milestones (if any), then achievements
+  // (if any). See the hook for why the game-over popup itself stays outside the queue.
   const { step: endStep, advance: advanceEndStep } = useEndOfGameSequence({
     popupType: pendingPopup?.type,
     phase: state.phase,
@@ -477,10 +475,9 @@ const Game: React.FC<GameProps> = ({
                 onRestart={onRestart}
                 onNewGame={onNewGame}
                 onShowToast={() => setShowToast(true)}
-                // While the game-over popup is up it owns the share, positioned after the
-                // leaderboard so the sequence reads score -> submit -> rank -> share. Showing
-                // this one too puts two identical Share buttons on screen at once. It returns
-                // when the popup is dismissed, which is the case it exists for.
+                // The game-over popup has its own share, after the leaderboard so it reads
+                // score -> submit -> rank -> share. This one returns when every popup is gone,
+                // which is the case it exists for.
                 showShare={isBottomBarShareVisible(pendingPopup, endStep)}
               />
             ) : (
@@ -549,9 +546,8 @@ const Game: React.FC<GameProps> = ({
             state={state}
           />
 
-          {/* The end-of-game sequence. Each step dismisses to the next; the share always
-              ends it, so the finale is the same screen whether or not this game unlocked
-              anything. No step chains into another by hand — the queue owns the order. */}
+          {/* What this game unlocked, after the game-over popup. No step chains into another by
+              hand: each one advances the queue, which owns the order. */}
           <MilestonePopup
             open={endStep === 'milestones'}
             milestones={gameMilestones}
@@ -562,13 +558,6 @@ const Game: React.FC<GameProps> = ({
             open={endStep === 'achievements'}
             achievements={unlockedDefs}
             eventsByName={eventsByName}
-            onDismiss={advanceEndStep}
-          />
-
-          <ShareStepPopup
-            open={endStep === 'share'}
-            gameState={state}
-            leaderboardRank={leaderboard.rank}
             onDismiss={advanceEndStep}
           />
         </div>

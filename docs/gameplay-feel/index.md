@@ -451,7 +451,8 @@ Decisions:
   is the span of the timeline instead ("120 million years in one timeline", `timelineSpan.ts`).
 - **A Perfect Clear has a gold frame**, the Archive's mark for a curated day.
 - **Restart and Home stay in the bottom bar.** In the popup they would let a player leave
-  before the badge and share steps, which is a change to the end-of-game sequence.
+  before submitting a Daily score or seeing a new badge. Share is in the popup
+  ([../sharing-challenges/](../sharing-challenges/index.md#the-share-is-on-the-game-over-screen)).
 - **The gallery never leaves the app.** It is in date order, so on a shared picture it would be
   the day's answer. A share is text and a link
   ([../sharing-challenges/](../sharing-challenges/index.md#every-share-is-one-string-and-the-link-is-in-it)).
