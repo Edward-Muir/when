@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.44.0](https://github.com/Edward-Muir/when/compare/v1.43.1...v1.44.0) (2026-12-29)
+
+
+### Features
+
+* **board:** scroll the timeline while holding a card ([#180](https://github.com/Edward-Muir/when/issues/180)) ([533525a](https://github.com/Edward-Muir/when/commit/533525a51efb9e43a45d203e5cb1f34ccf0390f6))
+
 ## [1.43.1](https://github.com/Edward-Muir/when/compare/v1.43.0...v1.43.1) (2026-12-13)
 
 
