@@ -133,9 +133,9 @@ Decisions, so they are not re-litigated:
 ## Milestones ("Personal Best" popups)
 
 Text-and-icon popups shown after the game-over popup and **before** the achievement-unlock
-modal, revealed one at a time. Both are steps in the end-of-game sequence, which always ends
-on a share step — see `src/hooks/useEndOfGameSequence.ts` and
-[sharing-challenges](../sharing-challenges/index.md#the-share-is-the-last-step-of-the-end-of-game-sequence).
+modal, revealed one at a time. Both are steps in the end-of-game sequence, which is empty
+when a game earned neither — see `src/hooks/useEndOfGameSequence.ts` and
+[sharing-challenges](../sharing-challenges/index.md#the-share-is-on-the-game-over-screen).
 
 - **Ephemeral — never persisted.** They celebrate a moment; they are not achievements.
 - **Only fire when the previous record was `> 0`**, so a first-ever game and trivial "1 day"

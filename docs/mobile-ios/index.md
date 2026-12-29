@@ -113,8 +113,8 @@ schedule is computed on-device. No APNs keys, entitlements, subscription store o
   theme is worth less than being free to schedule one for tomorrow.
 - **iOS shows the permission dialog exactly once, ever, and a denial is permanent**
   (Settings-app only). Hence: never prompted at launch — resync only schedules if already
-  granted; a priming card (`DailyReminderPrompt`, in the daily's share step,
-  `ShareStepPopup.tsx`) fires the real dialog, with "Not now"
+  granted; a priming card (`DailyReminderPrompt`, on the daily's game-over
+  screen, `GameOverShare.tsx`) fires the real dialog, with "Not now"
   costing nothing and re-offering after 7 days, max 3 times; intent defaults to **on**
   (`when-daily-reminder` != `'0'`), and the burger-menu row is both the opt-out and the
   recovery path after a denial.
