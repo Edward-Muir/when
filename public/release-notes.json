@@ -1,9 +1,14 @@
 {
   "documentedFrom": "1.24.0",
-  "unreleased": [
-    "Shared links now show the painted hourglass instead of the old logo."
-  ],
+  "unreleased": [],
   "releases": [
+    {
+      "version": "1.44.1",
+      "date": "2026-12-29",
+      "notes": [
+        "Shared links now show the painted hourglass instead of the old logo."
+      ]
+    },
     {
       "version": "1.44.0",
       "date": "2026-12-29",
