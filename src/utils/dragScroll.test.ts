@@ -4,10 +4,11 @@ import {
   createDragScroller,
   DragScrollerOptions,
   edgeZoneSize,
+  ghostCentres,
   GLIDE_MAX_SPEED,
   glideSpeed,
+  nearestSlot,
   scrollLimits,
-  slotAt,
   STEP_MOVE_MS,
   STEP_REST_MS,
   STEP_ROWS,
@@ -224,13 +225,50 @@ describe('side strip', () => {
 });
 
 describe('where the card would land', () => {
-  it('follows the board when it scrolls under a still finger', () => {
-    const centres = [400, 488, 576, 664];
-    expect(slotAt(450 + 0, centres)).toBe(1);
-    expect(slotAt(450 + 88, centres)).toBe(2);
-    expect(slotAt(0, centres)).toBe(0);
-    expect(slotAt(5000, centres)).toBe(4);
-    expect(slotAt(10, [])).toBe(0);
+  /** Rows 88px apart from 400: `c` a placed card, `x` a missed one. */
+  const ghostsFor = (board: string) =>
+    ghostCentres(
+      board.split('').map((row, i) => ({ centre: 400 + i * ROW, placed: row === 'c' })),
+      ROW
+    );
+
+  it.each(['c', 'cc', 'cccccc'])('keeps the ghost within half a card of the finger (%s)', (b) => {
+    const ghosts = ghostsFor(b);
+    expect(ghosts).toHaveLength(b.length + 1);
+    for (let y = 400 - ROW / 2; y <= 400 + b.length * ROW + ROW / 2; y += 1) {
+      expect(Math.abs(ghosts[nearestSlot(y, ghosts)] - y)).toBeLessThanOrEqual(ROW / 2);
+    }
+  });
+
+  it('reaches both ends, however far past them the finger is', () => {
+    const ghosts = ghostsFor('ccc');
+    expect(nearestSlot(-5000, ghosts)).toBe(0);
+    expect(nearestSlot(5000, ghosts)).toBe(3);
+    expect(nearestSlot(10, ghostsFor(''))).toBe(0);
+  });
+
+  it('puts the ghost in the first missed card of a gap, and gives missed cards no gap', () => {
+    // First, middle (two of them) and last gap.
+    expect(ghostsFor('xccxxcx')).toEqual([400, 576, 664, 928]);
+    expect(ghostsFor('cxxc')).toEqual([400, 488, 752]);
+  });
+
+  it('stays within a row of the finger beside a missed card', () => {
+    const ghosts = ghostsFor('ccxcc');
+    for (let y = 400; y <= 400 + 5 * ROW; y += 1) {
+      expect(Math.abs(ghosts[nearestSlot(y, ghosts)] - y)).toBeLessThanOrEqual(ROW);
+    }
+  });
+
+  it('never goes backwards as the finger moves down', () => {
+    const ghosts = ghostsFor('xccxxcx');
+    let last = 0;
+    for (let y = 300; y < 1200; y += 1) {
+      const slot = nearestSlot(y, ghosts);
+      expect(slot).toBeGreaterThanOrEqual(last);
+      last = slot;
+    }
+    expect(last).toBe(3);
   });
 
   it('limits scrolling to the first and last card at mid-screen', () => {

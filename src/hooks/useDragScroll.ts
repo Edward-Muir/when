@@ -1,6 +1,11 @@
 import { MutableRefObject, useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
-import { createDragScroller, DragScrollZone, scrollLimits } from '../utils/dragScroll';
+import {
+  BoardRowPosition,
+  createDragScroller,
+  DragScrollZone,
+  scrollLimits,
+} from '../utils/dragScroll';
 import { useDragScrollSettings } from './useDragScrollSettings';
 
 export interface Point {
@@ -22,6 +27,19 @@ export function rowCentres(board: HTMLElement, selector: string): number[] {
     const box = row.getBoundingClientRect();
     return box.top + box.height / 2 + board.scrollTop;
   });
+}
+
+/** Every row on the board in order, and how tall a row is, for `ghostCentres`. */
+export function measureRows(board: HTMLElement): { rows: BoardRowPosition[]; height: number } {
+  const centres = rowCentres(board, BOARD_ROWS);
+  const nodes = Array.from(board.querySelectorAll(BOARD_ROWS));
+  return {
+    rows: centres.map((centre, i) => ({
+      centre,
+      placed: nodes.at(i)?.hasAttribute('data-timeline-index') ?? false,
+    })),
+    height: nodes.at(0)?.getBoundingClientRect().height ?? 0,
+  };
 }
 
 interface UseDragScrollOptions {

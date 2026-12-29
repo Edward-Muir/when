@@ -111,10 +111,44 @@ export function scrollLimits(
   };
 }
 
-/** The insertion gap under a point, both in the board's own coordinates (screen y + scroll). */
-export function slotAt(contentY: number, rowCentres: number[]): number {
-  const gap = rowCentres.findIndex((centre) => contentY < centre);
-  return gap === -1 ? rowCentres.length : gap;
+export interface BoardRowPosition {
+  /** The row's centre in the board's own coordinates (screen y + scroll). */
+  centre: number;
+  /** A placed card, as against a missed one. Only placed cards make gaps. */
+  placed: boolean;
+}
+
+/**
+ * Where the ghost card sits for each gap, 0 to the number of placed cards, given the board as it
+ * stands with no ghost on it. The ghost takes the place of the card it pushes down, or a new row
+ * past the last card; where the gap already holds missed cards the first of them hosts it and
+ * nothing is pushed (`Timeline.tsx`). That is all a missed card has to do with aiming: it never
+ * makes a gap of its own.
+ */
+export function ghostCentres(rows: BoardRowPosition[], rowHeight: number): number[] {
+  const centres: number[] = [];
+  let host: number | null = null;
+  for (const { centre, placed } of rows) {
+    host ??= centre;
+    if (!placed) continue;
+    centres.push(host);
+    host = null;
+  }
+  centres.push(host ?? (rows.at(-1)?.centre ?? 0) + rowHeight);
+  return centres;
+}
+
+/**
+ * The gap whose ghost would sit closest to a point: within half a row of it, either way, unless
+ * a missed card is hosting. Asking which card's centre the finger was above instead put the
+ * ghost anywhere from level with the finger to a full row below it, and never above.
+ */
+export function nearestSlot(contentY: number, ghosts: number[]): number {
+  const past = ghosts.findIndex((ghost, i) => {
+    const next = ghosts.at(i + 1);
+    return next === undefined || contentY < (ghost + next) / 2;
+  });
+  return Math.max(past, 0);
 }
 
 /** Glide's speed in px/s for a depth into the zone of 0 (its inner edge) to 1 (the board's edge). */

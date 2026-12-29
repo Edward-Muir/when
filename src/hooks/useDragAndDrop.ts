@@ -3,8 +3,8 @@ import { animate, useMotionValue, useReducedMotion, type MotionValue } from 'fra
 import { DragStartEvent, DragEndEvent, DragOverEvent } from '@dnd-kit/core';
 import { HistoricalEvent, PlacementResult } from '../types';
 import { useHaptics } from './useHaptics';
-import { DragScrollZone, slotAt } from '../utils/dragScroll';
-import { boardScroller, Point, rowCentres, useDragScroll } from './useDragScroll';
+import { DragScrollZone, ghostCentres, nearestSlot } from '../utils/dragScroll';
+import { boardScroller, measureRows, Point, useDragScroll } from './useDragScroll';
 
 type HapticsType = ReturnType<typeof useHaptics>['haptics'];
 
@@ -119,8 +119,8 @@ export function useDragAndDrop({
   const slotRef = useRef<number | null>(null);
   /** The finger, read off the raw events. */
   const pointerRef = useRef<Point | null>(null);
-  /** The placed cards' centres in the board's own coordinates, taken at pickup. */
-  const centresRef = useRef<number[]>([]);
+  /** Where the ghost would sit for each gap, in the board's own coordinates, taken at pickup. */
+  const ghostsRef = useRef<number[]>([]);
   const onStripRef = useRef(false);
   const grabRef = useRef<DragGrab | null>(null);
   const morph = useMotionValue(0);
@@ -150,7 +150,7 @@ export function useDragAndDrop({
     const pointer = pointerRef.current;
     if (!pointer) return;
     const scrolled = boardScroller()?.scrollTop ?? 0;
-    showSlot(onStripRef.current ? null : slotAt(pointer.y + scrolled, centresRef.current));
+    showSlot(onStripRef.current ? null : nearestSlot(pointer.y + scrolled, ghostsRef.current));
   }, [showSlot]);
 
   // Raw events rather than dnd-kit's `delta`, which has any scrolling mixed into it.
@@ -208,7 +208,8 @@ export function useDragAndDrop({
       haptics?.select();
 
       const board = boardScroller();
-      centresRef.current = board ? rowCentres(board, '[data-timeline-year]') : [];
+      const measured = board ? measureRows(board) : null;
+      ghostsRef.current = measured ? ghostCentres(measured.rows, measured.height) : [];
     },
     [activeCard, haptics, morph, reduceMotion]
   );
