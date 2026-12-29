@@ -140,6 +140,8 @@ The prompts, tuned so one object reads at 60 px, are in
 - **Master:** `assets/icon/icon-master.jpg`, the untouched Gemini output. Everything else is
   derived by `node scripts/generate-icons.js`: the favicons, `logo180/192/512.png`, the iOS
   `AppIcon.appiconset/logo1024.png`, and `Splash.imageset`.
+  The link-preview image is separate: run `python3 scripts/generate-og-image.py`, then bump the
+  `?v=` on `og:image` and `twitter:image` in `public/index.html`.
 - **The icon is a centred 880px crop of the 1024px master** (`CROP` in the script). A card
   image can breathe; a fingernail-sized icon needs its object bigger. Tighter than 880 pushes
   the hourglass caps into the iOS corner mask. Check any new master at 60, 40 and 29 px.

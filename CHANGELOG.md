@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.44.1](https://github.com/Edward-Muir/when/compare/v1.44.0...v1.44.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* show the hourglass icon in link previews ([#182](https://github.com/Edward-Muir/when/issues/182)) ([e2365fc](https://github.com/Edward-Muir/when/commit/e2365fc5f71111aef2fe5f637ad18640a50625c4))
+
 ## [1.44.0](https://github.com/Edward-Muir/when/compare/v1.43.1...v1.44.0) (2026-12-29)
 
 
