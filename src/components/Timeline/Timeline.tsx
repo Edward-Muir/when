@@ -72,6 +72,23 @@ const BoardRow: React.FC<{
   </div>
 );
 
+/**
+ * The marker with its own measuring, in a component of its own because the board can scroll under
+ * a carried card: the position changes every frame then, and only this should re-render for it.
+ * Held by the board, it re-rendered every row on every frame.
+ */
+const InsertionMarker: React.FC<
+  {
+    scrollRef: React.RefObject<HTMLDivElement | null>;
+    contentRef: React.RefObject<HTMLDivElement | null>;
+    gap: number | null;
+    rowHeightRef: React.MutableRefObject<number>;
+  } & Pick<React.ComponentProps<typeof TimelineMarker>, 'phase' | 'onPosition' | 'timeScale'>
+> = ({ scrollRef, contentRef, gap, rowHeightRef, ...marker }) => {
+  const { x, y, clip } = useInsertionMarker(scrollRef, contentRef, gap, rowHeightRef);
+  return <TimelineMarker x={x} y={y} clip={clip} {...marker} />;
+};
+
 // Ghost card that shows where the dragged card will land
 const GhostCard: React.FC<{ event: HistoricalEvent }> = ({ event }) => (
   <div className="flex items-center w-full py-1 opacity-ghost">
@@ -332,11 +349,12 @@ const Timeline: React.FC<TimelineProps> = ({
   const ghostHostRowIndex =
     ghostGap === null ? -1 : rows.findIndex((r) => r.kind === 'tombstone' && r.gap === ghostGap);
   const railExtension = getRailExtension(ghostGap, ghostHostRowIndex, events.length);
-  const marker = useInsertionMarker(scrollRef, contentRef, ghostGap);
+  // The ghost row's height, held after it has gone, for the rail's retract stub.
+  const ghostRowHeight = useRef(0);
   // Keyed to being over the BOARD, not to the drag: taking the card off the board retracts the
   // extension and re-arms it, so coming back reaches out again.
   const rail = useRailExtension(isDragging, ghostGap !== null, railExtension, railTimeScale);
-  const markerPhase = getMarkerPhase(marker.visible, lastPlacementResult, animationPhase);
+  const markerPhase = getMarkerPhase(ghostGap !== null, lastPlacementResult, animationPhase);
   // Where the marker was last painted, written per frame and read once, by the dash a placement
   // lands as. A ref rather than state: it changes every frame and must not re-render the board.
   const markerOrigin = useRef<Point | null>(null);
@@ -461,7 +479,9 @@ const Timeline: React.FC<TimelineProps> = ({
       </div>
 
       {/* Native scroll container (compositor-driven = snappy; native elastic overscroll). */}
-      {/* Scroll is disabled while dragging a card so year labels stay fixed reference points. */}
+      {/* Locked to the player's own scrolling while a card is carried: only `useDragScroll` moves
+          it then, and it must stay `overflow-hidden` while it does (see that hook).
+          `overflow-anchor` is off so the browser does not nudge it as the ghost row moves. */}
       <div
         ref={(node) => {
           scrollRef.current = node;
@@ -475,7 +495,9 @@ const Timeline: React.FC<TimelineProps> = ({
         // is also on the hand bar and on ArchivePanel.
         data-board-scroller
         className={`board-center h-full relative z-10 ${
-          isDragging ? 'overflow-hidden' : 'overflow-y-auto timeline-scroll-vertical'
+          isDragging
+            ? 'overflow-hidden [overflow-anchor:none]'
+            : 'overflow-y-auto timeline-scroll-vertical'
         }`}
       >
         <div ref={contentRef} className="relative flex flex-col items-start w-full">
@@ -487,7 +509,11 @@ const Timeline: React.FC<TimelineProps> = ({
               the dragged card, which is back in the player's hand by now. Outside LayoutGroup,
               so it cannot perturb the miss-reveal wake's layout animations. */}
           {rail.retracting === 'earlier' && (
-            <RailRetractRow end="earlier" height={marker.rowHeight} scale={rail.scale.earlier} />
+            <RailRetractRow
+              end="earlier"
+              height={ghostRowHeight.current}
+              scale={rail.scale.earlier}
+            />
           )}
 
           {/* Events (with inline ghost cards at insertion points) and tombstones */}
@@ -513,7 +539,7 @@ const Timeline: React.FC<TimelineProps> = ({
           </LayoutGroup>
 
           {rail.retracting === 'later' && (
-            <RailRetractRow end="later" height={marker.rowHeight} scale={rail.scale.later} />
+            <RailRetractRow end="later" height={ghostRowHeight.current} scale={rail.scale.later} />
           )}
 
           {/* Bottom spacer: room to drop "later"; bounce runway below the last card */}
@@ -532,10 +558,11 @@ const Timeline: React.FC<TimelineProps> = ({
       </div>
 
       {/* Portals to `body` above the drag overlay — see TimelineMarker. */}
-      <TimelineMarker
-        x={marker.x}
-        y={marker.y}
-        clip={marker.clip}
+      <InsertionMarker
+        scrollRef={scrollRef}
+        contentRef={contentRef}
+        gap={ghostGap}
+        rowHeightRef={ghostRowHeight}
         phase={markerPhase}
         onPosition={(p) => {
           markerOrigin.current = p;

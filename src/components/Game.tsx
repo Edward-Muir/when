@@ -20,6 +20,7 @@ import { warmLeaderboard } from '../hooks/useLeaderboard';
 import { getThemeNameForConfig } from '../utils/themeReplay';
 import { getLocalDateString } from '../utils/puzzleDate';
 import Timeline from './Timeline/Timeline';
+import DragPositionStrip from './Timeline/DragPositionStrip';
 import GamePopup from './GamePopup';
 import StatsPopup from './StatsPopup';
 import Modal from './ui/Modal';
@@ -405,6 +406,7 @@ const Game: React.FC<GameProps> = ({
         onDragOver={dragHandlers.handleDragOver}
         onDragEnd={dragHandlers.handleDragEnd}
         onDragCancel={dragHandlers.handleDragCancel}
+        autoScroll={false}
         measuring={{ droppable: { strategy: MeasuringStrategy.Always } }}
       >
         {/* `overflow: clip`, not `hidden`, wherever it exists: a hidden box can still be scrolled
@@ -458,6 +460,7 @@ const Game: React.FC<GameProps> = ({
               currentStreak={state.currentStreak}
               enableCentering={true}
             />
+            <DragPositionStrip isDragging={dragState.isDragging} zone={dragState.scrollZone} />
             <HintStrip
               placement="floating"
               text={hintText(hints.active)}

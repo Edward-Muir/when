@@ -399,7 +399,9 @@ its **correct** gap and settles as a greyscale "dead card".
 
 - **Tombstones are mechanically neutral** — a hard requirement. They never subdivide gaps or
   affect correctness, drag insertion math, centering or ripples. Never put
-  `data-timeline-index` / `data-timeline-year` on tombstone DOM.
+  `data-timeline-index` / `data-timeline-year` on tombstone DOM. The one thing aiming reads off
+  them is where the ghost will be drawn, since the first tombstone in a gap hosts it
+  (`ghostCentres`); beside one the ghost can be a full row from the finger rather than half.
 - **Their gap position is derived per render** via `findCorrectPosition`, not stored. Stale
   index bugs are impossible by construction.
 - Multiplayer keeps the incorrect popup (turn handoff needs it) but still records tombstones.
@@ -542,6 +544,39 @@ Rejected alternatives: a bordered frosted card (reads as a modal
 dialog interrupting the scene), a full-bleed band with hard gold rules, a minimal pill with a
 spinner (loses the serif entirely), an unmasked full-screen frost, and a radial/elliptical
 mask (the rectangular band was preferred).
+
+## Scrolling under a carried card
+
+Holding a card near the top or bottom of the board scrolls it (`utils/dragScroll.ts`,
+`useDragScroll.ts`). Until December 2026 the board was locked for the whole drag, so a player had to
+scroll first and pick up second, and players asked for the other thing. Earlier attempts at it were
+dropped for being oversensitive.
+
+**Edge auto-scroll is the standard pattern, at speeds that do not suit this board.** The usual
+defaults, on 88px rows: dnd-kit about 2000px/s (22 cards a second), hello-pangea/dnd 1680 (19),
+Atlassian's Pragmatic drag and drop 900 (10). Ours tops out at 300px/s, about three. The research
+(Aceituno et al. 2016, _The design, use, and performance of edge-scrolling techniques_; desktop and
+mouse only) names overshoot as the usual failure, from too slow as well as too fast, and gives the
+rest of the design: a linear ramp, no unexplained delay before it starts (it eases in over 0.4s,
+under a glow), nothing scrolling when the finger moves back inwards, and the place in the list always
+visible (the bar on the right, because the scrollbar goes with `overflow-hidden`).
+
+- **The bottom zone sleeps until the card has risen above it.** Every pickup starts under the
+  board and crosses that zone, so otherwise every drag begins with a scroll nobody asked for.
+- **The brake:** pulling back 6px stops the board; pushing out 6px, or holding still for 0.3s,
+  starts it again.
+- **The board must stay `overflow-hidden` for the whole drag.** dnd-kit adds the scroll of every
+  ancestor whose overflow is `auto` or `scroll` to the drag distance it reports, and auto-scrolls
+  them itself. Unlock the board and the drop slot drifts by however far it has scrolled. The finger
+  is read off the raw events for the same reason.
+- **Tried and not shipped**, chosen between on a phone: _Step_ (two cards, then a rest, so a card is
+  always placed on a still board), _Side strip_ (a 52px strip down the right where the finger's
+  height sets the place), and Slow (180px/s) and Fast (480px/s). They are in the history of the
+  branch's pull request.
+
+**The ghost sits closest to the finger.** The gap is the one whose ghost card would be nearest, so it
+is within half a card either way. It used to be the first card whose centre was below the finger,
+which put the ghost anywhere from level with the finger to a full card below it, and never above.
 
 ## Elastic draggable cards — not built
 
