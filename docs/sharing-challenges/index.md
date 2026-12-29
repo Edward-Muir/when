@@ -7,8 +7,8 @@ the identical game).
 ## The share payload
 
 `src/utils/share.ts` builds one string and hands it to the share sheet, or to the clipboard
-where there is no sheet. All five share buttons (game-over screen, bottom bar, home Daily card,
-Custom tab, Menu) go through `shareContent`.
+where there is no sheet. Every share button (game-over screen, bottom bar, home Daily card,
+Archive cards, Custom tab, Menu) goes through `shareContent`.
 
 ### Every share is one string, and the link is in it
 
@@ -158,7 +158,33 @@ folding it in would mean re-implementing that gate.
 twice and the next step in the queue is popped without ever rendering. Any future step must keep
 side effects out of updaters.
 
+### Sending an Archive day
+
+Every Archive card that is out ends in a 48px button. It **challenges** (gold, with the score)
+when the player has one for that day, and **shares** (plain, no score) when the day was missed or
+was played before scores were kept. Tomorrow's teaser has none. The button is built into the
+card; beside the card, beside it with a word, and below it were the other three designs, compared
+at true size on a phone.
+
+- **The link is the puzzle number**, `/archive/184` (`ArchiveDayRoute`, `resolveArchiveLink`).
+  The number fixes the date and the date fixes the deck, so nothing is stored, and the score is
+  only in the message. A challenge code could never do this: it carries filters, and no filter
+  expresses a curated pool.
+- **It works for good.** The Archive list stops at 30 days; the link does not. A day opened after
+  it left the list is always practice (`dailyReplayPractice`), or an old link would fill in a
+  streak. A listed day behaves exactly as if tapped in the Archive.
+- **Today's number is the ordinary daily.** A number not out yet opens the Archive with a note
+  giving the date and never the theme. That covers a friend whose day has not started.
+- **A curated day says `Same cards, new order.`**, because its theme is reshuffled for every play
+  and the sender's best came from another shuffle. Any other day deals its own deck, so it keeps
+  `Same cards, same order.`
+- **The number is the timeline length** (`correctCount + 1`), as in the daily's message, though the
+  card shows events placed. A perfect clear asks `Can you match it?`: no longer timeline exists.
+
 ### Not done yet
+
+A game played from the Archive still shares the bare site link from its game-over screen, with no
+theme and no day.
 
 The OG tags in `public/index.html` are static, so a `/daily` result and a
 `/challenge/<code>` invite both preview identically. A per-route OG image (Vercel edge +

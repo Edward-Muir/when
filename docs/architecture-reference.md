@@ -96,6 +96,7 @@ does what its name says.
 
 Player-facing: `/:tab?` is the home pager (`/`, `/archive`, `/custom`, `/stats`, `/timeline`
 open it on that tab and the URL follows the swipe; see `src/pages/Home.tsx`), `/daily`,
+`/archive/:day` (one past day by puzzle number, the link an Archive card shares),
 `/challenge/:code`, `/privacy`, `/terms`, `/support`, `/changelog`. `/achievements` redirects
 to `/stats`, where the badges live. Anything else redirects to `/`.
 

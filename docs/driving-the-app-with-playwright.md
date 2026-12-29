@@ -173,8 +173,9 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   guard a chip click with `if (await chip.count())`: a filter click that silently no-ops
   looks exactly like a clean pass against an unfiltered deck.
 - **Archive tab**: one row per day for the last 30 days, then tomorrow's daily locked,
-  each `[data-testid="archive-day-YYYY-MM-DD"]` holding one button ("Play Clockwork, Fri 2
-  Oct"; today's is "Play <theme>, today"). The line reads "Missed", "High score: N" (or
+  each `[data-testid="archive-day-YYYY-MM-DD"]` holding the play button ("Play Clockwork, Fri 2
+  Oct"; today's is "Play <theme>, today") and, except on tomorrow's, a share button ("Challenge a
+  friend: Clockwork, Fri 2 Oct" or "Share Clockwork, Fri 2 Oct"). The line reads "Missed", "High score: N" (or
   "N/M" on a curated day), "Played", "Today's challenge" or "Replay tomorrow". A row's art
   fills in one day per task after the tab opens, so wait before screenshotting it.
 - **Game over:** the popup is a gallery, `[data-testid="gallery-grid"]`, one
