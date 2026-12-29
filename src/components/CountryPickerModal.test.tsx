@@ -133,6 +133,16 @@ describe('CountryPickerModal', () => {
     expect(props.onClose).toHaveBeenCalledTimes(1);
   });
 
+  it('closes from the X, keeping what was picked', async () => {
+    const props = setup();
+    await userEvent.click(chip('Germany'));
+    await userEvent.click(chip('Close countries'));
+    expect(props.onClose).toHaveBeenCalledTimes(1);
+    expect(props.onExcludedChange).toHaveBeenCalledTimes(1);
+    expect(props.onExcludedChange).toHaveBeenCalledWith(['Europe|Germany']);
+    expect(props.onRegionsChange).not.toHaveBeenCalled();
+  });
+
   it('disables Select all once every listed chip is on', () => {
     setup({ selectedRegions: ['Europe', 'East Asia'] });
     expect(chip('Select all')).toBeDisabled();
