@@ -1,0 +1,39 @@
+{
+  "id": "newfound-beasts",
+  "name": "Newfound Beasts",
+  "scope": "Yes if it is an animal first described to science or found alive",
+  "boundary": "Newfound Beasts owns an animal species coming to light; single famous animals go to Famous Animals, fossils to Bone Hunters, deep-sea exploration to The Deep.",
+  "neighbours": [
+    "famous-animals",
+    "bone-hunters",
+    "the-deep"
+  ],
+  "grid": {
+    "categories": [
+      "nature",
+      "science"
+    ],
+    "eras": [
+      "earlyModern",
+      "industrial",
+      "modern"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Kangaroo described from Cook's voyage (1770)",
+    "Platypus reaches Britain (1799)",
+    "Gorilla described to science (1847)",
+    "Giant panda described (1869)",
+    "Okapi identified (1901)",
+    "Komodo dragon reported (1910)",
+    "Coelacanth caught alive (1938)",
+    "Megamouth shark found (1976)",
+    "Saola found in Vietnam (1992)",
+    "Giant squid filmed alive (2004)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
