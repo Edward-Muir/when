@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.46.0](https://github.com/Edward-Muir/when/compare/v1.45.0...v1.46.0) (2026-12-29)
+
+
+### Features
+
+* **archive:** send an Archive day to a friend ([#184](https://github.com/Edward-Muir/when/issues/184)) ([75e1b23](https://github.com/Edward-Muir/when/commit/75e1b23b88e7871f09eee8284d08061782eb1908))
+
 ## [1.45.0](https://github.com/Edward-Muir/when/compare/v1.44.1...v1.45.0) (2026-12-29)
 
 ### Features

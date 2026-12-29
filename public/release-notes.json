@@ -1,9 +1,14 @@
 {
   "documentedFrom": "1.24.0",
-  "unreleased": [
-    "Archive decks can now be sent to a friend, as a challenge once played."
-  ],
+  "unreleased": [],
   "releases": [
+    {
+      "version": "1.46.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Archive decks can now be sent to a friend, as a challenge once played."
+      ]
+    },
     {
       "version": "1.45.0",
       "date": "2026-12-29",
