@@ -16,6 +16,7 @@ import CardReports from './pages/CardReports';
 import AnimJig from './pages/AnimJig';
 import ReminderPreview from './pages/ReminderPreview';
 import TimelineLab from './pages/TimelineLab';
+import ScrollLab from './pages/ScrollLab';
 import AdminDedup from './pages/AdminDedup';
 import reportWebVitals from './reportWebVitals';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
@@ -40,6 +41,8 @@ root.render(
         <Route path="/anim-jig" element={<AnimJig />} />
         <Route path="/reminder-preview" element={<ReminderPreview />} />
         <Route path="/timeline-lab" element={<TimelineLab />} />
+        {/* TEMPORARY: tries the drag-scrolling styles on a long board. */}
+        <Route path="/scroll-lab" element={<ScrollLab />} />
         {/* Internal duplicate-review jig. Linked from no navigation (dev-only by
             convention); reachable only by typing the URL, including on the deployed
             dev preview, which is a production build. Needs a matching vercel.json rewrite. */}

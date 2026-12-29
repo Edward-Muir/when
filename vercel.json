@@ -16,6 +16,7 @@
     { "source": "/stats", "destination": "/index.html" },
     { "source": "/achievements", "destination": "/index.html" },
     { "source": "/timeline", "destination": "/index.html" },
+    { "source": "/scroll-lab", "destination": "/index.html" },
     { "source": "/image-qc", "destination": "/index.html" },
     { "source": "/card-reports", "destination": "/index.html" },
     { "source": "/admin/dedup", "destination": "/index.html" }
