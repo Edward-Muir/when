@@ -1,9 +1,23 @@
 import React from 'react';
 import { render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import GameOverGallery from './GameOverGallery';
 import { FailedPlacement, HistoricalEvent, Player, WhenGameState } from '../../types';
 import { DailyLeaderboard } from '../../hooks/useDailyLeaderboard';
 import { DailyResult } from '../../utils/playerStorage';
+import { shareResults } from '../../utils/share';
+
+jest.mock('../../utils/share', () => ({
+  ...jest.requireActual('../../utils/share'),
+  shareResults: jest.fn(),
+}));
+
+const mockedShare = shareResults as jest.MockedFunction<typeof shareResults>;
+
+beforeEach(() => {
+  mockedShare.mockReset();
+  mockedShare.mockResolvedValue(false);
+});
 
 /**
  * The game-over screen: the timeline as a grid of paintings. What matters here is that the grid
@@ -69,6 +83,7 @@ const renderGallery = (
 ) => render(<GameOverGallery gameState={gameState} dismiss="tap-advance" {...props} />);
 
 const tiles = () => within(screen.getByTestId('gallery-grid')).getAllByRole('listitem');
+const shareButton = () => screen.queryByRole('button', { name: 'Share' });
 const art = (tile: HTMLElement) => within(tile).getByTestId('gallery-art');
 
 describe('the grid', () => {
@@ -225,5 +240,83 @@ describe('the daily', () => {
   it('points outside when the board is unreachable', () => {
     renderGallery(game(), { dismiss: 'backdrop' });
     expect(screen.getByText('Tap outside to continue')).toBeInTheDocument();
+  });
+
+  it('holds the share back until the score is in', () => {
+    renderGallery(game({ gameMode: 'daily' }), { dailyResult, leaderboard, dismiss: 'locked' });
+    expect(shareButton()).not.toBeInTheDocument();
+    expect(screen.queryByText(/next daily in/i)).not.toBeInTheDocument();
+  });
+
+  it('swaps the submit form for the share and the countdown, and shares the rank', () => {
+    const daily = game({ gameMode: 'daily' });
+    renderGallery(daily, {
+      dailyResult,
+      leaderboard: { ...leaderboard, submitted: true, rank: 22, totalPlayers: 106 },
+    });
+    expect(screen.queryByRole('button', { name: /submit/i })).not.toBeInTheDocument();
+    expect(screen.getByText('Better than 80%')).toBeInTheDocument();
+    expect(screen.getByText(/of 106 players today/)).toBeInTheDocument();
+    expect(screen.getByText(/next daily in/i)).toBeInTheDocument();
+
+    userEvent.click(screen.getByRole('button', { name: 'Share' }));
+    expect(mockedShare).toHaveBeenCalledWith(daily, { leaderboardRank: 22 });
+  });
+
+  it('offers the share beside the form when the board is unreachable', () => {
+    renderGallery(game({ gameMode: 'daily' }), {
+      dailyResult,
+      leaderboard: { ...leaderboard, unavailable: true, loadError: 'down' },
+      dismiss: 'backdrop',
+    });
+    expect(screen.getByRole('button', { name: 'Submit to Leaderboard' })).toBeInTheDocument();
+    expect(shareButton()).toBeInTheDocument();
+  });
+
+  it('keeps the share up while an unreachable board is being retried', () => {
+    const daily = game({ gameMode: 'daily' });
+    const down = { ...leaderboard, unavailable: true, loadError: 'down' };
+    const { rerender } = renderGallery(daily, {
+      dailyResult,
+      leaderboard: down,
+      dismiss: 'backdrop',
+    });
+    // The retry clears the error, so the popup is locked again until it answers.
+    rerender(
+      <GameOverGallery
+        gameState={daily}
+        dailyResult={dailyResult}
+        leaderboard={leaderboard}
+        dismiss="locked"
+      />
+    );
+    expect(shareButton()).toBeInTheDocument();
+  });
+});
+
+describe('the share', () => {
+  const NOTE = /same cards in the same order/;
+
+  it('is there on a Custom game, with no countdown and no challenge note', () => {
+    renderGallery(game());
+    expect(shareButton()).toBeInTheDocument();
+    expect(screen.queryByText(/next daily in/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(NOTE)).not.toBeInTheDocument();
+  });
+
+  it('says what a challenge link does', () => {
+    renderGallery(
+      game({
+        lastConfig: { mode: 'suddenDeath', suddenDeathHandSize: 5, challengeCode: 'a-b-c' },
+      } as Partial<WhenGameState>)
+    );
+    expect(screen.getByText(NOTE)).toBeInTheDocument();
+  });
+
+  it('says so on the button when the text went to the clipboard', async () => {
+    mockedShare.mockResolvedValue(true);
+    renderGallery(game());
+    userEvent.click(screen.getByRole('button', { name: 'Share' }));
+    expect(await screen.findByText('Copied to clipboard!')).toBeInTheDocument();
   });
 });

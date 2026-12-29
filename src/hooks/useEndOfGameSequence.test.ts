@@ -25,7 +25,7 @@ describe('useEndOfGameSequence', () => {
     expect(result.current.step).toBeNull();
   });
 
-  it('runs milestones, then achievements, then the share', () => {
+  it('runs milestones, then achievements, then ends', () => {
     const { result, dismissGameOver } = setup({ hasMilestones: true, hasAchievements: true });
 
     dismissGameOver();
@@ -33,9 +33,6 @@ describe('useEndOfGameSequence', () => {
 
     act(() => result.current.advance());
     expect(result.current.step).toBe('achievements');
-
-    act(() => result.current.advance());
-    expect(result.current.step).toBe('share');
 
     act(() => result.current.advance());
     expect(result.current.step).toBeNull();
@@ -52,20 +49,20 @@ describe('useEndOfGameSequence', () => {
     dismissGameOver();
     expect(result.current.step).toBe('milestones');
     act(() => result.current.advance());
-    expect(result.current.step).toBe('share');
+    expect(result.current.step).toBeNull();
   });
 
-  it('still ends on the share when the game unlocked nothing', () => {
-    // The common case, and the reason the share step is unconditional: the finale is the
-    // same screen whether or not anything was earned.
+  it('shows nothing more when the game unlocked nothing', () => {
+    // The common case: the game-over popup, which carries the share, is the only screen.
     const { result, dismissGameOver } = setup();
     dismissGameOver();
-    expect(result.current.step).toBe('share');
+    expect(result.current.step).toBeNull();
   });
 
   it('runs once per game, so reopening a popup cannot replay it', () => {
-    const { result, rerender, initial } = setup();
+    const { result, rerender, initial } = setup({ hasMilestones: true });
     rerender({ ...initial, popupType: undefined });
+    expect(result.current.step).toBe('milestones');
     act(() => result.current.advance());
     expect(result.current.step).toBeNull();
 

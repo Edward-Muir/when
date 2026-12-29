@@ -185,7 +185,8 @@ The app has almost **no `data-testid`s**, so rely on these stable handles:
   screenshotting it**. `reducedMotion: 'reduce'` skips the flight. The board behind is hidden
   (`.board-away`) until the popup closes. A Custom game shows **Restart** and **Home** in the
   bottom bar. The daily shows Today's Leaderboard and a name input pre-filled with a random
-  name, with **Submit to Leaderboard**, then a share step.
+  name, with **Submit to Leaderboard**; once submitted, **Share** and a countdown take the
+  form's place.
 - **Leaderboard submit (at game over):** `input[placeholder*="name" i]` (maxlength
   20, pre-filled with a random name — clear it first), then the button matching
   `/submit to leaderboard/i`.
