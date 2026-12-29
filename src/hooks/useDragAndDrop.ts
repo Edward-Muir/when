@@ -20,7 +20,7 @@ interface DragState {
   insertionIndex: number | null;
   isOverHand: boolean;
   isOverTimeline: boolean;
-  /** The part of the board the finger is in, when that part scrolls it (`useDragScroll`). */
+  /** The edge of the board the card is held at, when that scrolls it (`useDragScroll`). */
   scrollZone: DragScrollZone;
 }
 
@@ -121,7 +121,6 @@ export function useDragAndDrop({
   const pointerRef = useRef<Point | null>(null);
   /** Where the ghost would sit for each gap, in the board's own coordinates, taken at pickup. */
   const ghostsRef = useRef<number[]>([]);
-  const onStripRef = useRef(false);
   const grabRef = useRef<DragGrab | null>(null);
   const morph = useMotionValue(0);
   const reduceMotion = useReducedMotion();
@@ -131,26 +130,23 @@ export function useDragAndDrop({
   }, [morph, reduceMotion]);
 
   const showSlot = useCallback(
-    (slot: number | null) => {
+    (slot: number) => {
       const previous = slotRef.current;
       if (slot === previous) return;
       // Haptic feedback: subtle pulse when crossing insertion boundaries
-      if (slot !== null && previous !== null) haptics?.light();
+      if (previous !== null) haptics?.light();
       slotRef.current = slot;
       setInsertionIndex(slot);
     },
     [haptics]
   );
 
-  /**
-   * The slot under the finger, asked again whenever the finger or the board moves. On the side
-   * strip there is none: the finger is scrolling, not aiming, and letting go costs nothing.
-   */
+  /** The slot under the finger, asked again whenever the finger or the board moves. */
   const updateSlot = useCallback(() => {
     const pointer = pointerRef.current;
     if (!pointer) return;
     const scrolled = boardScroller()?.scrollTop ?? 0;
-    showSlot(onStripRef.current ? null : nearestSlot(pointer.y + scrolled, ghostsRef.current));
+    showSlot(nearestSlot(pointer.y + scrolled, ghostsRef.current));
   }, [showSlot]);
 
   // Raw events rather than dnd-kit's `delta`, which has any scrolling mixed into it.
@@ -169,14 +165,7 @@ export function useDragAndDrop({
     };
   }, [isDragging]);
 
-  const scrollZone = useDragScroll({
-    isDragging,
-    pointer: pointerRef,
-    onChange: (zone) => {
-      onStripRef.current = zone === 'strip';
-      updateSlot();
-    },
-  });
+  const scrollZone = useDragScroll({ isDragging, pointer: pointerRef, onScroll: updateSlot });
 
   const reset = useCallback(() => {
     setIsDragging(false);
@@ -188,7 +177,6 @@ export function useDragAndDrop({
     setInsertionIndex(null);
     slotRef.current = null;
     pointerRef.current = null;
-    onStripRef.current = false;
   }, []);
 
   const handleDragStart = useCallback(
@@ -200,7 +188,6 @@ export function useDragAndDrop({
       setIsDragging(true);
       setInsertionIndex(null);
       slotRef.current = null;
-      onStripRef.current = false;
       pointerRef.current = pointerOf(event.activatorEvent);
       draggedCardRef.current = activeCard;
 

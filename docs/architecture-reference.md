@@ -164,7 +164,7 @@ Low to high. Verify against source before relying on it — grep `z-` in the thr
 
 ## Drag and Drop
 
-Uses `@dnd-kit/core` with custom sensors in `utils/dndSensors.ts`. The `useDragAndDrop` hook manages drag state and calculates insertion index based on Y position relative to timeline events.
+Uses `@dnd-kit/core` with custom sensors in `utils/dndSensors.ts`. `useDragAndDrop` manages drag state and picks the gap whose ghost card would sit closest to the finger. `useDragScroll` scrolls the board while the card is held near its top or bottom, and `DragPositionStrip` shows where the board is. The rules for both are pure functions in `utils/dragScroll.ts`; the reasons, and the dnd-kit trap, are in [gameplay-feel/](gameplay-feel/index.md#scrolling-under-a-carried-card).
 
 ## Capacitor (iOS and Android)
 

@@ -1,12 +1,10 @@
 import { MutableRefObject, useEffect, useRef, useState } from 'react';
-import { useReducedMotion } from 'framer-motion';
 import {
   BoardRowPosition,
   createDragScroller,
   DragScrollZone,
   scrollLimits,
 } from '../utils/dragScroll';
-import { useDragScrollSettings } from './useDragScrollSettings';
 
 export interface Point {
   x: number;
@@ -46,8 +44,8 @@ interface UseDragScrollOptions {
   isDragging: boolean;
   /** The finger, in viewport coordinates, kept current by `useDragAndDrop`. */
   pointer: MutableRefObject<Point | null>;
-  /** Called on any frame that moved the board or changed the zone, with where the finger is. */
-  onChange: (zone: DragScrollZone) => void;
+  /** Called on any frame that moved the board. */
+  onScroll: () => void;
 }
 
 /**
@@ -62,16 +60,14 @@ interface UseDragScrollOptions {
 export function useDragScroll({
   isDragging,
   pointer,
-  onChange,
+  onScroll,
 }: UseDragScrollOptions): DragScrollZone {
-  const { style, speed } = useDragScrollSettings();
-  const reduceMotion = useReducedMotion() ?? false;
   const [zone, setZone] = useState<DragScrollZone>(null);
-  const onChangeRef = useRef(onChange);
-  onChangeRef.current = onChange;
+  const onScrollRef = useRef(onScroll);
+  onScrollRef.current = onScroll;
 
   useEffect(() => {
-    const board = isDragging && style !== 'off' ? boardScroller() : null;
+    const board = isDragging ? boardScroller() : null;
     if (!board) return;
 
     const box = board.getBoundingClientRect();
@@ -80,13 +76,7 @@ export function useDragScroll({
     const last = centres.at(-1);
     if (first === undefined || last === undefined) return;
 
-    const scroller = createDragScroller({
-      style,
-      speed,
-      reduceMotion,
-      limits: scrollLimits(first, last, box.height, board.scrollTop),
-      rowHeight: board.querySelector(BOARD_ROWS)?.getBoundingClientRect().height ?? 0,
-    });
+    const scroller = createDragScroller(scrollLimits(first, last, box.height, board.scrollTop));
 
     // The exact position is kept here, because a browser may round `scrollTop` and at a slow
     // glide the lost fractions are most of the movement.
@@ -96,16 +86,15 @@ export function useDragScroll({
     const tick = (now: number) => {
       raf = requestAnimationFrame(tick);
       if (!pointer.current) return;
-      const next = scroller({ now, pointer: pointer.current, board: box, scroll });
-      const moved = next.scroll !== scroll;
-      if (moved) {
+      const next = scroller({ now, pointerY: pointer.current.y, board: box, scroll });
+      if (next.zone !== lastZone) {
+        lastZone = next.zone;
+        setZone(next.zone);
+      }
+      if (next.scroll !== scroll) {
         scroll = next.scroll;
         board.scrollTop = scroll;
-      }
-      if (next.zone !== lastZone) setZone(next.zone);
-      if (moved || next.zone !== lastZone) {
-        lastZone = next.zone;
-        onChangeRef.current(next.zone);
+        onScrollRef.current();
       }
     };
     raf = requestAnimationFrame(tick);
@@ -113,7 +102,7 @@ export function useDragScroll({
       cancelAnimationFrame(raf);
       setZone(null);
     };
-  }, [isDragging, style, speed, reduceMotion, pointer]);
+  }, [isDragging, pointer]);
 
   return zone;
 }

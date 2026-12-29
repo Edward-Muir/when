@@ -214,8 +214,10 @@ await page.waitForTimeout(1600); // placement + feedback animation
 ```
 
 **Computing `targetY` for insertion index `k`** (timeline is ascending, index 0
-= earliest). The game does `insertion = markerMidpoints.findIndex(mid => pointerY < mid)`,
-so read the marker rects and aim between the neighbours:
+= earliest). The game picks the gap whose ghost card would sit closest to the pointer
+(`nearestSlot` in `src/utils/dragScroll.ts`), and the ghost for gap `k` always sits exactly one
+row below card `k - 1`, missed cards or not. So aim there. **Do not aim halfway between two
+cards**: that was right until December 2026 and is now the boundary between two gaps.
 
 ```js
 const pos = await page.$$eval('[data-timeline-year]', (els) =>
@@ -224,15 +226,17 @@ const pos = await page.$$eval('[data-timeline-year]', (els) =>
     return r.top + r.height / 2;
   })
 );
+const rowHeight = await page.$eval(
+  '[data-timeline-index]',
+  (e) => e.getBoundingClientRect().height
+);
 const handTop = cardBox.y + 8; // the hand card stands 8px over the hand bar's top edge
 let targetY;
 if (pos.length === 0)
   targetY = (140 + handTop - 30) / 2; // empty timeline
 else if (k <= 0)
   targetY = Math.max(148, pos[0] - 34); // before earliest
-else if (k >= pos.length)
-  targetY = Math.min(handTop - 30, pos.at(-1) + 34); // after latest
-else targetY = (pos[k - 1] + pos[k]) / 2; // between k-1 and k
+else targetY = Math.min(handTop - 30, pos[k - 1] + rowHeight); // after card k-1
 const targetX = 402 / 2;
 ```
 
@@ -248,6 +252,11 @@ marker may be **off-screen**:
   hand, no penalty) — you get stuck re-drawing the same card forever.
 - Target maps to a **wrong on-screen slot** → registers as a **wrong placement**
   (tombstone, hand shrinks by one).
+
+Holding the card near the top or bottom of the board scrolls it (`useDragScroll`), about 300px/s,
+so a script that rests the pointer there finds its measured positions stale. The bottom zone
+only wakes once the pointer has been above it in the same drag. `[data-testid="drag-position"]`
+is the bar on the right that shows the place while a card is carried.
 
 Fix: **scroll the insertion boundary to centre before every drag.**
 
@@ -364,15 +373,17 @@ for (const f of JSON.parse(fs.readFileSync(`${EV}/manifest.json`)).files)
     const pos = await p.$$eval('[data-timeline-year]', (els) =>
       els.map((e) => e.getBoundingClientRect().top + e.getBoundingClientRect().height / 2)
     );
+    const rowHeight = await p.$eval(
+      '[data-timeline-index]',
+      (e) => e.getBoundingClientRect().height
+    );
     const top = box.y;
     const ty =
       pos.length === 0
         ? (top + 110) / 2
         : k <= 0
           ? Math.max(148, pos[0] - 34)
-          : k >= pos.length
-            ? Math.min(top - 30, pos.at(-1) + 34)
-            : (pos[k - 1] + pos[k]) / 2;
+          : Math.min(top - 30, pos[k - 1] + rowHeight);
     const cx = box.x + box.width / 2,
       cy = box.y + box.height / 2;
     await p.mouse.move(cx, cy);

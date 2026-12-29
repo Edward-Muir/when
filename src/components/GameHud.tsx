@@ -1,7 +1,6 @@
 import React from 'react';
 import { Home, Moon, Sun } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
-import DragScrollPicker from './DragScrollPicker';
 
 interface GameHudProps {
   onHome: () => void;
@@ -70,7 +69,7 @@ const GameHud: React.FC<GameHudProps> = ({ onHome, theme, counters }) => {
         )}
         {counters && <div className="flex pt-1">{counters}</div>}
       </div>
-      <div className="mr-2 mt-1 flex shrink-0 flex-col items-end gap-2">
+      <div className="mr-2 mt-1 flex shrink-0 flex-col gap-2">
         <button onClick={onHome} aria-label="Go home" className={hudButtonClass}>
           <Home className="h-5 w-5 text-text" />
         </button>
@@ -81,7 +80,6 @@ const GameHud: React.FC<GameHudProps> = ({ onHome, theme, counters }) => {
         >
           {isDark ? <Sun className="h-5 w-5 text-text" /> : <Moon className="h-5 w-5 text-text" />}
         </button>
-        <DragScrollPicker />
       </div>
     </div>
   );
