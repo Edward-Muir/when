@@ -59,7 +59,8 @@ lifetime bucket, the daily-only in-game streak, a `when-game-history` record dat
 the milestones and the theme best. Badges it earns are dated today, the day they were earned.
 A day already played is practice: it records as an ordinary replay, with `replayOf` naming the
 day so the Archive's "High score" for it can count it (`dayBest`), and leaves the day's own
-record alone. Streak badges can be farmed this way within the 30-day window; accepted.
+record alone. So is a day opened from an `/archive/<number>` link after it left the 30-day list
+(`dailyReplayPractice`), missed or not. Streak badges can be farmed this way within the 30-day window; accepted.
 
 **The daily run is derived from `playedDates`, not counted up.** `recordGameResult` re-runs
 `dailyRuns(playedDates)` after adding a date: `currentDailyStreak` is the run ending on the
