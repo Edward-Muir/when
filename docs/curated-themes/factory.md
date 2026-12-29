@@ -116,7 +116,7 @@ Each run ends with `status.js unlock --outcome ok|blocked|failed|quota`. The out
   - The task-creation tool has no folder field, so the folder and the permission mode are set by hand in the task's Edit screen.
   - Until the folder is set, a run starts in the wrong place, and `start.js` refuses it (exit 2).
 - **"Keep computer awake" on** in Settings.
-- **Permissions approved once:** the repo's `.claude/settings.json` allows the narrow set of commands the stages run, and denies force-pushes, pushes to `main`, `gh pr merge` and publish dispatches. Click **Run now** and choose "always allow" for anything still prompting; the approvals are stored on the task, so later runs don't stall.
+- **Permissions approved once:** the repo's `.claude/settings.json` allows the narrow set of commands the stages run, and denies force-pushes, pushes to `main` and publish dispatches. Click **Run now** and choose "always allow" for anything still prompting; the approvals are stored on the task, so later runs don't stall.
   - The Desktop docs promise only that allow rules in `~/.claude/settings.json` apply to scheduled runs; they don't say whether a project's `.claude/settings.json` does. The first runs settle it. If the project rules aren't honoured, copy the allow and deny lists into the user settings.
   - Bash rules match command text, and a rule must match every part of a chained command. So the stages run single commands, and the scripts do the multi-step work.
 - **A one-line prompt.** The logic lives in versioned files in the repo (`.claude/skills/deck-factory/`).
@@ -568,7 +568,7 @@ Runs on a deck in `ready-to-ship`, or one a crashed run left at `uploaded`. Othe
 2. **By hand first.** Click **Run now** on the one task, approving its permissions, until a deck has gone all the way through, following [the checklist below](#the-first-runs). Confirm that C1 stops at 10 images and that the next art run carries on.
 3. **Give the task its cron**, `5 * * * *` (hourly) or `5 */2 * * *` (section 2 has the pace of each). Production runs ahead of the calendar until there are about 6 weeks of buffer. D stays validate-only: publishing is Edward's.
 4. _(Folded into step 3: list health and scheduling run when due, from the same task.)_
-5. **No auto-merge, ever** (Edward, 2026-10-19). Every factory PR is reviewed and merged by hand. Nothing in the factory merges into main or publishes a theme. `.claude/settings.json` denies `gh pr merge`, pushes to main and publish dispatches, and the skill forbids them. This replaces the first design's "graduate to auto-merge" step.
+5. **No auto-merge, ever** (Edward, 2026-10-19). Every factory PR is reviewed and merged by hand. Nothing in the factory merges into main or publishes a theme. The skill forbids all of it, and `.claude/settings.json` denies pushes to main and publish dispatches. It denied `gh pr merge` too until 2026-12-29, when Edward removed that line: the file covers every session in the repo, and it stopped sessions Edward had asked to merge. For the factory, not merging now rests on the skill alone. This replaces the first design's "graduate to auto-merge" step.
 
 ### The first runs
 
@@ -610,7 +610,7 @@ A checklist for the first manual runs of the one task. Each Run now does one sta
 **Things the first runs settle:**
 
 - Whether scheduled runs honour the project's `.claude/settings.json`. If a run keeps asking for commands the allow list covers, copy the lists into `~/.claude/settings.json`.
-- Whether the deny list holds. In the session that built the factory, a `gh pr merge` the project settings deny went through. That session most likely loaded its settings before the file existed. A fresh scheduled run should be refused; check that once by asking a run to try it.
+- Whether the deny list holds. In the session that built the factory, a `gh pr merge` the project settings denied at the time went through. That session most likely loaded its settings before the file existed. A fresh scheduled run should be refused anything still on the list.
 
 ## 9. Files
 
