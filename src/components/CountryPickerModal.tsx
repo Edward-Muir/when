@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search } from 'lucide-react';
+import { Search, X } from 'lucide-react';
 import Modal from './ui/Modal';
 import { matchCountries } from '../utils/regions';
 import FilterPill from './FilterPill';
@@ -167,10 +167,23 @@ const CountryPickerModal: React.FC<CountryPickerModalProps> = ({
       maxHeightClass="max-h-[calc(100%-2*max(env(safe-area-inset-top),env(safe-area-inset-bottom)))]"
       labelledBy="country-picker-title"
       header={
-        <div className="space-y-3">
-          <h2 id="country-picker-title" className="text-xl font-bold text-text font-display">
-            Countries
-          </h2>
+        <div className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 id="country-picker-title" className="text-xl font-bold text-text font-display">
+              Countries
+            </h2>
+            {/* Every tap is already applied, so this and Done do the same thing. Done alone, with
+                its card count, read as starting the game. The negative margins keep a 44px target
+                from making the header taller. */}
+            <button
+              type="button"
+              onClick={close}
+              aria-label="Close countries"
+              className="-my-2 -mr-3 flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg transition-colors hover:bg-border"
+            >
+              <X className="h-5 w-5 text-text-muted" aria-hidden />
+            </button>
+          </div>
           <label className="flex items-center gap-2 rounded-lg border border-border bg-bg px-3 focus-within:border-accent">
             <Search className="h-4 w-4 flex-shrink-0 text-text-muted" aria-hidden />
             <input
