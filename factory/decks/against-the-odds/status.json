@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T19:11:53.529Z",
+  "updated_at": "2026-12-30T19:15:39.839Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-30T19:11:53.529Z"
     },
     "battle-longewala": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5a7a7ea1bed4a9fa930f119ab59054352bbbf1899ee71ffbfed87c182290399e",
+      "updated_at": "2026-12-30T19:15:39.839Z"
     },
     "battle-valley-of-tears": {
       "state": "pending",
