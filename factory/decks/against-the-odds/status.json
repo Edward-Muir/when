@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T17:11:19.786Z",
+  "updated_at": "2026-12-30T17:14:15.275Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-30T17:11:19.786Z"
     },
     "battle-stirling-bridge": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "25b3a3b74f84f62aab422dff311cedce26c8a385fad3f4ddd69aae2bcb4500bd",
+      "updated_at": "2026-12-30T17:14:15.275Z"
     },
     "battle-morgarten": {
       "state": "pending",
