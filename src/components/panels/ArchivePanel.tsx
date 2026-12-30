@@ -8,11 +8,14 @@ import {
   buildDayReplayConfig,
   dayBest,
   getArchiveDays,
+  isReshuffledReplay,
 } from '../../utils/dailyReplay';
 import { buildDailyConfig, getDailyPreviewEvent } from '../../utils/dailyConfig';
 import { getDailyCadence } from '../../utils/statsStorage';
 import { getGameHistory } from '../../utils/gameHistory';
-import { getThemeBests } from '../../utils/themeBests';
+import { getThemeBests, ThemeBest } from '../../utils/themeBests';
+import { ArchiveDayShareFacts } from '../../utils/share';
+import { getThemeDisplayName } from '../../utils/dailyTheme';
 import ArchiveDeckRow, { lockedRowText } from '../ArchiveDeckRow';
 import HintStrip from '../HintStrip';
 import { tabHintText } from '../../utils/hintCopy';
@@ -29,6 +32,10 @@ interface ArchivePanelProps {
   /** Bumped after every calendar refetch so a theme fetched after boot gets its border. */
   calendarVersion: number;
   onPlay: (config: GameConfig) => void;
+  /** Sends a day to a friend; the caller owns the share sheet and the "copied" toast. */
+  onShare: (facts: ArchiveDayShareFacts) => void;
+  /** A note to open with, from a link to a day that is not out yet. Read once, on mount. */
+  initialNote?: string;
   /** Whether this panel is the visible pager tab (see `TimelinePanel`). */
   active?: boolean;
 }
@@ -44,6 +51,10 @@ interface ArchivePanelProps {
  * sit, so a pill under the heading would land far from the thumb and, by shrinking the
  * scroll area, push the tapped row off screen.
  *
+ * Every day that is out has a button at the end of its card that sends it to a friend: a
+ * challenge when there is a score to beat, a plain share when there is not. The link is the
+ * day's puzzle number and works long after the day has left this list (`ArchiveDayRoute`).
+ *
  * The list opens scrolled to today, the row most players are here for, so the "↑ Earlier"
  * fade works the same way it does in a game.
  */
@@ -52,6 +63,8 @@ const ArchivePanel: React.FC<ArchivePanelProps> = ({
   today,
   calendarVersion,
   onPlay,
+  onShare,
+  initialNote,
   active = true,
 }) => {
   // Hold the rows back until the tab has been shown at least once. Archive sits one panel
@@ -76,7 +89,9 @@ const ArchivePanel: React.FC<ArchivePanelProps> = ({
 
   const { haptics } = useHaptics();
   // `id` restarts the fade timer when the same row is tapped again.
-  const [lockNote, setLockNote] = useState<{ text: string; id: number } | null>(null);
+  const [lockNote, setLockNote] = useState<{ text: string; id: number } | null>(() =>
+    initialNote ? { text: initialNote, id: 0 } : null
+  );
   useEffect(() => {
     if (!lockNote) return;
     const timer = setTimeout(() => setLockNote(null), LOCK_NOTE_MS);
@@ -122,28 +137,56 @@ const ArchivePanel: React.FC<ArchivePanelProps> = ({
               />
             }
           >
-            {days.map((day) => (
-              <ArchiveDeckRow
-                key={day.date}
-                day={day}
-                seedEvent={seedEvents.get(day.date) ?? null}
-                themeBest={
-                  day.curated && Object.prototype.hasOwnProperty.call(bests, day.curated.id)
-                    ? // eslint-disable-next-line security/detect-object-injection -- guarded above
-                      bests[day.curated.id]
-                    : undefined
-                }
-                best={day.curated ? undefined : dayBest(history, day.date)}
-                onPlay={playFor(day)}
-                onLockedTap={() => explainLock(day)}
-              />
-            ))}
+            {days.map((day) => {
+              const themeBest =
+                day.curated && Object.prototype.hasOwnProperty.call(bests, day.curated.id)
+                  ? // eslint-disable-next-line security/detect-object-injection -- guarded above
+                    bests[day.curated.id]
+                  : undefined;
+              const best = dayBest(history, day.date);
+              const facts = shareFactsFor(day, themeBest, best);
+              return (
+                <ArchiveDeckRow
+                  key={day.date}
+                  day={day}
+                  seedEvent={seedEvents.get(day.date) ?? null}
+                  themeBest={themeBest}
+                  best={day.curated ? undefined : best}
+                  onPlay={playFor(day)}
+                  onLockedTap={() => explainLock(day)}
+                  challenge={facts?.correctCount !== undefined}
+                  onShare={facts && (() => onShare(facts))}
+                />
+              );
+            })}
           </ArchiveTimeline>
         )}
       </div>
     </div>
   );
 };
+
+/**
+ * What a day's button sends, or undefined for tomorrow's teaser, which has nothing to play yet.
+ * The score is the one the card shows. Today's card shows none, so today sends today's own
+ * result: a curated theme's best could be from another date the theme ran on.
+ */
+function shareFactsFor(
+  day: ArchiveDay,
+  themeBest: ThemeBest | undefined,
+  best: number | undefined
+): ArchiveDayShareFacts | undefined {
+  if (day.status === 'upcoming') return undefined;
+  const pastCurated = day.status === 'replayable' && !!day.curated;
+  const score = pastCurated ? themeBest?.correctCount : best;
+  return {
+    date: day.date,
+    themeName: getThemeDisplayName(day.theme),
+    correctCount: day.played ? score : undefined,
+    perfect: pastCurated && !!themeBest?.perfect,
+    deckOrder: day.curated && isReshuffledReplay(day.cardCount ?? 0) ? 'new' : 'same',
+  };
+}
 
 /**
  * The card that opened each listed day, keyed by date, filled in one day per task.

@@ -8,9 +8,11 @@ import {
   ARCHIVE_DAYS,
   asRecordedDaily,
   buildDayReplayConfig,
+  buildLinkedDayConfig,
   dayBest,
   getArchiveDays,
   isReplayableDay,
+  resolveArchiveLink,
 } from './dailyReplay';
 
 const catalogue: HistoricalEvent[] = Array.from({ length: 60 }, (_, i) => ({
@@ -48,6 +50,27 @@ describe('isReplayableDay', () => {
     expect(isReplayableDay(today, today)).toBe(false);
     expect(isReplayableDay('2026-10-08', today)).toBe(false);
   });
+});
+
+describe('resolveArchiveLink', () => {
+  const today = '2026-12-29'; // #185
+
+  it('opens a past day, however old', () => {
+    expect(resolveArchiveLink('184', today)).toEqual({ kind: 'past', date: '2026-12-28' });
+    expect(resolveArchiveLink('1', today)).toEqual({ kind: 'past', date: '2026-06-28' });
+  });
+
+  it("knows today's number from tomorrow's", () => {
+    expect(resolveArchiveLink('185', today)).toEqual({ kind: 'today' });
+    expect(resolveArchiveLink('186', today)).toEqual({ kind: 'upcoming', date: '2026-12-30' });
+  });
+
+  it.each([undefined, '', '0', '-3', '1.5', '1e2', '2026-12-28', 'nonsense', '9999', '999999'])(
+    'turns away %s',
+    (param) => {
+      expect(resolveArchiveLink(param, today)).toEqual({ kind: 'unknown' });
+    }
+  );
 });
 
 describe('getArchiveDays', () => {
@@ -160,6 +183,19 @@ describe('buildDayReplayConfig', () => {
   });
 });
 
+describe('buildLinkedDayConfig', () => {
+  it('is the Archive replay while the day is listed, and practice after', () => {
+    const today = '2026-10-07';
+    expect(buildLinkedDayConfig('2026-09-08', catalogue, today).dailyReplayPractice).toBe(
+      undefined
+    );
+    expect(buildLinkedDayConfig('2026-09-07', catalogue, today)).toMatchObject({
+      dailyReplayDate: '2026-09-07',
+      dailyReplayPractice: true,
+    });
+  });
+});
+
 describe('asRecordedDaily', () => {
   const finished = (lastConfig: Partial<WhenGameState['lastConfig']>) =>
     ({ gameMode: 'suddenDeath', lastConfig }) as unknown as WhenGameState;
@@ -177,6 +213,12 @@ describe('asRecordedDaily', () => {
   it('leaves a day already played, and any other game, as it is', () => {
     const replay = finished({ mode: 'suddenDeath', dailyReplayDate: '2026-09-05' });
     expect(asRecordedDaily(replay, ['2026-09-05'])).toBe(replay);
+    const old = finished({
+      mode: 'suddenDeath',
+      dailyReplayDate: '2026-07-05',
+      dailyReplayPractice: true,
+    });
+    expect(asRecordedDaily(old, [])).toBe(old);
     const custom = finished({ mode: 'suddenDeath', challengeCode: 'a-b-c' });
     expect(asRecordedDaily(custom, [])).toBe(custom);
   });
