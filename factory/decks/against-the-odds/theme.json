@@ -1,0 +1,39 @@
+{
+  "id": "against-the-odds",
+  "name": "Against the Odds",
+  "scope": "Yes if it is a small force's famous victory or last stand",
+  "boundary": "Against the Odds: the few against the many in open battle; sieges, the Alamo included, go to Under Siege, Agincourt stays with Kings of England, Adwa with African Kingdoms.",
+  "neighbours": [
+    "sieges",
+    "kings-of-england"
+  ],
+  "grid": {
+    "categories": [
+      "warfare"
+    ],
+    "eras": [
+      "ancient",
+      "medieval",
+      "industrial"
+    ],
+    "regions": [
+      "Europe",
+      "Global",
+      "Sub-Saharan Africa"
+    ]
+  },
+  "example_beats": [
+    "Marathon (490 BC)",
+    "Thermopylae (480 BC)",
+    "Stirling Bridge (1297)",
+    "Crecy (1346)",
+    "Cannae (216 BC)",
+    "Camaron (1863)",
+    "Rorke's Drift (1879)",
+    "Morgarten (1315)",
+    "Battle of Britain (1940)",
+    "Suomussalmi (1939)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}

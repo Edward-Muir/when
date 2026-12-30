@@ -1,0 +1,16 @@
+{
+  "battle-gaugamela": {"recognition": "high", "inferability": "high", "anchors": ["Alexander", "Darius", "Persian", "Macedonians"], "why": "Alexander and Darius place it in antiquity"},
+  "battle-stirling-bridge": {"recognition": "high", "inferability": "high", "anchors": ["William Wallace", "English army", "Scotland's war"], "why": "Wallace is a famous medieval anchor (Braveheart)"},
+  "battle-morgarten": {"recognition": "low", "inferability": "high", "anchors": ["knights", "Austrian", "Swiss mountain fighters"], "why": "obscure, but knights and Swiss vs Austrians point to medieval"},
+  "battle-aljubarrota": {"recognition": "low", "inferability": "medium", "anchors": ["Castilian", "new dynasty", "Portuguese and English"], "why": "unknown battle; Castile and a new dynasty suggest medieval, not firmly"},
+  "battle-okehazama": {"recognition": "low", "inferability": "medium", "anchors": ["Oda Nobunaga", "warlord", "Imagawa"], "why": "Nobunaga suggests Sengoku Japan for those who know him"},
+  "battle-narva-1700": {"recognition": "low", "inferability": "high", "anchors": ["Charles XII", "Swedish", "Russian"], "why": "Charles XII is a named monarch placing it in the early 1700s, though only to those who know him"},
+  "battle-san-jacinto": {"recognition": "medium", "inferability": "high", "anchors": ["Sam Houston", "Santa Anna", "Texas independence"], "why": "Houston and Santa Anna place it in 1830s"},
+  "thin-red-line-balaclava": {"recognition": "medium", "inferability": "high", "anchors": ["Crimean War", "Highlanders", "cavalry charge"], "why": "Crimean War is an explicit era anchor"},
+  "battle-camaron": {"recognition": "low", "inferability": "medium", "anchors": ["French Foreign Legion", "Mexican hacienda"], "why": "Legion in Mexico implies 19th century, not certain"},
+  "defence-rorkes-drift": {"recognition": "high", "inferability": "high", "anchors": ["British garrison", "Zulu warriors", "mission station"], "why": "British vs Zulu implies colonial era; widely known"},
+  "battle-suomussalmi": {"recognition": "low", "inferability": "high", "anchors": ["Soviet", "Winter War", "Finnish"], "why": "Soviet divisions and the Winter War place it in 1939-40"},
+  "battle-chosin-reservoir": {"recognition": "medium", "inferability": "medium", "anchors": ["US Marines", "Chinese forces"], "why": "US Marines vs Chinese implies the 20th century but could be mistaken for other wars"},
+  "battle-longewala": {"recognition": "low", "inferability": "medium", "anchors": ["Indian", "Pakistani", "tank column", "air strikes"], "why": "India vs Pakistan with tanks and air strikes means after 1947"},
+  "battle-valley-of-tears": {"recognition": "low", "inferability": "medium", "anchors": ["Israeli tank crews", "Golan Heights", "Syrian"], "why": "Israel, tanks and Golan imply after 1948, likely 1967 or 1973"}
+}

@@ -27380,5 +27380,235 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "battle-gaugamela",
+    "friendly_name": "Alexander Wins at Gaugamela",
+    "year": -331,
+    "category": "warfare",
+    "description": "Alexander's Macedonians broke a far larger Persian army on an open plain, ending Darius's hold on his empire.",
+    "difficulty": "easy",
+    "regions": [
+      "Greece",
+      "Iran",
+      "Iraq"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-gaugamela_yal0cg?_a=BAMAMikS0",
+    "color": "#4d3623",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-stirling-bridge",
+    "friendly_name": "Wallace Wins at Stirling Bridge",
+    "year": 1297,
+    "category": "warfare",
+    "description": "William Wallace and Andrew Murray trapped an English army as it crossed a narrow bridge, routing it in Scotland's war.",
+    "difficulty": "easy",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-stirling-bridge_of9zpm?_a=BAMAMikS0",
+    "color": "#4b4132",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-morgarten",
+    "friendly_name": "Swiss Ambush at Morgarten",
+    "year": 1315,
+    "category": "warfare",
+    "description": "Swiss mountain fighters ambushed an Austrian column of knights on a narrow lakeside road and slaughtered it.",
+    "difficulty": "easy",
+    "regions": [
+      "Austria",
+      "Switzerland"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-morgarten_x7naqz?_a=BAMAMikS0",
+    "color": "#282218",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-aljubarrota",
+    "friendly_name": "Portugal Holds at Aljubarrota",
+    "year": 1385,
+    "category": "warfare",
+    "description": "A small Portuguese and English force in a defensive position beat a much larger Castilian army and secured a new dynasty.",
+    "difficulty": "medium",
+    "regions": [
+      "Portugal",
+      "Spain",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-aljubarrota_hks03u?_a=BAMAMikS0",
+    "color": "#291f15",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-okehazama",
+    "friendly_name": "Nobunaga Surprises Imagawa",
+    "year": 1560,
+    "category": "warfare",
+    "description": "Oda Nobunaga struck a vastly larger Imagawa army by surprise during a rainstorm and killed its warlord.",
+    "difficulty": "medium",
+    "regions": [
+      "Japan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-okehazama_q2x2mq?_a=BAMAMikS0",
+    "color": "#413c34",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-narva-1700",
+    "friendly_name": "Swedes Rout Russians at Narva",
+    "year": 1700,
+    "category": "warfare",
+    "description": "Charles XII's small Swedish army attacked in a snowstorm and routed a much larger Russian force besieging a Baltic town.",
+    "difficulty": "easy",
+    "regions": [
+      "Estonia",
+      "Russia",
+      "Sweden",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-narva-1700_vk0ccg?_a=BAMAMikS0",
+    "color": "#7f8080",
+    "text_color": "dark"
+  },
+  {
+    "name": "battle-san-jacinto",
+    "friendly_name": "Houston Wins at San Jacinto",
+    "year": 1836,
+    "category": "warfare",
+    "description": "Sam Houston's Texian army surprised Santa Anna's troops in a swift attack, winning independence for Texas.",
+    "difficulty": "easy",
+    "regions": [
+      "Mexico",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-san-jacinto_hj4tx9?_a=BAMAMikS0",
+    "color": "#493624",
+    "text_color": "light"
+  },
+  {
+    "name": "thin-red-line-balaclava",
+    "friendly_name": "The Thin Red Line at Balaclava",
+    "year": 1854,
+    "category": "warfare",
+    "description": "A thin line of Scottish Highlanders stood in two ranks and turned back a Russian cavalry charge in the Crimean War.",
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Ukraine",
+      "United Kingdom",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/thin-red-line-balaclava_u9umke?_a=BAMAMikS0",
+    "color": "#6a563c",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-camaron",
+    "friendly_name": "Legion Last Stand at Camaron",
+    "year": 1863,
+    "category": "warfare",
+    "description": "A French Foreign Legion company, outnumbered many times over, fought to the last men in a Mexican hacienda.",
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "Mexico"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-camaron_5ha9w6?_a=BAMAMikS0",
+    "color": "#523e2d",
+    "text_color": "light"
+  },
+  {
+    "name": "defence-rorkes-drift",
+    "friendly_name": "Defence of Rorke's Drift",
+    "year": 1879,
+    "category": "warfare",
+    "description": "A small British garrison held a mission station against thousands of Zulu warriors through a night of assaults.",
+    "difficulty": "easy",
+    "regions": [
+      "South Africa",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/defence-rorkes-drift_h1umx7?_a=BAMAMikS0",
+    "color": "#442d20",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-suomussalmi",
+    "friendly_name": "Finns Rout Soviets at Suomussalmi",
+    "year": 1939,
+    "category": "warfare",
+    "description": "Finnish ski troops cut up and destroyed two Soviet divisions strung along forest roads in the bitter Winter War.",
+    "difficulty": "easy",
+    "regions": [
+      "Finland",
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-suomussalmi_k6icyo?_a=BAMAMikS0",
+    "color": "#1f2323",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-chosin-reservoir",
+    "friendly_name": "Marines Fight Out of Chosin",
+    "year": 1950,
+    "category": "warfare",
+    "description": "US Marines and soldiers, surrounded by Chinese forces in freezing mountains, fought their way back to the coast.",
+    "difficulty": "medium",
+    "regions": [
+      "China",
+      "North Korea",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-chosin-reservoir_9iwnkp?_a=BAMAMikS0",
+    "color": "#7f888e",
+    "text_color": "dark"
+  },
+  {
+    "name": "battle-longewala",
+    "friendly_name": "Longewala Holds the Desert Post",
+    "year": 1971,
+    "category": "warfare",
+    "description": "A small Indian company held a border post against a Pakistani tank column until air strikes destroyed it.",
+    "difficulty": "medium",
+    "regions": [
+      "India",
+      "Pakistan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-longewala_8rb5p7?_a=BAMAMikS0",
+    "color": "#483827",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-valley-of-tears",
+    "friendly_name": "Valley of Tears on the Golan",
+    "year": 1973,
+    "category": "warfare",
+    "description": "Outnumbered Israeli tank crews held the Golan Heights against a massive Syrian armoured assault.",
+    "difficulty": "medium",
+    "regions": [
+      "Israel",
+      "Syria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-valley-of-tears_0cducu?_a=BAMAMikS0",
+    "color": "#272019",
+    "text_color": "light"
   }
 ]

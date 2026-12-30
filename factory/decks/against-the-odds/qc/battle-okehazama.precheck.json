@@ -1,0 +1,20 @@
+{
+  "slug": "battle-okehazama",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "363588a34b1d1a057f910c757dd9bf8f9f3bf5000bb0302000e5bbe5605d1bd7",
+  "dhash": "e4e4ec86e5e66a65",
+  "nearest": {
+    "deck": {
+      "slug": "battle-morgarten",
+      "distance": 26
+    },
+    "catalogue": {
+      "slug": "library-pergamum",
+      "distance": 15
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

@@ -1,0 +1,2811 @@
+[
+  {
+    "beat": 0,
+    "year": -490,
+    "title": "Athenians Win at Marathon",
+    "candidates": [
+      {
+        "name": "battle-marathon",
+        "friendly_name": "Battle of Marathon",
+        "year": -490,
+        "description": "Athenian forces defeated the Persian invasion, inspiring the marathon race legend.",
+        "score": 4,
+        "shared": [
+          "marathon",
+          "athenian",
+          "persian",
+          "invasion"
+        ]
+      },
+      {
+        "name": "pheidippides-marathon-run",
+        "friendly_name": "Pheidippides Runs to Athens",
+        "year": -490,
+        "description": "Legend says a Greek runner raced to Athens with news of victory over the invading Persians, then collapsed.",
+        "score": 2,
+        "shared": [
+          "marathon",
+          "athens"
+        ]
+      },
+      {
+        "name": "adena-culture",
+        "friendly_name": "Adena Culture Eastern North America",
+        "year": -500,
+        "year_end": 100,
+        "description": "The Adena culture emerged in the Ohio Valley, building earthen mounds and cultivating early crops.",
+        "score": 1,
+        "shared": [
+          "north"
+        ]
+      },
+      {
+        "name": "greek-vase-painting-golden-age",
+        "friendly_name": "Greek Vase Painting Golden Age",
+        "year": -620,
+        "year_end": -400,
+        "description": "Greek potters perfected black-figure and red-figure vase painting in Athens and Corinth.",
+        "score": 1,
+        "shared": [
+          "athens"
+        ]
+      },
+      {
+        "name": "nazca-lines",
+        "friendly_name": "Nazca Lines Construction Period",
+        "year": -500,
+        "year_end": 500,
+        "description": "The Nazca civilization in Peru created massive desert geoglyphs depicting animals and geometric shapes.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ancestral-dorset",
+        "friendly_name": "Dorset Arctic Culture",
+        "year": -500,
+        "year_end": 1350,
+        "description": "The Dorset culture adapted to life in the Arctic with specialized hunting technology and ivory carvings.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": -480,
+    "title": "Spartans Hold Thermopylae",
+    "candidates": [
+      {
+        "name": "battle-thermopylae",
+        "friendly_name": "Battle of Thermopylae",
+        "year": -480,
+        "description": "King Leonidas and 300 Spartans made their legendary last stand against Persia.",
+        "score": 3,
+        "shared": [
+          "spartans",
+          "thermopylae",
+          "leonidas"
+        ]
+      },
+      {
+        "name": "battle-salamis",
+        "friendly_name": "Battle of Salamis",
+        "year": -480,
+        "description": "The Greek navy decisively defeated the Persian fleet in a narrow strait.",
+        "score": 2,
+        "shared": [
+          "persian",
+          "narrow"
+        ]
+      },
+      {
+        "name": "death-leonidas-i",
+        "friendly_name": "Death of Leonidas I",
+        "year": -480,
+        "description": "The Spartan king died leading his 300 warriors against the Persians at the Battle of Thermopylae.",
+        "score": 2,
+        "shared": [
+          "thermopylae",
+          "leonidas"
+        ]
+      },
+      {
+        "name": "xerxes-hellespont-bridge",
+        "friendly_name": "Xerxes Bridges the Hellespont",
+        "year": -480,
+        "description": "Persian engineers lashed hundreds of ships into twin pontoon bridges so an invading army could march into Europe.",
+        "score": 2,
+        "shared": [
+          "persian",
+          "army"
+        ]
+      },
+      {
+        "name": "scyllis-combat-diver",
+        "friendly_name": "Scyllis the Combat Diver",
+        "year": -480,
+        "description": "Herodotus recorded a Greek diver slipping among the Persian fleet at Artemisium to cut its ships adrift in a gale.",
+        "score": 1,
+        "shared": [
+          "persian"
+        ]
+      },
+      {
+        "name": "persians-burn-athens",
+        "friendly_name": "Persians Burn Athens",
+        "year": -480,
+        "description": "Xerxes's invading army torched the evacuated city of Athens, destroying the temples atop the Acropolis.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": -371,
+    "title": "Thebes Crushes Sparta at Leuctra",
+    "candidates": [
+      {
+        "name": "battle-leuctra",
+        "friendly_name": "Battle of Leuctra",
+        "year": -371,
+        "description": "Thebes defeated Sparta, ending Spartan military dominance in Greece.",
+        "score": 4,
+        "shared": [
+          "thebes",
+          "sparta",
+          "leuctra",
+          "spartan"
+        ]
+      },
+      {
+        "name": "birth-mencius",
+        "friendly_name": "Birth of Mencius",
+        "year": -372,
+        "description": "The second most important Confucian philosopher was born, later advocating innate human goodness.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "bantu-expansion-africa",
+        "friendly_name": "Bantu Migration Across Africa",
+        "year": -400,
+        "year_end": 500,
+        "description": "Farming communities speaking Bantu languages spread outward from West-Central Africa across much of the continent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "blast-furnace-invented",
+        "friendly_name": "Blast Furnace Invented",
+        "year": -400,
+        "year_end": 100,
+        "description": "Chinese metalworkers developed the blast furnace, reaching temperatures high enough to produce cast iron on an industrial scale.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "huangdi-neijing-compiled",
+        "friendly_name": "Huangdi Neijing Compiled",
+        "year": -400,
+        "year_end": 260,
+        "description": "China's foundational medical text outlined theories of the body, disease, and treatment by needling.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": -331,
+    "title": "Alexander Wins at Gaugamela",
+    "candidates": [
+      {
+        "name": "alexander-empire",
+        "friendly_name": "Alexander Conquers Persia",
+        "year": -331,
+        "description": "Alexander the Great defeated the Persian Empire at Gaugamela.",
+        "score": 5,
+        "shared": [
+          "alexander",
+          "gaugamela",
+          "defeated",
+          "persian",
+          "empire"
+        ]
+      },
+      {
+        "name": "burning-of-persepolis",
+        "friendly_name": "Burning of Persepolis",
+        "year": -330,
+        "description": "Alexander the Great's army set fire to the palace complex of the Persian ceremonial capital after looting it.",
+        "score": 3,
+        "shared": [
+          "alexander",
+          "persian",
+          "army"
+        ]
+      },
+      {
+        "name": "alexander-coinage-empire",
+        "friendly_name": "Alexander's Imperial Coinage",
+        "year": -330,
+        "year_end": -125,
+        "description": "Alexander the Great's silver tetradrachms carried one coin standard from Greece to the Indus, outlasting him.",
+        "score": 2,
+        "shared": [
+          "alexander",
+          "empire"
+        ]
+      },
+      {
+        "name": "alexanders-siege-tyre",
+        "friendly_name": "Alexander's Siege of Tyre",
+        "year": -332,
+        "description": "Alexander the Great besieged the island stronghold for seven months, building a stone causeway to bring his army to its walls.",
+        "score": 2,
+        "shared": [
+          "alexander",
+          "army"
+        ]
+      },
+      {
+        "name": "alexander-diving-bell",
+        "friendly_name": "Alexander's Descent in a Bell",
+        "year": -332,
+        "description": "Legend held that Alexander the Great was lowered beneath the sea at Tyre in a glass barrel to watch the fish.",
+        "score": 1,
+        "shared": [
+          "alexander"
+        ]
+      },
+      {
+        "name": "alexander-crowned-pharaoh",
+        "friendly_name": "Alexander Crowned Pharaoh",
+        "year": -332,
+        "description": "Alexander the Great entered Egypt without resistance and was crowned pharaoh at Memphis by the local priesthood.",
+        "score": 1,
+        "shared": [
+          "alexander"
+        ]
+      },
+      {
+        "name": "alexander-spreading-hellenism",
+        "friendly_name": "Alexander Spreads Hellenism",
+        "year": -336,
+        "year_end": -323,
+        "description": "Alexander's conquests spread Greek language, culture, and philosophy across the Near East and Central Asia.",
+        "score": 1,
+        "shared": [
+          "alexander"
+        ]
+      },
+      {
+        "name": "zapotec-empire",
+        "friendly_name": "Zapotec Empire Flourishes",
+        "year": -500,
+        "year_end": 700,
+        "description": "The Zapotec civilization built Monte Alban in Oaxaca, one of Mesoamerica's earliest major urban centers.",
+        "score": 1,
+        "shared": [
+          "empire"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": -216,
+    "title": "Hannibal Encircles Rome at Cannae",
+    "candidates": [
+      {
+        "name": "battle-cannae",
+        "friendly_name": "Battle of Cannae",
+        "year": -216,
+        "description": "Hannibal's double envelopment annihilated a Roman army of 80,000 men.",
+        "score": 5,
+        "shared": [
+          "hannibal",
+          "cannae",
+          "army",
+          "roman",
+          "battle"
+        ]
+      },
+      {
+        "name": "roman-sumptuary-laws",
+        "friendly_name": "Roman Sumptuary Laws",
+        "year": -215,
+        "description": "Rome passed laws restricting luxury dress and purple cloth, limiting displays of wealth to certain ranks.",
+        "score": 2,
+        "shared": [
+          "rome",
+          "roman"
+        ]
+      },
+      {
+        "name": "punic-wars-second",
+        "friendly_name": "Second Punic War",
+        "year": -218,
+        "year_end": -201,
+        "description": "Hannibal marched elephants over the Alps to invade Italy, threatening Rome's survival for over a decade.",
+        "score": 2,
+        "shared": [
+          "hannibal",
+          "rome"
+        ]
+      },
+      {
+        "name": "el-mirador-maya-city-rises",
+        "friendly_name": "El Mirador Rises as a Maya City",
+        "year": -300,
+        "year_end": 150,
+        "description": "In the jungles of Guatemala, a Maya city raised huge pyramids, among them La Danta, one of the largest ever built.",
+        "score": 1,
+        "shared": [
+          "huge"
+        ]
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      },
+      {
+        "name": "bactria-kingdom",
+        "friendly_name": "Bactrian Kingdom Flourishes",
+        "year": -230,
+        "year_end": -200,
+        "description": "The Greco-Bactrian Kingdom expanded under Euthydemus I, controlling parts of modern Afghanistan and Central Asia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": -48,
+    "title": "Caesar Defeats Pompey at Pharsalus",
+    "candidates": [
+      {
+        "name": "battle-pharsalus",
+        "friendly_name": "Battle of Pharsalus",
+        "year": -48,
+        "description": "Caesar decisively defeated Pompey's larger army, winning the Roman civil war.",
+        "score": 8,
+        "shared": [
+          "caesar",
+          "pompey",
+          "pharsalus",
+          "larger",
+          "army",
+          "roman",
+          "civil",
+          "war"
+        ]
+      },
+      {
+        "name": "cleopatra-caesar-alliance",
+        "friendly_name": "Cleopatra Allies with Julius Caesar",
+        "year": -48,
+        "description": "Cleopatra VII allied with Julius Caesar during Egypt's civil war, securing her throne with Roman support.",
+        "score": 4,
+        "shared": [
+          "caesar",
+          "roman",
+          "civil",
+          "war"
+        ]
+      },
+      {
+        "name": "crossing-rubicon",
+        "friendly_name": "Caesar Crosses the Rubicon",
+        "year": -49,
+        "description": "Caesar's crossing sparked civil war and the end of the Roman Republic.",
+        "score": 4,
+        "shared": [
+          "caesar",
+          "roman",
+          "civil",
+          "war"
+        ]
+      },
+      {
+        "name": "caesar-besieged-alexandria",
+        "friendly_name": "Caesar Besieged in Alexandria",
+        "year": -48,
+        "description": "A Roman general chasing his rival took sides in a royal feud and was trapped in the palace quarter of Egypt's capital.",
+        "score": 2,
+        "shared": [
+          "caesar",
+          "roman"
+        ]
+      },
+      {
+        "name": "alexandria-library-caesar-fire",
+        "friendly_name": "Alexandria's Library Burns",
+        "year": -48,
+        "description": "Fires set during Julius Caesar's siege of Alexandria spread into the harbor district and damaged the great library's collection of scrolls.",
+        "score": 1,
+        "shared": [
+          "caesar"
+        ]
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 60,
+    "title": "Romans Crush Boudica's Revolt",
+    "candidates": [
+      {
+        "name": "boudica-revolt",
+        "friendly_name": "Boudica's Revolt",
+        "year": 60,
+        "description": "A widowed Iceni queen rallied British tribes and burned Roman Colchester, London and St Albans before being crushed.",
+        "score": 5,
+        "shared": [
+          "boudica",
+          "revolt",
+          "roman",
+          "british",
+          "queen"
+        ]
+      },
+      {
+        "name": "roman-conquest-of-britain",
+        "friendly_name": "Roman Conquest of Britain",
+        "year": 43,
+        "year_end": 84,
+        "description": "Emperor Claudius launched the successful Roman invasion of Britain, establishing the province of Britannia that would last nearly four centuries.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      },
+      {
+        "name": "petra-nabataean-water-system",
+        "friendly_name": "Petra's Water Channels Carved",
+        "year": -30,
+        "year_end": 106,
+        "description": "The Nabataeans carved channels, cisterns and small dams into Petra's cliffs to capture flash floods for their desert city.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "hopewell-culture",
+        "friendly_name": "Hopewell Culture Trade Networks",
+        "year": -200,
+        "year_end": 500,
+        "description": "Hopewell peoples maintained vast trade networks across eastern North America, exchanging obsidian, copper, and mica.",
+        "score": 1,
+        "shared": [
+          "vast"
+        ]
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 1,
+        "shared": [
+          "roman"
+        ]
+      },
+      {
+        "name": "funan-kingdom",
+        "friendly_name": "Funan Kingdom Flourishes",
+        "year": 50,
+        "year_end": 627,
+        "description": "The Funan Kingdom in mainland Southeast Asia controlled maritime trade between India and China.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 208,
+    "title": "Fire Ships at Red Cliffs",
+    "candidates": [
+      {
+        "name": "battle-red-cliffs",
+        "friendly_name": "Battle of Red Cliffs",
+        "year": 208,
+        "description": "Allied southern warlords burned a rival fleet on the Yangtze, blocking reunification and setting up rival kingdoms.",
+        "score": 7,
+        "shared": [
+          "red",
+          "cliffs",
+          "allied",
+          "warlords",
+          "yangtze",
+          "fleet",
+          "southern"
+        ]
+      },
+      {
+        "name": "moche-mound-construction",
+        "friendly_name": "Moche Mound Platform Completed",
+        "year": 100,
+        "year_end": 800,
+        "description": "The Moche civilization built massive adobe platform mounds, including the Huaca del Sol in northern Peru.",
+        "score": 1,
+        "shared": [
+          "northern"
+        ]
+      },
+      {
+        "name": "nasca-settlement-cahuachi",
+        "friendly_name": "Cahuachi Ceremonial Center",
+        "year": 1,
+        "year_end": 500,
+        "description": "Cahuachi served as the major ceremonial center of the Nazca civilization in southern Peru.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "nazca-pottery-style",
+        "friendly_name": "Nazca Polychrome Pottery Flourishes",
+        "year": -100,
+        "year_end": 750,
+        "description": "Nazca artisans created vivid polychrome pottery depicting supernatural beings and nature in southern Peru.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "bantu-expansion-africa",
+        "friendly_name": "Bantu Migration Across Africa",
+        "year": -400,
+        "year_end": 500,
+        "description": "Farming communities speaking Bantu languages spread outward from West-Central Africa across much of the continent.",
+        "score": 1,
+        "shared": [
+          "much"
+        ]
+      },
+      {
+        "name": "aboriginal-firestick-farming",
+        "friendly_name": "Aboriginal Firestick Farming",
+        "year": -8000,
+        "year_end": 1788,
+        "description": "Aboriginal Australians used controlled burning to manage landscapes, promote new growth, and drive game for hunting.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 383,
+    "title": "Jin Wins at the Fei River",
+    "candidates": [
+      {
+        "name": "lakhmid-kingdom",
+        "friendly_name": "Lakhmid Kingdom",
+        "year": 293,
+        "year_end": 602,
+        "description": "The Lakhmid Kingdom served as a Sassanid client state in southern Iraq, buffering Persia from Arabian tribes.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "moche-mound-construction",
+        "friendly_name": "Moche Mound Platform Completed",
+        "year": 100,
+        "year_end": 800,
+        "description": "The Moche civilization built massive adobe platform mounds, including the Huaca del Sol in northern Peru.",
+        "score": 1,
+        "shared": [
+          "northern"
+        ]
+      },
+      {
+        "name": "nasca-settlement-cahuachi",
+        "friendly_name": "Cahuachi Ceremonial Center",
+        "year": 1,
+        "year_end": 500,
+        "description": "Cahuachi served as the major ceremonial center of the Nazca civilization in southern Peru.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "nazca-pottery-style",
+        "friendly_name": "Nazca Polychrome Pottery Flourishes",
+        "year": -100,
+        "year_end": 750,
+        "description": "Nazca artisans created vivid polychrome pottery depicting supernatural beings and nature in southern Peru.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "hopewell-culture",
+        "friendly_name": "Hopewell Culture Trade Networks",
+        "year": -200,
+        "year_end": 500,
+        "description": "Hopewell peoples maintained vast trade networks across eastern North America, exchanging obsidian, copper, and mica.",
+        "score": 1,
+        "shared": [
+          "vast"
+        ]
+      },
+      {
+        "name": "chandragupta-ii-vikramaditya",
+        "friendly_name": "Chandragupta II Vikramaditya",
+        "year": 380,
+        "year_end": 415,
+        "description": "Chandragupta II expanded the Gupta Empire to its greatest extent, presiding over India's classical golden age.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 636,
+    "title": "Yarmouk Breaks the Byzantines",
+    "candidates": [
+      {
+        "name": "battle-of-yarmouk",
+        "friendly_name": "Battle of Yarmouk",
+        "year": 636,
+        "description": "Arab Muslim forces decisively defeated the Byzantine Empire, leading to the loss of the Levant and opening the path for Islamic expansion.",
+        "score": 4,
+        "shared": [
+          "yarmouk",
+          "arab",
+          "byzantine",
+          "battle"
+        ]
+      },
+      {
+        "name": "arab-conquest-persia",
+        "friendly_name": "Arab Conquest of Persia",
+        "year": 633,
+        "year_end": 651,
+        "description": "Muslim forces conquered the Sasanian Empire, ending 400 years of Persian rule.",
+        "score": 2,
+        "shared": [
+          "arab",
+          "conquest"
+        ]
+      },
+      {
+        "name": "arabic-numerals-india",
+        "friendly_name": "Decimal Numerals Spread",
+        "year": 100,
+        "year_end": 900,
+        "description": "Indian mathematicians developed the decimal place-value numerals later spread by Arab scholars.",
+        "score": 1,
+        "shared": [
+          "arab"
+        ]
+      },
+      {
+        "name": "xuanzang-silk-road",
+        "friendly_name": "Xuanzang Travels Silk Road to India",
+        "year": 629,
+        "year_end": 645,
+        "description": "Chinese Buddhist monk Xuanzang traveled overland to India, returning with hundreds of sacred texts after 17 years.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "harsha-empire",
+        "friendly_name": "Harsha's Empire in North India",
+        "year": 606,
+        "year_end": 647,
+        "description": "King Harsha united much of northern India, ruling from Kannauj and hosting the Chinese pilgrim Xuanzang.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "irish-monastery-art",
+        "friendly_name": "Irish Monastery Art Tradition",
+        "year": 600,
+        "year_end": 900,
+        "description": "Irish monks developed distinctive interlace and illumination styles in manuscript art.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1177,
+    "title": "Leper King Wins at Montgisard",
+    "candidates": [
+      {
+        "name": "montgisard-crusaders-saladin",
+        "friendly_name": "Battle of Montgisard",
+        "year": 1177,
+        "description": "A small Crusader force led by Baldwin IV defeated Saladin's much larger army near Ramla.",
+        "score": 8,
+        "shared": [
+          "montgisard",
+          "crusader",
+          "saladin",
+          "much",
+          "larger",
+          "army",
+          "near",
+          "ramla"
+        ]
+      },
+      {
+        "name": "buttress-flying-buttress",
+        "friendly_name": "Flying Buttress Refinement",
+        "year": 1160,
+        "year_end": 1300,
+        "description": "Flying buttresses were refined in Gothic architecture, enabling thinner walls and larger stained glass windows.",
+        "score": 1,
+        "shared": [
+          "larger"
+        ]
+      },
+      {
+        "name": "mississippian-culture",
+        "friendly_name": "Mississippian Culture Peak",
+        "year": 1100,
+        "year_end": 1200,
+        "description": "The Mississippian mound-building civilization centered at Cahokia reached its peak population of up to 20,000 near modern St. Louis.",
+        "score": 1,
+        "shared": [
+          "near"
+        ]
+      },
+      {
+        "name": "mississippian-cahokia-settlement",
+        "friendly_name": "Mississippian Settlement at Cahokia",
+        "year": 1050,
+        "year_end": 1350,
+        "description": "Cahokia near modern St. Louis became the largest pre-Columbian settlement north of Mexico.",
+        "score": 1,
+        "shared": [
+          "near"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "near"
+        ]
+      },
+      {
+        "name": "battle-of-legnano",
+        "friendly_name": "Battle of Legnano",
+        "year": 1176,
+        "description": "The Lombard League defeated Emperor Frederick Barbarossa, securing Italian city independence.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1297,
+    "title": "Wallace Wins at Stirling Bridge",
+    "candidates": [
+      {
+        "name": "ancestral-puebloan-drought",
+        "friendly_name": "Ancestral Puebloan Drought",
+        "year": 1276,
+        "year_end": 1299,
+        "description": "A severe drought struck the American Southwest, contributing to the abandonment of Ancestral Puebloan cliff dwellings.",
+        "score": 1,
+        "shared": [
+          "struck"
+        ]
+      },
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "colf-loenen-match-1297",
+        "friendly_name": "First Recorded Colf Match",
+        "year": 1297,
+        "description": "A colf match was reportedly played at Loenen aan de Vecht, an early ancestor of golf and the modern Dutch kolf.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "alauddin-khalji-conquest",
+        "friendly_name": "Alauddin Khalji's Conquests",
+        "year": 1296,
+        "year_end": 1316,
+        "description": "Delhi Sultan Alauddin Khalji conquered much of southern India and repelled multiple Mongol invasions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lanna-kingdom",
+        "friendly_name": "Lanna Kingdom Northern Thailand",
+        "year": 1296,
+        "description": "King Mangrai founded Chiang Mai as capital of the Lanna Kingdom in northern Thailand.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1314,
+    "title": "Bruce Triumphs at Bannockburn",
+    "candidates": [
+      {
+        "name": "battle-of-bannockburn",
+        "friendly_name": "Battle of Bannockburn",
+        "year": 1314,
+        "description": "Robert the Bruce's Scottish forces defeated the English army, securing Scottish independence.",
+        "score": 7,
+        "shared": [
+          "bruce",
+          "bannockburn",
+          "scottish",
+          "army",
+          "robert",
+          "english",
+          "independence"
+        ]
+      },
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "yoruba-ife-kingdom",
+        "friendly_name": "Yoruba Ife Kingdom Brass Sculpture",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "The Ife kingdom in present-day Nigeria produced naturalistic brass and terracotta portrait sculptures of remarkable refinement.",
+        "score": 1,
+        "shared": [
+          "kingdom"
+        ]
+      },
+      {
+        "name": "benin-kingdom-founded",
+        "friendly_name": "Benin Kingdom Established",
+        "year": 1200,
+        "year_end": 1320,
+        "description": "The Kingdom of Benin was established in present-day Nigeria, later famous for its bronze sculptures and powerful obas.",
+        "score": 1,
+        "shared": [
+          "kingdom"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "kingdom"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1315,
+    "title": "Swiss Ambush at Morgarten",
+    "candidates": [
+      {
+        "name": "battle-of-bannockburn",
+        "friendly_name": "Battle of Bannockburn",
+        "year": 1314,
+        "description": "Robert the Bruce's Scottish forces defeated the English army, securing Scottish independence.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "dunhuang-mogao-caves",
+        "friendly_name": "Mogao Caves Expanded",
+        "year": 366,
+        "year_end": 1368,
+        "description": "Buddhist monks expanded the Mogao Caves at Dunhuang with hundreds of painted grottoes along the Silk Road.",
+        "score": 1,
+        "shared": [
+          "road"
+        ]
+      },
+      {
+        "name": "great-european-famine",
+        "friendly_name": "Great European Famine",
+        "year": 1315,
+        "year_end": 1317,
+        "description": "Climate change caused crop failures and mass starvation across Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mondino-anatomy-dissection",
+        "friendly_name": "Mondino Revives Dissection",
+        "year": 1316,
+        "description": "Mondino de Luzzi wrote the first European anatomy manual based on hands-on human dissection in Bologna.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "edward-ii-bans-football-london-1314",
+        "friendly_name": "Edward II Bans Football in London",
+        "year": 1314,
+        "description": "King Edward II banned football within the City of London, citing the tumult and brawling caused by mob football games.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "somali-adal-sultanate",
+        "friendly_name": "Adal Sultanate Emerges in Somalia",
+        "year": 1300,
+        "year_end": 1415,
+        "description": "The Adal Sultanate emerged in the Horn of Africa as an Islamic trading state rivaling Christian Ethiopia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1346,
+    "title": "Longbows Win at Crecy",
+    "candidates": [
+      {
+        "name": "battle-crecy",
+        "friendly_name": "Battle of Crécy",
+        "year": 1346,
+        "description": "English longbowmen devastated French knights in a pivotal Hundred Years' War battle.",
+        "score": 4,
+        "shared": [
+          "crecy",
+          "english",
+          "french",
+          "knights"
+        ]
+      },
+      {
+        "name": "mamluk-mosque-lamps",
+        "friendly_name": "Enamelled Mosque Lamps",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "Cairo glassmakers gilded and enamelled oil lamps that hung by the dozen in Mamluk mosques, prized far beyond Egypt.",
+        "score": 1,
+        "shared": [
+          "far"
+        ]
+      },
+      {
+        "name": "mongol-black-death-spread",
+        "friendly_name": "Siege of Caffa",
+        "year": 1346,
+        "description": "One later account says Mongol besiegers hurled plague victims into a Genoese port town as the Black Death neared Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kirkpinar-oil-wrestling-founded",
+        "friendly_name": "Kırkpınar Oil Wrestling Begins",
+        "year": 1346,
+        "description": "The Ottoman Kırkpınar tournament in Edirne began, becoming the world's oldest continuous sanctioned sport.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "black-death-arrives",
+        "friendly_name": "Black Death Reaches Europe",
+        "year": 1347,
+        "description": "The bubonic plague arrived in Europe, eventually killing one-third of the population.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-marine-insurance-policy",
+        "friendly_name": "First Marine Insurance Policy",
+        "year": 1347,
+        "description": "Genoese merchants signed early marine insurance contracts to protect cargo against losses at sea.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1356,
+    "title": "Black Prince Wins at Poitiers",
+    "candidates": [
+      {
+        "name": "battle-poitiers",
+        "friendly_name": "Battle of Poitiers",
+        "year": 1356,
+        "description": "The English captured the French king in another devastating defeat for France.",
+        "score": 5,
+        "shared": [
+          "poitiers",
+          "english",
+          "french",
+          "captured",
+          "king"
+        ]
+      },
+      {
+        "name": "carcassonne-refortified",
+        "friendly_name": "Carcassonne Refortified",
+        "year": 1355,
+        "description": "The French crown had the double walled fortress city of Carcassonne reinforced against English raids.",
+        "score": 2,
+        "shared": [
+          "english",
+          "french"
+        ]
+      },
+      {
+        "name": "golden-bull",
+        "friendly_name": "The Golden Bull",
+        "year": 1356,
+        "description": "The decree established how Holy Roman Emperors would be elected.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "basel-earthquake",
+        "friendly_name": "Basel Earthquake",
+        "year": 1356,
+        "description": "The strongest quake known in central Europe destroyed Basel and threw down castles for miles along the Rhine.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "charles-bridge-prague",
+        "friendly_name": "Charles Bridge Begun",
+        "year": 1357,
+        "description": "Charles IV laid the first stone of a fortified bridge across the Vltava in Prague, replacing a flood-wrecked span.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gunpowder-europe",
+        "friendly_name": "Gunpowder Warfare in Europe",
+        "year": 1350,
+        "year_end": 1450,
+        "description": "The introduction of gunpowder weapons revolutionized European warfare.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1385,
+    "title": "Portugal Holds Firm at Aljubarrota",
+    "candidates": [
+      {
+        "name": "mali-decline",
+        "friendly_name": "Mali Empire Decline",
+        "year": 1360,
+        "year_end": 1599,
+        "description": "The Mali Empire entered decline as provinces broke away and the Songhai Empire rose to challenge its dominance.",
+        "score": 1,
+        "shared": [
+          "broke"
+        ]
+      },
+      {
+        "name": "union-krewo",
+        "friendly_name": "Union of Krewo",
+        "year": 1385,
+        "description": "Poland and Lithuania formed a personal union through royal marriage.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "heidelberg-university",
+        "friendly_name": "University of Heidelberg Founded",
+        "year": 1386,
+        "description": "Germany's oldest university was founded in Heidelberg by Elector Ruprecht I of the Palatinate.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "salisbury-cathedral-clock",
+        "friendly_name": "Salisbury Cathedral Clock",
+        "year": 1386,
+        "description": "The faceless wrought-iron clock at Salisbury began striking the hours, and still runs as one of the oldest of its kind.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gunpowder-weapons-adoption",
+        "friendly_name": "Gunpowder Weapons Widely Adopted",
+        "year": 1380,
+        "year_end": 1494,
+        "description": "European armies began deploying cannons and early firearms, transforming siege and battlefield tactics.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "timurid-renaissance",
+        "friendly_name": "Timurid Renaissance",
+        "year": 1370,
+        "year_end": 1507,
+        "description": "The Timurid dynasty fostered a cultural golden age of Persian miniature painting, architecture, and literature in Central Asia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1386,
+    "title": "Swiss Defeat Knights at Sempach",
+    "candidates": [
+      {
+        "name": "tran-dynasty-rule",
+        "friendly_name": "Tran Dynasty Rules Vietnam",
+        "year": 1225,
+        "year_end": 1400,
+        "description": "The Tran dynasty took power in Vietnam, later repelling three Mongol invasions and strengthening Vietnamese identity.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "high-carbon-steel-wootz",
+        "friendly_name": "High Carbon Steel (Wootz)",
+        "year": -600,
+        "year_end": 1700,
+        "description": "Superior crucible steel produced in India, later renowned worldwide as Damascus steel.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "heidelberg-university",
+        "friendly_name": "University of Heidelberg Founded",
+        "year": 1386,
+        "description": "Germany's oldest university was founded in Heidelberg by Elector Ruprecht I of the Palatinate.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "salisbury-cathedral-clock",
+        "friendly_name": "Salisbury Cathedral Clock",
+        "year": 1386,
+        "description": "The faceless wrought-iron clock at Salisbury began striking the hours, and still runs as one of the oldest of its kind.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chaucer-canterbury",
+        "friendly_name": "Canterbury Tales Written",
+        "year": 1387,
+        "description": "Geoffrey Chaucer began writing his collection of stories told by pilgrims.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "union-krewo",
+        "friendly_name": "Union of Krewo",
+        "year": 1385,
+        "description": "Poland and Lithuania formed a personal union through royal marriage.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1420,
+    "title": "Hussites Hold Vitkov Hill",
+    "candidates": [
+      {
+        "name": "hussite-wars",
+        "friendly_name": "Hussite Wars",
+        "year": 1419,
+        "year_end": 1434,
+        "description": "Czech followers of Jan Hus fought Catholic crusaders using innovative wagon-fort tactics.",
+        "score": 1,
+        "shared": [
+          "hussite"
+        ]
+      },
+      {
+        "name": "hussite-movement",
+        "friendly_name": "Hussite Movement Jan Hus",
+        "year": 1415,
+        "year_end": 1436,
+        "description": "Followers of Jan Hus in Bohemia demanded church reform, vernacular liturgy, and communion in both kinds.",
+        "score": 1,
+        "shared": [
+          "hussite"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "muromachi-zen-ink-painting",
+        "friendly_name": "Zen Ink Painting Golden Age",
+        "year": 1420,
+        "description": "Japanese monk-painters like Josetsu and Shubun brought Zen ink wash painting to its peak during the Muromachi period.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "venetian-republic",
+        "friendly_name": "Venetian Republic Peak Power",
+        "year": 1420,
+        "description": "The Venetian Republic reached its zenith as a maritime trading empire controlling eastern Mediterranean commerce.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1532,
+    "title": "Pizarro Captures the Inca Emperor",
+    "candidates": [
+      {
+        "name": "inca-conflict-spanish",
+        "friendly_name": "Capture of Atahualpa",
+        "year": 1532,
+        "description": "Pizarro captured Atahualpa at Cajamarca during the Inca civil war, beginning Spain's conquest of Peru.",
+        "score": 3,
+        "shared": [
+          "pizarro",
+          "inca",
+          "spanish"
+        ]
+      },
+      {
+        "name": "spanish-conquest-peru",
+        "friendly_name": "Conquest of Peru by Spain",
+        "year": 1533,
+        "description": "Pizarro executed Atahualpa and captured Cusco, toppling the Inca Empire.",
+        "score": 3,
+        "shared": [
+          "pizarro",
+          "inca",
+          "spanish"
+        ]
+      },
+      {
+        "name": "pizarro-meets-incas",
+        "friendly_name": "Pizarro Meets Incas",
+        "year": 1532,
+        "description": "Francisco Pizarro first encountered the Inca Empire in Peru.",
+        "score": 2,
+        "shared": [
+          "pizarro",
+          "inca"
+        ]
+      },
+      {
+        "name": "inca-civil-war-dispute",
+        "friendly_name": "Inca Civil War Huascar Atahualpa",
+        "year": 1529,
+        "year_end": 1532,
+        "description": "Brothers Huascar and Atahualpa fought a devastating civil war for the Inca throne, weakening the empire.",
+        "score": 1,
+        "shared": [
+          "inca"
+        ]
+      },
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "qhapaq-nan-expansion",
+        "friendly_name": "Qhapaq Ñan Road Network Expanded",
+        "year": 1450,
+        "year_end": 1532,
+        "description": "The Inca Empire expanded the Qhapaq Ñan road network to over 30,000 km across the Andes mountains.",
+        "score": 1,
+        "shared": [
+          "inca"
+        ]
+      },
+      {
+        "name": "inca-quipu-standardized",
+        "friendly_name": "Quipu Recording System Standardized",
+        "year": 1438,
+        "year_end": 1533,
+        "description": "The Inca Empire standardized quipu knotted-string records for census, taxation, and administrative data.",
+        "score": 1,
+        "shared": [
+          "inca"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1560,
+    "title": "Nobunaga Surprises Imagawa",
+    "candidates": [
+      {
+        "name": "henry-ii-france-jousting-death-1559",
+        "friendly_name": "Henry II Killed While Jousting",
+        "year": 1559,
+        "description": "King Henry II of France was fatally wounded when a lance splinter pierced his eye during a Paris joust.",
+        "score": 2,
+        "shared": [
+          "killed",
+          "his"
+        ]
+      },
+      {
+        "name": "elizabethan-ruff-collar",
+        "friendly_name": "The Elizabethan Ruff",
+        "year": 1560,
+        "description": "Starched pleated ruff collars framed the necks of Elizabethan nobility, growing ever larger as a sign of status.",
+        "score": 1,
+        "shared": [
+          "larger"
+        ]
+      },
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "scots-reformation-movement",
+        "friendly_name": "Scottish Reformation Movement",
+        "year": 1560,
+        "description": "John Knox led Scotland's Protestant Reformation, establishing Presbyterianism as the national church.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "goa-inquisition",
+        "friendly_name": "Portuguese Inquisition in Goa",
+        "year": 1560,
+        "description": "Portugal established the Goa Inquisition in India, persecuting Hindus, Muslims, and crypto-Jews for over two centuries.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "floating-dry-dock",
+        "friendly_name": "Floating Dry Dock",
+        "year": 1560,
+        "description": "Buoyant platform that submerges to receive ships, then rises to expose the hull for repair.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1700,
+    "title": "Swedes Rout Russians at Narva",
+    "candidates": [
+      {
+        "name": "asante-confederacy-military",
+        "friendly_name": "Asante Builds Professional Army",
+        "year": 1701,
+        "description": "The Asante Confederacy built a powerful military with firearms, dominating the Gold Coast region.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "great-northern-war",
+        "friendly_name": "Great Northern War Begins",
+        "year": 1700,
+        "description": "Sweden faced a coalition that would end its status as a great power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "russia-anno-domini",
+        "friendly_name": "Russia Adopts Modern Calendar",
+        "year": 1700,
+        "description": "Russia began using the Anno Domini calendar instead of the Byzantine Anno Mundi era.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "zanzibar-sultanate-influence",
+        "friendly_name": "Zanzibar Sultanate Expands",
+        "year": 1700,
+        "description": "Omani rulers expanded Zanzibar's influence along the East African coast, controlling trade in ivory, spices, and enslaved people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "tlingit-shellmoney-trade",
+        "friendly_name": "Tlingit Shell Money Trade",
+        "year": 1700,
+        "description": "The Tlingit people of the Pacific Northwest used dentalium shell currency in extensive trade networks spanning coastal North America.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "famine-cycles-break",
+        "friendly_name": "Famine Cycles End in Europe",
+        "year": 1700,
+        "year_end": 1817,
+        "description": "Agricultural improvements and New World crops helped break the recurring cycle of devastating famines in Western Europe.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1757,
+    "title": "Clive Wins at Plassey",
+    "candidates": [
+      {
+        "name": "battle-plassey",
+        "friendly_name": "Battle of Plassey",
+        "year": 1757,
+        "description": "Robert Clive's victory began British colonial rule in India.",
+        "score": 3,
+        "shared": [
+          "clive",
+          "plassey",
+          "india"
+        ]
+      },
+      {
+        "name": "baskerville-virgil",
+        "friendly_name": "Baskerville Prints Virgil",
+        "year": 1757,
+        "description": "A Birmingham printer published a book showing off his sharp, high-contrast typeface and glossy paper.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "black-hole-of-calcutta",
+        "friendly_name": "Black Hole of Calcutta",
+        "year": 1756,
+        "description": "British prisoners allegedly died in an overcrowded cell in Calcutta, becoming propaganda justifying British conquest of Bengal.",
+        "score": 1,
+        "shared": [
+          "bengal"
+        ]
+      },
+      {
+        "name": "vijaydurg-falls-to-british",
+        "friendly_name": "Vijaydurg Falls to the British",
+        "year": 1756,
+        "description": "A combined British and Maratha fleet stormed Tulaji Angre's fortress at Vijaydurg, ending the Angre family's decades of raiding on India's coast.",
+        "score": 1,
+        "shared": [
+          "india"
+        ]
+      },
+      {
+        "name": "sextant-refinement",
+        "friendly_name": "Sextant Design Refinement",
+        "year": 1757,
+        "description": "John Bird built improved sextants for the Royal Navy, enabling more precise celestial navigation at sea.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-lafayette",
+        "friendly_name": "Birth of Lafayette",
+        "year": 1757,
+        "description": "The French general who served the American Revolution and championed liberty in the French Revolution.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1803,
+    "title": "Wellesley Wins at Assaye",
+    "candidates": [
+      {
+        "name": "louisiana-purchase",
+        "friendly_name": "Louisiana Purchase",
+        "year": 1803,
+        "description": "The United States bought vast territories from France, doubling its size.",
+        "score": 1,
+        "shared": [
+          "size"
+        ]
+      },
+      {
+        "name": "cayley-glider-model",
+        "friendly_name": "Cayley Flies a Glider Model",
+        "year": 1804,
+        "description": "George Cayley flew a small fixed-wing glider, the first device shown to fly on aerodynamic rather than buoyant lift.",
+        "score": 1,
+        "shared": [
+          "small"
+        ]
+      },
+      {
+        "name": "west-point-founded",
+        "friendly_name": "West Point Founded",
+        "year": 1802,
+        "description": "Congress established a military academy on the Hudson River to train officers for the United States Army.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "napoleonic-wars-begin",
+        "friendly_name": "Napoleonic Wars Begin",
+        "year": 1803,
+        "description": "Napoleon's France fought a series of coalition wars that reshaped the political map of Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "abolition-slavery-denmark",
+        "friendly_name": "Danish Slave Trade Abolition",
+        "year": 1803,
+        "description": "Denmark became the first European country to enforce a ban on the transatlantic slave trade, a decade after enacting it.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dalton-atomic-theory",
+        "friendly_name": "Dalton's Atomic Theory",
+        "year": 1803,
+        "description": "John Dalton proposed that all matter is composed of atoms.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1805,
+    "title": "Nelson's Fleet Wins at Trafalgar",
+    "candidates": [
+      {
+        "name": "death-horatio-nelson",
+        "friendly_name": "Death of Horatio Nelson",
+        "year": 1805,
+        "description": "The British admiral who crushed Napoleon's fleet at Trafalgar, where he was mortally wounded in victory.",
+        "score": 4,
+        "shared": [
+          "nelson",
+          "fleet",
+          "trafalgar",
+          "british"
+        ]
+      },
+      {
+        "name": "battle-trafalgar",
+        "friendly_name": "Battle of Trafalgar",
+        "year": 1805,
+        "description": "Nelson's victory ensured British naval supremacy but cost him his life.",
+        "score": 3,
+        "shared": [
+          "nelson",
+          "trafalgar",
+          "british"
+        ]
+      },
+      {
+        "name": "code-napoleon",
+        "friendly_name": "Code Napoleon",
+        "year": 1804,
+        "description": "French civil code established by Napoleon that influenced legal systems worldwide and remains the basis of French law.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "napoleon-coronation",
+        "friendly_name": "Napoleon Crowned Emperor",
+        "year": 1804,
+        "description": "Napoleon Bonaparte crowned himself Emperor of the French at Notre-Dame Cathedral in the presence of Pope Pius VII.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "continental-system",
+        "friendly_name": "Continental System Blockade",
+        "year": 1806,
+        "description": "Napoleon imposed a trade blockade against Britain through the Berlin Decree, attempting to cripple the British economy.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "battle-austerlitz",
+        "friendly_name": "Battle of Austerlitz",
+        "year": 1805,
+        "description": "Napoleon's masterpiece victory destroyed the Third Coalition against France.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1836,
+    "title": "Houston Wins at San Jacinto",
+    "candidates": [
+      {
+        "name": "texas-revolution-alamo",
+        "friendly_name": "Battle of the Alamo",
+        "year": 1836,
+        "description": "Texas defenders died at the Alamo, becoming martyrs for Texan independence.",
+        "score": 2,
+        "shared": [
+          "texan",
+          "battle"
+        ]
+      },
+      {
+        "name": "spain-recognizes-mexico",
+        "friendly_name": "Spain Recognizes Mexico",
+        "year": 1836,
+        "description": "Madrid finally signed a treaty accepting Mexican independence after years of refusing to acknowledge its loss.",
+        "score": 1,
+        "shared": [
+          "mexican"
+        ]
+      },
+      {
+        "name": "texas-revolution",
+        "friendly_name": "Texas Revolution",
+        "year": 1835,
+        "year_end": 1836,
+        "description": "American settlers in Texas rebelled against Mexico, leading to the famous Battle of the Alamo and Texas independence.",
+        "score": 1,
+        "shared": [
+          "battle"
+        ]
+      },
+      {
+        "name": "revolver-invented",
+        "friendly_name": "Revolver Invented",
+        "year": 1836,
+        "description": "Samuel Colt patented the first practical revolving firearm, changing the nature of personal weapons.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-trek-south-africa",
+        "friendly_name": "The Great Trek",
+        "year": 1836,
+        "year_end": 1846,
+        "description": "Dutch-descended Boers migrated inland from the British Cape Colony to found new republics.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-kindergarten",
+        "friendly_name": "First Kindergarten Opens",
+        "year": 1837,
+        "description": "Friedrich Froebel opened the first kindergarten in Germany.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1838,
+    "title": "Voortrekkers Win at Blood River",
+    "candidates": [
+      {
+        "name": "boers-win-blood-river",
+        "friendly_name": "Boers Win at Blood River",
+        "year": 1838,
+        "description": "Trekking Afrikaner farmers with wagons and guns defeated a vast Zulu army beside a river in Natal.",
+        "score": 6,
+        "shared": [
+          "win",
+          "blood",
+          "river",
+          "wagons",
+          "zulu",
+          "beside"
+        ]
+      },
+      {
+        "name": "trail-of-tears",
+        "friendly_name": "Trail of Tears",
+        "year": 1838,
+        "description": "Forced relocation of Native American nations resulted in thousands of deaths.",
+        "score": 1,
+        "shared": [
+          "thousands"
+        ]
+      },
+      {
+        "name": "duarte-founds-la-trinitaria",
+        "friendly_name": "Duarte Founds La Trinitaria",
+        "year": 1838,
+        "description": "Juan Pablo Duarte formed a secret society in Santo Domingo to win independence from Haitian rule.",
+        "score": 1,
+        "shared": [
+          "win"
+        ]
+      },
+      {
+        "name": "mfecane-wars",
+        "friendly_name": "Mfecane Wars and Zulu Expansion",
+        "year": 1815,
+        "year_end": 1840,
+        "description": "The Mfecane devastated southern Africa as Zulu expansion triggered mass migrations and widespread conflict.",
+        "score": 1,
+        "shared": [
+          "zulu"
+        ]
+      },
+      {
+        "name": "morse-code-invented",
+        "friendly_name": "Morse Code Invented",
+        "year": 1838,
+        "description": "Samuel Morse developed the code that revolutionized long-distance communication.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "stereoscope-invented",
+        "friendly_name": "Stereoscope Invented",
+        "year": 1838,
+        "description": "Charles Wheatstone demonstrated the stereoscope, creating the illusion of 3D depth from two flat images.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1854,
+    "title": "The Thin Red Line at Balaclava",
+    "candidates": [
+      {
+        "name": "charge-light-brigade",
+        "friendly_name": "Charge of the Light Brigade",
+        "year": 1854,
+        "description": "British cavalry charged Russian guns in a tragic miscommunication during the Crimean War.",
+        "score": 2,
+        "shared": [
+          "russian",
+          "cavalry"
+        ]
+      },
+      {
+        "name": "crimean-war",
+        "friendly_name": "Crimean War Begins",
+        "year": 1853,
+        "description": "Britain, France, and the Ottoman Empire fought against Russian expansion.",
+        "score": 2,
+        "shared": [
+          "against",
+          "russian"
+        ]
+      },
+      {
+        "name": "snow-cholera-map",
+        "friendly_name": "Snow's Cholera Map of Soho",
+        "year": 1854,
+        "description": "John Snow plotted cholera deaths as bars on a street plan, showing them clustered around a single water pump.",
+        "score": 1,
+        "shared": [
+          "single"
+        ]
+      },
+      {
+        "name": "siege-of-sevastopol",
+        "friendly_name": "Siege of Sevastopol",
+        "year": 1855,
+        "description": "Allied forces besieged the fortified Russian naval base for nearly a year, marked by grinding trench warfare and heavy losses.",
+        "score": 1,
+        "shared": [
+          "russian"
+        ]
+      },
+      {
+        "name": "republican-party-founded",
+        "friendly_name": "Republican Party Founded",
+        "year": 1854,
+        "description": "Anti-slavery activists founded the Republican Party in Wisconsin to oppose slavery's expansion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "commodore-perry-returns-japan",
+        "friendly_name": "Commodore Perry Returns to Japan",
+        "year": 1854,
+        "description": "Perry returned with a larger fleet and signed the Treaty of Kanagawa, opening Japan to American trade.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1863,
+    "title": "Legion Last Stand at Camaron",
+    "candidates": [
+      {
+        "name": "submarine-first-practical",
+        "friendly_name": "First Practical Submarine",
+        "year": 1864,
+        "description": "The French Navy launched the Plongeur, the first submarine powered by mechanical rather than human energy.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "burning-of-atlanta",
+        "friendly_name": "Burning of Atlanta",
+        "year": 1864,
+        "description": "Retreating Confederate forces and then advancing Union troops set fires that destroyed much of Atlanta's rail yards and industry.",
+        "score": 1,
+        "shared": [
+          "troops"
+        ]
+      },
+      {
+        "name": "gettysburg",
+        "friendly_name": "Gettysburg Address",
+        "year": 1863,
+        "description": "Lincoln delivered his famous speech during the Civil War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-gettysburg",
+        "friendly_name": "Battle of Gettysburg",
+        "year": 1863,
+        "description": "The Union victory turned the tide of the Civil War after three days of fighting.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "red-cross-founded",
+        "friendly_name": "Red Cross Founded",
+        "year": 1863,
+        "description": "Henry Dunant established the humanitarian organization in Geneva.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "emancipation-proclamation",
+        "friendly_name": "Emancipation Proclamation",
+        "year": 1863,
+        "description": "Lincoln declared slaves in Confederate states to be free.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1866,
+    "title": "Tegetthoff Wins at Lissa",
+    "candidates": [
+      {
+        "name": "13th-amendment",
+        "friendly_name": "13th Amendment Ratified",
+        "year": 1865,
+        "description": "The United States abolished slavery through constitutional amendment.",
+        "score": 1,
+        "shared": [
+          "through"
+        ]
+      },
+      {
+        "name": "austro-prussian-war",
+        "friendly_name": "Austro-Prussian War",
+        "year": 1866,
+        "description": "Prussia's rapid victory over Austria reshaped the balance of power in Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "indian-rebellion-famine",
+        "friendly_name": "Orissa Famine",
+        "year": 1866,
+        "year_end": 1868,
+        "description": "A severe famine in India killed over one million people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "finnish-famine",
+        "friendly_name": "Finnish Famine",
+        "year": 1866,
+        "year_end": 1868,
+        "description": "The last major famine in Europe killed 15% of Finland's population.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mendel-genetics",
+        "friendly_name": "Mendel Discovers Genetics",
+        "year": 1866,
+        "description": "Gregor Mendel published his laws of inheritance from pea plant experiments.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "haeckel-embryology",
+        "friendly_name": "Haeckel's Embryology",
+        "year": 1866,
+        "description": "Ernst Haeckel published Generelle Morphologie, proposing that embryonic development recapitulates evolutionary history.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1876,
+    "title": "Custer's Last Stand",
+    "candidates": [
+      {
+        "name": "battle-little-bighorn",
+        "friendly_name": "Battle of Little Bighorn",
+        "year": 1876,
+        "description": "Lakota and Cheyenne warriors annihilated Custer's cavalry at Last Stand Hill.",
+        "score": 7,
+        "shared": [
+          "custer",
+          "last",
+          "stand",
+          "cavalry",
+          "lakota",
+          "cheyenne",
+          "warriors"
+        ]
+      },
+      {
+        "name": "falkland-islands-wolf-extinct",
+        "friendly_name": "The Falkland Islands Wolf Is Killed",
+        "year": 1876,
+        "description": "The only native land mammal of its remote South Atlantic archipelago was hunted and poisoned out by settlers and sheep farmers.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "challenger-expedition",
+        "friendly_name": "HMS Challenger Expedition",
+        "year": 1872,
+        "year_end": 1876,
+        "description": "A converted Royal Navy corvette set out to sound and dredge the world's oceans, founding the science of oceanography.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "centennial-exhibition",
+        "friendly_name": "Centennial Exhibition",
+        "year": 1876,
+        "description": "First official World's Fair in the US celebrated America's 100th anniversary in Philadelphia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "serbia-independence",
+        "friendly_name": "Serbia Independence",
+        "year": 1876,
+        "year_end": 1878,
+        "description": "Serbia declared independence from the Ottoman Empire, later recognized at the Congress of Berlin.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "bell-telephone",
+        "friendly_name": "Bell Invents Telephone",
+        "year": 1876,
+        "description": "Alexander Graham Bell patented the first practical telephone.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1879,
+    "title": "Defence of Rorke's Drift",
+    "candidates": [
+      {
+        "name": "zulu-war",
+        "friendly_name": "Anglo-Zulu War",
+        "year": 1879,
+        "description": "British forces fought the Zulu Kingdom in a short but brutal conflict.",
+        "score": 2,
+        "shared": [
+          "british",
+          "zulu"
+        ]
+      },
+      {
+        "name": "dolls-house-premieres",
+        "friendly_name": "A Doll's House Premieres",
+        "year": 1879,
+        "description": "Ibsen's play about a wife who walks out on her marriage and children premiered in Copenhagen, launching modern realist stage drama.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      },
+      {
+        "name": "first-boer-war",
+        "friendly_name": "First Boer War",
+        "year": 1880,
+        "year_end": 1881,
+        "description": "Boer settlers defeated British forces in South Africa, winning independence for the Transvaal Republic after the Battle of Majuba Hill.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "indian-famine-codes-adopted",
+        "friendly_name": "Indian Famine Codes Adopted",
+        "year": 1880,
+        "description": "Colonial administrators drafted the first systematic famine code, setting relief work obligations and early triggers for aid.",
+        "score": 1,
+        "shared": [
+          "colonial"
+        ]
+      },
+      {
+        "name": "war-of-the-pacific",
+        "friendly_name": "War of the Pacific",
+        "year": 1879,
+        "year_end": 1884,
+        "description": "Chile fought Bolivia and Peru over nitrate-rich territories, winning coastal lands that left Bolivia landlocked to this day.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dual-alliance",
+        "friendly_name": "Dual Alliance",
+        "year": 1879,
+        "description": "Germany and Austria-Hungary formed a defensive alliance that would later expand into the Triple Alliance.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1897,
+    "title": "Sikhs Make a Stand at Saragarhi",
+    "candidates": [
+      {
+        "name": "first-typhoid-vaccine",
+        "friendly_name": "Typhoid Vaccine Created",
+        "year": 1896,
+        "description": "Almroth Wright developed a vaccine against typhoid fever, later credited with saving wartime soldiers.",
+        "score": 2,
+        "shared": [
+          "soldiers",
+          "against"
+        ]
+      },
+      {
+        "name": "treaty-paris-spain-cedes-colonies",
+        "friendly_name": "Spain Loses Cuba and Puerto Rico",
+        "year": 1898,
+        "description": "After a brief war with the United States, Spain ceded its last major American colonies by treaty.",
+        "score": 1,
+        "shared": [
+          "last"
+        ]
+      },
+      {
+        "name": "first-zionist-congress",
+        "friendly_name": "First Zionist Congress",
+        "year": 1897,
+        "description": "Theodor Herzl organized the movement for a Jewish homeland.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "queen-victorias-diamond-jubilee",
+        "friendly_name": "Queen Victoria's Diamond Jubilee",
+        "year": 1897,
+        "description": "Massive celebrations marked Queen Victoria's 60 years on the throne, showcasing British imperial power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "electron-discovered",
+        "friendly_name": "Electron Discovered",
+        "year": 1897,
+        "description": "J.J. Thomson discovered the electron, the first subatomic particle.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "aspirin-invented",
+        "friendly_name": "Aspirin Developed",
+        "year": 1897,
+        "description": "Felix Hoffmann at Bayer synthesized aspirin, which became the world's most widely used medication.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1939,
+    "title": "Finns Rout Soviets at Suomussalmi",
+    "candidates": [
+      {
+        "name": "katyn-massacre",
+        "friendly_name": "Katyn Massacre",
+        "year": 1940,
+        "description": "Soviet secret police executed approximately 22,000 Polish military officers, police, and intellectuals in the Katyn Forest and other sites.",
+        "score": 2,
+        "shared": [
+          "soviet",
+          "forest"
+        ]
+      },
+      {
+        "name": "nazi-soviet-pact",
+        "friendly_name": "Nazi-Soviet Pact",
+        "year": 1939,
+        "description": "Germany and Soviet Union signed non-aggression pact with secret protocols dividing Eastern Europe.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "dunkirk-evacuation",
+        "friendly_name": "Dunkirk Evacuation",
+        "year": 1940,
+        "description": "Over 330,000 Allied troops were rescued from beaches in a miracle evacuation.",
+        "score": 1,
+        "shared": [
+          "troops"
+        ]
+      },
+      {
+        "name": "trotsky-assassinated",
+        "friendly_name": "Trotsky Assassinated",
+        "year": 1940,
+        "description": "Soviet agent Ramon Mercader killed exiled revolutionary Leon Trotsky in Mexico with an ice axe on Stalin's orders.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "germany-absorbs-austria",
+        "friendly_name": "Germany Absorbs Austria",
+        "year": 1938,
+        "description": "Germany annexed Austria in the Anschluss, uniting the two German-speaking nations under Nazi rule.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "handie-talkie-radio",
+        "friendly_name": "Handie-Talkie Radio",
+        "year": 1940,
+        "description": "A hand-held two-way radio let infantry talk to each other without wires, an early step toward carry-anywhere communication.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1940,
+    "title": "The Few Win the Battle of Britain",
+    "candidates": [
+      {
+        "name": "battle-britain",
+        "friendly_name": "Battle of Britain",
+        "year": 1940,
+        "description": "The Royal Air Force defended Britain against sustained German bombing.",
+        "score": 4,
+        "shared": [
+          "battle",
+          "britain",
+          "german",
+          "air"
+        ]
+      },
+      {
+        "name": "turing-bombe-bletchley",
+        "friendly_name": "Turing's Bombe At Bletchley",
+        "year": 1940,
+        "description": "Alan Turing's electromechanical bombe began running at Bletchley Park, stripping out the German Enigma's daily settings.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "warsaw-ghetto-wall-built",
+        "friendly_name": "Warsaw Ghetto Wall Built",
+        "year": 1940,
+        "description": "German occupiers walled off a district of Warsaw to seal in the city's Jewish population.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "wwii-start",
+        "friendly_name": "World War II Begins",
+        "year": 1939,
+        "description": "Germany invaded Poland, triggering declarations of war from Britain and France.",
+        "score": 1,
+        "shared": [
+          "britain"
+        ]
+      },
+      {
+        "name": "operation-barbarossa",
+        "friendly_name": "Operation Barbarossa",
+        "year": 1941,
+        "description": "Nazi Germany launched the largest military invasion in history against the Soviet Union.",
+        "score": 1,
+        "shared": [
+          "invasion"
+        ]
+      },
+      {
+        "name": "sino-japanese-war",
+        "friendly_name": "Second Sino-Japanese War",
+        "year": 1937,
+        "year_end": 1945,
+        "description": "Japan launched a full-scale invasion of China, killing millions of civilians.",
+        "score": 1,
+        "shared": [
+          "invasion"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1942,
+    "title": "Midway Turns the Pacific War",
+    "candidates": [
+      {
+        "name": "battle-midway",
+        "friendly_name": "Battle of Midway",
+        "year": 1942,
+        "description": "The US Navy destroyed four Japanese carriers, turning the tide in the Pacific.",
+        "score": 6,
+        "shared": [
+          "midway",
+          "pacific",
+          "four",
+          "japanese",
+          "carriers",
+          "battle"
+        ]
+      },
+      {
+        "name": "internment-japanese-americans",
+        "friendly_name": "Internment of Japanese Americans",
+        "year": 1942,
+        "year_end": 1946,
+        "description": "US government forcibly relocated 120,000 Japanese Americans to internment camps during World War II.",
+        "score": 2,
+        "shared": [
+          "war",
+          "japanese"
+        ]
+      },
+      {
+        "name": "stalingrad",
+        "friendly_name": "Battle of Stalingrad Ends",
+        "year": 1943,
+        "description": "Soviet forces defeated Germany in a turning point of World War II.",
+        "score": 2,
+        "shared": [
+          "war",
+          "battle"
+        ]
+      },
+      {
+        "name": "sino-japanese-war",
+        "friendly_name": "Second Sino-Japanese War",
+        "year": 1937,
+        "year_end": 1945,
+        "description": "Japan launched a full-scale invasion of China, killing millions of civilians.",
+        "score": 2,
+        "shared": [
+          "war",
+          "japanese"
+        ]
+      },
+      {
+        "name": "battle-el-alamein",
+        "friendly_name": "Battle of El Alamein",
+        "year": 1942,
+        "description": "Montgomery's victory over Rommel turned the tide in North Africa.",
+        "score": 1,
+        "shared": [
+          "battle"
+        ]
+      },
+      {
+        "name": "japanese-occupation-indies",
+        "friendly_name": "Japan Occupies the Indies",
+        "year": 1942,
+        "year_end": 1945,
+        "description": "Japanese forces seized the Dutch East Indies, ending three centuries of Dutch colonial rule.",
+        "score": 1,
+        "shared": [
+          "japanese"
+        ]
+      },
+      {
+        "name": "casablanca-released",
+        "friendly_name": "Casablanca Released",
+        "year": 1942,
+        "description": "The romantic war film starring Humphrey Bogart became a classic.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "declaration-united-nations",
+        "friendly_name": "Declaration by United Nations",
+        "year": 1942,
+        "description": "Twenty-six nations signed the Declaration by United Nations during World War II.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "birth-jimi-hendrix",
+        "friendly_name": "Birth of Jimi Hendrix",
+        "year": 1942,
+        "description": "The American guitarist who redefined rock with virtuosic, electrifying playing.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "birth-muhammad-ali",
+        "friendly_name": "Birth of Muhammad Ali",
+        "year": 1942,
+        "description": "The American boxer and three-time heavyweight champion known for his activism and bravado.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "pearl-harbor",
+        "friendly_name": "Attack on Pearl Harbor",
+        "year": 1941,
+        "description": "Japan's surprise attack brought the United States into World War II.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "battle-kursk",
+        "friendly_name": "Battle of Kursk",
+        "year": 1943,
+        "description": "The largest tank battle in history ended German offensive capability in the East.",
+        "score": 1,
+        "shared": [
+          "battle"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 1950,
+    "title": "Marines Fight Out of Chosin",
+    "candidates": [
+      {
+        "name": "indian-constitution-enacted",
+        "friendly_name": "Indian Constitution Enacted",
+        "year": 1950,
+        "description": "The Constitution of India comes into force, forming a republic with Rajendra Prasad as first President.",
+        "score": 1,
+        "shared": [
+          "force"
+        ]
+      },
+      {
+        "name": "inchon-landing",
+        "friendly_name": "Inchon Landing",
+        "year": 1950,
+        "description": "MacArthur's amphibious landing at Inchon turned the tide of the Korean War against North Korean forces.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "chinese-communist-victory",
+        "friendly_name": "Communist Revolution in China",
+        "year": 1949,
+        "description": "Mao Zedong's communists defeated the Nationalists and founded the People's Republic.",
+        "score": 1,
+        "shared": [
+          "chinese"
+        ]
+      },
+      {
+        "name": "indonesia-independence",
+        "friendly_name": "Indonesia Independence",
+        "year": 1949,
+        "description": "Netherlands recognized Indonesian independence after four years of armed struggle against colonial rule.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "first-soviet-nuclear-test",
+        "friendly_name": "First Soviet Nuclear Test",
+        "year": 1949,
+        "description": "The Soviet Union detonated its first atomic bomb, codenamed 'First Lightning,' ending the American nuclear monopoly.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "first-pan-american-games-1951",
+        "friendly_name": "First Pan-American Games",
+        "year": 1951,
+        "description": "Buenos Aires staged the first Pan American Games, gathering over 2,500 athletes from 21 nations of the Americas.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 1951,
+    "title": "Gloucesters Stand on the Imjin",
+    "candidates": [
+      {
+        "name": "iran-nationalizes-oil-industry",
+        "friendly_name": "Iran Nationalizes Its Oil",
+        "year": 1951,
+        "description": "Parliament seized the British-run oil company's assets, setting off a major crisis over control of Middle East oil.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "inchon-landing",
+        "friendly_name": "Inchon Landing",
+        "year": 1950,
+        "description": "MacArthur's amphibious landing at Inchon turned the tide of the Korean War against North Korean forces.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "egyptian-revolution-1952",
+        "friendly_name": "Free Officers' Revolution",
+        "year": 1952,
+        "description": "Military coup led by Nasser overthrew King Farouk, ending British influence in Egypt.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "linear-b-deciphered",
+        "friendly_name": "Linear B Deciphered",
+        "year": 1952,
+        "description": "Michael Ventris, an architect working in his spare time, showed that the Mycenaean tablet script recorded an early form of Greek.",
+        "score": 1,
+        "shared": [
+          "time"
+        ]
+      },
+      {
+        "name": "european-coal-steel",
+        "friendly_name": "European Coal and Steel Community",
+        "year": 1951,
+        "description": "Six nations created the first European supranational organization.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "anzus-treaty",
+        "friendly_name": "ANZUS Treaty",
+        "year": 1951,
+        "description": "Security alliance between Australia, New Zealand, and the United States for Pacific defense.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 1971,
+    "title": "Longewala Holds the Desert Post",
+    "candidates": [
+      {
+        "name": "bangladesh-liberation-war",
+        "friendly_name": "Bangladesh Liberation War",
+        "year": 1971,
+        "description": "East Pakistan broke away with Indian help to become Bangladesh.",
+        "score": 1,
+        "shared": [
+          "indian"
+        ]
+      },
+      {
+        "name": "pentagon-papers",
+        "friendly_name": "Pentagon Papers",
+        "year": 1971,
+        "description": "Leaked documents revealed government deception about the Vietnam War, published by the New York Times.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      },
+      {
+        "name": "rawls-theory-of-justice",
+        "friendly_name": "Rawls's A Theory of Justice",
+        "year": 1971,
+        "description": "A Harvard philosopher proposed choosing society's rules from behind a veil of ignorance about one's own place in it.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      },
+      {
+        "name": "coke-hilltop-teach-the-world",
+        "friendly_name": "Coke's Hilltop Ad",
+        "year": 1971,
+        "description": "Young people from around the world sang on a hillside about buying the world a soft drink in a landmark TV commercial.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      },
+      {
+        "name": "led-zeppelin-iv-album",
+        "friendly_name": "Led Zeppelin IV Released",
+        "year": 1971,
+        "description": "An untitled record with four runic symbols on the label held the band's most famous song and became a hard rock landmark.",
+        "score": 1,
+        "shared": [
+          "held"
+        ]
+      },
+      {
+        "name": "bloody-sunday-ireland",
+        "friendly_name": "Bloody Sunday (Ireland)",
+        "year": 1972,
+        "description": "British soldiers killed 14 unarmed civil rights protesters in Derry, escalating the Northern Ireland conflict.",
+        "score": 1,
+        "shared": [
+          "soldiers"
+        ]
+      },
+      {
+        "name": "us-cambodia-incursion",
+        "friendly_name": "US Forces Enter Cambodia",
+        "year": 1970,
+        "description": "American and South Vietnamese troops crossed the border to strike enemy sanctuaries, sparking protests back home.",
+        "score": 1,
+        "shared": [
+          "border"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 1973,
+    "title": "Valley of Tears on the Golan",
+    "candidates": [
+      {
+        "name": "munich-massacre",
+        "friendly_name": "Munich Olympics Massacre",
+        "year": 1972,
+        "description": "Palestinian terrorists killed eleven Israeli athletes at the Olympic Games.",
+        "score": 1,
+        "shared": [
+          "israeli"
+        ]
+      },
+      {
+        "name": "hp-35-pocket-calculator",
+        "friendly_name": "HP-35 Pocket Calculator",
+        "year": 1972,
+        "description": "A shirt-pocket calculator handled logs and trigonometry, making engineers' slide rules obsolete within a few years.",
+        "score": 1,
+        "shared": [
+          "few"
+        ]
+      },
+      {
+        "name": "yom-kippur-war",
+        "friendly_name": "Yom Kippur War",
+        "year": 1973,
+        "description": "Egypt and Syria launched a surprise attack on Israel during the Jewish holiday.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chilean-coup",
+        "friendly_name": "Chilean Coup",
+        "year": 1973,
+        "description": "General Pinochet overthrew elected socialist President Salvador Allende with US support, beginning 17 years of military dictatorship.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roe-v-wade",
+        "friendly_name": "Roe v. Wade Decision",
+        "year": 1973,
+        "description": "The Supreme Court legalized abortion nationwide in a landmark ruling.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "paris-peace-accords-1973",
+        "friendly_name": "Paris Peace Accords",
+        "year": 1973,
+        "description": "The agreement led to a ceasefire and U.S. withdrawal from Vietnam.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]

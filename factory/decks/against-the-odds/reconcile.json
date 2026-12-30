@@ -1,0 +1,257 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "battle-marathon",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 1,
+      "decision": "reuse",
+      "slug": "battle-thermopylae",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 2,
+      "decision": "reuse",
+      "slug": "battle-leuctra",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "battle-gaugamela",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 4,
+      "decision": "reuse",
+      "slug": "battle-cannae",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "battle-pharsalus",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 6,
+      "decision": "reuse",
+      "slug": "boudica-revolt",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 7,
+      "decision": "reuse",
+      "slug": "battle-red-cliffs",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 8,
+      "decision": "cut",
+      "slug": null,
+      "why": "Fei River is the weakest on fame and the ancient stretch is already dense"
+    },
+    {
+      "beat": 9,
+      "decision": "reuse",
+      "slug": "battle-of-yarmouk",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "montgisard-crusaders-saladin",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "battle-stirling-bridge",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "battle-of-bannockburn",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "battle-morgarten",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "slug": null,
+      "why": "Crecy is the Kings of England deck's per the boundary"
+    },
+    {
+      "beat": 15,
+      "decision": "cut",
+      "slug": null,
+      "why": "Poitiers is the Kings of England deck's per the boundary"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "battle-aljubarrota",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "slug": null,
+      "why": "Sempach crowds Morgarten and Aljubarrota; least famous of the three"
+    },
+    {
+      "beat": 18,
+      "decision": "cut",
+      "slug": null,
+      "why": "Vitkov Hill is a fortified-hill defence, closer to a siege; fame 1"
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "inca-conflict-spanish",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "battle-okehazama",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "battle-narva-1700",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 22,
+      "decision": "reuse",
+      "slug": "battle-plassey",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 23,
+      "decision": "cut",
+      "slug": null,
+      "why": "Assaye: fame 1, cut to fit 30"
+    },
+    {
+      "beat": 24,
+      "decision": "cut",
+      "slug": null,
+      "why": "Trafalgar is a fleet-versus-fleet win by the larger side, weak on scope"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "battle-san-jacinto",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 26,
+      "decision": "reuse",
+      "slug": "boers-win-blood-river",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "thin-red-line-balaclava",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "battle-camaron",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 29,
+      "decision": "cut",
+      "slug": null,
+      "why": "Lissa: fame 1, the larger fleet was Italian but cut to fit 30"
+    },
+    {
+      "beat": 30,
+      "decision": "reuse",
+      "slug": "battle-little-bighorn",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "defence-rorkes-drift",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 32,
+      "decision": "cut",
+      "slug": null,
+      "why": "Saragarhi is a defence of a fort, borderline with Under Siege"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "battle-suomussalmi",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "battle-britain",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 35,
+      "decision": "reuse",
+      "slug": "battle-midway",
+      "why": "Same battle/event, same year as the catalogue card."
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "battle-chosin-reservoir",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 37,
+      "decision": "cut",
+      "slug": null,
+      "why": "Imjin: fame 1, Korean War already has Chosin"
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "battle-longewala",
+      "why": "No catalogue card for this battle."
+    },
+    {
+      "beat": 39,
+      "decision": "new",
+      "slug": "battle-valley-of-tears",
+      "why": "No catalogue card for this battle."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1939-1942 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (chinese-dynasties) (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 112 earlier themes:\n        1  chinese-dynasties      battle-red-cliffs\n        1  rome                   battle-cannae\n        1  caliphates             battle-of-yarmouk\n        1  rise-up                boudica-revolt\n        1  scramble-for-africa    boers-win-blood-river\n        1  conquistadors          inca-conflict-spanish\n        1  english-history        battle-britain",
+  "footholds": [
+    "battle-marathon",
+    "battle-thermopylae",
+    "battle-cannae",
+    "battle-of-bannockburn",
+    "battle-little-bighorn",
+    "defence-rorkes-drift",
+    "battle-britain",
+    "battle-midway",
+    "battle-stirling-bridge"
+  ]
+}

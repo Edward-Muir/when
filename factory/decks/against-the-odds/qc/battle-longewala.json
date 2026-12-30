@@ -1,0 +1,15 @@
+{
+  "slug": "battle-longewala",
+  "description": "An olive-green WWII-style Willys jeep with a large barrel-mounted anti-tank gun in the foreground, a soldier in a steel helmet aiming it. Behind him a turbaned man in khaki holds binoculars, and a kneeling soldier with a rifle is behind sandbags at right. A swept-wing jet fighter streaks overhead. In the desert background several tanks burn with thick black smoke under a hazy sky. Painted, oil-style, edge to edge, no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
