@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:15:15.915Z",
+  "updated_at": "2026-12-30T23:18:21.224Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-30T23:15:15.915Z"
     },
     "copenhagen-horse-wellington-waterloo": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "41a5d5c710ab9dfc0bcb06da2eb5ed3e071c6b64db71538061a707d130958e89",
+      "updated_at": "2026-12-30T23:18:21.224Z"
     },
     "obaysch-hippo-london-zoo": {
       "state": "pending",
