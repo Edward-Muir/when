@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T17:14:15.275Z",
+  "updated_at": "2026-12-30T17:17:09.021Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-30T17:14:15.275Z"
     },
     "battle-morgarten": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f1aef9fa1d8e2fc2babbb2b9c04a81203777f59189a726a9b5877d6700922bf2",
+      "updated_at": "2026-12-30T17:17:09.021Z"
     },
     "battle-aljubarrota": {
       "state": "pending",
