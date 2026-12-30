@@ -27392,7 +27392,8 @@
       "Greece",
       "Iran",
       "Iraq"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-stirling-bridge",
@@ -27403,7 +27404,8 @@
     "difficulty": "easy",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-morgarten",
@@ -27415,7 +27417,8 @@
     "regions": [
       "Austria",
       "Switzerland"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-aljubarrota",
@@ -27428,7 +27431,8 @@
       "Portugal",
       "Spain",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-okehazama",
@@ -27439,7 +27443,8 @@
     "difficulty": "medium",
     "regions": [
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-narva-1700",
@@ -27453,7 +27458,8 @@
       "Russia",
       "Sweden",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-san-jacinto",
@@ -27465,7 +27471,8 @@
     "regions": [
       "Mexico",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "thin-red-line-balaclava",
@@ -27479,7 +27486,8 @@
       "Ukraine",
       "United Kingdom",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-camaron",
@@ -27491,7 +27499,8 @@
     "regions": [
       "France",
       "Mexico"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "defence-rorkes-drift",
@@ -27503,7 +27512,8 @@
     "regions": [
       "South Africa",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-suomussalmi",
@@ -27516,7 +27526,8 @@
       "Finland",
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-chosin-reservoir",
@@ -27529,7 +27540,8 @@
       "China",
       "North Korea",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-longewala",
@@ -27541,7 +27553,8 @@
     "regions": [
       "India",
       "Pakistan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-valley-of-tears",
@@ -27553,6 +27566,7 @@
     "regions": [
       "Israel",
       "Syria"
-    ]
+    ],
+    "has_detail": true
   }
 ]
