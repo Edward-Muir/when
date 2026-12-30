@@ -1,0 +1,15 @@
+{
+  "slug": "juno-jupiter-orbit",
+  "description": "A gold, box-shaped spacecraft with a dish antenna and three large dark solar-panel wings flies above a curved planet covered in swirling blue-teal storm clouds with several round vortices. The background is black space. The style is an oil-like painting. No text, people or frame are visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

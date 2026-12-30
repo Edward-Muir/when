@@ -1,0 +1,15 @@
+{
+  "slug": "voyager-1-jupiter-flyby",
+  "description": "A painted spacecraft with a large white dish antenna, a central body and thin instrument booms sits in the upper right, with a striped, banded gas giant with a reddish oval storm behind it. In the lower left a small, yellow-orange cratered moon shows a thin plume of white vapour rising from its edge into black space. A faint ring arc is visible behind the probe. No text, frame or people are visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

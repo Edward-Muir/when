@@ -1,0 +1,40 @@
+{
+  "id": "other-worlds",
+  "name": "Other Worlds",
+  "scope": "Yes if it is a spacecraft reaching another world",
+  "boundary": "Other Worlds: probes and landings beyond Earth orbit, the Moon landings included; Earth-orbit flights and rockets go to Lift-Off!, planets spotted from the ground to Stargazers.",
+  "neighbours": [
+    "lift-off",
+    "stargazers",
+    "cosmic-ideas"
+  ],
+  "grid": {
+    "categories": [
+      "science",
+      "invention"
+    ],
+    "eras": [
+      "coldWar",
+      "modern"
+    ],
+    "regions": [
+      "Global",
+      "North America",
+      "North & Central Asia"
+    ]
+  },
+  "example_beats": [
+    "Luna 2 hits the Moon (1959)",
+    "Mariner 2 flies past Venus (1962)",
+    "Luna 9 soft-lands on the Moon (1966)",
+    "Apollo 8 orbits the Moon (1968)",
+    "Apollo 11 lands on the Moon (1969)",
+    "Viking 1 lands on Mars (1976)",
+    "Voyager 2 flies past Neptune (1989)",
+    "Huygens lands on Titan (2005)",
+    "Curiosity lands on Mars (2012)",
+    "New Horizons flies past Pluto (2015)"
+  ],
+  "appeal": 3,
+  "status": "authoring"
+}

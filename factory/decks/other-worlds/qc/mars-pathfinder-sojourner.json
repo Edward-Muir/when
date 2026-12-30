@@ -1,0 +1,15 @@
+{
+  "slug": "mars-pathfinder-sojourner",
+  "description": "A lander with spread solar panels and a tall camera mast stands on a rust-red rocky plain, with deflated white airbags bunched around it. A small six-wheeled rover with a solar panel sits in the foreground near a dark boulder. The sky is hazy orange and distant hills are visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

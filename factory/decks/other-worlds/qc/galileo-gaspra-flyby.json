@@ -1,0 +1,15 @@
+{
+  "slug": "galileo-gaspra-flyby",
+  "description": "An oil-painting style image on a near-black background. A spacecraft with a dark central body, gold-trimmed panels, a furled ribbed umbrella-like cone on one end and two long thin booms angled across the frame is in the foreground. Behind it, a large lumpy tan and brown rock with pitted craters and grooves fills the upper right, lit from the upper left. No text, border or frame is visible, and the painting runs edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

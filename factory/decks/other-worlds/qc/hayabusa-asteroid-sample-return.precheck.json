@@ -1,0 +1,20 @@
+{
+  "slug": "hayabusa-asteroid-sample-return",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "f1ac21cf29fe60c785cb4e77ef0ecf05cc0bc87cec8de14a633d1336edd3bb2c",
+  "dhash": "3184c4f278cc7cfc",
+  "nearest": {
+    "deck": {
+      "slug": "phoenix-mars-landing",
+      "distance": 19
+    },
+    "catalogue": {
+      "slug": "crystal-oscillator",
+      "distance": 14
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}
