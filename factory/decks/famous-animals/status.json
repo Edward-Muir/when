@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:18:21.224Z",
+  "updated_at": "2026-12-30T23:21:24.358Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-30T23:18:21.224Z"
     },
     "obaysch-hippo-london-zoo": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4fad5939fa730655dd350572d4b53b7510f705eccf2f747c4e18392d3f81f2f8",
+      "updated_at": "2026-12-30T23:21:24.358Z"
     },
     "jumbo-elephant-london-zoo": {
       "state": "pending",
