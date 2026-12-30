@@ -1,0 +1,15 @@
+{
+  "slug": "rule-britannia-first-performed",
+  "description": "A man in a red velvet coat with gold braid and frilled cuffs sings with one hand on his chest and the other arm raised, in an outdoor garden at night. Lit torches and candles stand around, a seated audience in period dress watches on the left, and a woman and musicians with a violin and cello play on the right. A model three-masted sailing ship sits on a carved wooden pedestal in the foreground. The painting is an oil-style image with no visible text and no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

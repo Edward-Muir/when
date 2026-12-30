@@ -1,0 +1,15 @@
+{
+  "slug": "imagine-released",
+  "description": "A white grand piano with its lid propped open stands in a dim room with dark wooden walls. Sheet music sits on the music stand, and a small upholstered bench is to the left. Light streams through a tall arched window at left, forming soft rays across the dusty air. The painting is in a painterly, oil-like style with warm brown and cream tones, and it fills the image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

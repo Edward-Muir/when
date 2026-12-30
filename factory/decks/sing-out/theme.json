@@ -1,0 +1,41 @@
+{
+  "id": "sing-out",
+  "name": "Sing Out!",
+  "scope": "Yes if it is an anthem or a song for a cause",
+  "boundary": "Sing Out!: songs that carry a cause, charity singles included; albums go to Platinum, the birth of styles to Born to Groove, benefit concerts to Crowd Roars.",
+  "neighbours": [
+    "platinum",
+    "born-to-groove",
+    "crowd-roars"
+  ],
+  "grid": {
+    "categories": [
+      "art",
+      "media"
+    ],
+    "eras": [
+      "earlyModern",
+      "industrial",
+      "coldWar"
+    ],
+    "regions": [
+      "Europe",
+      "North America",
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "God Save the King first performed (1745)",
+    "La Marseillaise (1792)",
+    "The Star-Spangled Banner (1814)",
+    "The Internationale (1888)",
+    "Nkosi Sikelel' iAfrika (1897)",
+    "Strange Fruit (1939)",
+    "Blowin' in the Wind (1963)",
+    "Imagine (1971)",
+    "Do They Know It's Christmas? (1984)",
+    "Wind of Change (1990)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
