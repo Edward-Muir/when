@@ -1,0 +1,26 @@
+{
+  "id": "steppe-riders",
+  "name": "Horse Lords",
+  "scope": "Yes if it is a deed of the steppe nomads, from Scythians to Mongols",
+  "boundary": "Horse Lords: Scythians, Huns, Turks, Seljuks and the Mongol empire; China's own dynasties, the Yuan included, go to Mandate of Heaven, caravan trade to Silk Road, Timur in Delhi to Peacock Throne, the Mongol fleets off Japan to Shogun!, Hungary's and Bulgaria's founding to Nations of Europe.",
+  "neighbours": ["chinese-dynasties", "silk-road", "nations-of-europe"],
+  "grid": {
+    "categories": ["empires", "warfare", "figures"],
+    "eras": ["ancient", "medieval"],
+    "regions": ["North & Central Asia", "Europe", "East Asia"]
+  },
+  "example_beats": [
+    "Modu unites the Xiongnu (209 BC)",
+    "Attila at the Catalaunian Plains (451)",
+    "Gokturk Khaganate founded (552)",
+    "Magyars defeated at Lechfeld (955)",
+    "Seljuks win at Manzikert (1071)",
+    "Temujin proclaimed Genghis Khan (1206)",
+    "Battle of Mohi (1241)",
+    "Battle of Ain Jalut (1260)",
+    "Batu founds the Golden Horde (1242)",
+    "Battle of Kulikovo (1380)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}

@@ -1,0 +1,15 @@
+{
+  "cimmerians-storm-sardis": {"recognition": "very-low", "inferability": "high", "anchors": ["Lydia", "King Gyges"], "why": "obscure raid, but Lydia and Gyges point to the ancient world"},
+  "cyrus-slain-by-massagetae": {"recognition": "low", "inferability": "high", "anchors": ["Persia's empire builder", "Herodotus"], "why": "Herodotus and Persian empire place it firmly in antiquity"},
+  "scythians-outride-darius": {"recognition": "low", "inferability": "high", "anchors": ["Scythians", "Darius", "Persian Great King"], "why": "Darius and Persia anchor it in antiquity"},
+  "attila-becomes-king-huns": {"recognition": "medium", "inferability": "high", "anchors": ["Attila", "Huns", "Rome"], "why": "famous figure pressing Rome places it in late antiquity"},
+  "avars-besiege-constantinople": {"recognition": "very-low", "inferability": "high", "anchors": ["Byzantine", "Persia", "Constantinople"], "why": "Byzantine capital allied against by Persia is clearly late antique or early medieval"},
+  "orkhon-inscriptions-kul-tigin": {"recognition": "very-low", "inferability": "low", "anchors": ["runic-looking script", "stele"], "why": "stele and old script suggest the distant past but could be many centuries"},
+  "kyrgyz-overthrow-uyghur-khaganate": {"recognition": "very-low", "inferability": "low", "anchors": ["horsemen", "Uyghur rule in Mongolia"], "why": "little to fix the century for a general player"},
+  "pechenegs-skull-cup-sviatoslav": {"recognition": "very-low", "inferability": "medium", "anchors": ["Sviatoslav of Kiev", "nomad khan"], "why": "Kievan prince and skull cup suggest the early medieval period"},
+  "qara-khitai-defeat-seljuks-qatwan": {"recognition": "very-low", "inferability": "high", "anchors": ["Seljuks", "Sultan Sanjar", "Prester John"], "why": "Seljuks and the Prester John legend mark the medieval era"},
+  "genghis-khan-takes-zhongdu": {"recognition": "medium", "inferability": "high", "anchors": ["Genghis Khan", "Mongols"], "why": "Genghis Khan fixes the era"},
+  "battle-of-mohi-mongols-hungary": {"recognition": "low", "inferability": "high", "anchors": ["Mongols", "Batu", "Subutai"], "why": "Mongol invasion is clearly medieval"},
+  "ghazan-khan-embraces-islam": {"recognition": "very-low", "inferability": "high", "anchors": ["Mongol ruler of Persia"], "why": "Mongol rule of Persia places it in the medieval Mongol age"},
+  "great-stand-on-ugra-river": {"recognition": "low", "inferability": "high", "anchors": ["Ivan III", "Moscow tribute to the khan"], "why": "end of Moscow's tribute to the khan points to the late medieval period"}
+}
