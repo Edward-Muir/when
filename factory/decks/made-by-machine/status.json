@@ -1,0 +1,115 @@
+{
+  "deck": "made-by-machine",
+  "name": "Made by Machine",
+  "stage": "pr-open",
+  "created_at": "2026-12-15T23:17:55.877Z",
+  "updated_at": "2026-12-16T04:09:01.724Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-15T23:17:55.877Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-16T00:09:33.520Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-16T03:08:07.332Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-16T04:07:09.762Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-16T04:09:01.724Z"
+    }
+  ],
+  "slugs": {
+    "archimedes-screw-water-lift": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "95f8130bb14d6ee8133243ae621867e79a917098b590459ced29dc6f8474d997",
+      "updated_at": "2026-12-16T01:09:10.609Z"
+    },
+    "gutenberg-printing-press-built": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0f70ea4149fa19de4f01eb1da01b3c02a088521afddca483c2f122f7d07c62d8",
+      "updated_at": "2026-12-16T01:09:10.642Z"
+    },
+    "maudslay-screw-cutting-lathe": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "70aa0a47f2be94c976f5214112491b83808606c2766d59dc5af89b01e48f92e7",
+      "updated_at": "2026-12-16T01:09:10.674Z"
+    },
+    "portsmouth-block-mills": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "502e8f3bc222cb28aee2d63697418d542da7545a705009ff7559527e2427e3ee",
+      "updated_at": "2026-12-16T01:09:10.705Z"
+    },
+    "francis-water-turbine-perfected": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cf723506221a2e6ec9fab7f5adad3c0760b8906a7cab747d450503647f1b8ac6",
+      "updated_at": "2026-12-16T01:09:10.737Z"
+    },
+    "diesel-first-working-engine": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "35f8ba60d9b47983617bbe111395d21b9d554f5a4e35358c34c98673b42e2360",
+      "updated_at": "2026-12-16T01:09:10.767Z"
+    },
+    "olds-curved-dash-assembly-line": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c089e1333cf70ecdaf6e2d8ecc2b947e8639262f818effb1eaabcbcf3eba31e5",
+      "updated_at": "2026-12-16T01:09:10.800Z"
+    },
+    "taylor-scientific-management": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0ee16d4dde4132b2e4dc62d8e9100c91c2b5a154635e994a58a0cf13bb0be651",
+      "updated_at": "2026-12-16T01:09:10.832Z"
+    },
+    "whittle-jet-engine-first-run": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "47d7e04d0909d7e4c4c67398da4fbf8f467367f714d2668b652fb4fa6c114e64",
+      "updated_at": "2026-12-16T01:09:10.864Z"
+    },
+    "first-numerically-controlled-mill": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c32cdb0aaad17b6a517c2d0648ace86c7794a162405c900075c4c482020da036",
+      "updated_at": "2026-12-16T01:09:10.896Z"
+    },
+    "wankel-rotary-engine-runs": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0ab5c3058efd6a949436ce97694609db678dbade00b4bcdbf8578722e93ce9c7",
+      "updated_at": "2026-12-16T03:08:07.299Z"
+    },
+    "first-programmable-logic-controller": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7c9fc37821512893075cc601967d9660935431c19b875cb0ec65fa84c14c5fd0",
+      "updated_at": "2026-12-16T03:08:07.332Z"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "diesel-first-working-engine",
+  "description": "A dark, painterly image of a large vertical single-cylinder engine with a big spoked flywheel, brass fittings, a pressure gauge and a tall piston rod. A man in a long dark coat leans in beside it, holding a lit lantern to inspect the machinery. The setting is a dim workshop with a stone floor, and steam or smoke drifts near the top. No visible text, frame or border, and nothing graphic.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

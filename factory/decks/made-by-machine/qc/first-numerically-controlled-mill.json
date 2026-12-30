@@ -1,0 +1,15 @@
+{
+  "slug": "first-numerically-controlled-mill",
+  "description": "A dark, painterly workshop scene. A steel vertical milling machine cuts a metal part, with sparks flying from the cutter. Behind it, a rack of glowing vacuum tubes sits in a cabinet. On the right, a man in a white shirt and tie looks down at a punched paper tape feeding through a reader. No visible text, border or frame; the painting runs edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,2666 @@
+[
+  {
+    "beat": 0,
+    "year": -250,
+    "title": "Archimedes Screw Lifts Water",
+    "candidates": [
+      {
+        "name": "archimedes-principle",
+        "friendly_name": "Archimedes Discovers Buoyancy",
+        "year": -250,
+        "description": "Archimedes discovered the principle of buoyancy while taking a bath.",
+        "score": 1,
+        "shared": [
+          "archimedes"
+        ]
+      },
+      {
+        "name": "septuagint-translation",
+        "friendly_name": "Hebrew Bible Translated",
+        "year": -250,
+        "description": "Jewish scholars in Alexandria translated the Hebrew scriptures into Greek as the Septuagint.",
+        "score": 1,
+        "shared": [
+          "greek"
+        ]
+      },
+      {
+        "name": "archimedes-measures-circle",
+        "friendly_name": "Archimedes Bounds Pi",
+        "year": -250,
+        "description": "Archimedes squeezed the circle between inscribed and circumscribed polygons to pin down pi.",
+        "score": 1,
+        "shared": [
+          "archimedes"
+        ]
+      },
+      {
+        "name": "ctesibius-float-regulator",
+        "friendly_name": "Ctesibius' Self-Feeding Clock",
+        "year": -250,
+        "description": "Ctesibius of Alexandria gave his water clock a float valve that held the supply level steady, an early feedback control.",
+        "score": 1,
+        "shared": [
+          "water"
+        ]
+      },
+      {
+        "name": "el-mirador-maya-city-rises",
+        "friendly_name": "El Mirador Rises as a Maya City",
+        "year": -300,
+        "year_end": 150,
+        "description": "In the jungles of Guatemala, a Maya city raised huge pyramids, among them La Danta, one of the largest ever built.",
+        "score": 1,
+        "shared": [
+          "raised"
+        ]
+      },
+      {
+        "name": "warring-states-innovations",
+        "friendly_name": "Warring States Innovations",
+        "year": -475,
+        "year_end": -221,
+        "description": "China's Warring States period drove innovations in iron casting, crossbows, and large-scale irrigation.",
+        "score": 1,
+        "shared": [
+          "irrigation"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 50,
+    "title": "Hero Builds the Steam Aeolipile",
+    "candidates": [
+      {
+        "name": "hero-steam-engine",
+        "friendly_name": "Hero's Aeolipile",
+        "year": 50,
+        "description": "Hero of Alexandria invented a primitive steam engine, the aeolipile.",
+        "score": 4,
+        "shared": [
+          "hero",
+          "steam",
+          "aeolipile",
+          "engine"
+        ]
+      },
+      {
+        "name": "funan-kingdom",
+        "friendly_name": "Funan Kingdom Flourishes",
+        "year": 50,
+        "year_end": 627,
+        "description": "The Funan Kingdom in mainland Southeast Asia controlled maritime trade between India and China.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roman-factory-lamps",
+        "friendly_name": "Roman Workshops Stamp Out Lamps",
+        "year": 50,
+        "description": "Italian potteries mass-produced mould-made oil lamps signed with maker's marks and shipped them across the empire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "council-of-jerusalem",
+        "friendly_name": "Council of Jerusalem",
+        "year": 49,
+        "description": "Early Christian leaders met in Jerusalem and decided Gentile converts need not follow all Jewish law.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "paul-apostle-missions",
+        "friendly_name": "Apostle Paul's Missionary Journeys",
+        "year": 47,
+        "year_end": 57,
+        "description": "Paul of Tarsus undertook missionary journeys across the Mediterranean, spreading Christianity to Gentile communities.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roman-conquest-of-britain",
+        "friendly_name": "Roman Conquest of Britain",
+        "year": 43,
+        "year_end": 84,
+        "description": "Emperor Claudius launched the successful Roman invasion of Britain, establishing the province of Britannia that would last nearly four centuries.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 250,
+    "title": "Hierapolis Sawmill Turns Stone",
+    "candidates": [
+      {
+        "name": "zapotec-empire",
+        "friendly_name": "Zapotec Empire Flourishes",
+        "year": -500,
+        "year_end": 700,
+        "description": "The Zapotec civilization built Monte Alban in Oaxaca, one of Mesoamerica's earliest major urban centers.",
+        "score": 1,
+        "shared": [
+          "earliest"
+        ]
+      },
+      {
+        "name": "maya-classical-period",
+        "friendly_name": "Maya Classical Period Flourishes",
+        "year": 250,
+        "year_end": 900,
+        "description": "Maya city-states like Tikal and Palenque reached their cultural and architectural zenith.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "diophantus-algebra",
+        "friendly_name": "Diophantus Writes Arithmetica",
+        "year": 250,
+        "description": "Alexandrian mathematician Diophantus wrote Arithmetica, pioneering algebraic notation and number theory.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ama-divers-japan",
+        "friendly_name": "Ama Divers of Japan",
+        "year": 250,
+        "description": "Chinese chronicles described Japanese women diving for shellfish and pearls, a breath-hold trade still practised today.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lord-of-sipan-burial",
+        "friendly_name": "Lord of Sipan Buried in Gold",
+        "year": 250,
+        "description": "A Moche ruler was laid to rest in Peru with gold, turquoise and sacrificed attendants, a tomb found intact.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cyprian-bishop-carthage",
+        "friendly_name": "Cyprian, Bishop of Carthage",
+        "year": 249,
+        "description": "Cyprian became Bishop of Carthage, shaping early Christian theology on church unity and rebaptism.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1206,
+    "title": "Al-Jazari Describes His Machines",
+    "candidates": [
+      {
+        "name": "al-jazari-mechanical-art",
+        "friendly_name": "Al-Jazari's Ingenious Automata",
+        "year": 1206,
+        "description": "Engineer al-Jazari published his Book of Knowledge of Ingenious Mechanical Devices, describing elaborate automata and water clocks.",
+        "score": 6,
+        "shared": [
+          "jazari",
+          "his",
+          "engineer",
+          "book",
+          "ingenious",
+          "devices"
+        ]
+      },
+      {
+        "name": "goryeo-printing-woodblocks",
+        "friendly_name": "Goryeo Woodblock Printing",
+        "year": 1011,
+        "year_end": 1251,
+        "description": "Korea's Goryeo Dynasty advanced woodblock printing, producing Buddhist texts including the Tripitaka Koreana.",
+        "score": 1,
+        "shared": [
+          "including"
+        ]
+      },
+      {
+        "name": "genghis-khan",
+        "friendly_name": "Genghis Khan Unites Mongols",
+        "year": 1206,
+        "description": "Genghis Khan united the Mongol tribes and began building an empire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mongolian-stirrup-cavalry",
+        "friendly_name": "Mongol Mounted Cavalry Revolution",
+        "year": 1206,
+        "description": "Mongol cavalry combined stirrups, composite bows, and tactical discipline into history's most effective mounted force.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "delhi-sultanate",
+        "friendly_name": "Delhi Sultanate Established",
+        "year": 1206,
+        "description": "Qutb ud-Din Aibak founded the first of five dynasties that ruled northern India.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-yassa-code",
+        "friendly_name": "Genghis Khan's Yassa Code",
+        "year": 1206,
+        "description": "Genghis Khan established the Yassa, a secret legal code governing the vast Mongol Empire's affairs.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1450,
+    "title": "Gutenberg Builds the Printing Press",
+    "candidates": [
+      {
+        "name": "printing-press-diffusion",
+        "friendly_name": "Printing Press Spreads",
+        "year": 1450,
+        "year_end": 1500,
+        "description": "Gutenberg's printing press technology spread rapidly across Europe, with print shops in most major cities within a decade.",
+        "score": 3,
+        "shared": [
+          "gutenberg",
+          "printing",
+          "press"
+        ]
+      },
+      {
+        "name": "gunpowder-military-adoption-europe",
+        "friendly_name": "Gunpowder Reshapes Europe",
+        "year": 1450,
+        "year_end": 1530,
+        "description": "Cannons and handguns reshaped European warfare, ending the dominance of castles and armored knights.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "benin-bronze-casting-peak",
+        "friendly_name": "Benin Bronze Casting Peaks",
+        "year": 1450,
+        "description": "Benin Kingdom guild casters produced masterful bronze heads and plaques under the patronage of powerful Obas.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "timbuktu-university",
+        "friendly_name": "University of Timbuktu Flourishes",
+        "year": 1450,
+        "description": "Sankore and other madrasas in Timbuktu became major centers of Islamic scholarship in West Africa.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mamluk-cairo-libraries",
+        "friendly_name": "Mamluk Libraries and Scholarship",
+        "year": 1450,
+        "description": "Mamluk-era Cairo supported vast libraries and scholarly institutions, preserving Islamic and classical learning.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mutapa-empire",
+        "friendly_name": "Mutapa Empire Peak",
+        "year": 1450,
+        "description": "The Mutapa Empire succeeded Great Zimbabwe and controlled gold mining in southern Africa's interior.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1556,
+    "title": "Agricola Publishes De Re Metallica",
+    "candidates": [
+      {
+        "name": "peace-augsburg",
+        "friendly_name": "Peace of Augsburg",
+        "year": 1555,
+        "description": "The treaty allowed German princes to choose Catholicism or Lutheranism for their states.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "mughal-akbar",
+        "friendly_name": "Akbar Expands Mughal Empire",
+        "year": 1556,
+        "description": "Emperor Akbar won the Second Battle of Panipat and expanded Mughal rule across most of the Indian subcontinent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "shaanxi-earthquake",
+        "friendly_name": "Shaanxi Earthquake",
+        "year": 1556,
+        "description": "The deadliest earthquake on record collapsed cave dwellings and towns across central China, and its toll is still debated.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "coffee-house-emergence",
+        "friendly_name": "Ottoman Coffeehouses Emerge",
+        "year": 1555,
+        "description": "The first coffeehouses opened in Constantinople, becoming centers for socializing, news, and intellectual exchange.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "muscovy-company-founding",
+        "friendly_name": "Muscovy Company Charter Granted",
+        "year": 1555,
+        "description": "England's Muscovy Company received a royal charter, becoming the first major English joint-stock trading company.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ottoman-architecture-peak",
+        "friendly_name": "Suleymaniye Mosque Built",
+        "year": 1557,
+        "description": "Architect Sinan completed the Suleymaniye Mosque in Istanbul, the masterpiece of Ottoman imperial architecture.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1698,
+    "title": "Savery Patents a Steam Pump",
+    "candidates": [
+      {
+        "name": "steam-powered-water-pump",
+        "friendly_name": "Steam-Powered Water Pump",
+        "year": 1698,
+        "description": "Thomas Savery's steam pump for draining water from mines, an early application of steam power.",
+        "score": 5,
+        "shared": [
+          "savery",
+          "steam",
+          "pump",
+          "water",
+          "mines"
+        ]
+      },
+      {
+        "name": "peter-great-embassy-europe",
+        "friendly_name": "Peter the Great Tours Europe",
+        "year": 1697,
+        "description": "Russia's tsar travelled in disguise through Dutch and English shipyards and workshops, hoping to learn skills his country lacked.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "aboriginal-firestick-farming",
+        "friendly_name": "Aboriginal Firestick Farming",
+        "year": -8000,
+        "year_end": 1788,
+        "description": "Aboriginal Australians used controlled burning to manage landscapes, promote new growth, and drive game for hunting.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "peter-great-reforms",
+        "friendly_name": "Peter the Great's Army Reforms",
+        "year": 1698,
+        "description": "Peter the Great rebuilt Russia's army along European lines after his Grand Embassy tour of the West.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "zanzibar-spice-trade",
+        "friendly_name": "Zanzibar Becomes Spice Trade Center",
+        "year": 1698,
+        "description": "Zanzibar emerged as a major Indian Ocean spice trading hub under Omani influence, exporting cloves, nutmeg, and cinnamon.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1709,
+    "title": "Darby Smelts Iron with Coke",
+    "candidates": [
+      {
+        "name": "st-pauls-cathedral-completed",
+        "friendly_name": "St Paul's Cathedral Completed",
+        "year": 1710,
+        "description": "Christopher Wren's domed cathedral rose above London after the old church was lost to fire, finished in his lifetime.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "battle-poltava",
+        "friendly_name": "Battle of Poltava",
+        "year": 1709,
+        "description": "Peter the Great crushed Sweden, establishing Russia as a major European power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "herculaneum-well-discovery",
+        "friendly_name": "Herculaneum Struck by Diggers",
+        "year": 1709,
+        "description": "Workmen sinking a well near Naples hit the marble seats of a Roman theatre buried under volcanic rock.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "passarola-balloon-demonstration",
+        "friendly_name": "Gusmão Floats a Model Balloon",
+        "year": 1709,
+        "description": "A Brazilian-born priest demonstrated a small hot air balloon model before the Portuguese royal court in Lisbon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "statute-of-anne",
+        "friendly_name": "First Copyright Law",
+        "year": 1710,
+        "description": "The Statute of Anne, the first law regulating copyright, came into force in Great Britain.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "st-pauls-completed",
+        "friendly_name": "St. Paul's Cathedral Completed",
+        "year": 1708,
+        "description": "Christopher Wren finished rebuilding London's cathedral after the Great Fire.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1712,
+    "title": "Newcomen Engine Pumps a Mine",
+    "candidates": [
+      {
+        "name": "newcomen-steam-engine",
+        "friendly_name": "Newcomen Steam Engine",
+        "year": 1712,
+        "description": "Thomas Newcomen built the first practical steam-powered engine for pumping water from mines.",
+        "score": 4,
+        "shared": [
+          "newcomen",
+          "engine",
+          "pumping",
+          "water"
+        ]
+      },
+      {
+        "name": "versailles-construction",
+        "friendly_name": "Palace of Versailles Construction",
+        "year": 1661,
+        "year_end": 1715,
+        "description": "Louis XIV began transforming a hunting lodge into the Palace of Versailles, the grandest royal residence in Europe.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "birth-rousseau",
+        "friendly_name": "Birth of Rousseau",
+        "year": 1712,
+        "description": "The Swiss-French philosopher whose ideas on the social contract influenced the French Revolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "prussian-discipline-training",
+        "friendly_name": "Prussian Military Training System",
+        "year": 1713,
+        "description": "Frederick William I created Prussia's rigorous military drill system, building Europe's most disciplined army.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "treaty-utrecht",
+        "friendly_name": "Treaty of Utrecht",
+        "year": 1713,
+        "description": "The treaties ending the War of Spanish Succession reshaped European power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-david-hume",
+        "friendly_name": "Birth of David Hume",
+        "year": 1711,
+        "description": "The Scottish philosopher whose empiricism and skepticism deeply influenced Enlightenment thought.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1769,
+    "title": "Watt's Separate Condenser",
+    "candidates": [
+      {
+        "name": "steam-engine",
+        "friendly_name": "Watt Improves Steam Engine",
+        "year": 1769,
+        "description": "James Watt's improvements accelerated the Industrial Revolution.",
+        "score": 3,
+        "shared": [
+          "watt",
+          "steam",
+          "engine"
+        ]
+      },
+      {
+        "name": "steam-powered-vehicle",
+        "friendly_name": "Steam-Powered Vehicle",
+        "year": 1769,
+        "description": "Nicolas-Joseph Cugnot built the first self-propelled steam vehicle, a heavy artillery tractor.",
+        "score": 1,
+        "shared": [
+          "steam"
+        ]
+      },
+      {
+        "name": "arkwright-water-frame",
+        "friendly_name": "Arkwright Water Frame Invented",
+        "year": 1769,
+        "description": "Richard Arkwright patented the water frame, a water-powered spinning machine that industrialized cotton production.",
+        "score": 1,
+        "shared": [
+          "patented"
+        ]
+      },
+      {
+        "name": "birth-napoleon",
+        "friendly_name": "Birth of Napoleon",
+        "year": 1769,
+        "description": "Napoleon Bonaparte was born in Corsica, one year after France acquired the island from Genoa.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "maori-european-encounters",
+        "friendly_name": "Maori-European Contact and Trade",
+        "year": 1769,
+        "description": "Captain Cook's arrival in New Zealand began sustained Maori-European contact, transforming trade and culture.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-georges-cuvier",
+        "friendly_name": "Birth of Georges Cuvier",
+        "year": 1769,
+        "description": "The French naturalist who founded comparative anatomy and paleontology and established extinction as fact.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1774,
+    "title": "Wilkinson's Boring Machine",
+    "candidates": [
+      {
+        "name": "boring-machine",
+        "friendly_name": "Boring Machine",
+        "year": 1774,
+        "description": "John Wilkinson's precision machine for boring cannon and engine cylinders with high accuracy.",
+        "score": 6,
+        "shared": [
+          "wilkinson",
+          "boring",
+          "machine",
+          "cannon",
+          "engine",
+          "cylinders"
+        ]
+      },
+      {
+        "name": "boulton-watt-partnership",
+        "friendly_name": "Boulton and Watt Partnership",
+        "year": 1775,
+        "description": "Matthew Boulton and James Watt partnered to manufacture improved steam engines, powering the Industrial Revolution's expansion.",
+        "score": 2,
+        "shared": [
+          "watt",
+          "engines"
+        ]
+      },
+      {
+        "name": "flush-toilet",
+        "friendly_name": "Modern Flush Toilet Patented",
+        "year": 1775,
+        "description": "Alexander Cumming patented the S-bend flush toilet, a major advance in sanitation.",
+        "score": 1,
+        "shared": [
+          "patented"
+        ]
+      },
+      {
+        "name": "intolerable-acts",
+        "friendly_name": "Intolerable Acts Passed",
+        "year": 1774,
+        "description": "Britain passed the Coercive Acts to punish Massachusetts after the Boston Tea Party, pushing American colonies toward revolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-continental-congress",
+        "friendly_name": "First Continental Congress",
+        "year": 1774,
+        "description": "Delegates from twelve colonies met in Philadelphia to coordinate a response to British policies, establishing colonial unity.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "oxygen-discovered",
+        "friendly_name": "Oxygen Discovered",
+        "year": 1774,
+        "description": "Joseph Priestley and Carl Wilhelm Scheele independently discovered oxygen.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1785,
+    "title": "Evans Automates a Flour Mill",
+    "candidates": [
+      {
+        "name": "threshing-machine",
+        "friendly_name": "Threshing Machine Invented",
+        "year": 1786,
+        "description": "Andrew Meikle invented the mechanical threshing machine, separating grain from stalks far faster than manual flails.",
+        "score": 1,
+        "shared": [
+          "grain"
+        ]
+      },
+      {
+        "name": "power-loom-invented",
+        "friendly_name": "Power Loom Invented",
+        "year": 1785,
+        "description": "Edmund Cartwright patented the power loom, mechanizing weaving and transforming the textile industry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "coulomb-electrostatics",
+        "friendly_name": "Coulomb's Electrostatic Law",
+        "year": 1785,
+        "description": "Charles-Augustin de Coulomb published his law describing the force between electric charges using a torsion balance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "withering-digitalis",
+        "friendly_name": "Digitalis Treats Heart Failure",
+        "year": 1785,
+        "description": "William Withering documented foxglove extract as a drug to treat dropsy and failing hearts.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "herschel-milky-way-shape",
+        "friendly_name": "Herschel Maps the Milky Way",
+        "year": 1785,
+        "description": "By counting stars in every direction, William Herschel drew the first map of our galaxy's shape.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "blanchard-jeffries-channel-crossing",
+        "friendly_name": "Balloon Crosses the Channel",
+        "year": 1785,
+        "description": "Jean-Pierre Blanchard and John Jeffries crossed the English Channel by hydrogen balloon, the first aerial crossing.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1800,
+    "title": "Maudslay's Screw-Cutting Lathe",
+    "candidates": [
+      {
+        "name": "paper-machine",
+        "friendly_name": "Paper Machine",
+        "year": 1799,
+        "description": "Louis-Nicolas Robert's machine for continuous papermaking, replacing slow hand-sheet methods.",
+        "score": 1,
+        "shared": [
+          "machine"
+        ]
+      },
+      {
+        "name": "graff-post-fire-hydrant",
+        "friendly_name": "The Post Fire Hydrant",
+        "year": 1801,
+        "description": "Philadelphia engineer Frederick Graff devised the post type fire hydrant, letting brigades tap water mains directly from the street.",
+        "score": 1,
+        "shared": [
+          "engineer"
+        ]
+      },
+      {
+        "name": "battle-marengo",
+        "friendly_name": "Battle of Marengo",
+        "year": 1800,
+        "description": "Napoleons army defeated the Austrians at Marengo and re-conquered northern Italy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beethoven-first-symphony",
+        "friendly_name": "Beethovens First Symphony",
+        "year": 1800,
+        "description": "Ludwig van Beethoven led the premiere of his First Symphony in Vienna.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "library-congress-established",
+        "friendly_name": "Library of Congress Established",
+        "year": 1800,
+        "description": "President John Adams signed legislation establishing the Library of Congress.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "act-of-union-ireland",
+        "friendly_name": "Act of Union (Ireland)",
+        "year": 1800,
+        "description": "Britain and Ireland merged their parliaments, creating the United Kingdom of Great Britain and Ireland.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1803,
+    "title": "Portsmouth Block Mills Mass-Produce",
+    "candidates": [
+      {
+        "name": "steam-locomotive",
+        "friendly_name": "Steam Locomotive Invented",
+        "year": 1804,
+        "description": "Richard Trevithick built the first steam locomotive to run on rails, carrying iron and passengers in Wales.",
+        "score": 1,
+        "shared": [
+          "steam"
+        ]
+      },
+      {
+        "name": "high-pressure-steam",
+        "friendly_name": "High-Pressure Steam Engine",
+        "year": 1802,
+        "description": "Richard Trevithick developed high-pressure steam engines, enabling more powerful and compact designs.",
+        "score": 1,
+        "shared": [
+          "steam"
+        ]
+      },
+      {
+        "name": "napoleonic-wars-begin",
+        "friendly_name": "Napoleonic Wars Begin",
+        "year": 1803,
+        "description": "Napoleon's France fought a series of coalition wars that reshaped the political map of Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "louisiana-purchase",
+        "friendly_name": "Louisiana Purchase",
+        "year": 1803,
+        "description": "The United States bought vast territories from France, doubling its size.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "abolition-slavery-denmark",
+        "friendly_name": "Danish Slave Trade Abolition",
+        "year": 1803,
+        "description": "Denmark became the first European country to enforce a ban on the transatlantic slave trade, a decade after enacting it.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dalton-atomic-theory",
+        "friendly_name": "Dalton's Atomic Theory",
+        "year": 1803,
+        "description": "John Dalton proposed that all matter is composed of atoms.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1804,
+    "title": "Trevithick's Locomotive Runs",
+    "candidates": [
+      {
+        "name": "steam-locomotive",
+        "friendly_name": "Steam Locomotive Invented",
+        "year": 1804,
+        "description": "Richard Trevithick built the first steam locomotive to run on rails, carrying iron and passengers in Wales.",
+        "score": 5,
+        "shared": [
+          "trevithick",
+          "locomotive",
+          "steam",
+          "iron",
+          "passengers"
+        ]
+      },
+      {
+        "name": "pontcysyllte-aqueduct",
+        "friendly_name": "Pontcysyllte Aqueduct Opens",
+        "year": 1805,
+        "description": "Thomas Telford carried a canal high across the Dee valley in a cast iron trough resting on slender stone piers.",
+        "score": 2,
+        "shared": [
+          "high",
+          "iron"
+        ]
+      },
+      {
+        "name": "haitian-revolution",
+        "friendly_name": "Haitian Revolution Succeeds",
+        "year": 1804,
+        "description": "Haiti became the first nation founded by a successful slave revolt.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "code-napoleon",
+        "friendly_name": "Code Napoleon",
+        "year": 1804,
+        "description": "French civil code established by Napoleon that influenced legal systems worldwide and remains the basis of French law.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "napoleon-coronation",
+        "friendly_name": "Napoleon Crowned Emperor",
+        "year": 1804,
+        "description": "Napoleon Bonaparte crowned himself Emperor of the French at Notre-Dame Cathedral in the presence of Pope Pius VII.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lewis-clark-expedition",
+        "friendly_name": "Lewis and Clark Expedition",
+        "year": 1804,
+        "year_end": 1806,
+        "description": "The expedition explored the American West from the Mississippi to the Pacific.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1829,
+    "title": "Rocket Wins at Rainhill",
+    "candidates": [
+      {
+        "name": "railway-locomotive-stephenson",
+        "friendly_name": "Stephenson's Locomotive Success",
+        "year": 1829,
+        "description": "George Stephenson's Rocket won the Rainhill Trials, proving steam locomotives viable for passenger railways.",
+        "score": 5,
+        "shared": [
+          "rocket",
+          "rainhill",
+          "locomotive",
+          "steam",
+          "railways"
+        ]
+      },
+      {
+        "name": "compound-air-compressor",
+        "friendly_name": "Compound Air Compressor",
+        "year": 1829,
+        "year_end": 1871,
+        "description": "Multi-stage compressor using sequential cylinders to generate higher air pressures efficiently.",
+        "score": 1,
+        "shared": [
+          "multi"
+        ]
+      },
+      {
+        "name": "first-oxford-cambridge-boat-race",
+        "friendly_name": "First Oxford-Cambridge Boat Race",
+        "year": 1829,
+        "description": "Oxford beat Cambridge at Henley-on-Thames in the first University Boat Race, launching one of sport's oldest rivalries.",
+        "score": 1,
+        "shared": [
+          "beat"
+        ]
+      },
+      {
+        "name": "catholic-emancipation-act",
+        "friendly_name": "Catholic Emancipation Act",
+        "year": 1829,
+        "description": "British law that allowed Catholics to sit in Parliament and hold most public offices for the first time in two centuries.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "typewriter-invented",
+        "friendly_name": "Typewriter Invented",
+        "year": 1829,
+        "description": "William Burt patented the first typewriter, which he called a 'typographer.'",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "corrugated-galvanised-iron",
+        "friendly_name": "Corrugated Galvanised Iron",
+        "year": 1829,
+        "description": "Ridged zinc-coated iron sheets providing lightweight, durable, and affordable roofing material.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1837,
+    "title": "Davenport Patents an Electric Motor",
+    "candidates": [
+      {
+        "name": "telegraph",
+        "friendly_name": "Telegraph Invented",
+        "year": 1837,
+        "description": "Samuel Morse invented the electric telegraph.",
+        "score": 1,
+        "shared": [
+          "electric"
+        ]
+      },
+      {
+        "name": "trail-of-tears",
+        "friendly_name": "Trail of Tears",
+        "year": 1838,
+        "description": "Forced relocation of Native American nations resulted in thousands of deaths.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "first-kindergarten",
+        "friendly_name": "First Kindergarten Opens",
+        "year": 1837,
+        "description": "Friedrich Froebel opened the first kindergarten in Germany.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "female-university",
+        "friendly_name": "Mount Holyoke College",
+        "year": 1837,
+        "description": "Mount Holyoke Seminary opened in Massachusetts as one of the first institutions of higher education for women in the United States.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ice-age-theory-proposed",
+        "friendly_name": "Ice Ages Are Discovered",
+        "year": 1837,
+        "description": "Louis Agassiz proposed that vast ice sheets once covered much of Europe and North America.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1839,
+    "title": "Nasmyth's Steam Hammer",
+    "candidates": [
+      {
+        "name": "steam-hammer",
+        "friendly_name": "Steam Hammer",
+        "year": 1839,
+        "description": "James Nasmyth's powerful steam-driven forge hammer for shaping large metal components.",
+        "score": 4,
+        "shared": [
+          "nasmyth",
+          "steam",
+          "hammer",
+          "forge"
+        ]
+      },
+      {
+        "name": "steam-shovel",
+        "friendly_name": "Steam Shovel",
+        "year": 1839,
+        "description": "William Otis invented the first mechanical excavator, powered by steam for digging earth.",
+        "score": 1,
+        "shared": [
+          "steam"
+        ]
+      },
+      {
+        "name": "guano-boom-fertilizer-trade",
+        "friendly_name": "Guano Boom Begins",
+        "year": 1840,
+        "description": "Britain began importing nitrogen rich Peruvian guano by the shipload, launching an industrial fertilizer trade that lifted European yields.",
+        "score": 1,
+        "shared": [
+          "lifted"
+        ]
+      },
+      {
+        "name": "first-opium-war",
+        "friendly_name": "First Opium War Begins",
+        "year": 1839,
+        "description": "Britain went to war with China over trade restrictions on opium.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "daguerreotype-invented",
+        "friendly_name": "Daguerreotype Photography",
+        "year": 1839,
+        "description": "Louis Daguerre's practical photographic process made portraits available to the masses.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cell-theory",
+        "friendly_name": "Cell Theory Established",
+        "year": 1839,
+        "description": "Schleiden and Schwann formulated the theory that all living things are made of cells.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1841,
+    "title": "Whitworth Standard Screw Thread",
+    "candidates": [
+      {
+        "name": "poe-murders-rue-morgue",
+        "friendly_name": "Poe's Murders in the Rue Morgue",
+        "year": 1841,
+        "description": "Auguste Dupin solves a gruesome double killing in a locked room, launching the detective story as a form.",
+        "score": 1,
+        "shared": [
+          "form"
+        ]
+      },
+      {
+        "name": "settlers-found-wellington",
+        "friendly_name": "Settlers Found Wellington",
+        "year": 1840,
+        "description": "New Zealand Company colonists landed at Port Nicholson and founded a settlement that became Wellington.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "calotype-photography",
+        "friendly_name": "Calotype Photography Invented",
+        "year": 1841,
+        "description": "William Henry Fox Talbot introduced the calotype, the first photographic method producing negatives for multiple prints.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-dvorak",
+        "friendly_name": "Birth of Antonin Dvorak",
+        "year": 1841,
+        "description": "The Czech composer of the New World Symphony who wove folk melody into the Romantic tradition.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-renoir",
+        "friendly_name": "Birth of Renoir",
+        "year": 1841,
+        "description": "The French Impressionist painter celebrated for his luminous, joyful scenes of social life.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "giselle-premieres",
+        "friendly_name": "Giselle Premieres in Paris",
+        "year": 1841,
+        "description": "A ballet about a peasant girl who dies of heartbreak and returns as a spirit opened at the Paris Opera, becoming a Romantic ballet cornerstone.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1848,
+    "title": "Francis Perfects the Water Turbine",
+    "candidates": [
+      {
+        "name": "francis-turbine",
+        "friendly_name": "Francis Turbine",
+        "year": 1849,
+        "description": "James Francis's efficient mixed-flow water turbine, still widely used in hydroelectric dams.",
+        "score": 6,
+        "shared": [
+          "francis",
+          "water",
+          "turbine",
+          "flow",
+          "widely",
+          "used"
+        ]
+      },
+      {
+        "name": "bowler-hat-invented",
+        "friendly_name": "The Bowler Hat Invented",
+        "year": 1849,
+        "description": "London hatters Thomas and William Bowler designed a hard rounded hat for gamekeepers that became a city icon.",
+        "score": 2,
+        "shared": [
+          "designed",
+          "became"
+        ]
+      },
+      {
+        "name": "pneumatic-drill",
+        "friendly_name": "Pneumatic Drill",
+        "year": 1848,
+        "description": "Compressed air-powered drill used in mining and construction to break rock and pavement.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "spain-storms-balanguingui",
+        "friendly_name": "Spain Storms Balanguingui",
+        "year": 1848,
+        "description": "A Spanish naval expedition stormed the fortified island of Balanguingui in the Sulu Sea, destroying a stronghold used by raiders to prey on shipping.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "ukiyo-e-art-development",
+        "friendly_name": "Ukiyo-e Woodblock Art Development",
+        "year": 1670,
+        "year_end": 1868,
+        "description": "Japanese ukiyo-e woodblock printing flourished in Edo, depicting actors, beauties, and landscapes of the floating world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1856,
+    "title": "Bessemer Process Makes Cheap Steel",
+    "candidates": [
+      {
+        "name": "bessemer-steel-process",
+        "friendly_name": "Bessemer Steel Process",
+        "year": 1856,
+        "description": "Henry Bessemer invented a process for mass-producing steel cheaply, enabling skyscrapers and railways.",
+        "score": 3,
+        "shared": [
+          "bessemer",
+          "process",
+          "steel"
+        ]
+      },
+      {
+        "name": "birth-nikola-tesla",
+        "friendly_name": "Birth of Nikola Tesla",
+        "year": 1856,
+        "description": "The Serbian-American inventor who pioneered alternating current and revolutionized electrical power systems.",
+        "score": 1,
+        "shared": [
+          "inventor"
+        ]
+      },
+      {
+        "name": "crinoline-cage-skirt",
+        "friendly_name": "The Crinoline Cage Skirt",
+        "year": 1856,
+        "description": "The steel-hooped crinoline let women support enormous skirts without heavy petticoats, a Victorian craze.",
+        "score": 1,
+        "shared": [
+          "steel"
+        ]
+      },
+      {
+        "name": "compound-air-compressor",
+        "friendly_name": "Compound Air Compressor",
+        "year": 1829,
+        "year_end": 1871,
+        "description": "Multi-stage compressor using sequential cylinders to generate higher air pressures efficiently.",
+        "score": 1,
+        "shared": [
+          "air"
+        ]
+      },
+      {
+        "name": "opium-wars-second",
+        "friendly_name": "Second Opium War",
+        "year": 1856,
+        "year_end": 1860,
+        "description": "Britain and France forced China to open more ports and legalize the opium trade after military defeat.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "celluloid-first-plastic",
+        "friendly_name": "Celluloid (First Plastic)",
+        "year": 1856,
+        "description": "Alexander Parkes created parkesine, the first man-made plastic derived from cellulose.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1860,
+    "title": "Lenoir's Internal Combustion Engine",
+    "candidates": [
+      {
+        "name": "internal-combustion-engine",
+        "friendly_name": "Internal Combustion Engine Invented",
+        "year": 1860,
+        "description": "Étienne Lenoir built the first commercially successful internal combustion engine, powered by coal gas.",
+        "score": 5,
+        "shared": [
+          "lenoir",
+          "internal",
+          "combustion",
+          "engine",
+          "gas"
+        ]
+      },
+      {
+        "name": "maxwell-kinetic-theory",
+        "friendly_name": "Maxwell's Kinetic Theory",
+        "year": 1860,
+        "description": "James Clerk Maxwell described gas behavior statistically, founding the kinetic theory of gases.",
+        "score": 1,
+        "shared": [
+          "gas"
+        ]
+      },
+      {
+        "name": "john-browns-raid",
+        "friendly_name": "John Brown's Raid",
+        "year": 1859,
+        "description": "Abolitionist John Brown led a failed raid on Harpers Ferry armory, hoping to spark a slave rebellion.",
+        "score": 1,
+        "shared": [
+          "spark"
+        ]
+      },
+      {
+        "name": "birth-pierre-curie",
+        "friendly_name": "Birth of Pierre Curie",
+        "year": 1859,
+        "description": "The French physicist who studied radioactivity and magnetism, sharing a Nobel Prize with Marie Curie.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "french-ironclad-gloire",
+        "friendly_name": "French Ironclad Gloire",
+        "year": 1859,
+        "description": "France launched Gloire, an iron armored wooden warship that instantly made every unarmored wooden battle fleet in the world obsolete.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "broca-speech-area",
+        "friendly_name": "Broca Finds the Speech Area",
+        "year": 1861,
+        "description": "A French surgeon linked damage in one region of a patient's left frontal brain to the loss of speech.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1876,
+    "title": "Otto's Four-Stroke Engine",
+    "candidates": [
+      {
+        "name": "four-stroke-engine",
+        "friendly_name": "Four-Stroke Engine",
+        "year": 1876,
+        "description": "Nikolaus Otto built the first practical four-stroke internal combustion engine.",
+        "score": 5,
+        "shared": [
+          "otto",
+          "four",
+          "stroke",
+          "engine",
+          "built"
+        ]
+      },
+      {
+        "name": "wagner-ring-cycle-bayreuth",
+        "friendly_name": "Wagner's Ring Cycle Staged",
+        "year": 1876,
+        "description": "A German composer presented all four parts of his epic Norse-myth opera in a theatre he had built for the purpose.",
+        "score": 3,
+        "shared": [
+          "four",
+          "german",
+          "built"
+        ]
+      },
+      {
+        "name": "johns-hopkins-founded",
+        "friendly_name": "Johns Hopkins Founded",
+        "year": 1876,
+        "description": "A bequest from a Baltimore merchant founded a university modeled on German research institutions, reshaping American higher education.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "birth-albert-schweitzer",
+        "friendly_name": "Birth of Albert Schweitzer",
+        "year": 1875,
+        "description": "The French-German physician, theologian, and Nobel Peace laureate who served as a missionary doctor.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "birth-thomas-mann",
+        "friendly_name": "Birth of Thomas Mann",
+        "year": 1875,
+        "description": "The German novelist of Buddenbrooks and The Magic Mountain, a Nobel laureate in Literature.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "first-indoor-hockey-game-1875",
+        "friendly_name": "First Indoor Hockey Game",
+        "year": 1875,
+        "description": "The first organized indoor ice hockey game was played at Montreal's Victoria Skating Rink using a flat wooden puck.",
+        "score": 1,
+        "shared": [
+          "using"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1884,
+    "title": "Parsons Patents the Steam Turbine",
+    "candidates": [
+      {
+        "name": "steam-turbine",
+        "friendly_name": "Steam Turbine Invented",
+        "year": 1884,
+        "description": "Sir Charles Parsons invented the modern compound steam turbine, making large-scale electricity generation practical.",
+        "score": 3,
+        "shared": [
+          "parsons",
+          "steam",
+          "turbine"
+        ]
+      },
+      {
+        "name": "fountain-pen",
+        "friendly_name": "Fountain Pen Patented",
+        "year": 1884,
+        "description": "Lewis Waterman patented the first practical fountain pen with a reliable capillary feed system.",
+        "score": 1,
+        "shared": [
+          "patented"
+        ]
+      },
+      {
+        "name": "ac-power-distribution",
+        "friendly_name": "AC Power Distribution",
+        "year": 1884,
+        "description": "Closed-core transformers enabled efficient alternating current power grids over long distances.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "orient-express-first-run",
+        "friendly_name": "Orient Express First Run",
+        "year": 1883,
+        "description": "The famous luxury train made its first journey out of Paris, and its route to Constantinople came later.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "johnson-thermostat",
+        "friendly_name": "Electric Room Thermostat",
+        "year": 1883,
+        "description": "Warren Johnson patented a thermostat that sensed room temperature and signalled a damper to open or close.",
+        "score": 1,
+        "shared": [
+          "patented"
+        ]
+      },
+      {
+        "name": "cleveland-first-inauguration",
+        "friendly_name": "Grover Cleveland Takes Office",
+        "year": 1885,
+        "description": "The first Democrat in the White House since before the Civil War was sworn in, a bachelor who later married in the mansion.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1886,
+    "title": "Benz Patents the Motor Car Engine",
+    "candidates": [
+      {
+        "name": "automobile",
+        "friendly_name": "First Automobile",
+        "year": 1886,
+        "description": "Karl Benz patented the first practical automobile.",
+        "score": 1,
+        "shared": [
+          "benz"
+        ]
+      },
+      {
+        "name": "first-world-chess-championship",
+        "friendly_name": "First World Chess Championship",
+        "year": 1886,
+        "description": "Wilhelm Steinitz beat Johannes Zukertort in a match across three American cities to become world chess champion.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "esperanto-created",
+        "friendly_name": "Esperanto Created",
+        "year": 1887,
+        "description": "L.L. Zamenhof published the first book in his constructed international language.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "birth-dh-lawrence",
+        "friendly_name": "Birth of D H Lawrence",
+        "year": 1885,
+        "description": "The English writer of Sons and Lovers and Lady Chatterley's Lover, known for his frank treatment of sexuality.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "stanford-university-founded",
+        "friendly_name": "Stanford University Founded",
+        "year": 1885,
+        "description": "A railroad magnate and his wife founded a university in California in memory of their son, who died young.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "doyle-study-in-scarlet-holmes",
+        "friendly_name": "Sherlock Holmes Debuts",
+        "year": 1887,
+        "description": "A Study in Scarlet introduces a consulting detective and his doctor friend to the reading public.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1893,
+    "title": "Diesel's First Working Engine",
+    "candidates": [
+      {
+        "name": "old-hemp-border-collie-ancestor",
+        "friendly_name": "Old Hemp Sires Border Collies",
+        "year": 1893,
+        "description": "A working sheepdog born in Northumberland became the ancestor of nearly every modern Border Collie.",
+        "score": 1,
+        "shared": [
+          "working"
+        ]
+      },
+      {
+        "name": "dvorak-new-world",
+        "friendly_name": "New World Symphony Premiered",
+        "year": 1893,
+        "description": "Dvořák's symphony premiered in New York, inspired by American folk music.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "womens-suffrage-nz",
+        "friendly_name": "Women's Suffrage in New Zealand",
+        "year": 1893,
+        "description": "New Zealand became the first country to grant women the right to vote.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "worlds-columbian-exposition",
+        "friendly_name": "World's Columbian Exposition",
+        "year": 1893,
+        "description": "Chicago hosted a world's fair celebrating Columbus, featuring the first Ferris wheel and White City.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "panic-of-1893",
+        "friendly_name": "American Banking Panic",
+        "year": 1893,
+        "year_end": 1897,
+        "description": "Severe economic depression caused by railroad overbuilding and bank failures, lasting four years.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "urban-planning",
+        "friendly_name": "City Planning",
+        "year": 1893,
+        "description": "The Chicago World's Fair inspired the City Beautiful movement, launching modern urban planning in the United States.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1901,
+    "title": "Olds Starts a Car Assembly Line",
+    "candidates": [
+      {
+        "name": "paris-metro-opens",
+        "friendly_name": "Paris Metro Opens",
+        "year": 1900,
+        "description": "The first line of the Paris Metro began carrying passengers beneath the capital as visitors flocked to a world fair.",
+        "score": 1,
+        "shared": [
+          "line"
+        ]
+      },
+      {
+        "name": "philippine-american-war",
+        "friendly_name": "Philippine-American War",
+        "year": 1899,
+        "year_end": 1902,
+        "description": "Filipino independence fighters battled American forces after the US acquired the Philippines from Spain, resulting in hundreds of thousands of Filipino deaths.",
+        "score": 1,
+        "shared": [
+          "hundreds"
+        ]
+      },
+      {
+        "name": "assassination-of-mckinley",
+        "friendly_name": "Assassination of McKinley",
+        "year": 1901,
+        "description": "President William McKinley was shot by anarchist Leon Czolgosz at the Pan-American Exposition, making Theodore Roosevelt president.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "picasso-blue-period",
+        "friendly_name": "Picasso's Blue Period Begins",
+        "year": 1901,
+        "description": "Picasso began painting in shades of blue following a friend's suicide.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nobel-prizes-first",
+        "friendly_name": "First Nobel Prizes Awarded",
+        "year": 1901,
+        "description": "The first Nobel Prizes were awarded in Stockholm and Oslo.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "queen-victoria-dies",
+        "friendly_name": "Queen Victoria Dies",
+        "year": 1901,
+        "description": "Queen Victoria died after 63 years on the throne, ending the Victorian era.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1904,
+    "title": "Holt Tests the Crawler Tractor",
+    "candidates": [
+      {
+        "name": "larderello-geothermal-plant",
+        "friendly_name": "Larderello Geothermal Plant",
+        "year": 1904,
+        "description": "At an Italian volcanic steam field, Prince Ginori Conti ran a small engine on natural steam to light a few bulbs.",
+        "score": 1,
+        "shared": [
+          "steam"
+        ]
+      },
+      {
+        "name": "birth-george-orwell",
+        "friendly_name": "Birth of George Orwell",
+        "year": 1903,
+        "description": "The English author of Nineteen Eighty-Four and Animal Farm, whose work warned against totalitarianism.",
+        "score": 1,
+        "shared": [
+          "farm"
+        ]
+      },
+      {
+        "name": "russo-japanese-war",
+        "friendly_name": "Russo-Japanese War",
+        "year": 1904,
+        "year_end": 1905,
+        "description": "Japan defeated Russia, becoming the first Asian power to beat a European nation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "herero-genocide",
+        "friendly_name": "Herero Genocide",
+        "year": 1904,
+        "year_end": 1908,
+        "description": "German colonial forces systematically killed tens of thousands of Herero and Nama people in German South-West Africa, considered the first genocide of the modern era.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "entente-cordiale",
+        "friendly_name": "Entente Cordiale",
+        "year": 1904,
+        "description": "Britain and France signed agreements ending centuries of rivalry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "general-slocum",
+        "friendly_name": "General Slocum Disaster",
+        "year": 1904,
+        "description": "A steamship fire killed over 1,000 in New York's East River.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1911,
+    "title": "Taylor's Scientific Management",
+    "candidates": [
+      {
+        "name": "triangle-shirtwaist-fire",
+        "friendly_name": "Triangle Shirtwaist Factory Fire",
+        "year": 1911,
+        "description": "A factory fire killed 146 garment workers in New York City.",
+        "score": 1,
+        "shared": [
+          "factory"
+        ]
+      },
+      {
+        "name": "first-indianapolis-500",
+        "friendly_name": "First Indianapolis 500",
+        "year": 1911,
+        "description": "Cars raced 500 miles at the Indianapolis Motor Speedway in the first running of the famous American race.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "mona-lisa-theft",
+        "friendly_name": "Theft of the Mona Lisa",
+        "year": 1911,
+        "description": "A Louvre employee hid inside the museum overnight and walked out the next morning with Leonardo da Vinci's painting under his coat.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "first-balkan-war",
+        "friendly_name": "First Balkan War",
+        "year": 1912,
+        "year_end": 1913,
+        "description": "The Balkan League of Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire, driving it out of most of its European territories.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "birth-jackson-pollock",
+        "friendly_name": "Birth of Jackson Pollock",
+        "year": 1912,
+        "description": "The American painter who pioneered drip-painting and led the Abstract Expressionist movement.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "first-olympic-decathlon-thorpe",
+        "friendly_name": "First Olympic Decathlon",
+        "year": 1912,
+        "description": "The ten-event decathlon debuted at the Stockholm Olympics, won by American Jim Thorpe with a score that stood for years.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "quimby-channel-flight",
+        "friendly_name": "Quimby Flies the Channel Solo",
+        "year": 1912,
+        "description": "Harriet Quimby, the first American woman to hold a pilot's license, flew solo across the English Channel.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1913,
+    "title": "Ford's Moving Assembly Line",
+    "candidates": [
+      {
+        "name": "ford-assembly-line",
+        "friendly_name": "Ford Assembly Line",
+        "year": 1913,
+        "description": "Henry Ford introduced the moving assembly line, slashing Model T production time and revolutionizing manufacturing.",
+        "score": 5,
+        "shared": [
+          "ford",
+          "moving",
+          "assembly",
+          "line",
+          "time"
+        ]
+      },
+      {
+        "name": "sturtevant-first-genetic-map",
+        "friendly_name": "First Genetic Map Is Drawn",
+        "year": 1913,
+        "description": "A student of Morgan's arranged genes in a line along a fruit fly chromosome by how often they were inherited together.",
+        "score": 2,
+        "shared": [
+          "line",
+          "along"
+        ]
+      },
+      {
+        "name": "ramjet-engine",
+        "friendly_name": "Ramjet Engine",
+        "year": 1913,
+        "description": "René Lorin proposed the first design for a jet engine with no moving parts.",
+        "score": 1,
+        "shared": [
+          "moving"
+        ]
+      },
+      {
+        "name": "buenos-aires-subte-opens",
+        "friendly_name": "Buenos Aires Subte Opens",
+        "year": 1913,
+        "description": "The first underground line in Latin America and the Southern Hemisphere began running beneath the Argentine capital.",
+        "score": 1,
+        "shared": [
+          "line"
+        ]
+      },
+      {
+        "name": "ford-five-dollar-wage",
+        "friendly_name": "Ford 5 Dollar Minimum Wage",
+        "year": 1914,
+        "description": "Ford Motor Company announced an eight-hour workday and 5 dollar minimum daily wage, revolutionizing labor standards.",
+        "score": 1,
+        "shared": [
+          "ford"
+        ]
+      },
+      {
+        "name": "empress-ireland",
+        "friendly_name": "Empress of Ireland Sinks",
+        "year": 1914,
+        "description": "A collision sank the ocean liner in 14 minutes, killing 1,012.",
+        "score": 1,
+        "shared": [
+          "minutes"
+        ]
+      },
+      {
+        "name": "continental-drift",
+        "friendly_name": "Continental Drift Proposed",
+        "year": 1912,
+        "description": "Alfred Wegener proposed that continents move over geological time.",
+        "score": 1,
+        "shared": [
+          "time"
+        ]
+      },
+      {
+        "name": "first-scheduled-airline",
+        "friendly_name": "First Scheduled Airline",
+        "year": 1914,
+        "description": "The SPT Airboat Line became the worlds first scheduled airline using winged aircraft.",
+        "score": 1,
+        "shared": [
+          "line"
+        ]
+      },
+      {
+        "name": "morton-salt-when-it-rains",
+        "friendly_name": "When It Rains It Pours",
+        "year": 1914,
+        "description": "A salt company's slogan about free-flowing grains in damp weather came with a girl under an umbrella on the blue box.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1926,
+    "title": "Goddard's Liquid-Fuel Rocket",
+    "candidates": [
+      {
+        "name": "goddard-liquid-rocket",
+        "friendly_name": "First Liquid-Fueled Rocket",
+        "year": 1926,
+        "description": "Robert Goddard launched the first liquid-fueled rocket in Auburn, Massachusetts.",
+        "score": 4,
+        "shared": [
+          "goddard",
+          "liquid",
+          "rocket",
+          "massachusetts"
+        ]
+      },
+      {
+        "name": "great-gatsby",
+        "friendly_name": "Great Gatsby Published",
+        "year": 1925,
+        "description": "F. Scott Fitzgerald published his classic novel of the Jazz Age.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "mein-kampf-published",
+        "friendly_name": "Mein Kampf Published",
+        "year": 1925,
+        "description": "Adolf Hitler published his autobiographical manifesto outlining his ideology and plans.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "fischer-tropsch-process",
+        "friendly_name": "Fischer-Tropsch Process",
+        "year": 1925,
+        "description": "Chemical process converting carbon monoxide and hydrogen into liquid hydrocarbons.",
+        "score": 1,
+        "shared": [
+          "liquid"
+        ]
+      },
+      {
+        "name": "sacco-vanzetti-worldwide-protests",
+        "friendly_name": "Sacco and Vanzetti Protests",
+        "year": 1927,
+        "description": "Demonstrations in cities across the world demanded clemency for two Italian-born anarchists facing execution in Massachusetts.",
+        "score": 1,
+        "shared": [
+          "massachusetts"
+        ]
+      },
+      {
+        "name": "television-first-demonstration",
+        "friendly_name": "First Television Demonstration",
+        "year": 1926,
+        "description": "John Logie Baird gave the first public demonstration of television.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1937,
+    "title": "Whittle's Jet Engine Runs",
+    "candidates": [
+      {
+        "name": "guernica-painted",
+        "friendly_name": "Guernica Painted",
+        "year": 1937,
+        "description": "Picasso painted his powerful anti-war response to the bombing of a Spanish town.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "programmable-computer-z1",
+        "friendly_name": "Programmable Computer Z1",
+        "year": 1938,
+        "description": "Konrad Zuse built the first freely programmable mechanical computer in his parents' living room.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "scrabble-invented",
+        "friendly_name": "Scrabble Invented",
+        "year": 1938,
+        "description": "Alfred Butts designed the tile-based word game later sold as Scrabble, scoring points for words on a grid.",
+        "score": 1,
+        "shared": [
+          "designed"
+        ]
+      },
+      {
+        "name": "edward-viii-abdicates",
+        "friendly_name": "Edward VIII Abdicates",
+        "year": 1936,
+        "description": "Edward VIII gave up the throne to marry the divorcee Wallis Simpson, and his shy younger brother became George VI.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "jarrow-march",
+        "friendly_name": "Jarrow March",
+        "year": 1936,
+        "description": "Two hundred unemployed shipyard men walked from a northern English town to London carrying a petition for work.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "benny-goodman-carnegie-hall",
+        "friendly_name": "Benny Goodman at Carnegie Hall",
+        "year": 1938,
+        "description": "The King of Swing led his band and Black jazz stars on the stage of a classical temple, a landmark moment for jazz.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1952,
+    "title": "First Numerically Controlled Mill",
+    "candidates": [
+      {
+        "name": "cochran-sound-barrier",
+        "friendly_name": "Cochran Breaks the Sound Barrier",
+        "year": 1953,
+        "description": "Jacqueline Cochran became the first woman to fly faster than sound, piloting an F-86 Sabre over the Mojave Desert.",
+        "score": 1,
+        "shared": [
+          "than"
+        ]
+      },
+      {
+        "name": "heart-lung-machine-first-use",
+        "friendly_name": "Heart-Lung Machine Debuts",
+        "year": 1953,
+        "description": "A surgeon used his own heart-lung machine to keep a patient alive while he repaired a hole in her heart, opening the era of open-heart surgery.",
+        "score": 1,
+        "shared": [
+          "machine"
+        ]
+      },
+      {
+        "name": "patient-hm-memory-loss",
+        "friendly_name": "Patient H.M. Loses His Memory",
+        "year": 1953,
+        "description": "Surgery to cure a man's epilepsy removed parts of both temporal lobes and left him unable to form new memories.",
+        "score": 1,
+        "shared": [
+          "parts"
+        ]
+      },
+      {
+        "name": "batista-cuba-coup",
+        "friendly_name": "Batista Cuba Coup",
+        "year": 1952,
+        "description": "Fulgencio Batista leads a successful coup in Cuba, seizing power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nbc-today-debuts",
+        "friendly_name": "NBC Today Debuts",
+        "year": 1952,
+        "description": "NBCs long-running morning news program Today debuts with host Dave Garroway.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "elizabeth-ii-becomes-queen",
+        "friendly_name": "Elizabeth II Becomes Queen",
+        "year": 1952,
+        "description": "Elizabeth II becomes Queen of the United Kingdom upon the death of her father, George VI.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1957,
+    "title": "Wankel's Rotary Engine Runs",
+    "candidates": [
+      {
+        "name": "stellar-nucleosynthesis-b2fh",
+        "friendly_name": "Elements Forged Inside Stars",
+        "year": 1957,
+        "description": "Burbidge, Fowler and Hoyle showed stars build nearly every heavy element and scatter them as they die.",
+        "score": 1,
+        "shared": [
+          "inside"
+        ]
+      },
+      {
+        "name": "hirschowitz-fibre-optic-endoscope",
+        "friendly_name": "Fibre-Optic Endoscope Debuts",
+        "year": 1957,
+        "description": "A flexible bundle of glass fibres carried light so doctors could view the inside of a living patient's stomach.",
+        "score": 1,
+        "shared": [
+          "inside"
+        ]
+      },
+      {
+        "name": "west-side-story-opens",
+        "friendly_name": "West Side Story Opens",
+        "year": 1957,
+        "description": "The groundbreaking musical reimagining Romeo and Juliet opened on Broadway.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ghana-independence",
+        "friendly_name": "Ghana Independence",
+        "year": 1957,
+        "description": "Ghana became the first sub-Saharan African nation to gain independence from colonial rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "treaty-rome",
+        "friendly_name": "Treaty of Rome",
+        "year": 1957,
+        "description": "Six nations created the European Economic Community.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "little-rock-nine",
+        "friendly_name": "Little Rock Nine",
+        "year": 1957,
+        "description": "Nine Black students integrated Little Rock Central High School under federal troop protection.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1959,
+    "title": "Float Glass Process Announced",
+    "candidates": [
+      {
+        "name": "cuban-revolution",
+        "friendly_name": "Cuban Revolution Succeeds",
+        "year": 1959,
+        "description": "Fidel Castro's forces overthrew the Batista dictatorship in Cuba.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "alaska-hawaii-statehood",
+        "friendly_name": "Alaska and Hawaii Statehood",
+        "year": 1959,
+        "description": "Alaska and Hawaii became the 49th and 50th US states, completing continental expansion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dalai-lama-flees-tibet",
+        "friendly_name": "Dalai Lama Flees Tibet",
+        "year": 1959,
+        "description": "Dalai Lama escaped to India after failed Tibetan uprising against Chinese rule, establishing exile government.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "antarctic-treaty",
+        "friendly_name": "Antarctic Treaty",
+        "year": 1959,
+        "description": "Twelve nations agreed to preserve Antarctica for peaceful scientific research, banning military activity.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-leap-forward-famine",
+        "friendly_name": "Great Chinese Famine Begins",
+        "year": 1959,
+        "description": "Mao's Great Leap Forward policies caused a famine killing tens of millions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "xerox-photocopier",
+        "friendly_name": "Xerox Photocopier Introduced",
+        "year": 1959,
+        "description": "Xerox introduced the 914, the first successful plain-paper photocopier, transforming office work.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1968,
+    "title": "First Programmable Logic Controller",
+    "candidates": [
+      {
+        "name": "suharto-new-order",
+        "friendly_name": "Suharto's New Order Begins",
+        "year": 1967,
+        "description": "Suharto replaced Sukarno as president, beginning three decades of authoritarian rule.",
+        "score": 1,
+        "shared": [
+          "replaced"
+        ]
+      },
+      {
+        "name": "shakey-the-robot",
+        "friendly_name": "Shakey the Robot",
+        "year": 1969,
+        "description": "Stanford researchers built the first mobile robot able to plan its own route and reason about its actions.",
+        "score": 1,
+        "shared": [
+          "built"
+        ]
+      },
+      {
+        "name": "ostankino-tower-completed",
+        "friendly_name": "Ostankino Tower Completed",
+        "year": 1967,
+        "description": "The Ostankino Tower opened in Moscow, becoming the tallest freestanding structure that had ever been built.",
+        "score": 1,
+        "shared": [
+          "built"
+        ]
+      },
+      {
+        "name": "mlk-assassination",
+        "friendly_name": "Martin Luther King Jr. Assassinated",
+        "year": 1968,
+        "description": "The civil rights leader was shot in Memphis, sparking nationwide unrest.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "prague-spring",
+        "friendly_name": "Prague Spring Crushed",
+        "year": 1968,
+        "description": "Soviet forces invaded Czechoslovakia to end political liberalization.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "tet-offensive",
+        "friendly_name": "Tet Offensive",
+        "year": 1968,
+        "description": "North Vietnam's surprise attacks shocked Americans and turned public opinion against the war.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 1984,
+    "title": "Hull Invents the 3D Printer",
+    "candidates": [
+      {
+        "name": "stereolithography-3d-printing",
+        "friendly_name": "3D Printing Invented",
+        "year": 1984,
+        "description": "Chuck Hull invented stereolithography, the first 3D printing technology for creating solid objects.",
+        "score": 3,
+        "shared": [
+          "hull",
+          "solid",
+          "objects"
+        ]
+      },
+      {
+        "name": "vancouver-skytrain-opens",
+        "friendly_name": "Vancouver SkyTrain Opens",
+        "year": 1985,
+        "description": "A driverless, automated light metro began running through Vancouver, opened in time for a world fair.",
+        "score": 2,
+        "shared": [
+          "light",
+          "time"
+        ]
+      },
+      {
+        "name": "kareem-scoring-record-1984",
+        "friendly_name": "Kareem Sets Scoring Record",
+        "year": 1984,
+        "description": "Kareem Abdul-Jabbar passed Wilt Chamberlain to become the NBA's all-time leading scorer with a signature skyhook.",
+        "score": 1,
+        "shared": [
+          "time"
+        ]
+      },
+      {
+        "name": "sync-swim-olympic-1984",
+        "friendly_name": "Synchro Swimming Joins Olympics",
+        "year": 1984,
+        "description": "Synchronized swimming made its Olympic debut at the Los Angeles Games with solo and duet events for women.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "prince-purple-rain-album",
+        "friendly_name": "Purple Rain Released",
+        "year": 1984,
+        "description": "A Minneapolis star's soundtrack to his own film blended funk, rock and pop and made him a global superstar.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "grenada-invasion",
+        "friendly_name": "US Invasion of Grenada",
+        "year": 1983,
+        "description": "American forces invaded the Caribbean island after a Marxist coup.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "first-ozone-hole-discovered",
+        "friendly_name": "First Hole in Ozone Layer",
+        "year": 1985,
+        "description": "Scientists discovered severe ozone depletion over Antarctica, leading to global action on CFCs.",
+        "score": 1,
+        "shared": [
+          "layer"
+        ]
+      },
+      {
+        "name": "new-coke-launched",
+        "friendly_name": "New Coke Launched",
+        "year": 1985,
+        "description": "Coca-Cola replaced its original formula with a sweeter recipe, then restored the old one after a public backlash.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "f-117-stealth-fighter-service",
+        "friendly_name": "F-117 Stealth Fighter in Service",
+        "year": 1983,
+        "description": "A faceted black American jet designed to be nearly invisible to radar became operational in secret.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "desktop-publishing-arrives",
+        "friendly_name": "Desktop Publishing Arrives",
+        "year": 1985,
+        "description": "A laser printer, PostScript and page layout software let ordinary offices produce typeset-quality pages from a desk.",
+        "score": 1,
+        "shared": [
+          "printer"
+        ]
+      },
+      {
+        "name": "mullis-invents-pcr",
+        "friendly_name": "PCR Is Invented",
+        "year": 1983,
+        "description": "Kary Mullis conceived a way to copy a tiny DNA fragment into billions of copies in a test tube.",
+        "score": 1,
+        "shared": [
+          "invents"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 1989,
+    "title": "Crump Patents FDM 3D Printing",
+    "candidates": [
+      {
+        "name": "panama-invasion",
+        "friendly_name": "Panama Invasion",
+        "year": 1989,
+        "year_end": 1990,
+        "description": "US forces invaded Panama to depose dictator Manuel Noriega on drug trafficking charges, the largest American military operation since Vietnam.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "nike-just-do-it-slogan",
+        "friendly_name": "Nike's Just Do It",
+        "year": 1988,
+        "description": "A three-word slogan from a sportswear company became one of the most recognised taglines in advertising history.",
+        "score": 1,
+        "shared": [
+          "most"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "berlin-wall-fall",
+        "friendly_name": "Fall of the Berlin Wall",
+        "year": 1989,
+        "description": "East Germany opened its borders, symbolizing the end of the Cold War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "tiananmen-square",
+        "friendly_name": "Tiananmen Square Massacre",
+        "year": 1989,
+        "description": "Chinese troops killed pro-democracy protesters in Beijing.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ayatollah-khomeini-dies",
+        "friendly_name": "Ayatollah Khomeini Dies",
+        "year": 1989,
+        "description": "The leader of Iran's Islamic Revolution died, drawing millions of mourners to his funeral.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 1990,
+    "title": "Channel Tunnel Boring Machines Meet",
+    "candidates": [
+      {
+        "name": "eurotunnel-boring",
+        "friendly_name": "Channel Tunnel Breakthrough",
+        "year": 1990,
+        "description": "British and French tunneling teams met under the English Channel.",
+        "score": 3,
+        "shared": [
+          "channel",
+          "tunnel",
+          "boring"
+        ]
+      },
+      {
+        "name": "hillsborough-disaster",
+        "friendly_name": "Hillsborough Disaster",
+        "year": 1989,
+        "description": "A crowd crush at a football stadium killed 97 people in Sheffield, England.",
+        "score": 1,
+        "shared": [
+          "england"
+        ]
+      },
+      {
+        "name": "patriot-missiles-scuds",
+        "friendly_name": "Patriot Missiles Face Scuds",
+        "year": 1991,
+        "description": "Television audiences watched anti-missile interceptors rise to meet incoming ballistic missiles over the Gulf.",
+        "score": 1,
+        "shared": [
+          "meet"
+        ]
+      },
+      {
+        "name": "scotland-poll-tax",
+        "friendly_name": "Poll Tax Starts in Scotland",
+        "year": 1989,
+        "description": "A flat per-person local levy replaced property rates a year before England, provoking mass non-payment and later riots.",
+        "score": 1,
+        "shared": [
+          "england"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "sea"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "machines"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 2005,
+    "title": "RepRap Project Begins",
+    "candidates": [
+      {
+        "name": "darpa-grand-challenge-won",
+        "friendly_name": "DARPA Grand Challenge Won",
+        "year": 2005,
+        "description": "Stanford's driverless car Stanley crossed a desert course alone, showing autonomous driving could work.",
+        "score": 1,
+        "shared": [
+          "could"
+        ]
+      },
+      {
+        "name": "first-organ-grown-lab",
+        "friendly_name": "First Lab-Grown Organ Implanted",
+        "year": 2006,
+        "description": "Surgeons implanted bladders grown from patients' own cells, an early triumph of tissue engineering.",
+        "score": 1,
+        "shared": [
+          "own"
+        ]
+      },
+      {
+        "name": "china-abolishes-agricultural-tax",
+        "friendly_name": "China Abolishes Farm Tax",
+        "year": 2006,
+        "description": "After many centuries, farmers in the world's most populous country stopped paying a tax on their harvests.",
+        "score": 1,
+        "shared": [
+          "most"
+        ]
+      },
+      {
+        "name": "amy-winehouse-back-to-black-album",
+        "friendly_name": "Back to Black Released",
+        "year": 2006,
+        "description": "A British soul singer's second album, steeped in retro sound and raw heartbreak, made her a global star.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "london-bombings",
+        "friendly_name": "London Bombings",
+        "year": 2005,
+        "description": "Suicide bombers attacked London's transport system, killing 52 people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "youtube-founded",
+        "friendly_name": "YouTube Founded",
+        "year": 2005,
+        "description": "The video-sharing platform that changed online media was created.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]
