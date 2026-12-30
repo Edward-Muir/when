@@ -27391,7 +27391,8 @@
     "regions": [
       "Greece",
       "Pakistan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ganda-rhinoceros-arrives-lisbon",
@@ -27402,7 +27403,8 @@
     "difficulty": "medium",
     "regions": [
       "Portugal"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "montgolfier-barnyard-animals-balloon",
@@ -27413,7 +27415,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "copenhagen-horse-wellington-waterloo",
@@ -27425,7 +27428,8 @@
     "regions": [
       "Belgium",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "obaysch-hippo-london-zoo",
@@ -27436,7 +27440,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "jumbo-elephant-london-zoo",
@@ -27447,7 +27452,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "greyfriars-bobby-dies",
@@ -27458,7 +27464,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "punxsutawney-phil-first-forecast",
@@ -27469,7 +27476,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "clever-hans-counting-horse",
@@ -27480,7 +27488,8 @@
     "difficulty": "hard",
     "regions": [
       "Germany"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "sergeant-stubby-western-front",
@@ -27492,7 +27501,8 @@
     "regions": [
       "France",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "rin-tin-tin-screen-star",
@@ -27503,7 +27513,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "balto-serum-run-nome",
@@ -27514,7 +27525,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "hachiko-statue-unveiled",
@@ -27525,7 +27537,8 @@
     "difficulty": "easy",
     "regions": [
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "wojtek-bear-monte-cassino",
@@ -27537,7 +27550,8 @@
     "regions": [
       "Italy",
       "Poland"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "simon-cat-dickin-medal",
@@ -27549,7 +27563,8 @@
     "regions": [
       "China",
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ham-chimp-mercury-flight",
@@ -27560,7 +27575,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "christian-lion-london-reunion",
@@ -27571,7 +27587,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "koko-gorilla-sign-language",
@@ -27582,7 +27599,8 @@
     "difficulty": "hard",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "alex-parrot-cognition-study",
@@ -27593,7 +27611,8 @@
     "difficulty": "very-hard",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "arctic-ice-trapped-whales",
@@ -27606,7 +27625,8 @@
       "Russia",
       "United States",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "keiko-orca-free-willy",
@@ -27618,18 +27638,20 @@
     "regions": [
       "Mexico",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "cc-cat-first-cloned-pet",
     "friendly_name": "CC the Cat Is the First Cloned Pet",
     "year": 2001,
     "category": "science",
-    "description": "A calico kitten was born as the first cloned pet, a genetic copy of her donor who looked different in coat pattern.",
+    "description": "A tabby-and-white kitten was born as the first cloned pet, a genetic copy of a calico donor she did not resemble.",
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "snuppy-first-cloned-dog",
@@ -27640,7 +27662,8 @@
     "difficulty": "easy",
     "regions": [
       "South Korea"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "knut-polar-bear-cub-debut",
@@ -27651,7 +27674,8 @@
     "difficulty": "medium",
     "regions": [
       "Germany"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "grumpy-cat-internet-star",
@@ -27662,7 +27686,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "hvaldimir-beluga-found-norway",
@@ -27673,7 +27698,8 @@
     "difficulty": "medium",
     "regions": [
       "Norway"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "moo-deng-pygmy-hippo-viral",
@@ -27684,6 +27710,7 @@
     "difficulty": "easy",
     "regions": [
       "Thailand"
-    ]
+    ],
+    "has_detail": true
   }
 ]
