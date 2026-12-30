@@ -1,0 +1,2830 @@
+[
+  {
+    "beat": 0,
+    "year": 1494,
+    "title": "Treaty of Tordesillas",
+    "candidates": [
+      {
+        "name": "treaty-tordesillas",
+        "friendly_name": "Treaty of Tordesillas",
+        "year": 1494,
+        "description": "Spain and Portugal divided the newly discovered lands outside Europe.",
+        "score": 6,
+        "shared": [
+          "treaty",
+          "tordesillas",
+          "spain",
+          "portugal",
+          "newly",
+          "lands"
+        ]
+      },
+      {
+        "name": "inca-empire-peak",
+        "friendly_name": "Inca Empire at Peak",
+        "year": 1493,
+        "description": "The Inca Empire reached its greatest extent in South America.",
+        "score": 1,
+        "shared": [
+          "reached"
+        ]
+      },
+      {
+        "name": "tonga-empire",
+        "friendly_name": "Tongan Empire Peak",
+        "year": 1200,
+        "year_end": 1500,
+        "description": "The Tongan maritime empire reached its peak influence, with political and trade networks extending across the western Pacific islands.",
+        "score": 1,
+        "shared": [
+          "reached"
+        ]
+      },
+      {
+        "name": "italian-wars",
+        "friendly_name": "Italian Wars Begin",
+        "year": 1494,
+        "description": "France invaded Italy, triggering decades of conflict that reshaped European diplomacy and warfare.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "publishing-house",
+        "friendly_name": "Aldus Manutius Publishing",
+        "year": 1494,
+        "description": "Aldus Manutius founded the Aldine Press in Venice, pioneering pocket-sized books and italic typefaces.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "double-entry-pacioli-treatise",
+        "friendly_name": "Pacioli Codifies Bookkeeping",
+        "year": 1494,
+        "description": "Luca Pacioli published the first printed description of double-entry bookkeeping, the basis of accounting.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1503,
+    "title": "Seville Opens a House of Trade",
+    "candidates": [
+      {
+        "name": "encomienda-system",
+        "friendly_name": "Encomienda System Established",
+        "year": 1503,
+        "description": "Spain formalized the encomienda system, granting colonists control over Indigenous labor in the Americas.",
+        "score": 1,
+        "shared": [
+          "control"
+        ]
+      },
+      {
+        "name": "transatlantic-slave-trade-begins",
+        "friendly_name": "Atlantic Slave Trade Begins",
+        "year": 1502,
+        "description": "Forced migration of enslaved Africans to the Americas began, ultimately uprooting over twelve million.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "andean-llama-domestication",
+        "friendly_name": "Andean Llama Herding System Peak",
+        "year": 1200,
+        "year_end": 1532,
+        "description": "Andean civilizations perfected llama herding systems for transport, wool, and meat across highland trade networks.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "leonardo-mona-lisa",
+        "friendly_name": "Mona Lisa Painted",
+        "year": 1503,
+        "description": "Leonardo da Vinci began painting the world's most famous portrait.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "michelangelo-david",
+        "friendly_name": "Michelangelo Sculpts David",
+        "year": 1504,
+        "description": "Michelangelo completed his masterpiece sculpture of the biblical hero.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "benin-art-renaissance",
+        "friendly_name": "Benin Kingdom Art Renaissance",
+        "year": 1504,
+        "year_end": 1550,
+        "description": "The Benin Kingdom produced masterful bronze and ivory sculptures celebrating royal power and spiritual life.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1508,
+    "title": "Ponce de León Settles Puerto Rico",
+    "candidates": [
+      {
+        "name": "adil-shahi-dynasty",
+        "friendly_name": "Adil Shahi Dynasty Rules Bijapur",
+        "year": 1490,
+        "year_end": 1686,
+        "description": "Yusuf Adil Shah founded the Adil Shahi dynasty, ruling the Bijapur Sultanate in the Deccan region of India.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "open-field-system-abandonment",
+        "friendly_name": "Open Field System Declines",
+        "year": 1400,
+        "year_end": 1600,
+        "description": "England's medieval open field system began declining as landowners consolidated strips into enclosed private farms.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "michelangelo-sistine-chapel",
+        "friendly_name": "Michelangelo's Sistine Ceiling",
+        "year": 1508,
+        "year_end": 1512,
+        "description": "Michelangelo completed the Sistine Chapel ceiling in Rome, featuring the iconic Creation of Adam.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "league-cambrai",
+        "friendly_name": "League of Cambrai",
+        "year": 1508,
+        "description": "Major European powers allied against Venice's territorial expansion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wang-yangming-great-awakening",
+        "friendly_name": "Wang Yangming's Awakening",
+        "year": 1508,
+        "description": "Exiled to a remote post, a Chinese official realised that moral knowledge lies in the mind itself, founding a new school.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vijayanagara-flowering",
+        "friendly_name": "Vijayanagara Cultural Zenith",
+        "year": 1509,
+        "year_end": 1529,
+        "description": "Under Krishna Deva Raya, the Vijayanagara Empire reached its cultural zenith in art, architecture, and literature.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1513,
+    "title": "Balboa Sights the Pacific",
+    "candidates": [
+      {
+        "name": "balboa-pacific",
+        "friendly_name": "Balboa Sees the Pacific",
+        "year": 1513,
+        "description": "Vasco Núñez de Balboa became the first European to see the Pacific Ocean from the Americas.",
+        "score": 3,
+        "shared": [
+          "balboa",
+          "pacific",
+          "ocean"
+        ]
+      },
+      {
+        "name": "andean-llama-domestication",
+        "friendly_name": "Andean Llama Herding System Peak",
+        "year": 1200,
+        "year_end": 1532,
+        "description": "Andean civilizations perfected llama herding systems for transport, wool, and meat across highland trade networks.",
+        "score": 2,
+        "shared": [
+          "across",
+          "peak"
+        ]
+      },
+      {
+        "name": "vijayanagara-architecture",
+        "friendly_name": "Vijayanagara Temples Peak",
+        "year": 1509,
+        "year_end": 1529,
+        "description": "The Vijayanagara Empire produced monumental Dravidian temple complexes at Hampi under Krishna Deva Raya.",
+        "score": 1,
+        "shared": [
+          "peak"
+        ]
+      },
+      {
+        "name": "aztec-peak",
+        "friendly_name": "Aztec Empire Peak",
+        "year": 1502,
+        "year_end": 1520,
+        "description": "The Aztec Empire reached peak power under Moctezuma II, ruling over 5 million people from Tenochtitlan.",
+        "score": 1,
+        "shared": [
+          "peak"
+        ]
+      },
+      {
+        "name": "chili-peppers-spread",
+        "friendly_name": "Chili Peppers Spread Worldwide",
+        "year": 1500,
+        "year_end": 1614,
+        "description": "Traders carried American chili peppers across Asia and Africa, transforming cuisines from India to Korea.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "songhai-expansion",
+        "friendly_name": "Songhai Expands Under Askia",
+        "year": 1493,
+        "year_end": 1528,
+        "description": "Askia Muhammad expanded the Songhai Empire across West Africa, creating the region's largest state.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "brunei-sultanate-expansion",
+        "friendly_name": "Brunei Sultanate Expansion",
+        "year": 1485,
+        "year_end": 1578,
+        "description": "The Brunei Sultanate expanded its influence across northern Borneo and parts of the Philippines.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "qhapaq-nan-expansion",
+        "friendly_name": "Qhapaq Ñan Road Network Expanded",
+        "year": 1450,
+        "year_end": 1532,
+        "description": "The Inca Empire expanded the Qhapaq Ñan road network to over 30,000 km across the Andes mountains.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "mamluk-mosque-lamps",
+        "friendly_name": "Enamelled Mosque Lamps",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "Cairo glassmakers gilded and enamelled oil lamps that hung by the dozen in Mamluk mosques, prized far beyond Egypt.",
+        "score": 1,
+        "shared": [
+          "beyond"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1519,
+    "title": "Cortés Lands in Mexico",
+    "candidates": [
+      {
+        "name": "cortes-meets-aztecs",
+        "friendly_name": "Cortés Meets Aztecs",
+        "year": 1519,
+        "description": "Hernán Cortés first encountered the Aztec Empire in Mexico.",
+        "score": 3,
+        "shared": [
+          "corte",
+          "mexico",
+          "aztecs"
+        ]
+      },
+      {
+        "name": "charles-v-holy-roman-emperor",
+        "friendly_name": "Charles V Crowned Emperor",
+        "year": 1519,
+        "description": "Charles V's election united Spain, the Netherlands, Austria, and the Holy Roman Empire under one ruler.",
+        "score": 1,
+        "shared": [
+          "ruler"
+        ]
+      },
+      {
+        "name": "printing-reformation-pamphlets",
+        "friendly_name": "Reformation Pamphlets Spread",
+        "year": 1520,
+        "description": "The printing press allowed Luther's ideas to spread rapidly through pamphlets across German-speaking lands.",
+        "score": 1,
+        "shared": [
+          "lands"
+        ]
+      },
+      {
+        "name": "turkey-reaches-europe",
+        "friendly_name": "Turkey Brought to Europe",
+        "year": 1520,
+        "description": "Spanish explorers brought the domesticated turkey from the Americas to Europe as a new food bird.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "death-leonardo-da-vinci",
+        "friendly_name": "Death of Leonardo da Vinci",
+        "year": 1519,
+        "description": "The Renaissance polymath died in France, leaving behind masterpieces and notebooks of inventions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "magellan-circumnavigation",
+        "friendly_name": "First Circumnavigation of Earth",
+        "year": 1519,
+        "year_end": 1522,
+        "description": "Magellan's expedition completed the first voyage around the world.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1521,
+    "title": "Fall of Tenochtitlan",
+    "candidates": [
+      {
+        "name": "fall-of-tenochtitlan",
+        "friendly_name": "Fall of Tenochtitlan",
+        "year": 1521,
+        "description": "Hernán Cortés and his indigenous allies conquered the Aztec capital, ending the Aztec Empire.",
+        "score": 7,
+        "shared": [
+          "fall",
+          "tenochtitlan",
+          "corte",
+          "his",
+          "allies",
+          "aztec",
+          "capital"
+        ]
+      },
+      {
+        "name": "ottoman-siege-rhodes",
+        "friendly_name": "Ottoman Siege of Rhodes",
+        "year": 1522,
+        "description": "Ottoman forces besieged the Knights Hospitaller until the defenders surrendered the island's heavily fortified capital.",
+        "score": 3,
+        "shared": [
+          "siege",
+          "island",
+          "capital"
+        ]
+      },
+      {
+        "name": "diet-of-worms",
+        "friendly_name": "Diet of Worms",
+        "year": 1521,
+        "description": "Martin Luther defended his writings before Emperor Charles V, refusing to recant his reforms.",
+        "score": 2,
+        "shared": [
+          "his",
+          "emperor"
+        ]
+      },
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "oromo-expansion",
+        "friendly_name": "Oromo Expansion in East Africa",
+        "year": 1522,
+        "year_end": 1700,
+        "description": "Oromo pastoralists migrated northward through the Ethiopian highlands, reshaping the region's demographics.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "printing-reformation-pamphlets",
+        "friendly_name": "Reformation Pamphlets Spread",
+        "year": 1520,
+        "description": "The printing press allowed Luther's ideas to spread rapidly through pamphlets across German-speaking lands.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1524,
+    "title": "Alvarado Invades Guatemala",
+    "candidates": [
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "kingdoms"
+        ]
+      },
+      {
+        "name": "andean-llama-domestication",
+        "friendly_name": "Andean Llama Herding System Peak",
+        "year": 1200,
+        "year_end": 1532,
+        "description": "Andean civilizations perfected llama herding systems for transport, wool, and meat across highland trade networks.",
+        "score": 1,
+        "shared": [
+          "highland"
+        ]
+      },
+      {
+        "name": "german-peasants-war-begins",
+        "friendly_name": "German Peasants' War Begins",
+        "year": 1524,
+        "description": "Peasants across German-speaking lands rose up demanding economic and religious reforms. The revolt was crushed with over 100,000 peasants killed.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "reformation-anabaptists",
+        "friendly_name": "Anabaptist Movement Founded",
+        "year": 1525,
+        "description": "Radical reformers in Zurich rejected infant baptism, founding the Anabaptist movement amid fierce persecution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gustav-vasa-elected-king",
+        "friendly_name": "Gustav Vasa Crowned in Sweden",
+        "year": 1523,
+        "description": "Gustav Vasa's election as king broke the Kalmar Union and set Sweden on its own course as a nation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "oromo-expansion",
+        "friendly_name": "Oromo Expansion in East Africa",
+        "year": 1522,
+        "year_end": 1700,
+        "description": "Oromo pastoralists migrated northward through the Ethiopian highlands, reshaping the region's demographics.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1531,
+    "title": "Virgin of Guadalupe Appears",
+    "candidates": [
+      {
+        "name": "garamond-roman-type",
+        "friendly_name": "Garamond's Roman Type Appears",
+        "year": 1530,
+        "description": "A Parisian punchcutter's refined roman letters were used in a scholarly edition and became a model for generations.",
+        "score": 1,
+        "shared": [
+          "appears"
+        ]
+      },
+      {
+        "name": "ottoman-suleiman-magnificent",
+        "friendly_name": "Suleiman the Magnificent's Reign",
+        "year": 1520,
+        "year_end": 1566,
+        "description": "Suleiman the Magnificent began his 46-year reign, expanding the Ottoman Empire to its greatest extent.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "antwerp-stock-exchange",
+        "friendly_name": "Antwerp Stock Exchange",
+        "year": 1531,
+        "description": "The Antwerp Bourse became the world's first purpose-built stock exchange for trading commodities and securities.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "inca-conflict-spanish",
+        "friendly_name": "Capture of Atahualpa",
+        "year": 1532,
+        "description": "Pizarro captured Atahualpa at Cajamarca during the Inca civil war, beginning Spain's conquest of Peru.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "augsburg-confession",
+        "friendly_name": "Augsburg Confession",
+        "year": 1530,
+        "description": "Lutheran princes presented their confession of faith to Emperor Charles V, formally establishing Protestant doctrine.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pizarro-meets-incas",
+        "friendly_name": "Pizarro Meets Incas",
+        "year": 1532,
+        "description": "Francisco Pizarro first encountered the Inca Empire in Peru.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1532,
+    "title": "Pizarro Captures Atahualpa",
+    "candidates": [
+      {
+        "name": "inca-conflict-spanish",
+        "friendly_name": "Capture of Atahualpa",
+        "year": 1532,
+        "description": "Pizarro captured Atahualpa at Cajamarca during the Inca civil war, beginning Spain's conquest of Peru.",
+        "score": 5,
+        "shared": [
+          "pizarro",
+          "atahualpa",
+          "spanish",
+          "inca",
+          "cajamarca"
+        ]
+      },
+      {
+        "name": "spanish-conquest-peru",
+        "friendly_name": "Conquest of Peru by Spain",
+        "year": 1533,
+        "description": "Pizarro executed Atahualpa and captured Cusco, toppling the Inca Empire.",
+        "score": 4,
+        "shared": [
+          "pizarro",
+          "atahualpa",
+          "spanish",
+          "inca"
+        ]
+      },
+      {
+        "name": "pizarro-meets-incas",
+        "friendly_name": "Pizarro Meets Incas",
+        "year": 1532,
+        "description": "Francisco Pizarro first encountered the Inca Empire in Peru.",
+        "score": 2,
+        "shared": [
+          "pizarro",
+          "inca"
+        ]
+      },
+      {
+        "name": "inca-civil-war-dispute",
+        "friendly_name": "Inca Civil War Huascar Atahualpa",
+        "year": 1529,
+        "year_end": 1532,
+        "description": "Brothers Huascar and Atahualpa fought a devastating civil war for the Inca throne, weakening the empire.",
+        "score": 2,
+        "shared": [
+          "atahualpa",
+          "inca"
+        ]
+      },
+      {
+        "name": "qhapaq-nan-expansion",
+        "friendly_name": "Qhapaq Ñan Road Network Expanded",
+        "year": 1450,
+        "year_end": 1532,
+        "description": "The Inca Empire expanded the Qhapaq Ñan road network to over 30,000 km across the Andes mountains.",
+        "score": 1,
+        "shared": [
+          "inca"
+        ]
+      },
+      {
+        "name": "inca-quipu-standardized",
+        "friendly_name": "Quipu Recording System Standardized",
+        "year": 1438,
+        "year_end": 1533,
+        "description": "The Inca Empire standardized quipu knotted-string records for census, taxation, and administrative data.",
+        "score": 1,
+        "shared": [
+          "inca"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1540,
+    "title": "Coronado Seeks the Cities of Gold",
+    "candidates": [
+      {
+        "name": "chili-peppers-spread",
+        "friendly_name": "Chili Peppers Spread Worldwide",
+        "year": 1500,
+        "year_end": 1614,
+        "description": "Traders carried American chili peppers across Asia and Africa, transforming cuisines from India to Korea.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "jesuits-founded",
+        "friendly_name": "Society of Jesus (Jesuits) Founded",
+        "year": 1540,
+        "description": "Ignatius of Loyola founded the Jesuits in Rome, dedicated to education, missionary work, and the Counter-Reformation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "persian-carpet-tradition",
+        "friendly_name": "Persian Carpet Weaving Peak",
+        "year": 1540,
+        "description": "Safavid-era Persian carpet weaving reached its artistic peak under Shah Tahmasp I, producing legendary designs.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "suleiman-kanuni-legal",
+        "friendly_name": "Suleiman's Legal Codes",
+        "year": 1540,
+        "description": "Suleiman the Magnificent codified Ottoman secular law, earning the title 'Kanuni' (Lawgiver).",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "rifling-in-firearms",
+        "friendly_name": "Rifling in Firearms",
+        "year": 1540,
+        "description": "Spiral grooves cut inside gun barrels to spin projectiles, dramatically improving accuracy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-francis-drake",
+        "friendly_name": "Birth of Francis Drake",
+        "year": 1540,
+        "description": "The English explorer who circumnavigated the globe and helped defeat the Spanish Armada.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1541,
+    "title": "De Soto Reaches the Mississippi",
+    "candidates": [
+      {
+        "name": "de-soto-mississippi",
+        "friendly_name": "De Soto Reaches Mississippi",
+        "year": 1541,
+        "description": "Hernando de Soto became the first European to cross the Mississippi River.",
+        "score": 4,
+        "shared": [
+          "soto",
+          "reaches",
+          "mississippi",
+          "river"
+        ]
+      },
+      {
+        "name": "tomato-reaches-europe",
+        "friendly_name": "Tomato Reaches Europe",
+        "year": 1540,
+        "description": "Spanish explorers brought the tomato from the Americas to Europe, where it slowly entered local cuisine.",
+        "score": 2,
+        "shared": [
+          "reaches",
+          "spanish"
+        ]
+      },
+      {
+        "name": "chili-peppers-spread",
+        "friendly_name": "Chili Peppers Spread Worldwide",
+        "year": 1500,
+        "year_end": 1614,
+        "description": "Traders carried American chili peppers across Asia and Africa, transforming cuisines from India to Korea.",
+        "score": 2,
+        "shared": [
+          "across",
+          "american"
+        ]
+      },
+      {
+        "name": "valdivia-founds-santiago",
+        "friendly_name": "Valdivia Founds Santiago",
+        "year": 1541,
+        "description": "Conquistador Pedro de Valdivia founded Santiago at the foot of a hill called Huelen, sheltered by a river bend.",
+        "score": 1,
+        "shared": [
+          "river"
+        ]
+      },
+      {
+        "name": "birth-francis-drake",
+        "friendly_name": "Birth of Francis Drake",
+        "year": 1540,
+        "description": "The English explorer who circumnavigated the globe and helped defeat the Spanish Armada.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "brunei-sultanate-expansion",
+        "friendly_name": "Brunei Sultanate Expansion",
+        "year": 1485,
+        "year_end": 1578,
+        "description": "The Brunei Sultanate expanded its influence across northern Borneo and parts of the Philippines.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "aboriginal-firestick-farming",
+        "friendly_name": "Aboriginal Firestick Farming",
+        "year": -8000,
+        "year_end": 1788,
+        "description": "Aboriginal Australians used controlled burning to manage landscapes, promote new growth, and drive game for hunting.",
+        "score": 1,
+        "shared": [
+          "hunting"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1542,
+    "title": "Orellana Descends the Amazon",
+    "candidates": [
+      {
+        "name": "de-soto-mississippi",
+        "friendly_name": "De Soto Reaches Mississippi",
+        "year": 1541,
+        "description": "Hernando de Soto became the first European to cross the Mississippi River.",
+        "score": 1,
+        "shared": [
+          "river"
+        ]
+      },
+      {
+        "name": "valdivia-founds-santiago",
+        "friendly_name": "Valdivia Founds Santiago",
+        "year": 1541,
+        "description": "Conquistador Pedro de Valdivia founded Santiago at the foot of a hill called Huelen, sheltered by a river bend.",
+        "score": 1,
+        "shared": [
+          "river"
+        ]
+      },
+      {
+        "name": "timbuktu-learning-center",
+        "friendly_name": "Timbuktu Center of Learning",
+        "year": 1325,
+        "year_end": 1591,
+        "description": "The Malian city became one of the world's great centers of Islamic scholarship.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "bankruptcy-law",
+        "friendly_name": "Bankruptcy Code",
+        "year": 1542,
+        "description": "England enacted the first statutory bankruptcy law under Henry VIII to regulate insolvent debtors.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sher-shah-architecture",
+        "friendly_name": "Sher Shah's Architecture",
+        "year": 1542,
+        "description": "Sher Shah Suri built the Grand Trunk Road and introduced innovative tomb architecture at Sasaram in Bihar.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vesalius-anatomy",
+        "friendly_name": "Vesalius Publishes Anatomy",
+        "year": 1543,
+        "description": "Andreas Vesalius published groundbreaking anatomical illustrations.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1550,
+    "title": "Valladolid Debate",
+    "candidates": [
+      {
+        "name": "ottoman-miniature-art",
+        "friendly_name": "Ottoman Miniature Art Flourishes",
+        "year": 1550,
+        "description": "Ottoman court painters produced elaborate miniatures illustrating histories and royal achievements under Suleiman the Magnificent.",
+        "score": 1,
+        "shared": [
+          "royal"
+        ]
+      },
+      {
+        "name": "corset-becomes-fashion",
+        "friendly_name": "The Corset Shapes the Body",
+        "year": 1550,
+        "description": "Stiffened corsets entered European fashion, reshaping women's waists and dominating dress for over three centuries.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "benin-art-renaissance",
+        "friendly_name": "Benin Kingdom Art Renaissance",
+        "year": 1504,
+        "year_end": 1550,
+        "description": "The Benin Kingdom produced masterful bronze and ivory sculptures celebrating royal power and spiritual life.",
+        "score": 1,
+        "shared": [
+          "royal"
+        ]
+      },
+      {
+        "name": "kanem-bornu-gunpowder-adoption",
+        "friendly_name": "Kanem-Bornu Adopts Firearms",
+        "year": 1550,
+        "description": "The Kanem-Bornu Empire acquired Ottoman firearms, strengthening its military in the Lake Chad region.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mapuche-arauco-war",
+        "friendly_name": "Arauco War Begins",
+        "year": 1550,
+        "description": "The Mapuche fought a prolonged guerrilla war against Spanish colonizers in southern Chile.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1553,
+    "title": "Mapuche Defeat Valdivia",
+    "candidates": [
+      {
+        "name": "birth-walter-raleigh",
+        "friendly_name": "Birth of Walter Raleigh",
+        "year": 1552,
+        "description": "The English explorer, writer, and courtier who sponsored colonies in the New World under Elizabeth I.",
+        "score": 1,
+        "shared": [
+          "who"
+        ]
+      },
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "servetus-burned-at-stake",
+        "friendly_name": "Servetus Burned at Stake",
+        "year": 1553,
+        "description": "Michael Servetus was burned for heresy in Calvin's Geneva for denying the Trinity, showing Protestant intolerance of dissent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mary-i-becomes-queen",
+        "friendly_name": "Mary I Becomes Queen",
+        "year": 1553,
+        "description": "Mary Tudor took the throne as England's first ruling queen and set about restoring the Catholic faith by force.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "bridewell-house-of-correction",
+        "friendly_name": "Bridewell Becomes Correction House",
+        "year": 1553,
+        "description": "A royal palace in London was given over to hold vagrants and petty offenders and set them to work, a model for later prisons.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lunda-empire-formation",
+        "friendly_name": "Lunda Empire Emerges",
+        "year": 1550,
+        "year_end": 1700,
+        "description": "The Lunda Empire emerged in the southern Congo basin, expanding through trade and political alliances.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1561,
+    "title": "Aguirre Defies the King of Spain",
+    "candidates": [
+      {
+        "name": "oyo-confederacy-structure",
+        "friendly_name": "Oyo Confederacy Formalized",
+        "year": 1535,
+        "year_end": 1650,
+        "description": "The Oyo Empire formalized its political system with the Alaafin (king) balanced by the Oyo Mesi council.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "birth-francis-bacon",
+        "friendly_name": "Birth of Francis Bacon",
+        "year": 1561,
+        "description": "The English philosopher who championed the scientific method and empirical inquiry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "st-basils-cathedral-completed",
+        "friendly_name": "St Basil's Cathedral Completed",
+        "year": 1561,
+        "description": "Ivan the Terrible's church on Red Square was finished, its onion domes of clashing colour commemorating a conquest.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wars-of-religion-france",
+        "friendly_name": "Wars of Religion in France",
+        "year": 1562,
+        "year_end": 1598,
+        "description": "Decades of civil war between French Catholics and Huguenots devastated France and killed millions.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "scots-reformation-movement",
+        "friendly_name": "Scottish Reformation Movement",
+        "year": 1560,
+        "description": "John Knox led Scotland's Protestant Reformation, establishing Presbyterianism as the national church.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "goa-inquisition",
+        "friendly_name": "Portuguese Inquisition in Goa",
+        "year": 1560,
+        "description": "Portugal established the Goa Inquisition in India, persecuting Hindus, Muslims, and crypto-Jews for over two centuries.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1565,
+    "title": "St Augustine Founded in Florida",
+    "candidates": [
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "adil-shahi-dynasty",
+        "friendly_name": "Adil Shahi Dynasty Rules Bijapur",
+        "year": 1490,
+        "year_end": 1686,
+        "description": "Yusuf Adil Shah founded the Adil Shahi dynasty, ruling the Bijapur Sultanate in the Deccan region of India.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "graphite-pencil-invented",
+        "friendly_name": "Graphite Pencil Invented",
+        "year": 1565,
+        "description": "Encased graphite from Cumberland created the wooden pencil, an erasable everyday writing tool.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-siege-of-malta",
+        "friendly_name": "Great Siege of Malta",
+        "year": 1565,
+        "description": "A massive Ottoman fleet besieged the Knights Hospitaller on the island for months before withdrawing in costly defeat.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "humayuns-tomb-begun",
+        "friendly_name": "Humayun's Tomb Begun",
+        "year": 1565,
+        "description": "A widow of the second Mughal emperor oversaw a garden tomb in red sandstone and marble, a forerunner of the Taj Mahal.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1572,
+    "title": "Last Inca Stronghold Falls",
+    "candidates": [
+      {
+        "name": "drake-raids-nombre-de-dios",
+        "friendly_name": "Drake Raids Nombre de Dios",
+        "year": 1572,
+        "description": "English privateer Francis Drake attacked the Spanish treasure port of Nombre de Dios in Panama, opening his campaign against Spain's silver route.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "battle-lepanto",
+        "friendly_name": "Battle of Lepanto",
+        "year": 1571,
+        "description": "A Christian fleet destroyed the Ottoman navy in the last major galley battle.",
+        "score": 1,
+        "shared": [
+          "last"
+        ]
+      },
+      {
+        "name": "legazpi-founds-manila",
+        "friendly_name": "Legazpi Founds Manila",
+        "year": 1571,
+        "description": "Miguel Lopez de Legazpi established a walled Spanish colonial capital on Manila Bay in the Philippines.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "st-bartholomews-day-massacre",
+        "friendly_name": "St. Bartholomew's Day Massacre",
+        "year": 1572,
+        "description": "Catholic mobs massacred thousands of Huguenots across France in coordinated attacks beginning in Paris, escalating the French Wars of Religion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mining-mercury-potosí",
+        "friendly_name": "Mercury Boosts Silver Mining",
+        "year": 1572,
+        "description": "The mercury amalgamation process at Potosi dramatically increased silver output from South American mines.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1598,
+    "title": "Oñate Colonises New Mexico",
+    "candidates": [
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "maori-land-use-customary",
+        "friendly_name": "Maori Customary Land Use Practices",
+        "year": 1250,
+        "year_end": 1700,
+        "description": "Maori settlers in New Zealand developed customary land use systems based on iwi tribal territories and resource rights.",
+        "score": 1,
+        "shared": [
+          "settlers"
+        ]
+      },
+      {
+        "name": "araucanians",
+        "friendly_name": "Araucanian Resistance Begins",
+        "year": 1598,
+        "description": "Mapuche warriors defeated Spanish conquistadors at Curalaba, beginning centuries of resistance in Chile.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "safavid-golden-age",
+        "friendly_name": "Safavid Golden Age in Isfahan",
+        "year": 1598,
+        "description": "Under Shah Abbas I, Isfahan became a showcase of Persian architecture, art, and culture during the Safavid golden age.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "edict-nantes",
+        "friendly_name": "Edict of Nantes",
+        "year": 1598,
+        "description": "Henry IV granted religious tolerance to French Protestants.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "isfahan-city-building",
+        "friendly_name": "Isfahan Built as Safavid Capital",
+        "year": 1598,
+        "year_end": 1629,
+        "description": "Shah Abbas I moved the Safavid capital to Isfahan and transformed it with grand mosques, bazaars, and bridges.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1615,
+    "title": "Guaman Poma's Illustrated Chronicle",
+    "candidates": [
+      {
+        "name": "palmares-republic-zumbi",
+        "friendly_name": "Palmares Quilombo Resists",
+        "year": 1605,
+        "year_end": 1694,
+        "description": "Escaped enslaved Africans established Palmares, the largest quilombo in Brazil, resisting Portuguese colonial rule for nearly a century.",
+        "score": 2,
+        "shared": [
+          "colonial",
+          "rule"
+        ]
+      },
+      {
+        "name": "hasekura-embassy-rome",
+        "friendly_name": "Hasekura Tsunenaga Visits Rome",
+        "year": 1615,
+        "description": "A samurai sent by a Japanese lord crossed the Pacific and Atlantic to meet the pope and the king of Spain.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "death-cervantes",
+        "friendly_name": "Death of Cervantes",
+        "year": 1616,
+        "description": "Miguel de Cervantes, author of Don Quixote, died in Madrid the same year as Shakespeare.",
+        "score": 1,
+        "shared": [
+          "author"
+        ]
+      },
+      {
+        "name": "aceh-sultanate",
+        "friendly_name": "Aceh Sultanate Peak Power",
+        "year": 1607,
+        "year_end": 1636,
+        "description": "The Aceh Sultanate in northern Sumatra reached peak power under Sultan Iskandar Muda.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "tokugawa-edo-period-culture",
+        "friendly_name": "Edo Period Cultural Flourishing",
+        "year": 1603,
+        "year_end": 1868,
+        "description": "Japan's Edo period produced a vibrant urban culture of theater, literature, and art under Tokugawa stability.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "oyo-confederacy-structure",
+        "friendly_name": "Oyo Confederacy Formalized",
+        "year": 1535,
+        "year_end": 1650,
+        "description": "The Oyo Empire formalized its political system with the Alaafin (king) balanced by the Oyo Mesi council.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1628,
+    "title": "Dutch Seize the Treasure Fleet",
+    "candidates": [
+      {
+        "name": "piet-heyn-captures-treasure-fleet",
+        "friendly_name": "Piet Heyn Seizes Treasure Fleet",
+        "year": 1628,
+        "description": "Dutch privateer admiral Piet Heyn captured an entire Spanish silver fleet intact off Cuba, the richest prize ever taken from Spain at sea.",
+        "score": 9,
+        "shared": [
+          "dutch",
+          "treasure",
+          "fleet",
+          "admiral",
+          "piet",
+          "heyn",
+          "spain",
+          "silver",
+          "off"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "spanish-price-revolution",
+        "friendly_name": "Spanish Price Revolution",
+        "year": 1550,
+        "year_end": 1650,
+        "description": "A flood of New World silver caused sustained inflation across Europe over the sixteenth century.",
+        "score": 1,
+        "shared": [
+          "silver"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "mughal-shah-jahan",
+        "friendly_name": "Shah Jahan's Reign and Taj Mahal",
+        "year": 1628,
+        "year_end": 1658,
+        "description": "Shah Jahan ascended the Mughal throne, presiding over an era of architectural splendor including the construction of the Taj Mahal.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vasa-sinking",
+        "friendly_name": "Vasa Sinks",
+        "year": 1628,
+        "description": "The Swedish warship sank on its maiden voyage in Stockholm harbor.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1632,
+    "title": "A Soldier's Conquest of Mexico",
+    "candidates": [
+      {
+        "name": "taj-mahal-built",
+        "friendly_name": "Taj Mahal Construction Begins",
+        "year": 1632,
+        "description": "Shah Jahan began building the iconic marble mausoleum for his wife.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "swedish-empire-peak",
+        "friendly_name": "Swedish Empire Military Peak",
+        "year": 1632,
+        "description": "Sweden under Gustavus Adolphus dominated Northern Europe through innovative tactics in the Thirty Years' War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-john-locke",
+        "friendly_name": "Birth of John Locke",
+        "year": 1632,
+        "description": "The English philosopher whose ideas on natural rights and government shaped liberalism and the Enlightenment.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cinchona-bark-malaria",
+        "friendly_name": "Quinine Bark Treats Malaria",
+        "year": 1632,
+        "description": "Jesuits brought Peruvian cinchona bark to Europe, the first effective remedy against malarial fevers.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-breitenfeld",
+        "friendly_name": "Battle of Breitenfeld",
+        "year": 1631,
+        "description": "Gustavus Adolphus revolutionized warfare with combined arms tactics against the Empire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "galileos-trial",
+        "friendly_name": "Galileo's Trial",
+        "year": 1633,
+        "description": "The Inquisition tried Galileo for supporting heliocentrism, forcing him to recant and placing him under house arrest for life.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1655,
+    "title": "England Takes Jamaica from Spain",
+    "candidates": [
+      {
+        "name": "llanquihue-battle",
+        "friendly_name": "Great Mapuche Uprising",
+        "year": 1655,
+        "description": "Mapuche forces rose across southern Chile and drove Spanish settlers from their forts and farms in a widespread indigenous revolt.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "navigation-acts-england",
+        "friendly_name": "English Navigation Acts",
+        "year": 1651,
+        "year_end": 1696,
+        "description": "England's Navigation Acts required colonial trade to be carried on English ships, establishing a mercantilist framework for the British Empire.",
+        "score": 1,
+        "shared": [
+          "england"
+        ]
+      },
+      {
+        "name": "portuguese-restoration-war",
+        "friendly_name": "Portuguese Restoration War",
+        "year": 1640,
+        "year_end": 1668,
+        "description": "Portugal revolted against Spanish rule, beginning a 28-year war to restore independence.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "treaty-of-pereyaslav",
+        "friendly_name": "Treaty of Pereyaslav",
+        "year": 1654,
+        "description": "Ukrainian Cossacks agreed to Russian protection, beginning the process that would bring Ukraine under Muscovite control.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "koprululer-reforms",
+        "friendly_name": "Köprülü Ottoman Reforms",
+        "year": 1656,
+        "year_end": 1683,
+        "description": "Grand Vizier Köprülü Mehmed Pasha launched sweeping Ottoman reforms, restoring military discipline and administrative efficiency.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1671,
+    "title": "Henry Morgan Sacks Panama",
+    "candidates": [
+      {
+        "name": "morgan-sacks-panama-city",
+        "friendly_name": "Morgan Sacks Panama City",
+        "year": 1671,
+        "description": "Buccaneer Henry Morgan led a force across the isthmus and burned Panama City, one of the largest raids of the whole buccaneering era.",
+        "score": 8,
+        "shared": [
+          "henry",
+          "morgan",
+          "sacks",
+          "panama",
+          "buccaneer",
+          "across",
+          "isthmus",
+          "city"
+        ]
+      },
+      {
+        "name": "mughal-aurengzeb-expansion",
+        "friendly_name": "Aurangzeb's Mughal Expansion",
+        "year": 1658,
+        "year_end": 1707,
+        "description": "Aurangzeb seized the Mughal throne, expanding the empire to its greatest territorial extent across the Indian subcontinent.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "baroque-period-peak",
+        "friendly_name": "Baroque Period Artistic Peak",
+        "year": 1625,
+        "year_end": 1675,
+        "description": "Baroque art reached its peak across Europe with dramatic works by Bernini, Rubens, and Rembrandt.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "tswana-kingdoms",
+        "friendly_name": "Tswana Kingdoms Consolidation",
+        "year": 1600,
+        "year_end": 1824,
+        "description": "Tswana-speaking chieftains consolidated kingdoms across present-day Botswana and South Africa.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1680,
+    "title": "Pueblo Revolt",
+    "candidates": [
+      {
+        "name": "pueblo-revolt-spanish-expelled",
+        "friendly_name": "Pueblo Revolt",
+        "year": 1680,
+        "year_end": 1692,
+        "description": "Pueblo peoples of the Southwest united to drive Spanish settlers and missionaries from their homeland for a dozen years.",
+        "score": 3,
+        "shared": [
+          "pueblo",
+          "revolt",
+          "spanish"
+        ]
+      },
+      {
+        "name": "pennsylvania-founded",
+        "friendly_name": "Pennsylvania Founded",
+        "year": 1681,
+        "description": "William Penn received a charter for Pennsylvania, establishing it as a Quaker colony with religious tolerance and fair Native treaties.",
+        "score": 1,
+        "shared": [
+          "native"
+        ]
+      },
+      {
+        "name": "baroque-music-development",
+        "friendly_name": "Baroque Music Flourishes",
+        "year": 1680,
+        "description": "Composers like Corelli and Purcell advanced Baroque music with concertos, sonatas, and operas across Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mercantilism-peak",
+        "friendly_name": "Mercantilism Economic System Peak",
+        "year": 1680,
+        "description": "European mercantilism reached its height under Colbert in France, with states aggressively pursuing trade surpluses and colonial monopolies.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "joseon-yangban-examination",
+        "friendly_name": "Yangban Examination Reforms",
+        "year": 1680,
+        "description": "Joseon Korea's yangban elite dominated civil service examinations, reinforcing a hereditary scholar-official ruling class.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-comet-1680",
+        "friendly_name": "Kirch's Great Comet Discovered",
+        "year": 1680,
+        "description": "German astronomer Gottfried Kirch discovered a great comet, the first comet discovered by telescope.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1697,
+    "title": "Last Maya Kingdom Falls",
+    "candidates": [
+      {
+        "name": "peter-great-modernizes",
+        "friendly_name": "Peter the Great Modernizes Russia",
+        "year": 1697,
+        "year_end": 1725,
+        "description": "Tsar Peter I westernized Russia and founded St. Petersburg as its new capital.",
+        "score": 1,
+        "shared": [
+          "capital"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "kingdom"
+        ]
+      },
+      {
+        "name": "treaty-ryswick",
+        "friendly_name": "Treaty of Ryswick",
+        "year": 1697,
+        "description": "The treaty ended the Nine Years' War between France and the Grand Alliance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "futures-market",
+        "friendly_name": "Rice Futures",
+        "year": 1697,
+        "year_end": 1730,
+        "description": "The Dojima Rice Exchange in Osaka became the world's first organized futures market, standardizing forward contracts for rice trading.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dojima-rice-exchange",
+        "friendly_name": "Dojima Rice Exchange Established",
+        "year": 1697,
+        "description": "The Dojima Rice Exchange in Osaka became the world's first organized futures trading market.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "peter-great-embassy-europe",
+        "friendly_name": "Peter the Great Tours Europe",
+        "year": 1697,
+        "description": "Russia's tsar travelled in disguise through Dutch and English shipyards and workshops, hoping to learn skills his country lacked.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1715,
+    "title": "Treasure Fleet Lost off Florida",
+    "candidates": [
+      {
+        "name": "treaty-of-rastatt",
+        "friendly_name": "Treaty of Rastatt",
+        "year": 1714,
+        "description": "Austria and France ended the War of Spanish Succession, with Austria gaining the Spanish Netherlands and Italian territories.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "death-louis-xiv",
+        "friendly_name": "Death of Louis XIV",
+        "year": 1715,
+        "description": "The Sun King died after 72 years on the throne, the longest reign in European history.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "paris-salon-culture",
+        "friendly_name": "Parisian Salon Culture",
+        "year": 1715,
+        "description": "Parisian salons hosted by elite women became vital centers of Enlightenment intellectual and literary exchange.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "french-enlightenment-peak",
+        "friendly_name": "French Enlightenment Flourishes",
+        "year": 1715,
+        "year_end": 1789,
+        "description": "French philosophes led by Voltaire and Montesquieu championed reason, tolerance, and reform across Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "haitian-slave-rebellions",
+        "friendly_name": "Early Saint-Domingue Revolts",
+        "year": 1715,
+        "description": "Enslaved people in Saint-Domingue staged uprisings and fled to mountain communities, laying groundwork for later revolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lethbridge-diving-engine",
+        "friendly_name": "Lethbridge's Diving Engine",
+        "year": 1715,
+        "description": "John Lethbridge sealed himself into an oak barrel with leather armholes and stripped wrecks for the East India Company.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1718,
+    "title": "The Alamo Begins as a Mission",
+    "candidates": [
+      {
+        "name": "blackbeard-killed-ocracoke",
+        "friendly_name": "Blackbeard Killed at Ocracoke",
+        "year": 1718,
+        "description": "Royal Navy lieutenant Robert Maynard cornered and killed the pirate Blackbeard off the Carolina coast after a fierce shipboard fight.",
+        "score": 1,
+        "shared": [
+          "fight"
+        ]
+      },
+      {
+        "name": "handel-baroque-music",
+        "friendly_name": "Handel Composes Major Baroque Works",
+        "year": 1717,
+        "description": "George Frideric Handel composed Water Music and later Messiah, becoming a towering figure in Baroque music.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "peter-great-modernizes",
+        "friendly_name": "Peter the Great Modernizes Russia",
+        "year": 1697,
+        "year_end": 1725,
+        "description": "Tsar Peter I westernized Russia and founded St. Petersburg as its new capital.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "tulip-era-ottoman",
+        "friendly_name": "Ottoman Tulip Era",
+        "year": 1718,
+        "year_end": 1730,
+        "description": "The Ottoman Tulip Era brought European-influenced art, gardens, and cultural openness under Sultan Ahmed III.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dahomey-rise-power",
+        "friendly_name": "Rise of Dahomey",
+        "year": 1718,
+        "description": "Under King Agaja, Dahomey built a centralized state around a powerful army and began conquering its coastal neighbours.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "scotch-irish-migration",
+        "friendly_name": "Scots-Irish Emigration",
+        "year": 1718,
+        "description": "Ulster Scots emigrated to the American colonies, settling the Appalachian backcountry frontier.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1741,
+    "title": "Cartagena Repels the British",
+    "candidates": [
+      {
+        "name": "war-of-jenkins-ear",
+        "friendly_name": "War of Jenkins' Ear",
+        "year": 1739,
+        "year_end": 1748,
+        "description": "Britain declared war on Spain after Captain Jenkins displayed his severed ear in Parliament, claiming Spanish coastguards had cut it off.",
+        "score": 2,
+        "shared": [
+          "spanish",
+          "off"
+        ]
+      },
+      {
+        "name": "elizabeth-seizes-russian-throne",
+        "friendly_name": "Elizabeth Seizes the Throne",
+        "year": 1741,
+        "description": "Peter's daughter led guards regiments in a bloodless coup against an infant ruler and his German-influenced regency.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "war-of-austrian-succession-begins",
+        "friendly_name": "War of Austrian Succession Begins",
+        "year": 1740,
+        "description": "European powers challenged Maria Theresa's right to inherit Habsburg lands, sparking a continent-wide war that lasted eight years.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "frederick-great-militarism",
+        "friendly_name": "Frederick the Great's Reforms",
+        "year": 1740,
+        "description": "Frederick the Great of Prussia introduced oblique order tactics and invaded Silesia, sparking European wars.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "handel-messiah",
+        "friendly_name": "Handel's Messiah Premiered",
+        "year": 1742,
+        "description": "Handel premiered his famous oratorio featuring the Hallelujah Chorus.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "irish-famine-forgotten",
+        "friendly_name": "Irish Forgotten Famine",
+        "year": 1740,
+        "year_end": 1741,
+        "description": "Extreme cold killed 20-40% of Ireland's population in a lesser-known famine.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1762,
+    "title": "British Capture Havana",
+    "candidates": [
+      {
+        "name": "proclamation-1763",
+        "friendly_name": "Royal Proclamation",
+        "year": 1763,
+        "description": "Britain prohibited colonial settlement west of the Appalachian Mountains after the French and Indian War, angering American colonists.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "public-education-prussia",
+        "friendly_name": "Prussian Public Education",
+        "year": 1763,
+        "description": "Frederick the Great mandated compulsory primary education in Prussia, establishing one of the world's first state-run school systems.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "selective-breeding-animals",
+        "friendly_name": "Selective Breeding of Livestock",
+        "year": 1760,
+        "year_end": 1795,
+        "description": "British farmers began systematic selective breeding of cattle and sheep, increasing meat and wool yields.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "rousseaus-social-contract",
+        "friendly_name": "Rousseau's Social Contract",
+        "year": 1762,
+        "description": "Jean-Jacques Rousseau published his influential political philosophy arguing that legitimate rule requires popular consent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "veterinary-school",
+        "friendly_name": "Royal Veterinary School",
+        "year": 1762,
+        "description": "Claude Bourgelat founded the first veterinary school in Lyon, France, establishing veterinary medicine as a profession.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1767,
+    "title": "Spain Expels the Jesuits",
+    "candidates": [
+      {
+        "name": "stellers-sea-cow-hunted-out",
+        "friendly_name": "Steller's Sea Cow Is Hunted Out",
+        "year": 1768,
+        "description": "A giant, gentle relative of the manatee was wiped out in the Bering Sea within decades of its discovery by Europeans.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "panniers-wide-skirts",
+        "friendly_name": "Panniers Widen Court Skirts",
+        "year": 1710,
+        "year_end": 1780,
+        "description": "Hooped petticoats called panniers spread court skirts out wide, a fashion that ruled European courts for decades.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "ayutthaya-fall",
+        "friendly_name": "Fall of Ayutthaya",
+        "year": 1767,
+        "description": "Burmese forces sacked Ayutthaya, destroying the 400-year-old Siamese capital and its cultural treasures.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-andrew-jackson",
+        "friendly_name": "Birth of Andrew Jackson",
+        "year": 1767,
+        "description": "The seventh US president and war hero whose populist era reshaped American democracy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "britannica-first",
+        "friendly_name": "First Encyclopedia Britannica",
+        "year": 1768,
+        "description": "The first edition of the English-language encyclopedia was published in Scotland.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1769,
+    "title": "First California Mission Founded",
+    "candidates": [
+      {
+        "name": "birth-georges-cuvier",
+        "friendly_name": "Birth of Georges Cuvier",
+        "year": 1769,
+        "description": "The French naturalist who founded comparative anatomy and paleontology and established extinction as fact.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "cook-australia",
+        "friendly_name": "Cook Charts Australia",
+        "year": 1770,
+        "description": "Captain James Cook mapped the east coast of Australia and claimed it for Britain.",
+        "score": 1,
+        "shared": [
+          "coast"
+        ]
+      },
+      {
+        "name": "birth-napoleon",
+        "friendly_name": "Birth of Napoleon",
+        "year": 1769,
+        "description": "Napoleon Bonaparte was born in Corsica, one year after France acquired the island from Genoa.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "maori-european-encounters",
+        "friendly_name": "Maori-European Contact and Trade",
+        "year": 1769,
+        "description": "Captain Cook's arrival in New Zealand began sustained Maori-European contact, transforming trade and culture.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "steam-powered-vehicle",
+        "friendly_name": "Steam-Powered Vehicle",
+        "year": 1769,
+        "description": "Nicolas-Joseph Cugnot built the first self-propelled steam vehicle, a heavy artillery tractor.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "arkwright-water-frame",
+        "friendly_name": "Arkwright Water Frame Invented",
+        "year": 1769,
+        "description": "Richard Arkwright patented the water frame, a water-powered spinning machine that industrialized cotton production.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1776,
+    "title": "Spain's Fort on San Francisco Bay",
+    "candidates": [
+      {
+        "name": "turtle-submarine-attack",
+        "friendly_name": "The Turtle Attacks a Warship",
+        "year": 1776,
+        "description": "David Bushnell's one-man submarine tried to screw a powder charge into a British flagship's hull in New York harbour.",
+        "score": 1,
+        "shared": [
+          "harbour"
+        ]
+      },
+      {
+        "name": "battle-bunker-hill",
+        "friendly_name": "Battle of Bunker Hill",
+        "year": 1775,
+        "description": "American colonists proved they could stand against British regulars despite losing.",
+        "score": 1,
+        "shared": [
+          "colonists"
+        ]
+      },
+      {
+        "name": "flag-grand-union-raised",
+        "friendly_name": "Grand Union Flag Raised",
+        "year": 1775,
+        "description": "Rebel colonists flew a banner of thirteen red and white stripes with the old crosses in the corner aboard a warship.",
+        "score": 1,
+        "shared": [
+          "colonists"
+        ]
+      },
+      {
+        "name": "tay-son-rebellion",
+        "friendly_name": "Tay Son Rebellion in Vietnam",
+        "year": 1771,
+        "year_end": 1789,
+        "description": "Three brothers led a peasant uprising that overthrew both the Nguyen and Trinh lords, briefly unifying Vietnam.",
+        "score": 1,
+        "shared": [
+          "led"
+        ]
+      },
+      {
+        "name": "french-enlightenment-peak",
+        "friendly_name": "French Enlightenment Flourishes",
+        "year": 1715,
+        "year_end": 1789,
+        "description": "French philosophes led by Voltaire and Montesquieu championed reason, tolerance, and reform across Europe.",
+        "score": 1,
+        "shared": [
+          "led"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1780,
+    "title": "Túpac Amaru II Rebels",
+    "candidates": [
+      {
+        "name": "tupac-amaru-ii-rebellion",
+        "friendly_name": "Tupac Amaru II Rebellion",
+        "year": 1780,
+        "year_end": 1783,
+        "description": "A descendant of Inca royalty led Andean Indigenous and mixed-race people against Spanish taxes and forced labour.",
+        "score": 4,
+        "shared": [
+          "amaru",
+          "inca",
+          "against",
+          "spanish"
+        ]
+      },
+      {
+        "name": "comuneros-revolt-new-granada",
+        "friendly_name": "Comuneros Revolt in New Granada",
+        "year": 1781,
+        "description": "Thousands of townspeople marched on Bogota against crushing colonial taxes, forcing a short-lived settlement with Spanish officials.",
+        "score": 2,
+        "shared": [
+          "against",
+          "spanish"
+        ]
+      },
+      {
+        "name": "metal-cylinder-rockets",
+        "friendly_name": "Metal-Cylinder Rockets",
+        "year": 1780,
+        "description": "Hyder Ali's iron-cased military rockets used against the British, precursors to modern rocketry.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "tay-son-rebellion",
+        "friendly_name": "Tay Son Rebellion in Vietnam",
+        "year": 1771,
+        "year_end": 1789,
+        "description": "Three brothers led a peasant uprising that overthrew both the Nguyen and Trinh lords, briefly unifying Vietnam.",
+        "score": 1,
+        "shared": [
+          "uprising"
+        ]
+      },
+      {
+        "name": "manchester-cotton-boom",
+        "friendly_name": "Lancashire Cotton Mills Boom",
+        "year": 1780,
+        "description": "Lancashire's cotton mills expanded rapidly with mechanized spinning, making the region the center of the global textile industry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sotho-kingdom-mohlomi",
+        "friendly_name": "Sotho Kingdom Founded Under Mohlomi",
+        "year": 1780,
+        "description": "Chief Mohlomi laid the foundations for the Sotho kingdom in southern Africa through diplomacy and alliance-building.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1781,
+    "title": "Los Angeles Is Founded",
+    "candidates": [
+      {
+        "name": "rama-i-founds-bangkok",
+        "friendly_name": "Rama I Founds Bangkok",
+        "year": 1782,
+        "description": "King Rama I moved the Siamese capital across the Chao Phraya river and founded the city of Bangkok.",
+        "score": 2,
+        "shared": [
+          "founded",
+          "river"
+        ]
+      },
+      {
+        "name": "sotho-kingdom-mohlomi",
+        "friendly_name": "Sotho Kingdom Founded Under Mohlomi",
+        "year": 1780,
+        "description": "Chief Mohlomi laid the foundations for the Sotho kingdom in southern Africa through diplomacy and alliance-building.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "established"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "established"
+        ]
+      },
+      {
+        "name": "aboriginal-firestick-farming",
+        "friendly_name": "Aboriginal Firestick Farming",
+        "year": -8000,
+        "year_end": 1788,
+        "description": "Aboriginal Australians used controlled burning to manage landscapes, promote new growth, and drive game for hunting.",
+        "score": 1,
+        "shared": [
+          "farming"
+        ]
+      },
+      {
+        "name": "battle-yorktown",
+        "friendly_name": "Siege of Yorktown",
+        "year": 1781,
+        "description": "Washington's victory forced British surrender, effectively ending the Revolutionary War.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1803,
+    "title": "Spain Ships Vaccine to the Colonies",
+    "candidates": [
+      {
+        "name": "lewis-clark-expedition",
+        "friendly_name": "Lewis and Clark Expedition",
+        "year": 1804,
+        "year_end": 1806,
+        "description": "The expedition explored the American West from the Mississippi to the Pacific.",
+        "score": 1,
+        "shared": [
+          "expedition"
+        ]
+      },
+      {
+        "name": "steam-locomotive",
+        "friendly_name": "Steam Locomotive Invented",
+        "year": 1804,
+        "description": "Richard Trevithick built the first steam locomotive to run on rails, carrying iron and passengers in Wales.",
+        "score": 1,
+        "shared": [
+          "carrying"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "napoleonic-wars-begin",
+        "friendly_name": "Napoleonic Wars Begin",
+        "year": 1803,
+        "description": "Napoleon's France fought a series of coalition wars that reshaped the political map of Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "louisiana-purchase",
+        "friendly_name": "Louisiana Purchase",
+        "year": 1803,
+        "description": "The United States bought vast territories from France, doubling its size.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "abolition-slavery-denmark",
+        "friendly_name": "Danish Slave Trade Abolition",
+        "year": 1803,
+        "description": "Denmark became the first European country to enforce a ban on the transatlantic slave trade, a decade after enacting it.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1810,
+    "title": "The Cry of Dolores",
+    "candidates": [
+      {
+        "name": "grito-de-dolores",
+        "friendly_name": "Grito de Dolores",
+        "year": 1810,
+        "description": "A village priest named Miguel Hidalgo rang his church bell and called his parishioners to rise against Spanish rule in Mexico.",
+        "score": 9,
+        "shared": [
+          "dolores",
+          "hidalgo",
+          "rang",
+          "his",
+          "church",
+          "bell",
+          "called",
+          "rise",
+          "against"
+        ]
+      },
+      {
+        "name": "madison-first-inauguration",
+        "friendly_name": "James Madison Takes Office",
+        "year": 1809,
+        "description": "The principal author of the Constitution became the fourth president, wearing a suit of American-made wool at his ceremony.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "wristwatch",
+        "friendly_name": "Wristwatch",
+        "year": 1810,
+        "description": "Abraham-Louis Breguet created the first known wristwatch, made for the Queen of Naples.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-frederic-chopin",
+        "friendly_name": "Birth of Frederic Chopin",
+        "year": 1810,
+        "description": "The Polish composer and pianist whose poetic works defined the Romantic piano repertoire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "canning-food-preservation",
+        "friendly_name": "Food Canning Invented",
+        "year": 1810,
+        "description": "Nicolas Appert developed sealing food in jars, and Britain patented the tin can to preserve food longer.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-savings-bank",
+        "friendly_name": "First Savings Bank Opens",
+        "year": 1810,
+        "description": "Scotland's Reverend Henry Duncan founded an early savings bank to help ordinary workers store money safely.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 1817,
+    "title": "San Martín Crosses the Andes",
+    "candidates": [
+      {
+        "name": "san-martin-crosses-andes",
+        "friendly_name": "San Martin Crosses the Andes",
+        "year": 1817,
+        "description": "An army of Argentines and Chileans hauled artillery over high mountain passes to surprise the Spanish in Chile.",
+        "score": 12,
+        "shared": [
+          "san",
+          "crosses",
+          "andes",
+          "army",
+          "hauled",
+          "over",
+          "high",
+          "mountain",
+          "passes",
+          "surprise",
+          "spanish",
+          "chile"
+        ]
+      },
+      {
+        "name": "chile-independence",
+        "friendly_name": "Chile Independence",
+        "year": 1818,
+        "description": "Chile formally declared independence from Spain after the Battle of Maipú secured liberation from colonial rule.",
+        "score": 2,
+        "shared": [
+          "liberation",
+          "chile"
+        ]
+      },
+      {
+        "name": "bicycle-invented",
+        "friendly_name": "Bicycle Invented",
+        "year": 1817,
+        "description": "Karl von Drais invented the draisine, the first two-wheeled human-powered vehicle and precursor to the bicycle.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-henry-david-thoreau",
+        "friendly_name": "Birth of Thoreau",
+        "year": 1817,
+        "description": "The American writer of Walden whose essay Civil Disobedience inspired generations of activists.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "baltimore-gas-streetlights",
+        "friendly_name": "Baltimore Lit By Gas Lamps",
+        "year": 1817,
+        "description": "Baltimore laid coal-gas mains and became the first American city to light its streets with gas.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-cholera-pandemic",
+        "friendly_name": "First Cholera Pandemic",
+        "year": 1817,
+        "year_end": 1824,
+        "description": "Cholera spread out of the Ganges delta along trade and troop routes, beginning a century of global waves.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 1821,
+    "title": "Mexico Wins Independence",
+    "candidates": [
+      {
+        "name": "mexican-independence",
+        "friendly_name": "Mexican Independence",
+        "year": 1821,
+        "description": "Mexico gained independence from Spain after an eleven-year war, establishing the First Mexican Empire.",
+        "score": 3,
+        "shared": [
+          "mexico",
+          "independence",
+          "spain"
+        ]
+      },
+      {
+        "name": "greek-independence",
+        "friendly_name": "Greek War of Independence Begins",
+        "year": 1821,
+        "description": "Greeks revolted against Ottoman rule, seeking national independence.",
+        "score": 2,
+        "shared": [
+          "independence",
+          "rule"
+        ]
+      },
+      {
+        "name": "latin-american-independence",
+        "friendly_name": "Latin American Independence",
+        "year": 1821,
+        "description": "Mexico and other Spanish colonies gained independence in rapid succession.",
+        "score": 2,
+        "shared": [
+          "mexico",
+          "independence"
+        ]
+      },
+      {
+        "name": "death-napoleon",
+        "friendly_name": "Death of Napoleon",
+        "year": 1821,
+        "description": "Napoleon Bonaparte died in exile on Saint Helena, ending an era of European upheaval.",
+        "score": 1,
+        "shared": [
+          "ending"
+        ]
+      },
+      {
+        "name": "brazil-independence",
+        "friendly_name": "Brazil Independence",
+        "year": 1822,
+        "description": "Prince Pedro declared Brazil's independence from Portugal, becoming Emperor Pedro I of the new Brazilian Empire.",
+        "score": 1,
+        "shared": [
+          "independence"
+        ]
+      },
+      {
+        "name": "ampere-electromagnetism",
+        "friendly_name": "Ampere Develops Electromagnetism",
+        "year": 1820,
+        "description": "André-Marie Ampère formulated the mathematical theory of electromagnetism and the right-hand rule for current.",
+        "score": 1,
+        "shared": [
+          "rule"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 1824,
+    "title": "Battle of Ayacucho",
+    "candidates": [
+      {
+        "name": "battle-of-ayacucho",
+        "friendly_name": "Battle of Ayacucho",
+        "year": 1824,
+        "description": "South American independence forces decisively defeated Spanish royalists in Peru, effectively ending Spanish colonial rule on the continent.",
+        "score": 6,
+        "shared": [
+          "battle",
+          "ayacucho",
+          "defeated",
+          "spanish",
+          "south",
+          "american"
+        ]
+      },
+      {
+        "name": "sotho-moshoeshoe-reforms",
+        "friendly_name": "Moshoeshoe Reforms Sotho Army",
+        "year": 1824,
+        "description": "King Moshoeshoe I united the Sotho people at Thaba Bosiu, using diplomacy and defense to survive the Mfecane.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "kriegsspiel-prussian-army",
+        "friendly_name": "Prussia Adopts Kriegsspiel",
+        "year": 1824,
+        "description": "The Prussian army took up Kriegsspiel, a map-and-dice war game used to drill officers in tactical decisions.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "decembrist-revolt",
+        "friendly_name": "The Decembrist Revolt",
+        "year": 1825,
+        "description": "Liberal-minded army officers led troops onto a square in the capital to oppose a new tsar, and were crushed.",
+        "score": 1,
+        "shared": [
+          "army"
+        ]
+      },
+      {
+        "name": "sikh-empire-ranjit-singh",
+        "friendly_name": "Sikh Empire Under Ranjit Singh",
+        "year": 1799,
+        "year_end": 1839,
+        "description": "Ranjit Singh captured Lahore and founded the Sikh Empire, unifying Punjab into a powerful independent state in South Asia.",
+        "score": 1,
+        "shared": [
+          "south"
+        ]
+      },
+      {
+        "name": "tswana-kingdoms",
+        "friendly_name": "Tswana Kingdoms Consolidation",
+        "year": 1600,
+        "year_end": 1824,
+        "description": "Tswana-speaking chieftains consolidated kingdoms across present-day Botswana and South Africa.",
+        "score": 1,
+        "shared": [
+          "south"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 1868,
+    "title": "Cuba's Cry of Yara",
+    "candidates": [
+      {
+        "name": "grito-de-yara",
+        "friendly_name": "Grito de Yara",
+        "year": 1868,
+        "description": "Carlos Manuel de Cespedes freed his slaves and declared war on Spain, opening Cuba's first long war for independence.",
+        "score": 8,
+        "shared": [
+          "cuba",
+          "yara",
+          "freed",
+          "his",
+          "slaves",
+          "long",
+          "war",
+          "spain"
+        ]
+      },
+      {
+        "name": "british-storm-magdala",
+        "friendly_name": "British Storm Magdala",
+        "year": 1868,
+        "description": "A British-Indian army marched across the Ethiopian highlands to free captives held by the emperor, who took his own life.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "das-kapital-published",
+        "friendly_name": "Das Kapital Published",
+        "year": 1867,
+        "description": "Karl Marx published his critique of capitalism, providing the theoretical foundation for socialism.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "birth-wilbur-wright",
+        "friendly_name": "Birth of Wilbur Wright",
+        "year": 1867,
+        "description": "The American aviation pioneer who, with his brother Orville, invented and flew the first powered airplane.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "cutty-sark-launches",
+        "friendly_name": "Cutty Sark Launches",
+        "year": 1869,
+        "description": "The tea clipper Cutty Sark launched on the Clyde, one of the fastest sailing ships ever built just as steam was making clippers obsolete.",
+        "score": 1,
+        "shared": [
+          "launched"
+        ]
+      },
+      {
+        "name": "strauss-blue-danube-waltz",
+        "friendly_name": "Strauss's Blue Danube Waltz",
+        "year": 1867,
+        "description": "A Viennese waltz king unveiled a choral waltz that became the unofficial anthem of his city's music.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "grant-first-inauguration",
+        "friendly_name": "Ulysses S. Grant Inaugurated",
+        "year": 1869,
+        "description": "The victorious Union general became president, and his predecessor refused to attend the ceremony.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "tolstoy-war-and-peace-completed",
+        "friendly_name": "War and Peace Is Completed",
+        "year": 1869,
+        "description": "Tolstoy's vast novel of the struggle against Napoleon finished publication in book form, a landmark of world literature.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 40,
+    "year": 1898,
+    "title": "Spain Loses Cuba and Puerto Rico",
+    "candidates": [
+      {
+        "name": "treaty-paris-spain-cedes-colonies",
+        "friendly_name": "Spain Loses Cuba and Puerto Rico",
+        "year": 1898,
+        "description": "After a brief war with the United States, Spain ceded its last major American colonies by treaty.",
+        "score": 11,
+        "shared": [
+          "spain",
+          "loses",
+          "cuba",
+          "puerto",
+          "rico",
+          "united",
+          "states",
+          "last",
+          "colonies",
+          "treaty",
+          "paris"
+        ]
+      },
+      {
+        "name": "spanish-american-war",
+        "friendly_name": "Spanish-American War",
+        "year": 1898,
+        "description": "The US defeated Spain, gaining control of Cuba, Puerto Rico, and the Philippines.",
+        "score": 5,
+        "shared": [
+          "spain",
+          "cuba",
+          "puerto",
+          "rico",
+          "defeated"
+        ]
+      },
+      {
+        "name": "us-annexes-hawaii",
+        "friendly_name": "US Annexes Hawaii",
+        "year": 1898,
+        "description": "United States annexed the Republic of Hawaii as a territory following the overthrow of the monarchy.",
+        "score": 2,
+        "shared": [
+          "united",
+          "states"
+        ]
+      },
+      {
+        "name": "philippine-american-war",
+        "friendly_name": "Philippine-American War",
+        "year": 1899,
+        "year_end": 1902,
+        "description": "Filipino independence fighters battled American forces after the US acquired the Philippines from Spain, resulting in hundreds of thousands of Filipino deaths.",
+        "score": 1,
+        "shared": [
+          "spain"
+        ]
+      },
+      {
+        "name": "first-ascent-aconcagua",
+        "friendly_name": "First Ascent of Aconcagua",
+        "year": 1897,
+        "description": "Matthias Zurbriggen became the first person to reach the summit of Aconcagua, the highest peak in the Americas.",
+        "score": 1,
+        "shared": [
+          "americas"
+        ]
+      },
+      {
+        "name": "indentured-labor-diaspora",
+        "friendly_name": "Indian Indentured Diaspora",
+        "year": 1834,
+        "year_end": 1917,
+        "description": "Indian indentured laborers were shipped to colonies worldwide, settling the Caribbean, Fiji, and beyond.",
+        "score": 1,
+        "shared": [
+          "colonies"
+        ]
+      }
+    ]
+  }
+]
