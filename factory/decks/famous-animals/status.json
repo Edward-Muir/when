@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:34:25.402Z",
+  "updated_at": "2026-12-30T23:37:38.613Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-30T23:34:25.402Z"
     },
     "sergeant-stubby-western-front": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4c20183785bf85130b690203c0d07674104dbd783e7d1c1137ab3bba6b8a9b5c",
+      "updated_at": "2026-12-30T23:37:38.613Z"
     },
     "rin-tin-tin-screen-star": {
       "state": "pending",
