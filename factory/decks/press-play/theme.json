@@ -1,0 +1,26 @@
+{
+  "id": "press-play",
+  "name": "Press Play",
+  "scope": "Yes if it is a way of recording, selling or hearing music",
+  "boundary": "Press Play: the music business and its formats; instruments go to Strike a Chord, radio and TV to Tune In, pocket players such as the Walkman and iPod to In Your Pocket, which owns them.",
+  "neighbours": ["strike-a-chord", "tune-in", "in-your-pocket"],
+  "grid": {
+    "categories": ["invention", "media", "commerce"],
+    "eras": ["industrial", "worldWars", "coldWar"],
+    "regions": ["North America", "Global"]
+  },
+  "example_beats": [
+    "Edison's phonograph (1877)",
+    "Berliner's gramophone disc (1887)",
+    "Magnetic tape recorder, the Magnetophon (1935)",
+    "Columbia launches the LP (1948)",
+    "Motown founded (1959)",
+    "Philips compact cassette (1963)",
+    "Compact disc goes on sale (1982)",
+    "MP3 format standardised (1993)",
+    "Napster launches (1999)",
+    "Spotify launches (2008)"
+  ],
+  "appeal": 2,
+  "status": "queued"
+}

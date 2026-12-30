@@ -1,0 +1,150 @@
+{
+  "deck": "press-play",
+  "name": "Press Play",
+  "stage": "pr-open",
+  "created_at": "2026-12-08T23:14:21.248Z",
+  "updated_at": "2026-12-13T09:19:40.235Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-08T23:14:21.248Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-09T01:10:26.156Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-09T04:07:24.318Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-09T06:07:07.251Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-13T09:19:40.235Z"
+    }
+  ],
+  "slugs": {
+    "guido-staff-notation": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c04e381bafe1f0b72751efc79779e4a1bb2afb5827fbcd2ed2fe4a82668fc36c",
+      "updated_at": "2026-12-09T02:07:09.218Z"
+    },
+    "comb-music-box-invented": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d489002e99bae5d3e21881f3eaf89ed621f57dd34a1ea69ebcecf4d47607663d",
+      "updated_at": "2026-12-09T02:07:09.251Z"
+    },
+    "royal-albert-hall-opens": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "374dd6a2ad04073d7877387a2b9c72054d98b3aef57b72f400acea225fd38ec8",
+      "updated_at": "2026-12-09T02:07:09.282Z"
+    },
+    "berliner-gramophone-patent": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "817aaca83be59df0781c0cee04ae3f611fae3a62d3010d49b83d84e9ab9a557a",
+      "updated_at": "2026-12-09T02:07:09.313Z"
+    },
+    "caruso-milan-hotel-recording": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "26bf8be803d3c47526dce2242e8f5ca9c993e2685a819e6b61f094dfee5b041b",
+      "updated_at": "2026-12-09T02:07:09.343Z"
+    },
+    "crazy-blues-record-hit": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5b9f0a86a68d7c4dc1a64c9f42bfa847fbe5ddfcaebfbd0cf072aa881c354b90",
+      "updated_at": "2026-12-09T02:07:09.373Z"
+    },
+    "electrical-recording-adopted": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "846e93344efdad71a8e2334f7f6ac2b538abe596a4980d4db4587a7b84d106df",
+      "updated_at": "2026-12-09T02:07:09.403Z"
+    },
+    "abbey-road-studios-open": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1fb611ecb3d8e7a7ad43c41b30fd4830386c0babf6f8d3e8d3e7c5c8fa2b237c",
+      "updated_at": "2026-12-09T02:07:09.433Z"
+    },
+    "magnetophon-tape-recorder": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0b46b6edcf9b36c01c3b0913409aedf8920c6bd0c7f321b4a274d5e8ed26ba5d",
+      "updated_at": "2026-12-09T02:07:09.464Z"
+    },
+    "columbia-lp-record-launch": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "37a2d34e05607c1ca94cd8c01aedc8f101aa2d3e94e85d01d459a9c51ff24085",
+      "updated_at": "2026-12-09T02:07:09.494Z"
+    },
+    "rca-45-rpm-single": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "62f568d6764f6e70576e2de79f1ede8a09c4b1c8afce508592c855086f52a1b6",
+      "updated_at": "2026-12-09T04:07:24.133Z"
+    },
+    "first-uk-singles-chart": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "05137f01ce8b980212bb4ed23964d54ab50d506fe285a991b19839f71e33eff0",
+      "updated_at": "2026-12-09T04:07:24.165Z"
+    },
+    "stereo-records-go-on-sale": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8f26dd11eb9f98ebac4541399aa2f940803a70f39c356829dff8c8ce059a186e",
+      "updated_at": "2026-12-09T04:07:24.196Z"
+    },
+    "motown-records-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a701727446bd0931d3e80e2e00aeb84553274feb4c4f087745a456541fa55910",
+      "updated_at": "2026-12-09T04:07:24.227Z"
+    },
+    "kool-herc-bronx-party": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5263dd02ba28cad7f751b14bcac24bffd58f54cc1800d4143c4981c3e1ddf051",
+      "updated_at": "2026-12-09T04:07:24.257Z"
+    },
+    "now-thats-what-i-call-music": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "346b6bbad11c8847bc754633cc9ca30cd742e901d236b79dba1b95efc381e216",
+      "updated_at": "2026-12-09T04:07:24.288Z"
+    },
+    "itunes-store-opens": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1f08d5405d06d68abe57fb5c228a6ef7f702efc955a3d4abd7e11c4d11b06805",
+      "updated_at": "2026-12-09T04:07:24.318Z"
+    }
+  }
+}
