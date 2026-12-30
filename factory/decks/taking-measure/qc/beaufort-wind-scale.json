@@ -1,0 +1,15 @@
+{
+  "slug": "beaufort-wind-scale",
+  "description": "A man in a dark navy naval-style coat with a gold epaulette and a dark tricorn-style hat stands on a wooden ship deck, holding a closed leather-bound book under one arm and gazing upward. Behind him, full canvas sails strain on a mast, and rough grey sea with white spray breaks against the hull under a stormy sky. The painting fills the frame edge to edge in an oil-painting style, with no visible text, signature or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

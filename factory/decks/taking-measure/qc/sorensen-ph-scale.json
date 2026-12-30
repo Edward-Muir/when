@@ -1,0 +1,15 @@
+{
+  "slug": "sorensen-ph-scale",
+  "description": "A man in a dark suit with a white collar, seen from behind and partly from the side, holds a dropper above a row of six test tubes on a wooden rack. The tubes shade from red through orange and yellow to blue and purple. Behind him are amber bottles, Erlenmeyer flasks, a burette on a clamp stand, a large copper vessel, and a glass-fronted cabinet, with a window letting in light. A bowl of barley and hop cones sits on the bench, with bundles of dried plant material hanging from the upper left. The painting is warm and painterly, fills the frame edge to edge, and shows no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,188 @@
+{
+  "checked": [
+    {
+      "slug": "ur-nammu-standard-weights",
+      "verdict": "ok",
+      "field": null,
+      "found": "The prologue has Ur-Nammu fashioning the bronze sila (capacity) measure and standardising the mina weight and the silver shekel. The code is dated about 2100 to 2050 BC (reign 2112 to 2095 BC); -2100 is the start. Some historians ascribe the laws to his son Shulgi.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+    },
+    {
+      "slug": "assyrian-bronze-lion-weights",
+      "verdict": "unsupported",
+      "field": "year",
+      "found": "Name and description are supported. The year is not pinned down: the Nimrud set is dated c. 800 to 700 BC (8th century) and names several kings, including Shalmaneser V (727 to 722 BC), Sargon II and Sennacherib. A British Museum record and an older scholarly note also name Tiglath-pileser III (about 745 to 727 BC), and the museum record lists Shalmaneser III with a query. So -726 is one reign within the span, not the start of it.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Assyrian_lion_weights"
+    },
+    {
+      "slug": "hipparchus-star-magnitudes",
+      "verdict": "ok",
+      "field": null,
+      "found": "Hipparchus is credited with the six brightness classes; 129 BC is the usual approximate date, inferred from his star observations.",
+      "suggestion": null,
+      "source": "https://arxiv.org/pdf/2410.19228"
+    },
+    {
+      "slug": "wang-mang-bronze-measure",
+      "verdict": "ok",
+      "field": null,
+      "found": "The bronze jialiang was made in AD 9, the first year of Wang Mang's Xin dynasty; it is inscribed and combines five volume measures (yue, ge, sheng, dou, hu).",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Jialiang"
+    },
+    {
+      "slug": "charlemagne-new-pound",
+      "verdict": "ok",
+      "field": null,
+      "found": "Charlemagne's reform of about 793 to 794 brought in a heavier pound of silver from which 240 pennies were struck or reckoned; 793 is the start.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Carolingian_pound"
+    },
+    {
+      "slug": "king-edgar-one-measure",
+      "verdict": "ok",
+      "field": null,
+      "found": "Edgar's code (959 x 963) orders one coinage and one measure and weight as used at Winchester; the mention of London is treated as a later addition. 959 is the start of the range.",
+      "suggestion": null,
+      "source": "https://constitution.org/1-History/sech/sech_011.htm"
+    },
+    {
+      "slug": "inch-three-barleycorns",
+      "verdict": "unsupported",
+      "field": "year",
+      "found": "The wording (three grains of barley, dry and round, make an inch) is supported, but 1324 is only a popular attribution to Edward II. The Composition of Yards and Perches that carries the rule is a statute of uncertain date, estimated at 1266 to 1303 or given as about 1300 (once listed, apparently in error, under 1305). The three-barleycorn idea is also older, appearing in 10th-century Welsh law.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Barleycorn_(unit)"
+    },
+    {
+      "slug": "england-statute-mile",
+      "verdict": "fix",
+      "field": "description",
+      "found": "1593 and eight furlongs are confirmed (Act of Parliament in the reign of Elizabeth I). The claims are accurate, but naming Elizabeth I in the description dates the card to her reign (1558 to 1603), much as 'Elizabethan' would.",
+      "suggestion": "An Act of Parliament laid down that this English unit of distance should contain eight furlongs.",
+      "source": "https://en.wikipedia.org/wiki/Mile"
+    },
+    {
+      "slug": "watt-defines-horsepower",
+      "verdict": "ok",
+      "field": null,
+      "found": "Watt measured a horse's work per minute by experiment in 1782 and standardised 33,000 foot-pounds the following year, to rate his steam engines.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.com/wiki/Ihp"
+    },
+    {
+      "slug": "beaufort-wind-scale",
+      "verdict": "ok",
+      "field": null,
+      "found": "Devised in 1805 by Francis Beaufort of the British navy, graded by the wind's effect on a full-rigged man-of-war (one source gives 1806 for the logbook entry).",
+      "suggestion": null,
+      "source": "https://www.britannica.com/science/Beaufort-scale"
+    },
+    {
+      "slug": "mohs-hardness-scale",
+      "verdict": "ok",
+      "field": null,
+      "found": "Britannica: devised in 1812 by the German mineralogist Friedrich Mohs, ten minerals from talc to diamond ranked by scratching. Some sources give 1822, a later publication stage.",
+      "suggestion": null,
+      "source": "https://www.britannica.com/science/Mohs-hardness"
+    },
+    {
+      "slug": "clement-defines-calorie",
+      "verdict": "ok",
+      "field": null,
+      "found": "Clément defined the kilogram calorie in his course on heat engines and industrial chemistry; the lectures are given as 1819 to 1824 and the definition was printed in 1824 or 1825. 1819 is the start. One cited study dates the lectures 1823 to 1828.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Nicolas_Cl%C3%A9ment"
+    },
+    {
+      "slug": "british-imperial-gallon",
+      "verdict": "ok",
+      "field": null,
+      "found": "The Weights and Measures Act of 1824 replaced the wine, ale and corn gallons with one imperial gallon defined by 10 lb of water (in force 1826).",
+      "suggestion": null,
+      "source": "https://www.britannica.com/topic/Weights-and-Measures-Act"
+    },
+    {
+      "slug": "quetelet-body-mass-formula",
+      "verdict": "ok",
+      "field": null,
+      "found": "The Quetelet Index (weight over height squared) is described as 1832, from the Belgian statistician's work on the average man; it was later named body mass index. Some sources point to his 1835 book.",
+      "suggestion": null,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/17890752/"
+    },
+    {
+      "slug": "kelvin-absolute-scale",
+      "verdict": "ok",
+      "field": null,
+      "found": "William Thomson's October 1848 paper proposed an absolute thermometric scale independent of the properties of any particular substance.",
+      "suggestion": null,
+      "source": "https://web.lemoyne.edu/GIUNTA/KELVIN.html"
+    },
+    {
+      "slug": "metre-convention-signed",
+      "verdict": "ok",
+      "field": null,
+      "found": "Signed in Paris on 20 May 1875 by seventeen nations, founding the permanent International Bureau of Weights and Measures and setting out how it is financed.",
+      "suggestion": null,
+      "source": "https://www.bipm.org/en/metre-convention"
+    },
+    {
+      "slug": "volt-and-ohm-made-official",
+      "verdict": "ok",
+      "field": null,
+      "found": "The 1881 International Electrical Congress in Paris defined the ohm and volt and resolved on the ampere, coulomb and farad.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/International_Electrical_Congress"
+    },
+    {
+      "slug": "sorensen-ph-scale",
+      "verdict": "ok",
+      "field": null,
+      "found": "S. P. L. Sørensen introduced pH in 1909 at the Carlsberg Laboratory in Copenhagen.",
+      "suggestion": null,
+      "source": "https://sciencehistory.org/education/scientific-biographies/soren-sorensen/"
+    },
+    {
+      "slug": "decibel-unit-named",
+      "verdict": "ok",
+      "field": null,
+      "found": "In 1928 the Bell System renamed its transmission unit the decibel, a tenth of the bel named for Alexander Graham Bell (formal article January 1929).",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Decibel"
+    },
+    {
+      "slug": "si-units-named",
+      "verdict": "ok",
+      "field": null,
+      "found": "The 11th General Conference on Weights and Measures, Paris 1960, adopted the name International System of Units (Resolution 12).",
+      "suggestion": null,
+      "source": "https://www.britannica.com/science/International-System-of-Units"
+    },
+    {
+      "slug": "fujita-tornado-scale",
+      "verdict": "ok",
+      "field": null,
+      "found": "Japanese-born Fujita of the University of Chicago proposed the damage-linked F0 to F5 scale in 1971.",
+      "suggestion": null,
+      "source": "https://news.uchicago.edu/explainer/fujita-scale-explained"
+    },
+    {
+      "slug": "metre-defined-by-light",
+      "verdict": "ok",
+      "field": null,
+      "found": "The 17th CGPM in 1983 defined the metre as the distance light travels in vacuum in 1/299,792,458 of a second.",
+      "suggestion": null,
+      "source": "https://www.bipm.org/committees/cg/cgpm/17-1983/resolution-1"
+    },
+    {
+      "slug": "kilogram-redefined-by-constant",
+      "verdict": "ok",
+      "field": null,
+      "found": "The Planck constant replaced the platinum-iridium prototype held at Sèvres; voted November 2018, in effect 20 May 2019.",
+      "suggestion": null,
+      "source": "https://cern-courier.web.cern.ch/?p=83588"
+    }
+  ]
+}

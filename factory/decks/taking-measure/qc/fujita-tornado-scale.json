@@ -1,0 +1,15 @@
+{
+  "slug": "fujita-tornado-scale",
+  "description": "A dark, dramatic painting of a large tornado funnel descending from a bruised storm sky over flat open land. In the foreground a concrete foundation slab lies surrounded by splintered wood and debris. To the right a half-wrecked white house with a torn roof stands beside a sedan and a lone figure on a dirt road; bare, snapped trees frame the left and right edges. No visible text, frame or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

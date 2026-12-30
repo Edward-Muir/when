@@ -1,0 +1,383 @@
+{
+  "theme": "taking-measure",
+  "beats": [
+    {
+      "year": -3000,
+      "title": "Egypt Measures in Royal Cubits",
+      "description": "Officials along the Nile began reckoning with a forearm-based unit, divided into palms and fingers.",
+      "fame": 3,
+      "why_in": "a unit of length",
+      "source": "https://www.wikipedia.com/wiki/Ancient_Egyptian_units",
+      "note": "Approximate: earliest evidence is Early Dynastic (Nile height under King Djer, recorded later on the Palermo Stone)"
+    },
+    {
+      "year": -2650,
+      "title": "The Nippur Cubit Rod Is Made",
+      "description": "A copper-alloy bar from a Sumerian holy city marked out a cubit, and survives as a very early measuring standard.",
+      "fame": 1,
+      "why_in": "a standard of length",
+      "source": "https://en.wikipedia.org/wiki/Measuring_rod",
+      "note": "Commonly cited approximate date"
+    },
+    {
+      "year": -2100,
+      "title": "Ur-Nammu Fixes the Mina Weight",
+      "description": "A Sumerian king declared that he had made a bronze grain measure and set standard weights for silver.",
+      "fame": 1,
+      "why_in": "standard weights and measures",
+      "source": "https://www.wikiwand.com/en/Code_of_Ur-Nammu",
+      "note": "Approximate: the law code is dated about 2100 to 2050 BCE; start used"
+    },
+    {
+      "year": -726,
+      "title": "Assyria's Bronze Lion Weights",
+      "description": "Crouching animals cast in metal and inscribed with a king's name served as official standards of heaviness.",
+      "fame": 2,
+      "why_in": "standard weights",
+      "source": "https://www.britishmuseum.org/collection/object/W_1848-1104-75",
+      "note": "Start of Shalmaneser V's reign, 726 to 722 BCE; the wider set spans several reigns"
+    },
+    {
+      "year": -221,
+      "title": "China's First Emperor Unifies Units",
+      "description": "Having conquered his rivals, Qin Shi Huang ordered one system of lengths, weights and volumes across his realm.",
+      "fame": 2,
+      "why_in": "standard weights and measures",
+      "source": "https://www.asianart.com/exhibitions/shandong/9.html",
+      "note": null
+    },
+    {
+      "year": -129,
+      "title": "Hipparchus Ranks Star Brightness",
+      "description": "A Greek astronomer is credited with sorting the visible stars into six classes, from the most brilliant to the faintest.",
+      "fame": 2,
+      "why_in": "the stellar magnitude scale",
+      "source": "https://arxiv.org/pdf/2410.19228",
+      "note": "Approximate: inferred date of his star observations"
+    },
+    {
+      "year": 9,
+      "title": "Wang Mang's Bronze Standard Measure",
+      "description": "A Chinese usurper had a single inscribed vessel cast that combined five official units of volume as a lasting reference.",
+      "fame": 1,
+      "why_in": "a standard measure",
+      "source": "https://en.wikipedia.org/wiki/Jialiang",
+      "note": null
+    },
+    {
+      "year": 793,
+      "title": "Charlemagne Introduces a New Pound",
+      "description": "The Frankish ruler set a heavier unit for weighing silver, from which two hundred and forty pennies were reckoned.",
+      "fame": 2,
+      "why_in": "a unit of weight",
+      "source": "https://en.wikipedia.org/wiki/Carolingian_pound",
+      "note": "Sources give 793/794"
+    },
+    {
+      "year": 959,
+      "title": "King Edgar Orders One Measure",
+      "description": "An English law demanded a single system of weights and measures across the kingdom, as observed at Winchester.",
+      "fame": 1,
+      "why_in": "standard weights and measures",
+      "source": "https://constitution.org/1-History/sech/sech_011.htm",
+      "note": "Law code dated 959 to 963; start used"
+    },
+    {
+      "year": 1215,
+      "title": "Magna Carta Orders Uniform Measures",
+      "description": "Rebel barons made a king promise one standard measure for wine, ale and corn throughout his realm.",
+      "fame": 3,
+      "why_in": "a charter clause setting standard measures",
+      "source": "https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_35",
+      "note": null
+    },
+    {
+      "year": 1324,
+      "title": "The Inch Becomes Three Barleycorns",
+      "description": "English royal rules defined a small unit of length as three dry, round grains laid end to end.",
+      "fame": 2,
+      "why_in": "definition of the inch",
+      "source": "https://digital.library.cornell.edu/catalog/ss:39357743",
+      "note": "Traditional date; the statute itself is of uncertain date"
+    },
+    {
+      "year": 1496,
+      "title": "Henry VII Redefines the Bushel",
+      "description": "A king's act reset England's measures of volume, tied to official bronze vessels that towns could check theirs against.",
+      "fame": 1,
+      "why_in": "standard measures of capacity",
+      "source": "https://en.wikipedia.org/wiki/Winchester_measure",
+      "note": "Surviving standards are dated 1495 to 1497; the act is 1496"
+    },
+    {
+      "year": 1593,
+      "title": "England Fixes the Statute Mile",
+      "description": "An act of Parliament laid down that this unit of distance should contain eight furlongs.",
+      "fame": 2,
+      "why_in": "definition of the mile",
+      "source": "https://en.Wikipedia.com/wiki/Mile",
+      "note": "Some sources give 1592 because of old-style dating"
+    },
+    {
+      "year": 1620,
+      "title": "Gunter Devises the Surveying Chain",
+      "description": "An English mathematician created a hundred-link length that made reckoning acres of land far simpler.",
+      "fame": 1,
+      "why_in": "the chain, a unit of length",
+      "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain",
+      "note": null
+    },
+    {
+      "year": 1668,
+      "title": "Wilkins Pitches a Universal Measure",
+      "description": "An English clergyman-scholar suggested a decimal system of units based on nature, starting from a swinging pendulum.",
+      "fame": 1,
+      "why_in": "a proposed system of units",
+      "source": "https://historyofinformation.com/detail.php?id=1553",
+      "note": null
+    },
+    {
+      "year": 1701,
+      "title": "Rømer Devises a Temperature Scale",
+      "description": "A Danish astronomer marked a thermometer so that water froze at seven and a half degrees and boiled at sixty.",
+      "fame": 1,
+      "why_in": "a temperature scale",
+      "source": "https://en.wikipedia.org/wiki/R%C3%B8mer_scale",
+      "note": null
+    },
+    {
+      "year": 1724,
+      "title": "Fahrenheit Proposes His Scale",
+      "description": "An instrument maker set out a way of grading heat in which melting ice sits at thirty-two degrees.",
+      "fame": 3,
+      "why_in": "a temperature scale",
+      "source": "https://www.wikipedia.com/wiki/Daniel_Fahrenheit",
+      "note": null
+    },
+    {
+      "year": 1742,
+      "title": "Celsius Presents His Scale",
+      "description": "A Swedish astronomer split the span between water's freezing and boiling into a hundred degrees, with boiling at zero.",
+      "fame": 3,
+      "why_in": "a temperature scale",
+      "source": "https://www.uu.se/en/about-uu/history/celsius",
+      "note": null
+    },
+    {
+      "year": 1782,
+      "title": "James Watt Measures Horsepower",
+      "description": "To show what his engines could do, a Scottish engineer worked out how much work a draught animal manages each minute.",
+      "fame": 3,
+      "why_in": "a unit of power",
+      "source": "https://en.wikipedia.com/wiki/Ihp",
+      "note": "Experiments in 1782; the figure was rounded to 33,000 foot-pounds the next year"
+    },
+    {
+      "year": 1795,
+      "title": "France Adopts the Metric System",
+      "description": "A new law swept aside a jumble of local units in favour of decimal ones, including the metre and the gram.",
+      "fame": 3,
+      "why_in": "a system of units",
+      "source": "https://en.wikipedia.org/wiki/French_units_of_measurement",
+      "note": null
+    },
+    {
+      "year": 1805,
+      "title": "Beaufort Devises His Wind Scale",
+      "description": "A naval officer graded the strength of the breeze by its effect on the sails of a warship.",
+      "fame": 3,
+      "why_in": "a scale of wind force",
+      "source": "https://www.britannica.com/science/Beaufort-scale",
+      "note": null
+    },
+    {
+      "year": 1812,
+      "title": "Mohs Ranks the Hardness of Minerals",
+      "description": "A German mineralogist chose ten minerals, from talc to diamond, and ordered them by which could scratch which.",
+      "fame": 2,
+      "why_in": "a hardness scale",
+      "source": "https://www.britannica.com/science/Mohs-hardness",
+      "note": null
+    },
+    {
+      "year": 1819,
+      "title": "Clément Defines the Calorie",
+      "description": "A French chemist teaching about engines named a unit for the heat needed to warm a quantity of water by one degree.",
+      "fame": 3,
+      "why_in": "a unit of heat energy",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2238749",
+      "note": "Lectures ran 1819 to 1824, first printed 1824 or 1825; the year it began is used"
+    },
+    {
+      "year": 1824,
+      "title": "Britain Creates the Imperial Gallon",
+      "description": "Parliament replaced rival wine, ale and corn measures with one gallon defined by the weight of water it held.",
+      "fame": 2,
+      "why_in": "standardised imperial units",
+      "source": "https://www.britannica.com/topic/Weights-and-Measures-Act",
+      "note": "Act passed 1824; in force 1826"
+    },
+    {
+      "year": 1832,
+      "title": "The Formula Behind BMI Is Devised",
+      "description": "A Belgian statistician studying the average person related body weight to height squared, creating a lasting index.",
+      "fame": 3,
+      "why_in": "the body mass index scale",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/17890752/",
+      "note": "Named body mass index much later; fuller treatise followed in 1835"
+    },
+    {
+      "year": 1841,
+      "title": "Whitworth's Standard Screw Thread",
+      "description": "An English engineer proposed a fixed angle and pitch for each size, so that nuts and bolts from rival works would fit.",
+      "fame": 1,
+      "why_in": "an engineering measurement standard",
+      "source": "https://en.wikipedia.org/wiki/British_Standard_Whitworth",
+      "note": null
+    },
+    {
+      "year": 1848,
+      "title": "Kelvin Proposes an Absolute Scale",
+      "description": "William Thomson argued for a way of grading temperature that would not depend on the behaviour of any one substance.",
+      "fame": 3,
+      "why_in": "a temperature scale",
+      "source": "https://web.lemoyne.edu/GIUNTA/KELVIN.html",
+      "note": null
+    },
+    {
+      "year": 1875,
+      "title": "Seventeen Nations Sign Metre Treaty",
+      "description": "Delegates meeting in Paris agreed to set up a permanent international bureau to look after weights and measures.",
+      "fame": 2,
+      "why_in": "an international agreement on units",
+      "source": "https://www.bipm.org/en/metre-convention",
+      "note": null
+    },
+    {
+      "year": 1881,
+      "title": "The Volt and Ohm Are Made Official",
+      "description": "An international congress of electricians in Paris agreed on common units for electrical pressure and resistance.",
+      "fame": 3,
+      "why_in": "electrical units",
+      "source": "https://en.wikipedia.org/wiki/International_Electrical_Congress",
+      "note": null
+    },
+    {
+      "year": 1905,
+      "title": "Binet's First Intelligence Scale",
+      "description": "Two French researchers published a graded set of tasks to find schoolchildren who needed extra help.",
+      "fame": 3,
+      "why_in": "a scale for measuring intelligence",
+      "source": "https://psychclassics.yorku.ca/Binet/intro.htm",
+      "note": null
+    },
+    {
+      "year": 1909,
+      "title": "Sørensen Introduces the pH Scale",
+      "description": "A chemist at a Danish brewery laboratory found a simple number for saying how acidic a liquid is.",
+      "fame": 3,
+      "why_in": "a scale of acidity",
+      "source": "https://sciencehistory.org/education/scientific-biographies/soren-sorensen/",
+      "note": null
+    },
+    {
+      "year": 1912,
+      "title": "Scoville Rates the Heat of Chillies",
+      "description": "An American pharmacist diluted pepper extracts in sugar water until tasters could no longer feel the burn.",
+      "fame": 2,
+      "why_in": "a scale of pungency",
+      "source": "https://alimentarium.org/en/story/scoville-scale",
+      "note": null
+    },
+    {
+      "year": 1922,
+      "title": "Germany Standardises A4 Paper",
+      "description": "A national standards body published a family of sheet sizes in which each is half of the one above it.",
+      "fame": 3,
+      "why_in": "a standard of paper size",
+      "source": "https://din.de/en/din-and-our-partners/press/press-releases/happy-birthday-a4--880198",
+      "note": null
+    },
+    {
+      "year": 1928,
+      "title": "Bell Engineers Name the Decibel",
+      "description": "A telephone company renamed its unit for signal loss in honour of the inventor whose name the firm carried.",
+      "fame": 3,
+      "why_in": "a unit of relative level, used for sound",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "note": "Name adopted 1928; formal article printed January 1929"
+    },
+    {
+      "year": 1935,
+      "title": "Richter Publishes His Quake Scale",
+      "description": "A Californian seismologist set out a logarithmic number for comparing the size of earthquakes from instrument traces.",
+      "fame": 3,
+      "why_in": "an earthquake magnitude scale",
+      "source": "https://authors.library.caltech.edu/47921",
+      "note": null
+    },
+    {
+      "year": 1953,
+      "title": "The Apgar Score for Newborns",
+      "description": "An American anaesthetist published a quick ten-point check of a baby's condition just after birth.",
+      "fame": 2,
+      "why_in": "a medical scoring scale",
+      "source": "https://embryo.asu.edu/pages/apgar-score-1953-1958",
+      "note": "Presented at a meeting in 1952, published 1953"
+    },
+    {
+      "year": 1960,
+      "title": "The SI System of Units Is Named",
+      "description": "A general conference in Paris gave the modern international version of the metric system its official title.",
+      "fame": 2,
+      "why_in": "a system of units",
+      "source": "https://www.britannica.com/science/International-System-of-Units",
+      "note": null
+    },
+    {
+      "year": 1963,
+      "title": "Pantone Launches Colour Matching",
+      "description": "An American firm issued numbered swatches so that designers and printers could agree on exactly the same shade.",
+      "fame": 2,
+      "why_in": "a colour standard",
+      "source": "https://www.printmag.com/color-design/visual-culture-color-matching-systems/",
+      "note": null
+    },
+    {
+      "year": 1971,
+      "title": "Fujita Devises a Tornado Scale",
+      "description": "A Chicago researcher proposed rating twisters largely by the damage they leave behind, in steps starting at zero.",
+      "fame": 2,
+      "why_in": "a tornado intensity scale",
+      "source": "https://news.uchicago.edu/explainer/fujita-scale-explained",
+      "note": null
+    },
+    {
+      "year": 1983,
+      "title": "The Metre Is Tied to Light Speed",
+      "description": "Metrologists redefined the basic unit of length as the distance light travels in a tiny fraction of a second.",
+      "fame": 2,
+      "why_in": "redefinition of a unit",
+      "source": "https://www.bipm.org/committees/cg/cgpm/17-1983/resolution-1",
+      "note": null
+    },
+    {
+      "year": 1999,
+      "title": "The Torino Asteroid Scale Arrives",
+      "description": "Astronomers meeting in Italy approved a colour-coded rating from zero to ten for the danger posed by space rocks.",
+      "fame": 1,
+      "why_in": "an impact hazard scale",
+      "source": "https://cneos.jpl.nasa.gov/torino_scale1.html",
+      "note": null
+    },
+    {
+      "year": 2019,
+      "title": "The Kilogram Cuts Loose From Metal",
+      "description": "A fixed constant of physics took over from a small platinum alloy cylinder kept in a vault near Paris.",
+      "fame": 2,
+      "why_in": "redefinition of a unit",
+      "source": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants",
+      "note": "Voted November 2018; took effect May 2019, the year used"
+    }
+  ]
+}
