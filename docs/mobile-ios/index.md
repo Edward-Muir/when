@@ -113,8 +113,8 @@ schedule is computed on-device. No APNs keys, entitlements, subscription store o
   theme is worth less than being free to schedule one for tomorrow.
 - **iOS shows the permission dialog exactly once, ever, and a denial is permanent**
   (Settings-app only). Hence: never prompted at launch — resync only schedules if already
-  granted; a priming card (`DailyReminderPrompt`, in the daily's share step,
-  `ShareStepPopup.tsx`) fires the real dialog, with "Not now"
+  granted; a priming card (`DailyReminderPrompt`, on the daily's game-over
+  screen, `GameOverShare.tsx`) fires the real dialog, with "Not now"
   costing nothing and re-offering after 7 days, max 3 times; intent defaults to **on**
   (`when-daily-reminder` != `'0'`), and the burger-menu row is both the opt-out and the
   recovery path after a denial.
@@ -140,6 +140,8 @@ The prompts, tuned so one object reads at 60 px, are in
 - **Master:** `assets/icon/icon-master.jpg`, the untouched Gemini output. Everything else is
   derived by `node scripts/generate-icons.js`: the favicons, `logo180/192/512.png`, the iOS
   `AppIcon.appiconset/logo1024.png`, and `Splash.imageset`.
+  The link-preview image is separate: run `python3 scripts/generate-og-image.py`, then bump the
+  `?v=` on `og:image` and `twitter:image` in `public/index.html`.
 - **The icon is a centred 880px crop of the 1024px master** (`CROP` in the script). A card
   image can breathe; a fingernail-sized icon needs its object bigger. Tighter than 880 pushes
   the hourglass caps into the iOS corner mask. Check any new master at 60, 40 and 29 px.
