@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:09:51.071Z",
+  "updated_at": "2026-12-30T23:12:34.995Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-30T23:09:51.071Z"
     },
     "ganda-rhinoceros-arrives-lisbon": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f36f7984c470b594fdf2774a73404d571d66107ce6ec9edfa52ac930a0a1d3da",
+      "updated_at": "2026-12-30T23:12:34.995Z"
     },
     "montgolfier-barnyard-animals-balloon": {
       "state": "pending",
