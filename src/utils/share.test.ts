@@ -1,9 +1,11 @@
 import {
   formatShareDate,
+  generateArchiveDayShareText,
   generateChallengeInviteText,
   generateDailyShareText,
   generateShareText,
   shareApp,
+  shareArchiveDay,
   shareContent,
   shareDailyResult,
   shareResults,
@@ -194,6 +196,46 @@ describe('generateChallengeInviteText', () => {
   });
 });
 
+describe('generateArchiveDayShareText', () => {
+  const pirates = {
+    date: '2026-12-28',
+    themeName: 'Pirates & Privateers',
+    correctCount: 13,
+    deckOrder: 'new' as const,
+  };
+
+  it('challenges with the score, the theme and a link to that day', () => {
+    expect(generateArchiveDayShareText(pirates)).toBe(
+      'When? #184 · Can you make a longer timeline?\nPirates & Privateers · Timeline of 14\nSame cards, new order.\n\nhttps://play-when.com/archive/184'
+    );
+  });
+
+  it('promises the same order on a day that deals its own deck', () => {
+    expect(generateArchiveDayShareText({ ...pirates, deckOrder: 'same' })).toContain(
+      'Same cards, same order.'
+    );
+  });
+
+  it('does not ask for a longer timeline than a perfect clear', () => {
+    const text = generateArchiveDayShareText({ ...pirates, correctCount: 33, perfect: true });
+    expect(text).toContain('Can you match it?');
+    expect(text).toContain('Timeline of 34 · Perfect clear');
+    expect(text).not.toContain('longer');
+  });
+
+  it('only describes a day with no score', () => {
+    expect(generateArchiveDayShareText({ ...pirates, correctCount: undefined })).toBe(
+      'When? #184 · Make the longest timeline.\nPirates & Privateers\n\nhttps://play-when.com/archive/184'
+    );
+  });
+
+  it('still challenges with a score of nothing', () => {
+    expect(generateArchiveDayShareText({ ...pirates, correctCount: 0 })).toContain(
+      'Timeline of 1\n'
+    );
+  });
+});
+
 describe('the line every share carries', () => {
   const CTA = 'Can you make a longer timeline?';
   const DESCRIPTOR = 'Make the longest timeline.';
@@ -250,6 +292,13 @@ describe('the line every share carries', () => {
         })
       ),
       generateChallengeInviteText('play-when.com/challenge/x'),
+      generateArchiveDayShareText({
+        date: '2026-12-28',
+        themeName: 'Nature',
+        correctCount: 4,
+        perfect: true,
+        deckOrder: 'new',
+      }),
     ];
 
     for (const text of strings) {
@@ -293,6 +342,17 @@ describe('what reaches the share sheet', () => {
       'a challenge game',
       () => shareResults(challenge),
       'https://play-when.com/challenge/able-baker-cane',
+    ],
+    [
+      'an Archive day',
+      () =>
+        shareArchiveDay({
+          date: '2026-12-28',
+          themeName: 'Nature',
+          correctCount: 4,
+          deckOrder: 'same',
+        }),
+      'https://play-when.com/archive/184',
     ],
     ['the app', () => shareApp(), 'https://play-when.com'],
     [

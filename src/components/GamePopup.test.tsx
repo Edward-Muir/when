@@ -4,10 +4,16 @@ import userEvent from '@testing-library/user-event';
 import GamePopup from './GamePopup';
 import { HistoricalEvent, WhenGameState } from '../types';
 import { loadEventDetail, peekEventDetail } from '../utils/eventDetail';
+import { shareResults } from '../utils/share';
 
 jest.mock('../utils/eventDetail', () => ({
   loadEventDetail: jest.fn(),
   peekEventDetail: jest.fn(() => undefined),
+}));
+
+jest.mock('../utils/share', () => ({
+  ...jest.requireActual('../utils/share'),
+  shareResults: jest.fn(() => Promise.resolve(false)),
 }));
 
 const mockedLoad = loadEventDetail as jest.MockedFunction<typeof loadEventDetail>;
@@ -257,5 +263,13 @@ describe('game over', () => {
 
     userEvent.click(card());
     expect(onDismiss).toHaveBeenCalledTimes(1);
+  });
+
+  it('shares without closing the popup it sits in', () => {
+    const { onDismiss } = renderGameOver(finished(3, 5));
+
+    userEvent.click(screen.getByRole('button', { name: 'Share' }));
+    expect(shareResults).toHaveBeenCalledTimes(1);
+    expect(onDismiss).not.toHaveBeenCalled();
   });
 });

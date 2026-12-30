@@ -31,7 +31,14 @@ const SAMPLER = () => {
   const box = (el) => {
     if (!el) return null;
     const r = el.getBoundingClientRect();
-    return { l: r.left, t: r.top, w: r.width, h: r.height, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+    return {
+      l: r.left,
+      t: r.top,
+      w: r.width,
+      h: r.height,
+      cx: r.left + r.width / 2,
+      cy: r.top + r.height / 2,
+    };
   };
   const tick = () => {
     const mk = document.querySelector('[data-insertion-marker]');
@@ -83,11 +90,14 @@ async function placeCard(page, k, { slow = false } = {}) {
     })
   );
   const handTop = cb.y;
+  // The drop preview for gap k sits one row below card k - 1 (`ghostCentres` in dragScroll.ts).
+  const rowHeight = await page.evaluate(
+    () => document.querySelector('[data-timeline-index]')?.getBoundingClientRect().height ?? 0
+  );
   let targetY;
   if (pos.length === 0) targetY = (140 + handTop - 30) / 2;
   else if (k <= 0) targetY = Math.max(148, pos[0] - 34);
-  else if (k >= pos.length) targetY = Math.min(handTop - 30, pos[pos.length - 1] + 34);
-  else targetY = (pos[k - 1] + pos[k]) / 2;
+  else targetY = Math.min(handTop - 30, pos[k - 1] + rowHeight);
 
   await page.mouse.move(cx, cy);
   await page.mouse.down();

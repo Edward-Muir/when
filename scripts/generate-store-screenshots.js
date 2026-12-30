@@ -138,15 +138,17 @@ async function placeCard(page, years, { pauseMidDrag } = {}) {
   const pos = await page.$$eval('[data-timeline-year]', (els) =>
     els.map((e) => e.getBoundingClientRect().top + e.getBoundingClientRect().height / 2)
   );
+  // The drop preview for gap k sits one row below card k - 1 (`ghostCentres` in dragScroll.ts).
+  const rowHeight = await page.evaluate(
+    () => document.querySelector('[data-timeline-index]')?.getBoundingClientRect().height ?? 0
+  );
   const top = box.y;
   const ty =
     pos.length === 0
       ? (140 + top - 30) / 2
       : k <= 0
         ? Math.max(148, pos[0] - 34)
-        : k >= pos.length
-          ? Math.min(top - 30, pos[pos.length - 1] + 34)
-          : (pos[k - 1] + pos[k]) / 2;
+        : Math.min(top - 30, pos[k - 1] + rowHeight);
   const cx = box.x + box.width / 2;
   const cy = box.y + box.height / 2;
   await page.mouse.move(cx, cy);
