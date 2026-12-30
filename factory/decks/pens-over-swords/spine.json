@@ -1,0 +1,383 @@
+{
+  "theme": "pens-over-swords",
+  "beats": [
+    {
+      "year": -375,
+      "title": "Plato Writes The Republic",
+      "description": "An Athenian philosopher staged a dialogue on justice and argued that the ideal city should be ruled by philosopher-kings.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://wikiwand.com/en/Republic_(Plato)",
+      "note": "Approximate; sources cluster around 375 BC."
+    },
+    {
+      "year": -350,
+      "title": "Aristotle Writes His Politics",
+      "description": "A former tutor of Alexander the Great compared forms of government and declared that humans are by nature political animals.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/aristotlethe-politics-ca-350-bc",
+      "note": "Uses the common circa 350 BC; Stanford puts composition at 335-323 BC."
+    },
+    {
+      "year": -51,
+      "title": "Cicero Finishes On the Republic",
+      "description": "A Roman orator completed a dialogue praising a mixed constitution that blends rule by one, by a few and by the many.",
+      "fame": 1,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.cambridge.org/core/product/2DEB35E3B4C716C4DF6A1B2635A4431C",
+      "note": "Written 54-51 BC; year of completion."
+    },
+    {
+      "year": 413,
+      "title": "Augustine Begins The City of God",
+      "description": "Answering those who blamed Christians for the sack of Rome, a North African bishop contrasted earthly and heavenly cities.",
+      "fame": 2,
+      "why_in": "famous work of political theology",
+      "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/saint-augustines-city-god",
+      "note": "Written 413-426; year begun."
+    },
+    {
+      "year": 942,
+      "title": "Al-Farabi's The Virtuous City",
+      "description": "A philosopher of the Islamic world described a model city led by a wise ruler who guides its people toward true happiness.",
+      "fame": 1,
+      "why_in": "classic book of political philosophy",
+      "source": "https://courseblogs.bard.edu/rel278f19/wp-content/uploads/sites/99/2019/09/Reisman_al_Farabi.pdf",
+      "note": "Completed in Damascus 942-943."
+    },
+    {
+      "year": 1091,
+      "title": "Nizam al-Mulk's Book of Government",
+      "description": "The chief minister of the Seljuk sultans set out advice on just kingship, spies and officials, illustrated with tales.",
+      "fame": 1,
+      "why_in": "classic book of statecraft",
+      "source": "https://www.milestonedocuments.com/documents/view/nizam-al-mulks-book-of-government-or-rules-for-kings",
+      "note": "Composed 1086-1091; commonly given as 1091."
+    },
+    {
+      "year": 1313,
+      "title": "Dante Argues for a World Monarch",
+      "description": "The poet of the Divine Comedy wrote a Latin treatise insisting that an emperor's authority does not come from the pope.",
+      "fame": 1,
+      "why_in": "political treatise",
+      "source": "https://en.wikipedia.org/wiki/Monarchia",
+      "note": "Disputed; traditional 1312-13, some scholars say about 1317."
+    },
+    {
+      "year": 1324,
+      "title": "Marsilius Writes Defender of Peace",
+      "description": "A scholar from Padua argued that lawmaking power rests with the people and that the church should not rule the state.",
+      "fame": 1,
+      "why_in": "political treatise",
+      "source": "https://plato.stanford.edu/entries/marsilius-padua/",
+      "note": null
+    },
+    {
+      "year": 1377,
+      "title": "Ibn Khaldun Writes the Muqaddimah",
+      "description": "A North African scholar explained why dynasties rise and fall, pointing to the group solidarity that binds their founders.",
+      "fame": 2,
+      "why_in": "famous book of political and social ideas",
+      "source": "https://www.ebsco.com/research-starters/history/ibn-khaldun-completes-his-muqaddimah",
+      "note": "First draft; revised later."
+    },
+    {
+      "year": 1407,
+      "title": "Christine de Pizan's Body Politic",
+      "description": "A professional woman writer at the French court likened the realm to a human body whose every part owes a duty.",
+      "fame": 1,
+      "why_in": "political treatise",
+      "source": "https://dergipark.org.tr/en/download/article-file/3241824",
+      "note": "Written 1404-1407; year completed."
+    },
+    {
+      "year": 1516,
+      "title": "Thomas More Publishes Utopia",
+      "description": "An English lawyer described an imaginary island where property is held in common, and gave the world a new word.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/thomas-mores-utopia-published",
+      "note": null
+    },
+    {
+      "year": 1520,
+      "title": "Luther Appeals to German Nobles",
+      "description": "A rebel monk's pamphlet urged secular rulers to reform the church, since every baptised Christian is a kind of priest.",
+      "fame": 1,
+      "why_in": "famous political-religious pamphlet",
+      "source": "https://en.wikipedia.org/wiki/To_the_Christian_Nobility_of_the_German_Nation",
+      "note": null
+    },
+    {
+      "year": 1532,
+      "title": "Machiavelli's The Prince Is Printed",
+      "description": "A Florentine's handbook for rulers reached the press after his death, advising that it is safer to be feared than loved.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://en.wikipedia.org/wiki/The_Prince",
+      "note": "Written about 1513; printed 1532."
+    },
+    {
+      "year": 1576,
+      "title": "Bodin Defines Sovereignty",
+      "description": "A French jurist's Six Books of the Commonwealth argued that every state needs one supreme, undivided lawmaking power.",
+      "fame": 1,
+      "why_in": "political treatise",
+      "source": "https://plato.stanford.edu/entries/bodin/",
+      "note": null
+    },
+    {
+      "year": 1625,
+      "title": "Grotius on the Law of War and Peace",
+      "description": "A Dutch scholar who had escaped prison argued that natural law binds nations, even when they are fighting each other.",
+      "fame": 1,
+      "why_in": "landmark book of political and legal thought",
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/law-war-and-peace-hugo-grotius",
+      "note": null
+    },
+    {
+      "year": 1644,
+      "title": "Milton's Areopagitica",
+      "description": "The future author of Paradise Lost issued a fiery pamphlet against requiring a government licence before printing.",
+      "fame": 2,
+      "why_in": "famous political pamphlet",
+      "source": "https://www.christs.cam.ac.uk/exhibition-item-no-38",
+      "note": null
+    },
+    {
+      "year": 1651,
+      "title": "Hobbes Publishes Leviathan",
+      "description": "An English philosopher warned that without a powerful sovereign, human life would be nasty, brutish and short.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://ebsco.com/research-starters/political-science/hobbes-publishes-leviathan",
+      "note": null
+    },
+    {
+      "year": 1689,
+      "title": "Locke's Two Treatises of Government",
+      "description": "A philosopher argued that rulers govern by consent and may be removed if they violate life, liberty and property.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+      "note": "Issued late 1689; title page reads 1690."
+    },
+    {
+      "year": 1729,
+      "title": "Swift's A Modest Proposal",
+      "description": "A satirical pamphlet suggested with a straight face that the Irish poor could ease their hardship by selling babies as food.",
+      "fame": 2,
+      "why_in": "famous political pamphlet",
+      "source": "https://en.wikipedia.org/wiki/A_Modest_Proposal",
+      "note": null
+    },
+    {
+      "year": 1748,
+      "title": "Montesquieu's Spirit of the Laws",
+      "description": "A French baron argued that liberty is safest when legislative, executive and judicial powers are held apart.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://plato.stanford.edu/entries/montesquieu/",
+      "note": null
+    },
+    {
+      "year": 1762,
+      "title": "Rousseau's The Social Contract",
+      "description": "A Genevan thinker opened his book by declaring that man is born free, and everywhere he is in chains.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.ebsco.com/research-starters/history/rousseau-publishes-social-contract",
+      "note": null
+    },
+    {
+      "year": 1776,
+      "title": "Paine's Common Sense",
+      "description": "An anonymous pamphlet in plain language urged American colonists to break with their king, and sold in huge numbers.",
+      "fame": 3,
+      "why_in": "famous political pamphlet",
+      "source": "https://www.history.com/this-day-in-history/january-10/thomas-paine-publishes-common-sense",
+      "note": null
+    },
+    {
+      "year": 1787,
+      "title": "The Federalist Papers Appear",
+      "description": "Writing as Publius, Hamilton and his allies began a run of newspaper essays making the case for a stronger union.",
+      "fame": 3,
+      "why_in": "famous political essays",
+      "source": "https://founders.archives.gov/documents/Hamilton/01-04-02-0151-0001",
+      "note": "First essay 1787; series ran into 1788."
+    },
+    {
+      "year": 1790,
+      "title": "Burke Attacks the French Revolution",
+      "description": "An Irish-born member of Parliament defended tradition and warned that tearing down old institutions would end badly.",
+      "fame": 2,
+      "why_in": "famous political pamphlet, Reflections on the Revolution in France",
+      "source": "https://en.wikipedia.org/wiki/Reflections_on_the_Revolution_in_France",
+      "note": null
+    },
+    {
+      "year": 1792,
+      "title": "Vindication of the Rights of Woman",
+      "description": "Mary Wollstonecraft argued that women only seem inferior to men because they are denied a proper education.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://lop.parl.ca/en/about/spotlight/rarebooks/vindicationrightswomanmarywollstonecraft1792",
+      "note": null
+    },
+    {
+      "year": 1835,
+      "title": "Tocqueville's Democracy in America",
+      "description": "A young French aristocrat turned his travels across the United States into a study of equality and self-government.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://en.wikipedia.org/wiki/Democracy_in_America",
+      "note": "First volume; second followed in 1840."
+    },
+    {
+      "year": 1840,
+      "title": "Proudhon Asks What Is Property?",
+      "description": "A self-taught French printer answered the question in his own title with a slogan that shocked readers: it is theft.",
+      "fame": 2,
+      "why_in": "famous political book",
+      "source": "https://www.marxists.org/reference/subject/economics/proudhon/property/index.htm",
+      "note": null
+    },
+    {
+      "year": 1849,
+      "title": "Thoreau's Civil Disobedience",
+      "description": "After a night in jail for refusing a tax, an American writer argued that conscience should come before unjust law.",
+      "fame": 3,
+      "why_in": "famous political essay",
+      "source": "https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)",
+      "note": "First printed as Resistance to Civil Government."
+    },
+    {
+      "year": 1859,
+      "title": "John Stuart Mill's On Liberty",
+      "description": "An English philosopher argued that power may rightly restrain a person only to prevent harm to others.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.ebsco.com/research-starters/history/liberty-john-stuart-mill",
+      "note": null
+    },
+    {
+      "year": 1869,
+      "title": "Mill's The Subjection of Women",
+      "description": "A leading liberal philosopher argued for legal equality between the sexes, drawing on ideas shared with his late wife.",
+      "fame": 1,
+      "why_in": "political book",
+      "source": "https://en.wikipedia.org/wiki/The_Subjection_of_Women",
+      "note": null
+    },
+    {
+      "year": 1892,
+      "title": "Kropotkin's The Conquest of Bread",
+      "description": "A Russian prince turned anarchist imagined a society of free cooperation with food and shelter assured to all.",
+      "fame": 1,
+      "why_in": "political book",
+      "source": "https://en.wikipedia.org/wiki/The_Conquest_of_Bread",
+      "note": "French book edition."
+    },
+    {
+      "year": 1903,
+      "title": "Du Bois's The Souls of Black Folk",
+      "description": "A Black American scholar's essays named the colour line as a defining problem and described a double consciousness.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://docsouth.unc.edu/church/duboissouls/summary.html",
+      "note": null
+    },
+    {
+      "year": 1909,
+      "title": "Gandhi Writes Hind Swaraj",
+      "description": "On a voyage from England to South Africa, a lawyer penned a dialogue urging Indian self-rule without violence.",
+      "fame": 1,
+      "why_in": "political pamphlet",
+      "source": "https://en.wikipedia.org/wiki/Hind_Swaraj",
+      "note": "Written and serialised 1909; English edition 1910."
+    },
+    {
+      "year": 1919,
+      "title": "Keynes Condemns the Peace Treaty",
+      "description": "An economist quit his government post and wrote a bestseller warning that crushing reparations would ruin Europe.",
+      "fame": 2,
+      "why_in": "famous political book, The Economic Consequences of the Peace",
+      "source": "https://www.marshall.econ.cam.ac.uk/archives/economic-consequences-of-the-peace",
+      "note": null
+    },
+    {
+      "year": 1929,
+      "title": "Woolf's A Room of One's Own",
+      "description": "A novelist argued that a woman needs money and a private space of her own if she is going to write fiction.",
+      "fame": 2,
+      "why_in": "famous feminist essay in book form",
+      "source": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own",
+      "note": null
+    },
+    {
+      "year": 1944,
+      "title": "Hayek's The Road to Serfdom",
+      "description": "An Austrian-born economist warned that central planning of the economy leads step by step toward tyranny.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://press.uchicago.edu/Misc/Chicago/320553.html",
+      "note": null
+    },
+    {
+      "year": 1949,
+      "title": "Beauvoir's The Second Sex",
+      "description": "A French philosopher examined why women are treated as the Other, writing that one is not born a woman but becomes one.",
+      "fame": 3,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/beauvoirs-second-sex-anticipates-womens-movement",
+      "note": null
+    },
+    {
+      "year": 1951,
+      "title": "Arendt's Origins of Totalitarianism",
+      "description": "A German-Jewish refugee traced how antisemitism and imperialism fed a new and all-consuming form of rule.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/origins-totalitarianism-hannah-arendt",
+      "note": null
+    },
+    {
+      "year": 1961,
+      "title": "Fanon's The Wretched of the Earth",
+      "description": "A psychiatrist from Martinique analysed what colonial rule does to the mind and how the colonised might break free.",
+      "fame": 1,
+      "why_in": "famous book of political ideas",
+      "source": "https://en.wikipedia.org/wiki/The_Wretched_of_the_Earth",
+      "note": null
+    },
+    {
+      "year": 1963,
+      "title": "Friedan's The Feminine Mystique",
+      "description": "An American journalist named the problem that has no name: the discontent of women expected to live only for the home.",
+      "fame": 2,
+      "why_in": "famous book of political ideas",
+      "source": "https://history.com/this-day-in-history/February-19/the-feminine-mystique-by-betty-friedan-is-published",
+      "note": null
+    },
+    {
+      "year": 1971,
+      "title": "Rawls's A Theory of Justice",
+      "description": "A Harvard philosopher asked what rules people would choose if none knew what place in society they would occupy.",
+      "fame": 2,
+      "why_in": "famous book of political philosophy",
+      "source": "https://iep.utm.edu/rawls/",
+      "note": null
+    },
+    {
+      "year": 1978,
+      "title": "Havel's Power of the Powerless",
+      "description": "A dissident playwright's underground essay used a greengrocer's shop sign to show how people can live within a lie.",
+      "fame": 1,
+      "why_in": "famous political essay",
+      "source": "https://en.wikipedia.org/wiki/The_Power_of_the_Powerless",
+      "note": null
+    }
+  ]
+}

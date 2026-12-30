@@ -1,0 +1,255 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "reuse",
+      "slug": "plato-writes-republic",
+      "why": "Same work, Plato's composition of The Republic; the date is approximate and the catalogue's 380 BCE and the spine's 375 BCE are two conventions for it."
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "aristotle-writes-politics"
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "cicero-on-the-republic"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "augustine-city-of-god"
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "al-farabi-virtuous-city"
+    },
+    {
+      "beat": 5,
+      "decision": "new",
+      "slug": "nizam-al-mulk-book-of-government"
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "why": "Fame 1; Marsilius, the other treatise of the same generation, is the securely dated one (Monarchia's date is disputed).",
+      "slug": "dante-argues-for-a-world-monarch"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "marsilius-defender-of-peace",
+      "why": "Spare brought in to replace a big-thinkers shared card; fills the gap between the Book of Government and the Muqaddimah."
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "ibn-khaldun-muqaddimah"
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "why": "Fame 1; falls in a better covered stretch than the spares kept.",
+      "slug": "christine-de-pizan-s-body-politic"
+    },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "utopia-published",
+      "why": "Same event: More's publication of Utopia, same year."
+    },
+    {
+      "beat": 11,
+      "decision": "cut",
+      "why": "Fame 1 pamphlet, mainly religious in subject, and close to Utopia and The Prince.",
+      "slug": "luther-appeals-to-german-nobles"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "machiavelli-prince-printed"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "bodin-six-books-commonwealth"
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "why": "Fame 1; Bodin fills the emptier stretch between The Prince and Areopagitica.",
+      "slug": "grotius-publishes-on-the-law-of-war-and-peace"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "milton-areopagitica"
+    },
+    {
+      "beat": 16,
+      "decision": "reuse",
+      "slug": "hobbes-leviathan",
+      "why": "Same event: Hobbes publishes Leviathan, same year."
+    },
+    {
+      "beat": 17,
+      "decision": "reuse",
+      "slug": "two-treatises-government",
+      "why": "Same event: Locke's Two Treatises (catalogue titles it by the natural rights defence), same year."
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "swift-modest-proposal"
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "montesquieu-spirit-laws",
+      "why": "Same event: The Spirit of the Laws published, same year."
+    },
+    {
+      "beat": 20,
+      "decision": "reuse",
+      "slug": "rousseaus-social-contract",
+      "why": "Same event: The Social Contract published, same year."
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "paine-common-sense"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "federalist-essays-begin"
+    },
+    {
+      "beat": 23,
+      "decision": "reuse",
+      "slug": "burke-reflections-published",
+      "why": "Same event: Burke's Reflections published, same year."
+    },
+    {
+      "beat": 24,
+      "decision": "reuse",
+      "slug": "vindication-rights-of-woman",
+      "why": "Same event and year. The catalogue holds a duplicate, wollstonecraft-vindication-rights-woman; this one is used because the other is in big-thinkers."
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "tocqueville-democracy-in-america"
+    },
+    {
+      "beat": 26,
+      "decision": "cut",
+      "why": "Crowded stretch between Democracy in America and Civil Disobedience.",
+      "slug": "proudhon-asks-what-is-property"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "thoreau-civil-disobedience-essay"
+    },
+    {
+      "beat": 28,
+      "decision": "reuse",
+      "slug": "mill-on-liberty",
+      "why": "Same event: Mill's On Liberty published, same year."
+    },
+    {
+      "beat": 29,
+      "decision": "cut",
+      "why": "Fame 1 and a second Mill book, close to On Liberty.",
+      "slug": "mill-s-the-subjection-of-women"
+    },
+    {
+      "beat": 30,
+      "decision": "cut",
+      "why": "Fame 1.",
+      "slug": "kropotkin-s-the-conquest-of-bread"
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "du-bois-souls-of-black-folk"
+    },
+    {
+      "beat": 32,
+      "decision": "cut",
+      "why": "Fame 1, and next to The Souls of Black Folk in a stretch already covered.",
+      "slug": "gandhi-hind-swaraj"
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "keynes-economic-consequences-peace"
+    },
+    {
+      "beat": 34,
+      "decision": "cut",
+      "why": "Weakest on scope: an essay chiefly about women writing fiction.",
+      "slug": "woolf-s-a-room-of-one-s-own"
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "hayek-road-to-serfdom"
+    },
+    {
+      "beat": 36,
+      "decision": "cut",
+      "why": "Shared with big-thinkers (overlap limit of 4); in the crowded 1944-1951 stretch.",
+      "slug": "beauvoir-second-sex"
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "arendt-origins-totalitarianism"
+    },
+    {
+      "beat": 38,
+      "decision": "cut",
+      "why": "Fame 1, in the crowded post-war stretch.",
+      "slug": "fanon-s-the-wretched-of-the-earth"
+    },
+    {
+      "beat": 39,
+      "decision": "new",
+      "slug": "friedan-feminine-mystique"
+    },
+    {
+      "beat": 40,
+      "decision": "cut",
+      "why": "Shared with big-thinkers (overlap limit of 4); least famous of the shared cards.",
+      "slug": "rawls-theory-of-justice"
+    },
+    {
+      "beat": 41,
+      "decision": "new",
+      "slug": "havel-power-of-the-powerless",
+      "why": "Spare brought in to replace a big-thinkers shared card; fills the empty modern end of the timeline."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 8/8               (advisory, 6+ is spread)\n  PASS  band 0 14              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1787-1792 (want 3 or fewer in any 10 years)\n  PASS  shared 4 (big-thinkers) (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 102 earlier themes:\n        4  big-thinkers           plato-writes-republic, hobbes-leviathan, rousseaus-social-contract, mill-on-liberty\n        1  votes-for-women        vindication-rights-of-woman",
+  "footholds": [
+    "plato-writes-republic",
+    "aristotle-writes-politics",
+    "cicero-on-the-republic",
+    "augustine-city-of-god",
+    "al-farabi-virtuous-city",
+    "machiavelli-prince-printed",
+    "paine-common-sense",
+    "federalist-essays-begin",
+    "vindication-rights-of-woman",
+    "tocqueville-democracy-in-america",
+    "thoreau-civil-disobedience-essay",
+    "mill-on-liberty",
+    "keynes-economic-consequences-peace",
+    "arendt-origins-totalitarianism"
+  ]
+}

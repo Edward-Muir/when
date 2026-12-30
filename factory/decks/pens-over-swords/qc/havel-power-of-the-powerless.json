@@ -1,0 +1,15 @@
+{
+  "slug": "havel-power-of-the-powerless",
+  "description": "A painted shop window with a dark wooden frame along the edges, seen from inside a dim interior. Crates of onions, carrots and beets sit in the window, with a blank cream placard on a wooden stake among them. Through the glass, a grey cobbled street with old multi-storey buildings and tram wires is reflected. No people. Realistic oil-painting style, warm light on the placard.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

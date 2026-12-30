@@ -1,0 +1,15 @@
+{
+  "slug": "swift-modest-proposal",
+  "description": "An elderly man in a black gown with white clerical bands and a grey wig sits at a wooden table, writing with a quill by a lit candle and an inkwell. A silver cloche sits on a platter at the left. Through a rain-streaked window behind him, ragged figures walk a dim street of brick houses. The painting fills the frame edge to edge, with no visible text beyond illegible handwriting on the paper.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
