@@ -116,7 +116,6 @@ describe('Modal shell composition', () => {
   });
 
   it('appends cardClassName without dropping the shell classes', () => {
-    // ShareStepPopup relies on `relative` reaching the card so its toast stays anchored.
     renderModal({ cardClassName: 'relative px-5 py-6' });
 
     expect(card()).toHaveClass('relative', 'px-5', 'py-6', 'bg-surface');

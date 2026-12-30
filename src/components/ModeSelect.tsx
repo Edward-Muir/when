@@ -17,7 +17,7 @@ import { buildDailyConfig } from '../utils/dailyConfig';
 import { getTodayDailyBoard, restoreDailyBoard } from '../utils/dailyBoard';
 import { canResumeDailyProgress, getTodayDailyProgress } from '../utils/dailyProgress';
 import { getTodayResult, DailyResult } from '../utils/playerStorage';
-import { shareDailyResult } from '../utils/share';
+import { ArchiveDayShareFacts, shareArchiveDay, shareDailyResult } from '../utils/share';
 
 import { useDailyLeaderboard, DailyLeaderboard } from '../hooks/useDailyLeaderboard';
 import { useToday } from '../hooks/useToday';
@@ -35,6 +35,8 @@ interface ModeSelectProps {
   allEvents: HistoricalEvent[];
   /** The tab to open on: the one the URL names (`src/pages/Home.tsx`). */
   initialTab?: NavDest;
+  /** A note for the Archive tab to open with, from a link to a day that is not out yet. */
+  archiveNote?: string;
 }
 
 const LoadingState: React.FC = () => (
@@ -119,6 +121,7 @@ const ModeSelect: React.FC<ModeSelectProps> = ({
   isLoading = false,
   allEvents,
   initialTab = 'home',
+  archiveNote,
 }) => {
   const navigate = useNavigate();
   // Check if daily has been played today. Deliberately re-read every render rather than memoized:
@@ -151,6 +154,12 @@ const ModeSelect: React.FC<ModeSelectProps> = ({
     const current = window.location.pathname;
     if (navForPath(current) !== null && current !== path) navigate(path, { replace: true });
   }, [activePage, navigate]);
+
+  // The Archive has taken its note by the time this runs, so drop it from the history entry:
+  // left there, a refresh or a game played from this screen would bring it back.
+  useEffect(() => {
+    if (archiveNote && !isLoading) navigate('/archive', { replace: true, state: null });
+  }, [archiveNote, isLoading, navigate]);
 
   // Leaderboard state
   const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
@@ -234,14 +243,15 @@ const ModeSelect: React.FC<ModeSelectProps> = ({
     onStart(buildDailyConfig());
   };
 
-  const handleShareDaily = async () => {
-    if (!todayResult) return;
-    const showToast = await shareDailyResult(todayResult);
-    if (showToast) {
+  /** Both shares resolve to true when the message was copied instead, which needs saying. */
+  const toastIfCopied = async (share: Promise<boolean>) => {
+    if (await share) {
       setShowShareToast(true);
       setTimeout(() => setShowShareToast(false), 2000);
     }
   };
+  const handleShareDaily = () => todayResult && toastIfCopied(shareDailyResult(todayResult));
+  const handleShareDay = (facts: ArchiveDayShareFacts) => toastIfCopied(shareArchiveDay(facts));
 
   const handlePlayStart = () => onStart(customSettings.buildGameConfig());
 
@@ -312,6 +322,8 @@ const ModeSelect: React.FC<ModeSelectProps> = ({
             today={today}
             calendarVersion={calendarVersion}
             onPlay={onStart}
+            onShare={handleShareDay}
+            initialNote={archiveNote}
             active={activePage === indexForTabKey('archive')}
           />
 

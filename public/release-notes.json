@@ -3,6 +3,34 @@
   "unreleased": [],
   "releases": [
     {
+      "version": "1.46.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Archive decks can now be sent to a friend, as a challenge once played."
+      ]
+    },
+    {
+      "version": "1.45.0",
+      "date": "2026-12-29",
+      "notes": [
+        "The game-over screen now has the Share button, in place of a separate share screen."
+      ]
+    },
+    {
+      "version": "1.44.1",
+      "date": "2026-12-29",
+      "notes": [
+        "Shared links now show the painted hourglass instead of the old logo."
+      ]
+    },
+    {
+      "version": "1.44.0",
+      "date": "2026-12-29",
+      "notes": [
+        "The timeline now scrolls while a card is held."
+      ]
+    },
+    {
       "version": "1.43.1",
       "date": "2026-12-13",
       "notes": [

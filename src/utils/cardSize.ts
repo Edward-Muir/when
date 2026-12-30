@@ -18,6 +18,8 @@
  * The class strings are whole literals so Tailwind can see them.
  */
 export const LANDSCAPE_CARD_CLASS = 'w-[240px] h-[80px] sm:w-[280px] sm:h-[96px]';
+/** The landscape card with the Archive's 48px share button built onto its end. */
+export const SHAREABLE_CARD_CLASS = 'w-[288px] h-[80px] sm:w-[328px] sm:h-[96px]';
 export const SQUARE_CARD_CLASS = 'w-[174px] h-[174px]';
 
 /** The landscape card's size in px, below and from Tailwind's `sm` breakpoint (640px). */

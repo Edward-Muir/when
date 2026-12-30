@@ -7,8 +7,8 @@ the identical game).
 ## The share payload
 
 `src/utils/share.ts` builds one string and hands it to the share sheet, or to the clipboard
-where there is no sheet. All five share buttons (end-of-game step, bottom bar, home Daily card,
-Custom tab, Menu) go through `shareContent`.
+where there is no sheet. Every share button (game-over screen, bottom bar, home Daily card,
+Archive cards, Custom tab, Menu) goes through `shareContent`.
 
 ### Every share is one string, and the link is in it
 
@@ -114,51 +114,77 @@ different things.
   in local time, which prints the previous day west of Greenwich. `formatShareDate()`
   regex-splits the string the puzzle day already got right.
 
-### The share is the last step of the end-of-game sequence
-
-`src/hooks/useEndOfGameSequence.ts` owns the screens shown after the game-over popup:
+### The share is on the game-over screen
 
 ```
-gameOver      score · submit · rank        (GamePopup — not in the queue, see below)
+gameOver      collage · score · submit · rank · Share      (GamePopup, GameOverGallery)
    ↓
 milestones    if any
    ↓
 achievements  if any
    ↓
-share         ShareStepPopup — result, Share, reminder + next-daily countdown
+the board     Share, Restart and Home in the bottom bar    (GameOverControls)
 ```
 
-**The share step is unconditional**, which is the point: milestones and achievements only
-appear when there are any, so an "append to the last screen" scheme would make the finale
-different game to game. It ends the run every time.
+Until December 2026 the share had its own screen at the end (`ShareStepPopup`), so that a player
+saw what they had unlocked before sharing. The message never mentions an unlock, so the order
+bought nothing, and the extra screen repeated the first one: its count included the starting card,
+so a Daily read "12 events placed" and then "13 events". **Don't give the share its own screen
+again.** Most games unlock nothing and now end on one popup.
 
-Two placements that don't work:
+`components/gameOver/GameOverShare.tsx` holds the button, the challenge-link note and, on the
+Daily, the reminder prompt and the countdown. Constraints:
 
-- **Share only in `GameOverControls`** (the bottom bar) while the result is in `GamePopup` —
-  two layers, so the reading order dead-ends on "Come back tomorrow" beside a detached button
-  competing with the leaderboard submit and unable to carry the rank.
-- **Share inside the game-over popup** — that popup is the _first_ screen, so the share goes
-  out before the player sees what they unlocked.
+- **On the Daily, Share waits for the submit.** It renders when the popup's dismissal is not
+  `locked` (`gameOverDismiss`), the value that already means a score is pending and can be sent.
+  So there is one main button at a time and the message carries the rank. When the leaderboard is
+  unreachable, Share shows beside the form, and stays: each retry of the board locks the popup
+  again for a moment, so the gallery latches it.
+- **It takes the place of the form**, and has to stay about as high up: the collage is sized so
+  that Submit is on screen (`dailyFit`) and is not laid out again afterwards. That is why the
+  percentile and the player count are one line. Reminder and countdown go below the button.
+- **Its clicks stop at the button**, because a tap anywhere else on the popup continues.
+- **"Copied to clipboard!" is the button's own label.** The card scrolls, so a toast inside it
+  could land off screen.
+- **The bottom-bar Share hides until every popup is gone** (`isBottomBarShareVisible`), or two
+  identical buttons are on screen at once.
 
-Constraints holding the current shape together:
+`src/hooks/useEndOfGameSequence.ts` owns the screens after the popup. `GamePopup` itself stays out
+of that queue: its dismissal is locked while a daily submission is pending and possible, and
+folding it in would mean re-implementing that gate.
 
-- **`GamePopup` stays out of the queue.** Its dismissal is locked while a daily submission is
-  pending and possible (`gameOverDismiss`), so the daily cannot pass it without submitting;
-  folding it in would mean re-implementing that gate. The flow is unified from that popup
-  _onward_.
-- **The rank is lifted to `Game`.** `LeaderboardSubmit` → `onRankResolved` → `GamePopup` →
-  `Game` → `ShareStepPopup`, because the share step is not a sibling of the leaderboard.
-- **The bottom-bar Share hides for the whole sequence**, not just while the popup is open —
-  `isBottomBarShareVisible(pendingPopup, endStep)`. It is the post-sequence fallback only;
-  showing both puts two identical Share buttons on screen at once.
+**Trap:** `MilestonePopup` and `AchievementUnlock` must not call `onDismiss()` from inside a
+`setIndex` updater. Updaters must be pure, and StrictMode double-invokes them, so `onDismiss` fires
+twice and the next step in the queue is popped without ever rendering. Any future step must keep
+side effects out of updaters.
 
-**Trap, and the reason the sequence exists rather than more hand-wiring:** `MilestonePopup` and
-`AchievementUnlock` must not call `onDismiss()` from inside a `setIndex` updater. Updaters must
-be pure — StrictMode double-invokes them — so `onDismiss` fires twice, and with dismissal
-advancing a queue the next step (the share step) is popped without ever rendering. Any future
-step must keep side effects out of updaters.
+### Sending an Archive day
+
+Every Archive card that is out ends in a 48px button. It **challenges** (gold, with the score)
+when the player has one for that day, and **shares** (plain, no score) when the day was missed or
+was played before scores were kept. Tomorrow's teaser has none. The button is built into the
+card; beside the card, beside it with a word, and below it were the other three designs, compared
+at true size on a phone.
+
+- **The link is the puzzle number**, `/archive/184` (`ArchiveDayRoute`, `resolveArchiveLink`).
+  The number fixes the date and the date fixes the deck, so nothing is stored, and the score is
+  only in the message. A challenge code could never do this: it carries filters, and no filter
+  expresses a curated pool.
+- **It works for good.** The Archive list stops at 30 days; the link does not. A day opened after
+  it left the list is always practice (`dailyReplayPractice`), or an old link would fill in a
+  streak. A listed day behaves exactly as if tapped in the Archive.
+- **Today's number is the ordinary daily.** A number not out yet opens the Archive with a note
+  giving the date and never the theme. That covers a friend whose day has not started.
+- **A curated day says `Same cards, new order.`**, because its theme is reshuffled for every play
+  and the sender's best came from another shuffle. Any other day deals its own deck, so it keeps
+  `Same cards, same order.`
+- **The number is the timeline length** (`correctCount + 1`), as in the daily's message, though the
+  card shows events placed. A perfect clear asks `Can you match it?`: no longer timeline exists.
 
 ### Not done yet
+
+A game played from the Archive still shares the bare site link from its game-over screen, with no
+theme and no day.
 
 The OG tags in `public/index.html` are static, so a `/daily` result and a
 `/challenge/<code>` invite both preview identically. A per-route OG image (Vercel edge +
