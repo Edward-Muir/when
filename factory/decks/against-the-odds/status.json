@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T17:17:09.021Z",
+  "updated_at": "2026-12-30T17:20:43.887Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-30T17:17:09.021Z"
     },
     "battle-aljubarrota": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "61eb7e24b88e871eebdd59f824c22950669d1d1e8ed96de3452a1c1ece82fa29",
+      "updated_at": "2026-12-30T17:20:43.887Z"
     },
     "battle-okehazama": {
       "state": "pending",
