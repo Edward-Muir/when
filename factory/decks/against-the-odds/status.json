@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T19:15:39.839Z",
+  "updated_at": "2026-12-30T19:18:28.481Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -107,10 +107,11 @@
       "updated_at": "2026-12-30T19:15:39.839Z"
     },
     "battle-valley-of-tears": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9c24744ea65182757d96f0ad01fb43bd159695e2eeb54865282b87456ed5b05b",
+      "updated_at": "2026-12-30T19:18:28.481Z"
     }
   }
 }
