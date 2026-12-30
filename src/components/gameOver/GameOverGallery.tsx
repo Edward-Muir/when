@@ -16,6 +16,7 @@ import { formatEventYear, passedCount } from '../../utils/gameLogic';
 import CategoryIcon from '../CategoryIcon';
 import LeaderboardSubmit from '../LeaderboardSubmit';
 import { ModalDismissMode } from '../ui/Modal';
+import GameOverShare from './GameOverShare';
 import GalleryFlight, { GalleryTile } from './GalleryFlight';
 
 /** The id `GamePopup` hands to `Modal` as `labelledBy`, so the dialog is named by its title. */
@@ -26,7 +27,7 @@ interface GameOverGalleryProps {
   /** The completed daily, or null when this game has no leaderboard. */
   dailyResult?: DailyResult | null;
   leaderboard?: DailyLeaderboard;
-  /** How the popup may be left, decided by `GamePopup`. Only read to word the last line. */
+  /** How the popup may be left, decided by `GamePopup`. `locked` holds the share back too. */
   dismiss: ModalDismissMode;
   /**
    * Told true once the popup's own surface should show: partway through the flight, or at
@@ -193,6 +194,34 @@ function resultLine(gameState: WhenGameState, isSinglePlayer: boolean): string {
   return parts.filter(Boolean).join(' · ');
 }
 
+/**
+ * The share and the way out.
+ *
+ * `locked` is exactly "a score is waiting to be submitted and can be", so the share waits with
+ * the way out: one main button at a time, and a message with the rank in it. An unreachable
+ * board unlocks both. The share is latched, because each background retry of that board clears
+ * its error and locks the popup again for the length of the request, which would blink it.
+ */
+const Foot: React.FC<{
+  gameState: WhenGameState;
+  leaderboardRank?: number | null;
+  dismiss: ModalDismissMode;
+}> = ({ gameState, leaderboardRank, dismiss }) => {
+  const locked = dismiss === 'locked';
+  const [showsShare, setShowsShare] = useState(!locked);
+  if (!locked && !showsShare) setShowsShare(true);
+  return (
+    <>
+      {showsShare && <GameOverShare gameState={gameState} leaderboardRank={leaderboardRank} />}
+      {!locked && (
+        <p className="mt-3 text-center text-sm text-text-muted">
+          {dismiss === 'backdrop' ? 'Tap outside to continue' : 'Tap to continue'}
+        </p>
+      )}
+    </>
+  );
+};
+
 const GameOverGallery: React.FC<GameOverGalleryProps> = ({
   gameState,
   dailyResult,
@@ -286,13 +315,7 @@ const GameOverGallery: React.FC<GameOverGalleryProps> = ({
         {/* Today's board and the form to claim a place on it, exactly as before. */}
         {hasBoard && <LeaderboardSubmit leaderboard={leaderboard} />}
 
-        {/* No share here: this is the first screen of the end-of-game sequence, and the share
-            is its last (`useEndOfGameSequence`, `ShareStepPopup`). */}
-        {dismiss !== 'locked' && (
-          <p className="mt-4 text-center text-sm text-text-muted">
-            {dismiss === 'backdrop' ? 'Tap outside to continue' : 'Tap to continue'}
-          </p>
-        )}
+        <Foot gameState={gameState} leaderboardRank={leaderboard?.rank} dismiss={dismiss} />
       </div>
     </div>
   );

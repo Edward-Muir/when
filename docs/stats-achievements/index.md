@@ -59,7 +59,8 @@ lifetime bucket, the daily-only in-game streak, a `when-game-history` record dat
 the milestones and the theme best. Badges it earns are dated today, the day they were earned.
 A day already played is practice: it records as an ordinary replay, with `replayOf` naming the
 day so the Archive's "High score" for it can count it (`dayBest`), and leaves the day's own
-record alone. Streak badges can be farmed this way within the 30-day window; accepted.
+record alone. So is a day opened from an `/archive/<number>` link after it left the 30-day list
+(`dailyReplayPractice`), missed or not. Streak badges can be farmed this way within the 30-day window; accepted.
 
 **The daily run is derived from `playedDates`, not counted up.** `recordGameResult` re-runs
 `dailyRuns(playedDates)` after adding a date: `currentDailyStreak` is the run ending on the
@@ -133,9 +134,9 @@ Decisions, so they are not re-litigated:
 ## Milestones ("Personal Best" popups)
 
 Text-and-icon popups shown after the game-over popup and **before** the achievement-unlock
-modal, revealed one at a time. Both are steps in the end-of-game sequence, which always ends
-on a share step — see `src/hooks/useEndOfGameSequence.ts` and
-[sharing-challenges](../sharing-challenges/index.md#the-share-is-the-last-step-of-the-end-of-game-sequence).
+modal, revealed one at a time. Both are steps in the end-of-game sequence, which is empty
+when a game earned neither — see `src/hooks/useEndOfGameSequence.ts` and
+[sharing-challenges](../sharing-challenges/index.md#the-share-is-on-the-game-over-screen).
 
 - **Ephemeral — never persisted.** They celebrate a moment; they are not achievements.
 - **Only fire when the previous record was `> 0`**, so a first-ever game and trivial "1 day"
