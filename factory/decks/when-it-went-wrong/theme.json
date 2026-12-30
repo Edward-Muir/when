@@ -1,0 +1,26 @@
+{
+  "id": "when-it-went-wrong",
+  "name": "When It Went Wrong",
+  "scope": "Yes if it is an industrial or engineering disaster",
+  "boundary": "When It Went Wrong: engineering failures; bridge collapses go to Bridges & Tunnels, dam bursts other than Vajont to Waterworks, fires to Cities Ablaze, nuclear accidents to The Atomic Age, oil spills to Black Gold.",
+  "neighbours": ["crossings", "waterworks", "atomic-age"],
+  "grid": {
+    "categories": ["disasters", "invention"],
+    "eras": ["industrial", "worldWars", "coldWar"],
+    "regions": ["Global", "North America", "Europe"]
+  },
+  "example_beats": [
+    "Courrieres mine disaster (1906)",
+    "Boston Molasses Flood (1919)",
+    "Halifax explosion (1917)",
+    "Texas City disaster (1947)",
+    "Vajont Dam disaster (1963)",
+    "Aberfan disaster (1966)",
+    "Bhopal gas leak (1984)",
+    "Challenger explodes (1986)",
+    "Rana Plaza collapses (2013)",
+    "Beirut port explosion (2020)"
+  ],
+  "appeal": 2,
+  "status": "queued"
+}

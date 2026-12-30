@@ -1,0 +1,15 @@
+{
+  "slug": "r101-airship-crash",
+  "description": "A large silver airship with a visible internal lattice frame is on fire and tilting down over a rural hillside in rain. A man in a flat cap and coat stands at a wooden fence watching from a field. The sky is dark and stormy, with no visible text or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

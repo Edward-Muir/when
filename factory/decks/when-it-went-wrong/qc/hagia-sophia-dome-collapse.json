@@ -1,0 +1,15 @@
+{
+  "slug": "hagia-sophia-dome-collapse",
+  "description": "The interior of a vast church with a gilded mosaic vault and tall marble columns. A large section of the brick dome has broken away, and masonry, timber and dust pour down through shafts of light toward the floor. Figures in dark robes and clerical dress run or stumble through the rubble near the columns, and a few more people stand in the background. Arched side aisles frame the scene. Nothing legible, no border, no frame, no visible wounds.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

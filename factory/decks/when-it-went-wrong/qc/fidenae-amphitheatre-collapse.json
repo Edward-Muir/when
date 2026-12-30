@@ -1,0 +1,15 @@
+{
+  "slug": "fidenae-amphitheatre-collapse",
+  "description": "A large oil-style painting of a collapsing wooden grandstand. Timber frames splay and snap diagonally across the picture, with broken planks and dust flying through a bright, hazy light. Men and women in togas and tunics fill the stairs and galleries, some reaching out or running down the tiers, others clinging to railings. The structure is entirely timber, with no stone visible. No text, frame or border is visible, and no blood or wounds are shown.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

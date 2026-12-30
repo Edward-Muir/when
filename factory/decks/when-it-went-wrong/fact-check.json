@@ -1,0 +1,108 @@
+{
+  "checked": [
+    {
+      "slug": "fidenae-amphitheatre-collapse",
+      "verdict": "ok",
+      "field": null,
+      "found": "AD 27: a cheaply built wooden amphitheatre at Fidenae, near Rome, collapsed. Tacitus gives 50,000 dead and maimed, Suetonius over 20,000 dead.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Fidenae"
+    },
+    {
+      "slug": "hagia-sophia-dome-collapse",
+      "verdict": "ok",
+      "field": null,
+      "found": "The main dome fell in May 558 after earthquakes, notably that of December 557, had cracked it.",
+      "suggestion": null,
+      "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_collapse.htm"
+    },
+    {
+      "slug": "pisa-tower-starts-to-lean",
+      "verdict": "ok",
+      "field": null,
+      "found": "The tower began to lean in 1178, during construction (begun 1173), because of soft subsoil.",
+      "suggestion": null,
+      "source": "https://wikipedia.com/wiki/Tower_of_Pisa"
+    },
+    {
+      "slug": "beauvais-choir-vault-collapse",
+      "verdict": "ok",
+      "field": null,
+      "found": "Part of the choir vault collapsed in 1284. 'Gothic' is an architectural style and was not treated as a dating word.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Beauvais_Cathedral"
+    },
+    {
+      "slug": "delft-thunderclap",
+      "verdict": "ok",
+      "field": null,
+      "found": "12 October 1654: a secret, concealed powder magazine exploded, destroying a large part of Delft. Carel Fabritius died of his wounds.",
+      "suggestion": null,
+      "source": "https://newnetherlandinstitute.org/content/the-delft-thunderclap-of-1654/"
+    },
+    {
+      "slug": "leiden-gunpowder-ship-explosion",
+      "verdict": "ok",
+      "field": null,
+      "found": "12 January 1807: a ship carrying black powder exploded on the Steenschuur canal in Leiden, destroying over 200 buildings.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Leiden_gunpowder_disaster"
+    },
+    {
+      "slug": "versailles-rail-disaster",
+      "verdict": "ok",
+      "field": null,
+      "found": "8 May 1842: the leading locomotive's axle snapped on the way from Versailles to Paris; passengers locked in their compartments were caught by fire.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Versailles_rail_accident"
+    },
+    {
+      "slug": "sultana-steamboat-explosion",
+      "verdict": "fix",
+      "field": "description",
+      "found": "The year 1865 and the facts are correct (patched boiler, severe overloading, released Union prisoners). However, 'freed Union prisoners home' places the card at the end of the American Civil War, which gives the year away.",
+      "suggestion": "A badly patched boiler burst on a grossly overloaded Mississippi paddle steamer carrying released prisoners of war home.",
+      "source": "https://www.battlefields.org/learn/articles/sultana-disaster"
+    },
+    {
+      "slug": "washburn-flour-mill-explosion",
+      "verdict": "ok",
+      "field": null,
+      "found": "2 May 1878: airborne flour dust ignited in the Washburn A Mill, levelling it and destroying much of the riverfront business area.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Great_Mill_Disaster"
+    },
+    {
+      "slug": "r101-airship-crash",
+      "verdict": "ok",
+      "field": null,
+      "found": "5 October 1930: R101 crashed near Beauvais and burned, on its first overseas flight, bound for India.",
+      "suggestion": null,
+      "source": "https://aviation-safety.net/wikibase/1467"
+    },
+    {
+      "slug": "comet-jetliner-breakups",
+      "verdict": "ok",
+      "field": null,
+      "found": "Two Comets broke up in flight in January and April 1954; the type was grounded and the cause traced to metal fatigue.",
+      "suggestion": null,
+      "source": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+    },
+    {
+      "slug": "flixborough-chemical-plant-blast",
+      "verdict": "ok",
+      "field": null,
+      "found": "1 June 1974: a temporary bypass pipe failed at the Nypro works, and the released cyclohexane vapour cloud exploded.",
+      "suggestion": null,
+      "source": "https://www.hse.gov.uk/Comah/sragtech/caseflixboroug74.htm"
+    },
+    {
+      "slug": "sampoong-store-collapse",
+      "verdict": "ok",
+      "field": null,
+      "found": "29 June 1995: the Seoul store collapsed owing to heavy rooftop air-conditioning units and undersized, reduced columns.",
+      "suggestion": null,
+      "source": "https://en.wikipedia.org/wiki/Sampoong_Department_Store_collapse"
+    }
+  ]
+}
