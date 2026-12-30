@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T17:27:13.835Z",
+  "updated_at": "2026-12-30T17:31:08.331Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-12-30T17:27:13.835Z"
     },
     "battle-san-jacinto": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b1b595d144a775219249cd9f7cd981a7525bbb0ce49399f15bb1ebd1960dab6b",
+      "updated_at": "2026-12-30T17:31:08.331Z"
     },
     "thin-red-line-balaclava": {
       "state": "pending",
