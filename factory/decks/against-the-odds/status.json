@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T17:23:56.182Z",
+  "updated_at": "2026-12-30T17:27:13.835Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-30T17:23:56.182Z"
     },
     "battle-narva-1700": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "45879beced5926f9a825e08052dbb12d8387508ff2bfd8add7f8787db00e4c30",
+      "updated_at": "2026-12-30T17:27:13.835Z"
     },
     "battle-san-jacinto": {
       "state": "pending",
