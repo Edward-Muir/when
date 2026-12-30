@@ -3,7 +3,7 @@
   "name": "Against the Odds",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T15:17:34.979Z",
-  "updated_at": "2026-12-30T18:08:09.084Z",
+  "updated_at": "2026-12-30T19:09:19.384Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-30T18:08:09.084Z"
     },
     "battle-suomussalmi": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cfca7fbe2dc3f43cd67855d3c416dca32269b6306433c06076b0efbd756c4095",
+      "updated_at": "2026-12-30T19:09:19.384Z"
     },
     "battle-chosin-reservoir": {
       "state": "pending",
