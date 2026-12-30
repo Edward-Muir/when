@@ -1,4 +1,4 @@
-import { RefObject, useLayoutEffect, useState } from 'react';
+import { MutableRefObject, RefObject, useLayoutEffect, useState } from 'react';
 
 /**
  * Where the drag's insertion marker should sit: the centre of the row the ghost card currently
@@ -11,9 +11,8 @@ import { RefObject, useLayoutEffect, useState } from 'react';
  * single special case.
  *
  * Viewport coordinates, not content coordinates, because the marker is portalled out to `body`
- * to clear the drag overlay (see TimelineMarker). That is safe precisely because it only exists
- * during a drag, and the board freezes its own scrolling for the duration — so the viewport and
- * the content cannot drift apart while the marker is on screen.
+ * to clear the drag overlay (see TimelineMarker). The board can scroll under a carried card
+ * (`useDragScroll`), so it is measured again on every scroll event for as long as it is up.
  *
  * This is the marker's TARGET, not where it is painted — it trails on a soft spring and is
  * routinely still in flight. Anything that needs the dot's actual position (the tick it turns
@@ -41,13 +40,6 @@ export interface InsertionMarker {
    * TimelineMarker for why z-index alone cannot express that.
    */
   clip: Rect;
-  /**
-   * The ghost row's own height. Held, like the position above, after the gap goes null — which
-   * is exactly what the rail's retract stub needs, since by then the row it stands in for is
-   * gone. See `RailRetractRow`.
-   */
-  rowHeight: number;
-  visible: boolean;
 }
 
 const NO_CLIP: Rect = { left: 0, top: 0, width: 0, height: 0 };
@@ -55,14 +47,14 @@ const NO_CLIP: Rect = { left: 0, top: 0, width: 0, height: 0 };
 export function useInsertionMarker(
   scrollRef: RefObject<HTMLDivElement | null>,
   contentRef: RefObject<HTMLDivElement | null>,
-  gap: number | null
+  gap: number | null,
+  /**
+   * Told the ghost row's own height, and left holding it after the gap goes null: the rail's
+   * retract stub stands in for that row once it has gone. See `RailRetractRow`.
+   */
+  rowHeightRef: MutableRefObject<number>
 ): InsertionMarker {
-  const [pos, setPos] = useState<{ x: number; y: number; clip: Rect; rowHeight: number }>({
-    x: 0,
-    y: 0,
-    clip: NO_CLIP,
-    rowHeight: 0,
-  });
+  const [pos, setPos] = useState<InsertionMarker>({ x: 0, y: 0, clip: NO_CLIP });
 
   useLayoutEffect(() => {
     // Hold the last position when the drag ends so the marker fades out where it was rather
@@ -79,10 +71,10 @@ export function useInsertionMarker(
       const board = scrollRef.current?.getBoundingClientRect();
       const x = rail ? rail.left + rail.width / 2 : rowRect.left;
       const y = rowRect.top + rowRect.height / 2;
+      rowHeightRef.current = rowRect.height;
       const next = {
         x,
         y,
-        rowHeight: rowRect.height,
         clip: board
           ? { left: board.left, top: board.top, width: board.width, height: board.height }
           : NO_CLIP,
@@ -90,7 +82,6 @@ export function useInsertionMarker(
       setPos((prev) =>
         prev.x === next.x &&
         prev.y === next.y &&
-        prev.rowHeight === next.rowHeight &&
         prev.clip.top === next.clip.top &&
         prev.clip.height === next.clip.height &&
         prev.clip.left === next.clip.left &&
@@ -101,10 +92,9 @@ export function useInsertionMarker(
     };
 
     measure();
-    // Viewport coordinates go stale the moment anything moves under them. A real drag freezes
-    // the board's scrolling so neither of these fires, but the ghost can be mounted before the
-    // board has finished settling — the harness holds one from first paint, and card art lands
-    // late — and then the marker would sit wherever the row used to be.
+    // Viewport coordinates go stale the moment anything moves under them: the board scrolling
+    // during the drag, or a ghost mounted before the board has finished settling (the harness
+    // holds one from first paint, and card art lands late).
     const content = contentRef.current;
     const box = scrollRef.current;
     const ro = new ResizeObserver(measure);
@@ -114,7 +104,7 @@ export function useInsertionMarker(
       ro.disconnect();
       box?.removeEventListener('scroll', measure);
     };
-  }, [gap, contentRef, scrollRef]);
+  }, [gap, contentRef, scrollRef, rowHeightRef]);
 
-  return { ...pos, visible: gap !== null };
+  return pos;
 }
