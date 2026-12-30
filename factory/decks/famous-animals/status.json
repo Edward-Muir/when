@@ -1,21 +1,26 @@
 {
   "deck": "famous-animals",
   "name": "Famous Animals",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T22:18:35.473Z",
+  "updated_at": "2026-12-30T23:09:51.071Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-30T22:18:35.473Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-30T23:09:51.071Z"
     }
   ],
   "slugs": {
     "bucephalus-dies-hydaspes": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f1d5a575efe30d06f917be39ac4833b8e4278638013ed3a1207c2c2d784b276f",
+      "updated_at": "2026-12-30T23:09:51.071Z"
     },
     "ganda-rhinoceros-arrives-lisbon": {
       "state": "pending",
