@@ -1,0 +1,15 @@
+{
+  "slug": "operation-mincemeat",
+  "description": "A bearded man in a dark knit cap and heavy coat leans over the side of a wooden rowboat, using a boathook to haul a black leather briefcase and a yellow life jacket from dark, choppy water. A small submarine silhouette sits on the horizon under a dusky sunset sky. The painting fills the frame edge to edge, with no visible text, border or wall.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

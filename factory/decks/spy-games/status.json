@@ -1,0 +1,206 @@
+{
+  "deck": "spy-games",
+  "name": "Spy Games",
+  "stage": "pr-open",
+  "created_at": "2026-12-13T18:17:48.120Z",
+  "updated_at": "2026-12-14T20:08:57.941Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-13T18:17:48.120Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-13T19:10:55.879Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-14T19:06:57.878Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-14T20:07:10.809Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-14T20:08:57.941Z"
+    }
+  ],
+  "slugs": {
+    "kadesh-false-informers": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c5f472c3e7073017dccea3ea30366f9ec2c7889c2c9ddf8768e4a22ab777f4f4",
+      "updated_at": "2026-12-13T20:07:25.988Z"
+    },
+    "covilha-secret-mission": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7279c05a5357375f61d8631d7c45463ab09b233c8c9accb85d5524668eacab3b",
+      "updated_at": "2026-12-13T20:07:26.020Z"
+    },
+    "aphra-behn-spies-in-antwerp": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "350a2ed47a9765c67471b8c4bdc0532f1f6504dcf47304cf1d2c68970779f2ac",
+      "updated_at": "2026-12-13T20:07:26.052Z"
+    },
+    "defoe-spies-in-edinburgh": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6d1df49d1e3b261c065be1e90adf252f3957d825c41561f8f844b78df0483a2b",
+      "updated_at": "2026-12-13T20:07:26.082Z"
+    },
+    "chevalier-deon-russia-mission": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9eb757ea80e33565172c8d5726c5df20dd489eef17cd0ac705791da7c5b32b9a",
+      "updated_at": "2026-12-13T20:07:26.115Z"
+    },
+    "nathan-hale-hanged": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "56ab213d27ecc537770eff461feea292a9957a5f00b667d4a0f923c2788eded8",
+      "updated_at": "2026-12-13T20:07:26.145Z"
+    },
+    "culper-spy-ring-formed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8501ed0de8bd14c3aa5fbf7205365c5d39d78b2c15210eca9a6fda79ede605be",
+      "updated_at": "2026-12-13T20:07:26.178Z"
+    },
+    "benedict-arnold-plot-exposed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "99ab58fcb6bafe10fe0a49db990812e91337fb3136f17c751546b07f0d050f9b",
+      "updated_at": "2026-12-13T20:07:26.208Z"
+    },
+    "robert-fortune-tea-mission": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d509781a6fd55996292d30debcb6ab548688bde7628cd1f960af402cdd38e6cd",
+      "updated_at": "2026-12-13T20:07:26.239Z"
+    },
+    "tubman-combahee-river-raid": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "de4933b67bbd539130ba64b6c820dfe1385b73bb42d7fd85c02ac27a2e36e172",
+      "updated_at": "2026-12-13T20:07:26.270Z"
+    },
+    "secret-service-bureau-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "38cd16849d79bc04a8b4ebc799cca285036a644df2567361f1370d946cd8cd17",
+      "updated_at": "2026-12-13T22:07:23.391Z"
+    },
+    "colonel-redl-unmasked": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d7df43683e25d989243ee2e25a8dd918632309779834e2ffd4b948a4e65a02a3",
+      "updated_at": "2026-12-13T22:07:23.431Z"
+    },
+    "mata-hari-executed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5c424315ccc9e7b6c59143decd3440fe7b8903f4d2d0229718cbbe672294dd1e",
+      "updated_at": "2026-12-13T22:07:23.468Z"
+    },
+    "sidney-reilly-trapped": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "be4c9bf3a1529c4e89356370ca28842036089f9ed36efbb063673ccdddb75b64",
+      "updated_at": "2026-12-13T22:07:23.506Z"
+    },
+    "richard-sorge-ring-broken": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5c17f530e2acbdbd105faddb0007169ee55ec15f0ce3dc928c5b504eee4578d0",
+      "updated_at": "2026-12-13T22:07:23.540Z"
+    },
+    "operation-mincemeat": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b2eca1e660cfa18a2ddedf22d7cdad89cbbf661bd9a0ad0c8f8648f383db0861",
+      "updated_at": "2026-12-13T22:07:23.575Z"
+    },
+    "rosenbergs-executed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "400d330fe529025907e5a87bf04349af1942121cb2b68b3ebd48d04ad3bd3563",
+      "updated_at": "2026-12-13T22:07:23.610Z"
+    },
+    "kgb-established": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "466d8e74f144cbdd79b1f13cf6b996566c3784ad1c12181ccbf54e7ef0595278",
+      "updated_at": "2026-12-13T22:07:23.644Z"
+    },
+    "kim-philby-flees-to-moscow": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ea485afdd8da4363d1793be9ce335e2ed1165aafc2e6fd03f01acd74423b1e68",
+      "updated_at": "2026-12-13T22:07:23.678Z"
+    },
+    "eli-cohen-hanged": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d4f0511c7d42ddaf33f11391eeb9b623ad75fd9e53d474f82a52d22f3c134ad3",
+      "updated_at": "2026-12-13T22:07:23.712Z"
+    },
+    "glomar-explorer-submarine-lift": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "03df4e46211faadfa21759a69060945d55612e0d412e41509b0d86ba82f5a4d6",
+      "updated_at": "2026-12-14T14:04:09.323Z"
+    },
+    "gordievsky-escapes-ussr": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "814b9da996767b92691016fc73aaba004959c72e2a746f28ea2f5c055e87f4f8",
+      "updated_at": "2026-12-14T19:06:57.771Z"
+    },
+    "aldrich-ames-arrested": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "458894c9fe31561ca984bdd3d4603e04428e1f458c2cac19ff03ddc21593f690",
+      "updated_at": "2026-12-14T19:06:57.807Z"
+    },
+    "robert-hanssen-caught": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0b42f4d5fd529ec29771e8d7a9af029cfb1a7bf054b1fba78c40e7c973bc8a31",
+      "updated_at": "2026-12-14T19:06:57.840Z"
+    },
+    "russian-sleeper-ring-busted": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e90c1b72f24784505f335a71d790e68dd1efa0cd6d0cf3e845edc934af15930c",
+      "updated_at": "2026-12-14T19:06:57.878Z"
+    }
+  }
+}

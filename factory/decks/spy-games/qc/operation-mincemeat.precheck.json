@@ -1,0 +1,20 @@
+{
+  "slug": "operation-mincemeat",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "b2eca1e660cfa18a2ddedf22d7cdad89cbbf661bd9a0ad0c8f8648f383db0861",
+  "dhash": "ff1c3cbcbc5ef476",
+  "nearest": {
+    "deck": {
+      "slug": "defoe-spies-in-edinburgh",
+      "distance": 20
+    },
+    "catalogue": {
+      "slug": "chappe-semaphore-line",
+      "distance": 16
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}
