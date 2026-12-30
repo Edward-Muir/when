@@ -9,8 +9,8 @@ interface GameOverControlsProps {
   onNewGame: () => void;
   onShowToast: () => void;
   /**
-   * False while the game-over popup is open — it carries its own, better-sequenced share, and
-   * two identical Share buttons on screen at once would be confusing. This one is the
+   * False while the game-over popup, or a personal best or badge after it, is open. The popup
+   * carries its own share, and two identical Share buttons at once would be confusing. This one is the
    * fallback for after the popup is dismissed.
    */
   showShare?: boolean;
