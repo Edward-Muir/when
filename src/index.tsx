@@ -5,6 +5,7 @@ import './index.css';
 import HomeRoute from './pages/Home';
 import DailyRoute from './routes/DailyRoute';
 import ChallengeRoute from './routes/ChallengeRoute';
+import ArchiveDayRoute from './routes/ArchiveDayRoute';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsOfService from './pages/TermsOfService';
 import Support from './pages/Support';
@@ -29,6 +30,7 @@ root.render(
         <Route path="/:tab?" element={<HomeRoute />} />
         <Route path="/daily" element={<DailyRoute />} />
         <Route path="/challenge/:code" element={<ChallengeRoute />} />
+        <Route path="/archive/:day" element={<ArchiveDayRoute />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<TermsOfService />} />
         <Route path="/support" element={<Support />} />

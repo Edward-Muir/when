@@ -27,7 +27,7 @@ interface GamePopupProps {
   tombstone?: boolean;
   /** The completed daily, or null when this game has no leaderboard. Built by `Game`. */
   dailyResult?: DailyResult | null;
-  /** Owned by `Game` so the rank it resolves is read directly by the share step. */
+  /** Owned by `Game`. The popup's dismiss gate and the gallery's share both read it. */
   leaderboard?: DailyLeaderboard;
 }
 

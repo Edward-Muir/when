@@ -13,6 +13,7 @@ import { pickIntroEvents } from './utils/introEvents';
 import { GameConfig } from './types';
 import { buildDailyConfig, buildDailyDeck } from './utils/dailyConfig';
 import { getDailyTheme } from './utils/dailyTheme';
+import { buildLinkedDayConfig } from './utils/dailyReplay';
 import { getLocalDateString } from './utils/puzzleDate';
 import { hasPlayedToday } from './utils/playerStorage';
 import { ChallengeConfig, challengeConfigToGameConfig } from './utils/challengeCode';
@@ -43,6 +44,10 @@ interface AppProps {
   autoStartDaily?: boolean;
   autoStartChallenge?: ChallengeConfig;
   challengeCode?: string;
+  /** A past day (local `YYYY-MM-DD`) to start on, from an `/archive/<number>` link. */
+  autoStartDay?: string;
+  /** A note for the Archive tab to open with (see `ArchiveDayRoute`). */
+  archiveNote?: string;
   onNavigateHome?: () => void;
 }
 
@@ -51,6 +56,8 @@ function App({
   autoStartDaily = false,
   autoStartChallenge,
   challengeCode,
+  autoStartDay,
+  archiveNote,
   onNavigateHome,
 }: AppProps) {
   // Set CSS custom property for viewport height (fallback for older browsers without dvh support)
@@ -240,6 +247,16 @@ function App({
     startGame(gameConfig);
   }, [autoStartChallenge, challengeCode, state.phase, startGame]);
 
+  // Auto-start a past day when accessed via /archive/:day route
+  const hasAutoStartedDay = useRef(false);
+  useEffect(() => {
+    if (!autoStartDay || hasAutoStartedDay.current) return;
+    if (state.phase !== 'modeSelect') return; // Wait for events to load
+
+    hasAutoStartedDay.current = true;
+    startGame(buildLinkedDayConfig(autoStartDay, allEvents, getLocalDateString()));
+  }, [autoStartDay, allEvents, state.phase, startGame]);
+
   const handleStart = (config: GameConfig) => {
     startGame(config);
   };
@@ -260,6 +277,7 @@ function App({
           isLoading={state.phase === 'loading'}
           allEvents={allEvents}
           initialTab={initialTab}
+          archiveNote={archiveNote}
         />
       )}
       {state.phase === 'transitioning' && (

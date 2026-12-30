@@ -33,8 +33,17 @@ const SCORE_CTA = 'Can you make a longer timeline?';
  */
 const DESCRIPTOR = 'Make the longest timeline.';
 
+/**
+ * The question after a perfect clear: every card in the deck is on the timeline, so no longer
+ * one exists.
+ */
+const PERFECT_CTA = 'Can you match it?';
+
 /** What a challenge link actually does, stated flatly. */
 const CHALLENGE_PROMISE = 'Same cards, same order.';
+
+/** The same for a past curated day, whose theme is reshuffled for every play. */
+const RESHUFFLED_PROMISE = 'Same cards, new order.';
 
 /**
  * Every separator in a share string.
@@ -53,6 +62,7 @@ export const CHALLENGE_URL = 'https://www.play-when.com/challenge';
  */
 const SITE_URL = 'https://play-when.com';
 const DAILY_URL = `${SITE_URL}/daily`;
+const ARCHIVE_URL = `${SITE_URL}/archive`;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -101,9 +111,9 @@ function composeShareText(headline: string, lines: string[], url: string): strin
 }
 
 /** `When? #49 · Can you make a longer timeline?`, or the numberless form for a junk date. */
-function dailyHeadline(date: string): string {
+function dailyHeadline(date: string, line: string = SCORE_CTA): string {
   const puzzleNumber = getDailyPuzzleNumber(date);
-  return [BRAND + (puzzleNumber ? ` #${puzzleNumber}` : ''), SCORE_CTA].join(SEP);
+  return [BRAND + (puzzleNumber ? ` #${puzzleNumber}` : ''), line].join(SEP);
 }
 
 export interface DailyShareFacts {
@@ -126,6 +136,42 @@ export function generateDailyShareText(facts: DailyShareFacts): string {
     .join(SEP);
 
   return composeShareText(headline, [stats], DAILY_URL);
+}
+
+export interface ArchiveDayShareFacts {
+  /** The day's local `YYYY-MM-DD`. Its puzzle number is the link. */
+  date: string;
+  themeName: string;
+  /** The player's best on the day. Undefined when there is no score to challenge with. */
+  correctCount?: number;
+  /** That best is a perfect clear of a curated deck. */
+  perfect?: boolean;
+  /** What the link deals: the day's own deck, or a curated theme reshuffled. */
+  deckOrder: 'same' | 'new';
+}
+
+/**
+ * The message behind an Archive card's button: a challenge when there is a score to beat, an
+ * invitation to the deck when there is not. Names the theme, which is the reason to share a
+ * past day at all, and links to that day (`resolveArchiveLink` in `dailyReplay.ts`).
+ */
+export function generateArchiveDayShareText(facts: ArchiveDayShareFacts): string {
+  const { date, themeName, correctCount, perfect = false, deckOrder } = facts;
+  const puzzleNumber = getDailyPuzzleNumber(date);
+  const url = puzzleNumber ? `${ARCHIVE_URL}/${puzzleNumber}` : ARCHIVE_URL;
+  if (correctCount === undefined) {
+    return composeShareText(dailyHeadline(date, DESCRIPTOR), [themeName], url);
+  }
+  // +1 for the seed card, as in the daily's own message.
+  const stats = [themeName, `Timeline of ${correctCount + 1}`, perfect ? 'Perfect clear' : '']
+    .filter(Boolean)
+    .join(SEP);
+  const promise = deckOrder === 'new' ? RESHUFFLED_PROMISE : CHALLENGE_PROMISE;
+  return composeShareText(
+    dailyHeadline(date, perfect ? PERFECT_CTA : SCORE_CTA),
+    [stats, promise],
+    url
+  );
 }
 
 /**
@@ -256,4 +302,12 @@ export async function shareApp(): Promise<boolean> {
  */
 export async function shareDailyResult(facts: DailyShareFacts): Promise<boolean> {
   return shareContent(generateDailyShareText(facts), SHARE_TITLE);
+}
+
+/**
+ * Share a day from the Archive, with the player's best on it if they have one.
+ * Returns true if copied to clipboard (toast should be shown)
+ */
+export async function shareArchiveDay(facts: ArchiveDayShareFacts): Promise<boolean> {
+  return shareContent(generateArchiveDayShareText(facts), SHARE_TITLE);
 }
