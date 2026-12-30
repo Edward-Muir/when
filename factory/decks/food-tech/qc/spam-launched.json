@@ -1,0 +1,15 @@
+{
+  "slug": "spam-launched",
+  "description": "A painted still life in a dim, warm oil style. An open rectangular tin with a key-wind opener sits at left on a dark wooden table. Beside it, a large pink meat loaf block and three thin slices lie on a wooden cutting board, with a knife resting on the board at right. Through a window at upper right, brick factory buildings with smoke stacks and a small house with a pig-shaped weathervane are visible under a grey sky. There is no visible text, frame or border, and nothing gory.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

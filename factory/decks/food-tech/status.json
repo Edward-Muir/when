@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-28T18:47:33.690Z",
+  "updated_at": "2026-12-30T11:07:28.316Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,11 +44,11 @@
       "updated_at": "2026-12-28T17:07:51.568Z"
     },
     "liebig-meat-extract-fray-bentos": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "836af43ee364add28180e2a5933005f200dc58c77d5174a324d1a8b50b7de6ff",
-      "updated_at": "2026-12-28T18:09:26.543Z"
+      "updated_at": "2026-12-30T11:07:28.037Z"
     },
     "le-frigorifique-refrigerated-ship": {
       "state": "qc-pass",
@@ -65,67 +65,67 @@
       "updated_at": "2026-12-28T17:07:51.640Z"
     },
     "campbell-condensed-soup": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7b06a3b7dc18b51d067127314d6fb6a201491940504d2c9b28f23e81bf1bdf85",
-      "updated_at": "2026-12-28T18:13:21.437Z"
+      "updated_at": "2026-12-30T11:07:28.068Z"
     },
     "ikeda-msg-isolated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d13476fa4bfebe97d35480294e70cbf9bea020be80ed0ae0d7fc7818dab99c4d",
-      "updated_at": "2026-12-28T18:17:24.710Z"
+      "updated_at": "2026-12-30T11:07:28.099Z"
     },
     "crisco-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fba81435e3332723c4a9b6957224afebb88f8221c0c416851c9ac99946e88c58",
-      "updated_at": "2026-12-28T18:21:22.450Z"
+      "updated_at": "2026-12-30T11:07:28.131Z"
     },
     "kraft-processed-cheese-patent": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "83483afa50c350b50abdf8f45346518928b284bfe425732250e0a09768c5f05a",
-      "updated_at": "2026-12-28T18:27:48.768Z"
+      "updated_at": "2026-12-30T11:07:28.161Z"
     },
     "spam-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "80a5a7b45423bcf29390589e208a85e588ed3eea7ec3b13eccacee3645f357da",
-      "updated_at": "2026-12-28T18:34:00.045Z"
+      "updated_at": "2026-12-30T11:07:28.192Z"
     },
     "nescafe-instant-coffee": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e1f002abd4d0cf30478fdb6797d2ee166264027ee73096bc0fce4482e0c52ecc",
-      "updated_at": "2026-12-28T18:37:10.616Z"
+      "updated_at": "2026-12-30T11:07:28.223Z"
     },
     "tetra-pak-carton": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "52a1ea6bee304b96b54ff0089a05887b1b1e111165c2e874756eecefad9665c6",
-      "updated_at": "2026-12-28T18:40:53.881Z"
+      "updated_at": "2026-12-30T11:07:28.255Z"
     },
     "cup-noodles-launched": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7075a0f6de1ea64ae890e6ab68ee4d0a6bcde1fd92eddea30342e49a3dbf06a2",
-      "updated_at": "2026-12-28T18:44:13.241Z"
+      "updated_at": "2026-12-30T11:07:28.285Z"
     },
     "sous-vide-developed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bd4595625c2b94e740c9d5ac5d955b4cb8e2fc2f719c017bb35be6e7cafedc3a",
-      "updated_at": "2026-12-28T18:47:33.690Z"
+      "updated_at": "2026-12-30T11:07:28.316Z"
     },
     "roundup-ready-soybeans": {
       "state": "pending",
