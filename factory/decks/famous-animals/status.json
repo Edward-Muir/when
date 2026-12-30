@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:27:33.070Z",
+  "updated_at": "2026-12-30T23:31:11.070Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-30T23:27:33.070Z"
     },
     "punxsutawney-phil-first-forecast": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "794564f5d5ce9382dc46278afcb8755b4ad83f069439d7e959194f3a8eced5ed",
+      "updated_at": "2026-12-30T23:31:11.070Z"
     },
     "clever-hans-counting-horse": {
       "state": "pending",
