@@ -2,158 +2,164 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
-## [1.43.1](https://github.com/Edward-Muir/when/compare/v1.43.0...v1.43.1) (2026-12-13)
+## [1.46.0](https://github.com/Edward-Muir/when/compare/v1.45.0...v1.46.0) (2026-12-29)
 
+
+### Features
+
+* **archive:** send an Archive day to a friend ([#184](https://github.com/Edward-Muir/when/issues/184)) ([75e1b23](https://github.com/Edward-Muir/when/commit/75e1b23b88e7871f09eee8284d08061782eb1908))
+
+## [1.45.0](https://github.com/Edward-Muir/when/compare/v1.44.1...v1.45.0) (2026-12-29)
+
+### Features
+
+- **game-over:** put Share on the game-over screen ([#183](https://github.com/Edward-Muir/when/issues/183)) ([5a858dc](https://github.com/Edward-Muir/when/commit/5a858dcd93163e3cd182c503861808963c6f7509))
+
+## [1.44.1](https://github.com/Edward-Muir/when/compare/v1.44.0...v1.44.1) (2026-12-29)
 
 ### Bug Fixes
 
-* **images:** remake 13 player-reported card images ([#169](https://github.com/Edward-Muir/when/issues/169)) ([84977e7](https://github.com/Edward-Muir/when/commit/84977e7e0d9baac1a0ccd0b37779540836df4b73))
+- show the hourglass icon in link previews ([#182](https://github.com/Edward-Muir/when/issues/182)) ([e2365fc](https://github.com/Edward-Muir/when/commit/e2365fc5f71111aef2fe5f637ad18640a50625c4))
+
+## [1.44.0](https://github.com/Edward-Muir/when/compare/v1.43.1...v1.44.0) (2026-12-29)
+
+### Features
+
+- **board:** scroll the timeline while holding a card ([#180](https://github.com/Edward-Muir/when/issues/180)) ([533525a](https://github.com/Edward-Muir/when/commit/533525a51efb9e43a45d203e5cb1f34ccf0390f6))
+
+## [1.43.1](https://github.com/Edward-Muir/when/compare/v1.43.0...v1.43.1) (2026-12-13)
+
+### Bug Fixes
+
+- **images:** remake 13 player-reported card images ([#169](https://github.com/Edward-Muir/when/issues/169)) ([84977e7](https://github.com/Edward-Muir/when/commit/84977e7e0d9baac1a0ccd0b37779540836df4b73))
 
 ## [1.43.0](https://github.com/Edward-Muir/when/compare/v1.42.0...v1.43.0) (2026-11-28)
 
-
 ### Features
 
-* **hand:** take the deck pile out of the hand bar and put Pass and Cycle either side ([#161](https://github.com/Edward-Muir/when/issues/161)) ([ebb359d](https://github.com/Edward-Muir/when/commit/ebb359d0cb8430b63d8b8fb3b69534efefbc8926))
+- **hand:** take the deck pile out of the hand bar and put Pass and Cycle either side ([#161](https://github.com/Edward-Muir/when/issues/161)) ([ebb359d](https://github.com/Edward-Muir/when/commit/ebb359d0cb8430b63d8b8fb3b69534efefbc8926))
 
 ## [1.42.0](https://github.com/Edward-Muir/when/compare/v1.41.0...v1.42.0) (2026-11-27)
 
-
 ### Features
 
-* **hand:** deal the next card as the placed one lands, and give the hand room ([#159](https://github.com/Edward-Muir/when/issues/159)) ([86fa76a](https://github.com/Edward-Muir/when/commit/86fa76a8397c00639b397414a4d36f0a8f81fc3a))
+- **hand:** deal the next card as the placed one lands, and give the hand room ([#159](https://github.com/Edward-Muir/when/issues/159)) ([86fa76a](https://github.com/Edward-Muir/when/commit/86fa76a8397c00639b397414a4d36f0a8f81fc3a))
 
 ## [1.41.0](https://github.com/Edward-Muir/when/compare/v1.40.0...v1.41.0) (2026-11-27)
 
-
 ### Features
 
-* **hand:** add the pass, a deck pile and a roomier hand bar ([#158](https://github.com/Edward-Muir/when/issues/158)) ([e670ffb](https://github.com/Edward-Muir/when/commit/e670ffb87b7f24ec8f6b143b7abb2b002f22ef46))
+- **hand:** add the pass, a deck pile and a roomier hand bar ([#158](https://github.com/Edward-Muir/when/issues/158)) ([e670ffb](https://github.com/Edward-Muir/when/commit/e670ffb87b7f24ec8f6b143b7abb2b002f22ef46))
 
 ## [1.40.0](https://github.com/Edward-Muir/when/compare/v1.39.0...v1.40.0) (2026-11-19)
 
-
 ### Features
 
-* **game:** hide the hand, switch theme in a game, and drop the top bar ([#149](https://github.com/Edward-Muir/when/issues/149)) ([a389a25](https://github.com/Edward-Muir/when/commit/a389a25e9471fb08e715cb6edb99dbf813803187))
+- **game:** hide the hand, switch theme in a game, and drop the top bar ([#149](https://github.com/Edward-Muir/when/issues/149)) ([a389a25](https://github.com/Edward-Muir/when/commit/a389a25e9471fb08e715cb6edb99dbf813803187))
 
 ## [1.39.0](https://github.com/Edward-Muir/when/compare/v1.38.0...v1.39.0) (2026-11-11)
 
-
 ### Features
 
-* **game-over:** end on a gallery of the timeline and share it as a collage ([#134](https://github.com/Edward-Muir/when/issues/134)) ([36b91b9](https://github.com/Edward-Muir/when/commit/36b91b962a8799e264b265fbdf522075038cbcdc))
+- **game-over:** end on a gallery of the timeline and share it as a collage ([#134](https://github.com/Edward-Muir/when/issues/134)) ([36b91b9](https://github.com/Edward-Muir/when/commit/36b91b962a8799e264b265fbdf522075038cbcdc))
 
 ## [1.38.0](https://github.com/Edward-Muir/when/compare/v1.37.0...v1.38.0) (2026-11-11)
 
-
 ### Features
 
-* **cards:** square hand card and art that bleeds across each card ([#133](https://github.com/Edward-Muir/when/issues/133)) ([a46cddc](https://github.com/Edward-Muir/when/commit/a46cddc8caec415375a3463aac4e197211eadfcc))
+- **cards:** square hand card and art that bleeds across each card ([#133](https://github.com/Edward-Muir/when/issues/133)) ([a46cddc](https://github.com/Edward-Muir/when/commit/a46cddc8caec415375a3463aac4e197211eadfcc))
 
 ## [1.37.0](https://github.com/Edward-Muir/when/compare/v1.36.0...v1.37.0) (2026-10-27)
 
-
 ### Features
 
-* **themes:** open curated themes with an intro popup ([#113](https://github.com/Edward-Muir/when/issues/113)) ([08f638e](https://github.com/Edward-Muir/when/commit/08f638ea056d4f53aca864df6547b40e4f670123))
+- **themes:** open curated themes with an intro popup ([#113](https://github.com/Edward-Muir/when/issues/113)) ([08f638e](https://github.com/Edward-Muir/when/commit/08f638ea056d4f53aca864df6547b40e4f670123))
 
 ## [1.36.0](https://github.com/Edward-Muir/when/compare/v1.35.0...v1.36.0) (2026-10-27)
 
-
 ### Features
 
-* **avatars:** earn a new avatar with every achievement ([#112](https://github.com/Edward-Muir/when/issues/112)) ([4cc91e4](https://github.com/Edward-Muir/when/commit/4cc91e4505dd47d4df573c1a1ca0a2d70f912b04))
+- **avatars:** earn a new avatar with every achievement ([#112](https://github.com/Edward-Muir/when/issues/112)) ([4cc91e4](https://github.com/Edward-Muir/when/commit/4cc91e4505dd47d4df573c1a1ca0a2d70f912b04))
 
 ## [1.35.0](https://github.com/Edward-Muir/when/compare/v1.34.0...v1.35.0) (2026-10-16)
 
-
 ### Features
 
-* Profile page with an editable leaderboard name ([#83](https://github.com/Edward-Muir/when/issues/83)) ([9544415](https://github.com/Edward-Muir/when/commit/9544415c1d670721e3b96e377dabbb08326003a6))
+- Profile page with an editable leaderboard name ([#83](https://github.com/Edward-Muir/when/issues/83)) ([9544415](https://github.com/Edward-Muir/when/commit/9544415c1d670721e3b96e377dabbb08326003a6))
 
 ## [1.34.0](https://github.com/Edward-Muir/when/compare/v1.33.2...v1.34.0) (2026-10-16)
 
-
 ### Features
 
-* **avatars:** player portraits and an avatar picker for the daily leaderboard ([#82](https://github.com/Edward-Muir/when/issues/82)) ([2de69fa](https://github.com/Edward-Muir/when/commit/2de69fabc02d358f9c6a6f9312ea72ddc3b1b1a2))
+- **avatars:** player portraits and an avatar picker for the daily leaderboard ([#82](https://github.com/Edward-Muir/when/issues/82)) ([2de69fa](https://github.com/Edward-Muir/when/commit/2de69fabc02d358f9c6a6f9312ea72ddc3b1b1a2))
 
 ## [1.33.2](https://github.com/Edward-Muir/when/compare/v1.33.1...v1.33.2) (2026-10-11)
 
-
 ### Bug Fixes
 
-* **art:** new artwork for 44 cards found by the art audit ([#81](https://github.com/Edward-Muir/when/issues/81)) ([dcdbc5d](https://github.com/Edward-Muir/when/commit/dcdbc5d16fb88499b7bddf349d5868a447dc0f26))
+- **art:** new artwork for 44 cards found by the art audit ([#81](https://github.com/Edward-Muir/when/issues/81)) ([dcdbc5d](https://github.com/Edward-Muir/when/commit/dcdbc5d16fb88499b7bddf349d5868a447dc0f26))
 
 ## [1.33.1](https://github.com/Edward-Muir/when/compare/v1.33.0...v1.33.1) (2026-10-10)
 
-
 ### Bug Fixes
 
-* act on the 2026-10 player card reports: new art for 26 cards, text and year fixes ([#80](https://github.com/Edward-Muir/when/issues/80)) ([36c06c3](https://github.com/Edward-Muir/when/commit/36c06c3d9ebc7261519e3836ef792528a29f4aca))
+- act on the 2026-10 player card reports: new art for 26 cards, text and year fixes ([#80](https://github.com/Edward-Muir/when/issues/80)) ([36c06c3](https://github.com/Edward-Muir/when/commit/36c06c3d9ebc7261519e3836ef792528a29f4aca))
 
 ## [1.33.0](https://github.com/Edward-Muir/when/compare/v1.32.1...v1.33.0) (2026-10-07)
 
-
 ### Features
 
-* the Archive lists every daily from the last 30 days ([#77](https://github.com/Edward-Muir/when/issues/77)) ([c4398e2](https://github.com/Edward-Muir/when/commit/c4398e2b74c450ecae974f2b50f139341ff7c2a5))
+- the Archive lists every daily from the last 30 days ([#77](https://github.com/Edward-Muir/when/issues/77)) ([c4398e2](https://github.com/Edward-Muir/when/commit/c4398e2b74c450ecae974f2b50f139341ff7c2a5))
 
 ## [1.32.1](https://github.com/Edward-Muir/when/compare/v1.32.0...v1.32.1) (2026-10-05)
 
-
 ### Bug Fixes
 
-* current-game wording everywhere, curated theme name on the Daily card, gold trophy on a clear ([#76](https://github.com/Edward-Muir/when/issues/76)) ([5f63942](https://github.com/Edward-Muir/when/commit/5f639421f0c42ffe5f202a473df174b3df8699ee))
+- current-game wording everywhere, curated theme name on the Daily card, gold trophy on a clear ([#76](https://github.com/Edward-Muir/when/issues/76)) ([5f63942](https://github.com/Edward-Muir/when/commit/5f639421f0c42ffe5f202a473df174b3df8699ee))
 
 ## [1.32.0](https://github.com/Edward-Muir/when/compare/v1.31.0...v1.32.0) (2026-10-02)
 
-
 ### Features
 
-* filter Select all / Clear, ticked chips, and a closer card close button ([#73](https://github.com/Edward-Muir/when/issues/73)) ([59ca5fc](https://github.com/Edward-Muir/when/commit/59ca5fcab688f4b152ab8de44b7cfa72c59e7724))
+- filter Select all / Clear, ticked chips, and a closer card close button ([#73](https://github.com/Edward-Muir/when/issues/73)) ([59ca5fc](https://github.com/Edward-Muir/when/commit/59ca5fcab688f4b152ab8de44b7cfa72c59e7724))
 
 ## [1.31.0](https://github.com/Edward-Muir/when/compare/v1.30.0...v1.31.0) (2026-09-30)
 
-
 ### Features
 
-* country picker and region-based daily themes ([#71](https://github.com/Edward-Muir/when/issues/71)) ([2d5d698](https://github.com/Edward-Muir/when/commit/2d5d6982166991153adf4cfb980ac9308f21b088))
+- country picker and region-based daily themes ([#71](https://github.com/Edward-Muir/when/issues/71)) ([2d5d698](https://github.com/Edward-Muir/when/commit/2d5d6982166991153adf4cfb980ac9308f21b088))
 
 ## [1.30.0](https://github.com/Edward-Muir/when/compare/v1.29.0...v1.30.0) (2026-09-30)
 
-
 ### Features
 
-* **dedup:** bring the /admin/dedup review tool onto dev ([de61802](https://github.com/Edward-Muir/when/commit/de61802f804007533f8c541dde0537cdc38f0092))
-* **events:** backlog-apply script and a category corpus test ([6f1239e](https://github.com/Edward-Muir/when/commit/6f1239e06f8658e33de3fb23b02986243300fd83))
-* **events:** evidence windows across the diplomatic shard ([57dcff0](https://github.com/Edward-Muir/when/commit/57dcff04516ff918acd5be499b255900d836650f))
-* **events:** evidence windows across the five smallest shards ([adee466](https://github.com/Edward-Muir/when/commit/adee466b92e805067561b25857f5f0ae9d5d0ea9))
-* **events:** evidence windows for 4 conflict events, 34 decided moments ([89c5c56](https://github.com/Edward-Muir/when/commit/89c5c562546cfd9d3b10f1013674959cce3e2d85))
-* **events:** evidence windows for conflict, infrastructure and cultural ([7f16479](https://github.com/Edward-Muir/when/commit/7f16479e71c1436b9591baca2043d05fb2573f88))
-* **events:** evidence windows for disasters, food, law, money and medicine ([a0e1175](https://github.com/Edward-Muir/when/commit/a0e1175fd1c685f3ca0657cbb106483a52e926dc))
-* **events:** evidence windows for exploration and the first diplomatic chunks ([9346e02](https://github.com/Edward-Muir/when/commit/9346e0254c88373b9ae7efe0fa9204c315a2a258))
-* **events:** evidence windows for sports and the themes shard ([773ff8e](https://github.com/Edward-Muir/when/commit/773ff8eebdfdc1a02a47ecda18bc7386223c6a79))
-* **events:** evidence windows for the cards starved of a source ([3701c21](https://github.com/Edward-Muir/when/commit/3701c2149b85ac5d518c2ae07e61d8852dd78d7a))
-* **events:** evidence windows for the cultural shard ([00e7a2f](https://github.com/Edward-Muir/when/commit/00e7a2fd34f97bc5789df737794fe4639ef5fced))
-* **events:** evidence windows for the shard stragglers, sourced by fetch ([3a224a3](https://github.com/Edward-Muir/when/commit/3a224a37852627e23dd0d532fc165588de03d76f))
-* **events:** evidence windows for themes and the first infrastructure chunks ([4c7af4f](https://github.com/Edward-Muir/when/commit/4c7af4fb49e0c03008336ed0954f02cefc863c07))
-* **events:** finish the range-only sweep of the catalogue ([33909d1](https://github.com/Edward-Muir/when/commit/33909d17c3a35336b1e97b1a0ebac97b41ee3402))
-* filter custom games by world region ([#69](https://github.com/Edward-Muir/when/issues/69)) ([bcfd56d](https://github.com/Edward-Muir/when/commit/bcfd56d3c788836720eb50bc4dfb2376e8cdb96f))
-* region filter for custom games (wip, pending the tag sweep) ([d0846d3](https://github.com/Edward-Muir/when/commit/d0846d323235f323fe6fd990add3bdfe8aae8d2f))
-* region filter, iOS 27 launch fix and the dev integration work ([#70](https://github.com/Edward-Muir/when/issues/70)) ([e4fbe98](https://github.com/Edward-Muir/when/commit/e4fbe980ec9ec3ad5127cbe8402fe8c1b63181c7))
-
+- **dedup:** bring the /admin/dedup review tool onto dev ([de61802](https://github.com/Edward-Muir/when/commit/de61802f804007533f8c541dde0537cdc38f0092))
+- **events:** backlog-apply script and a category corpus test ([6f1239e](https://github.com/Edward-Muir/when/commit/6f1239e06f8658e33de3fb23b02986243300fd83))
+- **events:** evidence windows across the diplomatic shard ([57dcff0](https://github.com/Edward-Muir/when/commit/57dcff04516ff918acd5be499b255900d836650f))
+- **events:** evidence windows across the five smallest shards ([adee466](https://github.com/Edward-Muir/when/commit/adee466b92e805067561b25857f5f0ae9d5d0ea9))
+- **events:** evidence windows for 4 conflict events, 34 decided moments ([89c5c56](https://github.com/Edward-Muir/when/commit/89c5c562546cfd9d3b10f1013674959cce3e2d85))
+- **events:** evidence windows for conflict, infrastructure and cultural ([7f16479](https://github.com/Edward-Muir/when/commit/7f16479e71c1436b9591baca2043d05fb2573f88))
+- **events:** evidence windows for disasters, food, law, money and medicine ([a0e1175](https://github.com/Edward-Muir/when/commit/a0e1175fd1c685f3ca0657cbb106483a52e926dc))
+- **events:** evidence windows for exploration and the first diplomatic chunks ([9346e02](https://github.com/Edward-Muir/when/commit/9346e0254c88373b9ae7efe0fa9204c315a2a258))
+- **events:** evidence windows for sports and the themes shard ([773ff8e](https://github.com/Edward-Muir/when/commit/773ff8eebdfdc1a02a47ecda18bc7386223c6a79))
+- **events:** evidence windows for the cards starved of a source ([3701c21](https://github.com/Edward-Muir/when/commit/3701c2149b85ac5d518c2ae07e61d8852dd78d7a))
+- **events:** evidence windows for the cultural shard ([00e7a2f](https://github.com/Edward-Muir/when/commit/00e7a2fd34f97bc5789df737794fe4639ef5fced))
+- **events:** evidence windows for the shard stragglers, sourced by fetch ([3a224a3](https://github.com/Edward-Muir/when/commit/3a224a37852627e23dd0d532fc165588de03d76f))
+- **events:** evidence windows for themes and the first infrastructure chunks ([4c7af4f](https://github.com/Edward-Muir/when/commit/4c7af4fb49e0c03008336ed0954f02cefc863c07))
+- **events:** finish the range-only sweep of the catalogue ([33909d1](https://github.com/Edward-Muir/when/commit/33909d17c3a35336b1e97b1a0ebac97b41ee3402))
+- filter custom games by world region ([#69](https://github.com/Edward-Muir/when/issues/69)) ([bcfd56d](https://github.com/Edward-Muir/when/commit/bcfd56d3c788836720eb50bc4dfb2376e8cdb96f))
+- region filter for custom games (wip, pending the tag sweep) ([d0846d3](https://github.com/Edward-Muir/when/commit/d0846d323235f323fe6fd990add3bdfe8aae8d2f))
+- region filter, iOS 27 launch fix and the dev integration work ([#70](https://github.com/Edward-Muir/when/issues/70)) ([e4fbe98](https://github.com/Edward-Muir/when/commit/e4fbe980ec9ec3ad5127cbe8402fe8c1b63181c7))
 
 ### Bug Fixes
 
-* **events:** correct names, descriptions and prose; recategorise misfiles; retire duplicates ([746b362](https://github.com/Edward-Muir/when/commit/746b362f9d1974e9ec001a69944acdce0d621911))
-* **events:** move 24 years to the start of their evidence window ([b53a48e](https://github.com/Edward-Muir/when/commit/b53a48e42887ea811ee73bdda2c0966cf23d5239))
-* **events:** move 68 years to the start of their evidence window ([6aaa7b9](https://github.com/Edward-Muir/when/commit/6aaa7b9d954bb7e3f53c060810a50ef9f5684ceb))
-* **events:** move years the sources do not support ([a8f9a05](https://github.com/Edward-Muir/when/commit/a8f9a053052dcfaffe3d23e16edc4e1f904c4643))
-* **events:** re-tag regions on corrected cards; fix BP ages stored as BCE ([afc0a38](https://github.com/Edward-Muir/when/commit/afc0a38b0f1fd8108264df52e86b54bc913895ac))
-* **ios:** adopt UIScene lifecycle so the app launches on iOS 27 ([#67](https://github.com/Edward-Muir/when/issues/67)) ([afcb9bc](https://github.com/Edward-Muir/when/commit/afcb9bc90607aec53e356d11fbccaa6719cd5261))
-* **scripts:** clear the decided ledger when a re-review writes a window ([847c768](https://github.com/Edward-Muir/when/commit/847c7680a337da785239e0b6a2e634a690c0716d))
+- **events:** correct names, descriptions and prose; recategorise misfiles; retire duplicates ([746b362](https://github.com/Edward-Muir/when/commit/746b362f9d1974e9ec001a69944acdce0d621911))
+- **events:** move 24 years to the start of their evidence window ([b53a48e](https://github.com/Edward-Muir/when/commit/b53a48e42887ea811ee73bdda2c0966cf23d5239))
+- **events:** move 68 years to the start of their evidence window ([6aaa7b9](https://github.com/Edward-Muir/when/commit/6aaa7b9d954bb7e3f53c060810a50ef9f5684ceb))
+- **events:** move years the sources do not support ([a8f9a05](https://github.com/Edward-Muir/when/commit/a8f9a053052dcfaffe3d23e16edc4e1f904c4643))
+- **events:** re-tag regions on corrected cards; fix BP ages stored as BCE ([afc0a38](https://github.com/Edward-Muir/when/commit/afc0a38b0f1fd8108264df52e86b54bc913895ac))
+- **ios:** adopt UIScene lifecycle so the app launches on iOS 27 ([#67](https://github.com/Edward-Muir/when/issues/67)) ([afcb9bc](https://github.com/Edward-Muir/when/commit/afcb9bc90607aec53e356d11fbccaa6719cd5261))
+- **scripts:** clear the decided ledger when a re-review writes a window ([847c768](https://github.com/Edward-Muir/when/commit/847c7680a337da785239e0b6a2e634a690c0716d))
 
 ## [1.29.0](https://github.com/Edward-Muir/when/compare/v1.28.0...v1.29.0) (2026-09-29)
 

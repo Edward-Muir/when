@@ -295,8 +295,11 @@ the date's deck instead of failing.
 ordinary daily while it is unplayed, so the result, resume and leaderboard work as on the Daily
 tab; once played it locks with "Replay tomorrow".
 
-**Strictly 30 days.** A curated deck leaves the Archive a month after it ran, along with the way
-to beat its best on it. Chosen deliberately: the list stays bounded and every row is a day, not
+**A day can be sent to a friend** from the button on the end of its card, as `/archive/<puzzle
+number>`. See [../sharing-challenges/](../sharing-challenges/index.md#sending-an-archive-day).
+
+**The list is strictly 30 days.** A curated deck leaves the Archive a month after it ran; only a
+link to it still opens it, as practice. Chosen deliberately: the list stays bounded and every row is a day, not
 a mix of days and themes. Before the first puzzle there are no rows.
 
 **The art is each day's real opening card**, `getDailyPreviewEvent(date)`, which builds only
