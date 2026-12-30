@@ -1,0 +1,15 @@
+{
+  "slug": "gibson-neuromancer",
+  "description": "A dark-haired man in a worn leather jacket hunches over a beige retro computer keyboard on a rusted metal table in a brick alley. Thin wires run from the machine to electrode-like pads on his temple. Behind him, glowing neon wireframe skyscrapers in cyan and magenta rise under a floating grid of light. Painterly, dark, rain-lit mood.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

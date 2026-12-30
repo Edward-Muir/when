@@ -1,0 +1,15 @@
+{
+  "slug": "weir-project-hail-mary",
+  "description": "A man in a white jumpsuit floats in a metal corridor with pipes, rivets and handles, reaching one hand toward a large octagonal porthole. Behind the glass a rock-textured, many-limbed creature with a craggy carapace raises one hand toward him. The style is painterly, with warm lamp light. No text or signature is visible, and the painting fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

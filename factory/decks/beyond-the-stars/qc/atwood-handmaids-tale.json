@@ -1,0 +1,15 @@
+{
+  "slug": "atwood-handmaids-tale",
+  "description": "Two figures in long red hooded cloaks and white winged bonnets stand side by side on a wet brick street beside a mossy stone wall. Their faces are hidden, and they face away from the viewer. Bare trees and dark sky sit behind the wall at dusk. The painting fills the frame edge to edge with no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

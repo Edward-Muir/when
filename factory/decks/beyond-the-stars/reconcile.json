@@ -1,0 +1,258 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "lucian-true-history",
+      "why": "New card."
+    },
+    {
+      "beat": 1,
+      "decision": "reuse",
+      "slug": "divine-comedy",
+      "why": "Same book in the same year as the existing card."
+    },
+    {
+      "beat": 2,
+      "decision": "new",
+      "slug": "malory-morte-darthur",
+      "why": "New card."
+    },
+    {
+      "beat": 3,
+      "decision": "reuse",
+      "slug": "utopia-published",
+      "why": "Same book in the same year as the existing card."
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "kepler-somnium-moon-story",
+      "why": "New card."
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "why": "fame 1, thinnest on scope and spare"
+    },
+    {
+      "beat": 6,
+      "decision": "new",
+      "slug": "swift-gullivers-travels",
+      "why": "New card."
+    },
+    {
+      "beat": 7,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 8,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "verne-journey-center-earth",
+      "why": "New card."
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "verne-twenty-thousand-leagues",
+      "why": "New card."
+    },
+    {
+      "beat": 12,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "abbott-flatland",
+      "why": "New card."
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "wells-time-machine-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "wells-war-worlds-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 17,
+      "decision": "cut",
+      "why": "fame 1 spare, crowds 1895-1912"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "burroughs-princess-of-mars",
+      "why": "New card."
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "zamyatin-we-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 20,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "huxley-brave-new-world",
+      "why": "New card."
+    },
+    {
+      "beat": 22,
+      "decision": "cut",
+      "why": "fame 1 spare, same year as an existing War of the Worlds broadcast card"
+    },
+    {
+      "beat": 23,
+      "decision": "reuse",
+      "slug": "nineteen-eighty-four",
+      "why": "Same book in the same year as the existing card."
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "bradbury-fahrenheit-451",
+      "why": "New card."
+    },
+    {
+      "beat": 25,
+      "decision": "reuse",
+      "slug": "lord-of-rings",
+      "why": "Same book in the same year as the existing card."
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "lem-solaris-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "herbert-dune-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "dick-do-androids-dream",
+      "why": "New card."
+    },
+    {
+      "beat": 29,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "adams-hitchhikers-guide-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "gibson-neuromancer",
+      "why": "New card."
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "atwood-handmaids-tale",
+      "why": "New card."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "crichton-jurassic-park-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "martin-game-of-thrones-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "gaiman-american-gods",
+      "why": "New card."
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "liu-three-body-problem",
+      "why": "New card."
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "collins-hunger-games-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "weir-the-martian-novel",
+      "why": "New card."
+    },
+    {
+      "beat": 39,
+      "decision": "cut",
+      "why": "fame 1 spare"
+    },
+    {
+      "beat": 40,
+      "decision": "new",
+      "slug": "weir-project-hail-mary",
+      "why": "New card."
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 7/8               (advisory, 6+ is spread)\n  PASS  band 0 13              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1949-1954 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (pens-over-swords) (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 108 earlier themes:\n        1  pens-over-swords       utopia-published",
+  "footholds": [
+    "swift-gullivers-travels",
+    "verne-journey-center-earth",
+    "verne-twenty-thousand-leagues",
+    "wells-time-machine-novel",
+    "wells-war-worlds-novel",
+    "huxley-brave-new-world",
+    "bradbury-fahrenheit-451",
+    "herbert-dune-novel",
+    "adams-hitchhikers-guide-novel",
+    "atwood-handmaids-tale",
+    "crichton-jurassic-park-novel",
+    "martin-game-of-thrones-novel",
+    "collins-hunger-games-novel",
+    "nineteen-eighty-four",
+    "lord-of-rings"
+  ]
+}

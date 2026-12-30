@@ -1,0 +1,15 @@
+{
+  "slug": "lucian-true-history",
+  "description": "A wooden galley with a swan-like prow and a row of oarsmen sails through a swirling whirlpool or waterspout of dark sea, with a full moon behind it under stormy clouds. Sailors stand in the rigging, a lantern hangs from the mast, and the sails are pale and full. The painting fills the frame edge to edge with no border or text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

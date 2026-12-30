@@ -1,0 +1,15 @@
+{
+  "slug": "gaiman-american-gods",
+  "description": "A grey-haired man in a fedora, dark sunglasses and a long coat leans on a dark 1960s sedan on a shoulder at dusk. Behind him a huge television set glows with static, filling the upper frame. On the empty road to the right a lone figure in a dark coat carries a suitcase toward a small lit roadside building under a dark, cloudy sky. The painting fills the frame edge to edge with no text, border or signature.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

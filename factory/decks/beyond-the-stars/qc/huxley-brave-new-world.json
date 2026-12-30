@@ -1,0 +1,15 @@
+{
+  "slug": "huxley-brave-new-world",
+  "description": "An industrial hall with high arched windows and light shafts. A conveyor runs down the middle carrying rows of amber glass bottles, each holding a glowing small fetus-like figure. Workers in dark coats and caps stand along the line tending the bottles, with pipes, gauges and machinery around them. A small helicopter hangs in the sky outside the tall window.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

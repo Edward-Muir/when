@@ -1,0 +1,15 @@
+{
+  "slug": "kepler-somnium-moon-story",
+  "description": "An elderly bearded man in a dark robe with fur trim and a dark cap sleeps with his head resting on his arm at a wooden desk. A lit candle, a quill in an inkpot, a brass instrument with a circular dial, brass dividers, a telescope and a paper with circular diagrams sit on the desk. Through a leaded window behind him a large full moon shows craters, with a small winged silhouette flying in front of it. No visible text, and the painting fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
