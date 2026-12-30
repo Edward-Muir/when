@@ -1,0 +1,15 @@
+{
+  "slug": "edict-mantes-serf-freedom",
+  "description": "A medieval village square with half-timbered houses and thatched roofs. A man in a dark red robe holds an unrolled parchment scroll up high, as if reading it aloud. In the foreground, a man in dark clothing holds a long wooden tool with a blade over a wooden platform. On the right, a ragged man in a torn tunic holds up a small leather purse toward the scroll reader, with a woman in a white headscarf and red dress and onlookers behind him. Era is medieval or early medieval. A tiny green mark sits in the bottom right corner. No readable text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

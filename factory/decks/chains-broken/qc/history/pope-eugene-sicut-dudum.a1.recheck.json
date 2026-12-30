@@ -1,0 +1,15 @@
+{
+  "slug": "pope-eugene-sicut-dudum",
+  "description": "A monk in a black hooded habit points at a large parchment scroll with a hanging seal, facing a bearded man in a steel breastplate with a sword. Behind them, fur-clad islanders stand on a black volcanic beach beside a wooden sailing ship, with palm trees, a cliff and a stormy sky. The scroll has a visible title line of lettering and handwritten text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The scroll held by the cleric has legible-looking lettering painted on it, including a title line and body text. Repaint the scroll blank or with only abstract marks."
+}

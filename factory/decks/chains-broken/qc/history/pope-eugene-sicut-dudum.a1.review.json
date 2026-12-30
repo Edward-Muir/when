@@ -1,0 +1,15 @@
+{
+  "slug": "pope-eugene-sicut-dudum",
+  "description": "A dark-robed friar with a bald head holds up a rolled parchment with a hanging seal and pointing finger toward a bearded man in a black and steel breastplate with a sword. Behind them a wooden galleon with tall masts sits near shore on black volcanic sand. Four loosely clad, fur-cloaked, dark-skinned people stand at the water's edge. Palm trees and a cliff rise on the right under a stormy sky. The parchment has lettering on it.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The scroll the cleric holds has lettering painted on it (a legible-looking title line and body text). The card must have no text, so the scroll needs blank or abstract markings."
+}

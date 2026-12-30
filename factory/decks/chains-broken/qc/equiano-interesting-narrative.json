@@ -1,0 +1,15 @@
+{
+  "slug": "equiano-interesting-narrative",
+  "description": "A dark-skinned man in a dark brown coat with a white cravat sits at a wooden desk in a dim, wood-paneled room, writing with a quill pen. Open books, an ink pot, a stamp and a stack of old leather volumes lie on the desk, with a candle at the left edge. On the wall behind him hangs a framed engraving of a crowded ship's hold with rows of people packed below deck. No readable text is visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
