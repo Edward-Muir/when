@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:12:34.995Z",
+  "updated_at": "2026-12-30T23:15:15.915Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-30T23:12:34.995Z"
     },
     "montgolfier-barnyard-animals-balloon": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cd765bb6ebe3523f067b95420b683acd819c9d8d14e4f0b997796a3f3dbe0e68",
+      "updated_at": "2026-12-30T23:15:15.915Z"
     },
     "copenhagen-horse-wellington-waterloo": {
       "state": "pending",
