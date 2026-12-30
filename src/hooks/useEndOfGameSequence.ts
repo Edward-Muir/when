@@ -2,14 +2,11 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { GamePhase, GamePopupType } from '../types';
 
 /**
- * The end-of-game screens, in the order they are shown.
- *
- * `share` is deliberately last and deliberately unconditional: inside the game-over popup (the
- * first screen) a player would share before finding out what they had unlocked. Milestones
- * and achievements only appear when there are any; the share always ends the run, so the
- * finale is the same screen every time.
+ * The screens that may follow the game-over popup, in the order they are shown. Each appears
+ * only when the game earned it, so most games have none and end on the popup itself, which
+ * carries the score, the leaderboard and the share (`GameOverGallery`).
  */
-export type EndOfGameStep = 'milestones' | 'achievements' | 'share';
+export type EndOfGameStep = 'milestones' | 'achievements';
 
 interface EndOfGameSequence {
   /** The screen to show now, or null when the sequence has finished (or not started). */
@@ -65,7 +62,6 @@ export function useEndOfGameSequence({
     setQueue([
       ...(hasMilestones ? (['milestones'] as const) : []),
       ...(hasAchievements ? (['achievements'] as const) : []),
-      'share',
     ]);
   }, [popupType, hasMilestones, hasAchievements]);
 

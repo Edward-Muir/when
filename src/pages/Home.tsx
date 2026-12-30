@@ -1,5 +1,5 @@
 import React from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useLocation, useParams } from 'react-router-dom';
 import App from '../App';
 import { navForPath } from '../components/TopBar';
 
@@ -12,11 +12,13 @@ import { navForPath } from '../components/TopBar';
  */
 const HomeRoute: React.FC = () => {
   const { tab } = useParams();
+  // Left by `ArchiveDayRoute` for a link to a day that is not out yet.
+  const { state } = useLocation() as { state: { archiveNote?: string } | null };
   // Achievements live on the Stats tab; `/achievements` links and bookmarks land there.
   if (tab === 'achievements') return <Navigate to="/stats" replace />;
   const key = navForPath(`/${tab ?? ''}`);
   if (!key) return <Navigate to="/" replace />;
-  return <App initialTab={key} />;
+  return <App initialTab={key} archiveNote={state?.archiveNote} />;
 };
 
 export default HomeRoute;

@@ -89,7 +89,7 @@ function LeaderboardPreview({
       ))}
       {outsideTop3 && playerRow && (
         <>
-          <div className="text-xs text-text-muted text-center py-1">...</div>
+          <div className="text-xs leading-none text-text-muted text-center pb-1">...</div>
           <PreviewRow entry={playerRow} place={placeOf(playerRow)} own />
         </>
       )}
@@ -213,20 +213,16 @@ const LeaderboardSubmit: React.FC<{ leaderboard: DailyLeaderboard }> = ({ leader
       <div className="border-t border-border pt-4 mt-4">
         <LeaderboardPreview entries={entries} playerRank={rank} playerEntry={playerEntry} />
 
-        {percentile !== null && percentile > 0 && (
-          <div className="mt-3 text-center">
-            <div className="text-sm text-accent font-medium font-body">
-              You did better than {percentile}% of players
-            </div>
-          </div>
-        )}
-
+        {/* One line, so the Share button under it lands about where Submit was. */}
         {totalPlayers && (
-          <div className="mt-3 text-center">
-            <div className="text-xs text-text-muted">
-              {totalPlayers} player{totalPlayers !== 1 ? 's' : ''} today
-            </div>
-          </div>
+          <p className="mt-3 text-center text-sm text-text-muted font-body">
+            {percentile !== null && percentile > 0 && (
+              <>
+                <span className="text-accent font-medium">Better than {percentile}%</span> of{' '}
+              </>
+            )}
+            {totalPlayers} player{totalPlayers !== 1 ? 's' : ''} today
+          </p>
         )}
       </div>
     );
