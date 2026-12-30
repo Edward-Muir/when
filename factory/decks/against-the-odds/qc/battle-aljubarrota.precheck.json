@@ -1,0 +1,20 @@
+{
+  "slug": "battle-aljubarrota",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "61eb7e24b88e871eebdd59f824c22950669d1d1e8ed96de3452a1c1ece82fa29",
+  "dhash": "83e2fad3f9d6d878",
+  "nearest": {
+    "deck": {
+      "slug": "battle-okehazama",
+      "distance": 27
+    },
+    "catalogue": {
+      "slug": "quantum-key-distribution",
+      "distance": 13
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}
