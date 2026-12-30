@@ -272,6 +272,11 @@ export interface GameConfig {
    * stats, through `asRecordedDaily`. See src/utils/dailyReplay.ts.
    */
   dailyReplayDate?: string;
+  /**
+   * With `dailyReplayDate`: a day opened from a link after it left the Archive. It is practice
+   * even if the player missed it, so an old link can't be used to fill in a streak.
+   */
+  dailyReplayPractice?: boolean;
 
   // Challenge code (shareable seeded games)
   challengeSeed?: string; // Seed string for deterministic shuffle (the challenge code itself)

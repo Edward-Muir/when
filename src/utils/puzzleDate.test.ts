@@ -1,6 +1,7 @@
 import {
   dayDiff,
   getDailyPuzzleNumber,
+  getDateForPuzzleNumber,
   getLocalDateString,
   msUntilNextLocalMidnight,
 } from './puzzleDate';
@@ -161,5 +162,18 @@ describe('getDailyPuzzleNumber', () => {
     expect(getDailyPuzzleNumber('tomorrow')).toBeNull();
     expect(getDailyPuzzleNumber('2026-13-01')).toBeNull();
     expect(getDailyPuzzleNumber('')).toBeNull();
+  });
+});
+
+describe('getDateForPuzzleNumber', () => {
+  it('undoes getDailyPuzzleNumber, across both clock changes', () => {
+    for (const date of ['2026-06-28', '2026-11-01', '2026-11-02', '2026-12-28', '2027-03-15']) {
+      expect(getDateForPuzzleNumber(getDailyPuzzleNumber(date) ?? 0)).toBe(date);
+    }
+    expect(getDateForPuzzleNumber(184)).toBe('2026-12-28');
+  });
+
+  it.each([0, -1, 1.5, NaN, 1e12])('has no day for %s', (n) => {
+    expect(getDateForPuzzleNumber(n)).toBeNull();
   });
 });

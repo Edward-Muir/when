@@ -292,9 +292,10 @@ z-index alone cannot express that: `#root` is its own stacking context at `z-ind
 overlay on `body` is above every piece of app chrome and anything clearing the overlay clears the
 chrome too. At the board's edges the marker and its glow are simply cut off, which against the
 opaque hand bar is indistinguishable from passing behind it. Two consequences worth knowing: viewport
-coordinates go stale if anything moves under them, so the hook re-measures on scroll and on a
-ResizeObserver (a real drag freezes scrolling, but a ghost can be mounted before the board has
-settled — the harness holds one from first paint); and the node is keyed per drag so it is
+coordinates go stale if anything moves under them, so the hook re-measures on scroll (the board
+scrolls under a carried card) and on a ResizeObserver (a ghost can be mounted before the board has
+settled — the harness holds one from first paint), in a component of its own so that a scroll
+frame re-renders the marker and not every row; and the node is keyed per drag so it is
 re-created between drags rather than flying in from wherever the last one left it.
 
 The moment that carries the idea is the **extension preview**: while a drag hovers past either
