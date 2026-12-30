@@ -3,7 +3,7 @@
   "name": "Food Tech",
   "stage": "art-in-progress",
   "created_at": "2026-12-28T14:21:56.732Z",
-  "updated_at": "2026-12-30T12:14:52.157Z",
+  "updated_at": "2026-12-30T12:17:32.983Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,10 +149,11 @@
       "updated_at": "2026-12-30T12:14:52.157Z"
     },
     "us-cultivated-meat-approval": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "7a8a055611fb9bb27f949b06b04b25d566e09a6485b41f569302569379fcb777",
+      "updated_at": "2026-12-30T12:17:32.983Z"
     }
   }
 }
