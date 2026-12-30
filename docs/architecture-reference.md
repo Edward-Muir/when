@@ -33,7 +33,8 @@ index.tsx                      # BrowserRouter + the routes below
 │       ├── GamePopup.tsx      # Correct/incorrect/description/gameOver
 │       │   └── gameOver/GameOverGallery.tsx # The game-over screen: the timeline as a grid of
 │       │       │                    # paintings, score and leaderboard block under it
-│       │       └── GalleryFlight.tsx # The cards in flight from the board (body portal)
+│       │       ├── GalleryFlight.tsx # The cards in flight from the board (body portal)
+│       │       └── GameOverShare.tsx # Share, and on the Daily the reminder and countdown
 │       ├── ThemeIntroPopup.tsx # A curated theme's blurb and fact as play begins (useThemeIntro)
 │       │   └── LeaderboardSubmit.tsx   # (child of the popup, not of Game)
 │       ├── GameHud.tsx        # All of a game's chrome: the wordmark, the theme label, Home, light/dark. A game
@@ -58,7 +59,7 @@ read first; `useGameStatsRecorder` is where a finished game reaches `statsStorag
 rest are single-purpose and named for what they do (`useDragAndDrop`, `useLeaderboard`,
 `useHaptics`, `useTheme`, `useScreenShake`, `useVersionCheck`, `usePWAInstall`, `useToday`,
 `useImagePrefetch`, `useDailyReminder`, `useEndOfGameSequence` — the post-game screen queue:
-milestones, achievements, then always the share; `useGalleryTravel` — measures the board and
+milestones, then achievements, if any; `useGalleryTravel` — measures the board and
 flies its cards into the game-over gallery, see
 [gameplay-feel](gameplay-feel/index.md#the-game-over-gallery); `useOnboardingHints` — the in-game one-shot
 hint machine, kept out of `Game.tsx` because Game sits on the ESLint complexity ceiling;
@@ -95,6 +96,7 @@ does what its name says.
 
 Player-facing: `/:tab?` is the home pager (`/`, `/archive`, `/custom`, `/stats`, `/timeline`
 open it on that tab and the URL follows the swipe; see `src/pages/Home.tsx`), `/daily`,
+`/archive/:day` (one past day by puzzle number, the link an Archive card shares),
 `/challenge/:code`, `/privacy`, `/terms`, `/support`, `/changelog`. `/achievements` redirects
 to `/stats`, where the badges live. Anything else redirects to `/`.
 
@@ -164,7 +166,7 @@ Low to high. Verify against source before relying on it — grep `z-` in the thr
 
 ## Drag and Drop
 
-Uses `@dnd-kit/core` with custom sensors in `utils/dndSensors.ts`. The `useDragAndDrop` hook manages drag state and calculates insertion index based on Y position relative to timeline events.
+Uses `@dnd-kit/core` with custom sensors in `utils/dndSensors.ts`. `useDragAndDrop` manages drag state and picks the gap whose ghost card would sit closest to the finger. `useDragScroll` scrolls the board while the card is held near its top or bottom, and `DragPositionStrip` shows where the board is. The rules for both are pure functions in `utils/dragScroll.ts`; the reasons, and the dnd-kit trap, are in [gameplay-feel/](gameplay-feel/index.md#scrolling-under-a-carried-card).
 
 ## Capacitor (iOS and Android)
 

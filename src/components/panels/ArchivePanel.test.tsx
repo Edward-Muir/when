@@ -61,21 +61,28 @@ afterEach(() => {
 
 const renderPanel = (props: Partial<React.ComponentProps<typeof ArchivePanel>> = {}) => {
   const onPlay = jest.fn();
+  const onShare = jest.fn();
   render(
     <ArchivePanel
       allEvents={catalogue}
       today={TODAY}
       calendarVersion={0}
       onPlay={onPlay}
+      onShare={onShare}
       active
       {...props}
     />
   );
-  return { onPlay };
+  return { onPlay, onShare };
 };
 
 /** The row for a date. */
 const row = (date: string) => within(screen.getByTestId(`archive-day-${date}`));
+
+/** The two buttons on a day's card: the play part, and the share button on its end. */
+const playButton = (date: string) => row(date).getAllByRole('button')[0];
+const shareButton = (date: string) => row(date).getAllByRole('button')[1];
+const card = (date: string) => row(date).getByTestId('archive-card');
 
 /** The panel's two live regions, in DOM order: the tab hint under the heading, then the
  * locked-row note floating over the timeline. */
@@ -123,7 +130,7 @@ describe('ArchivePanel', () => {
     expect(
       row('2030-04-11').getByRole('button', { name: 'Not Yet: coming tomorrow' })
     ).toHaveAttribute('aria-disabled', 'true');
-    expect(row('2030-04-11').getByRole('button')).toHaveClass('border-accent');
+    expect(card('2030-04-11')).toHaveClass('border-accent');
   });
 
   it('teases tomorrow even when no curated deck is scheduled for it', () => {
@@ -131,21 +138,21 @@ describe('ArchivePanel', () => {
     renderPanel();
     const rows = screen.getAllByTestId(/^archive-day-/);
     expect(rows.at(-1)).toHaveAttribute('data-testid', 'archive-day-2030-04-11');
-    expect(row('2030-04-11').getByRole('button')).toHaveAttribute('aria-disabled', 'true');
-    expect(row('2030-04-11').getByRole('button')).not.toHaveClass('border-accent');
+    expect(playButton('2030-04-11')).toHaveAttribute('aria-disabled', 'true');
+    expect(card('2030-04-11')).not.toHaveClass('border-accent');
     expect(screen.queryByText('Much Later')).toBeNull();
   });
 
   it('borders a curated day in gold, and no other', () => {
     renderPanel();
-    expect(row('2030-03-20').getByRole('button')).toHaveClass('border-accent');
-    expect(row('2030-03-21').getByRole('button')).not.toHaveClass('border-accent');
+    expect(card('2030-03-20')).toHaveClass('border-accent');
+    expect(card('2030-03-21')).not.toHaveClass('border-accent');
   });
 
   it('plays a missed ordinary day as that date', async () => {
     const { onPlay } = renderPanel();
     expect(row('2030-03-21').getByText('Missed')).toBeInTheDocument();
-    await userEvent.click(row('2030-03-21').getByRole('button'));
+    await userEvent.click(playButton('2030-03-21'));
     expect(onPlay).toHaveBeenCalledTimes(1);
     expect(onPlay.mock.calls[0][0]).toMatchObject({
       mode: 'suddenDeath',
@@ -202,21 +209,21 @@ describe('ArchivePanel', () => {
     played(TODAY);
     const { onPlay } = renderPanel();
     expect(lockNote()).toBeEmptyDOMElement();
-    await userEvent.click(row(TODAY).getByRole('button'));
+    await userEvent.click(playButton(TODAY));
     expect(lockNote()).toHaveTextContent('Done for today. Replay it tomorrow.');
     expect(onPlay).not.toHaveBeenCalled();
   });
 
   it('says when the teaser opens when its row is tapped, and does not play it', async () => {
     const { onPlay } = renderPanel();
-    await userEvent.click(row('2030-04-11').getByRole('button'));
+    await userEvent.click(playButton('2030-04-11'));
     expect(lockNote()).toHaveTextContent('Opens tomorrow as the Daily Challenge');
     expect(onPlay).not.toHaveBeenCalled();
   });
 
   it('says nothing when a playable row is tapped', async () => {
     renderPanel();
-    await userEvent.click(row('2030-03-21').getByRole('button'));
+    await userEvent.click(playButton('2030-03-21'));
     expect(lockNote()).toBeEmptyDOMElement();
   });
 
@@ -224,7 +231,7 @@ describe('ArchivePanel', () => {
     jest.useFakeTimers();
     try {
       renderPanel();
-      await userEvent.click(row('2030-04-11').getByRole('button'));
+      await userEvent.click(playButton('2030-04-11'));
       expect(lockNote()).not.toBeEmptyDOMElement();
       act(() => jest.advanceTimersByTime(LOCK_NOTE_MS + 1000));
       await waitFor(() => expect(lockNote()).toBeEmptyDOMElement());
@@ -236,6 +243,74 @@ describe('ArchivePanel', () => {
   it('holds the rows back until the tab has been shown', () => {
     renderPanel({ active: false });
     expect(screen.queryAllByTestId(/^archive-day-/)).toHaveLength(0);
+  });
+});
+
+describe('sending a day to a friend', () => {
+  it('challenges with the score the card shows on a played day', async () => {
+    played('2030-03-21');
+    playedDaily('2030-03-21', ['a', 'b', 'c']);
+    const { onShare, onPlay } = renderPanel();
+    const button = shareButton('2030-03-21');
+    expect(button).toHaveAccessibleName(/^Challenge a friend: /);
+    expect(button).toHaveClass('bg-accent');
+    await userEvent.click(button);
+    expect(onShare).toHaveBeenCalledWith(
+      expect.objectContaining({ date: '2030-03-21', correctCount: 3, deckOrder: 'same' })
+    );
+    expect(onPlay).not.toHaveBeenCalled();
+  });
+
+  it('challenges with the theme best on a played curated day, dealt in a new order', async () => {
+    played('2030-03-20');
+    recordThemeResult('kings', { correctCount: 19, cleared: true, perfect: true });
+    const { onShare } = renderPanel();
+    await userEvent.click(shareButton('2030-03-20'));
+    expect(onShare).toHaveBeenCalledWith({
+      date: '2030-03-20',
+      themeName: 'Kings of England',
+      correctCount: 19,
+      perfect: true,
+      deckOrder: 'new',
+    });
+  });
+
+  it('shares a missed day without a score', async () => {
+    // A best from another date the theme ran on is not a score on this one.
+    recordThemeResult('kings', { correctCount: 12, cleared: false, perfect: false });
+    const { onShare } = renderPanel();
+    expect(shareButton('2030-03-20')).toHaveAccessibleName(/^Share Kings of England/);
+    expect(shareButton('2030-03-20')).not.toHaveClass('bg-accent');
+    await userEvent.click(shareButton('2030-03-20'));
+    expect(onShare.mock.calls[0][0].correctCount).toBeUndefined();
+  });
+
+  it('shares a day played before scores were kept', () => {
+    played('2030-03-21');
+    renderPanel();
+    expect(row('2030-03-21').getByText('Played')).toBeInTheDocument();
+    expect(shareButton('2030-03-21')).toHaveAccessibleName(/^Share /);
+  });
+
+  it("challenges with today's own score while today is locked", async () => {
+    played(TODAY);
+    playedDaily(TODAY, ['a', 'b']);
+    // The same theme did better on an earlier date.
+    recordThemeResult('today', { correctCount: 15, cleared: false, perfect: false });
+    const { onShare } = renderPanel();
+    await userEvent.click(shareButton(TODAY));
+    expect(onShare).toHaveBeenCalledWith(expect.objectContaining({ date: TODAY, correctCount: 2 }));
+    expect(lockNote()).toBeEmptyDOMElement();
+  });
+
+  it("offers nothing on tomorrow's teaser", () => {
+    renderPanel();
+    expect(row('2030-04-11').getAllByRole('button')).toHaveLength(1);
+  });
+
+  it('opens with the note a link to an unopened day leaves', () => {
+    renderPanel({ initialNote: 'Deck #186 opens Dec 30' });
+    expect(lockNote()).toHaveTextContent('Deck #186 opens Dec 30');
   });
 });
 
