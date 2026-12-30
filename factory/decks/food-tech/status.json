@@ -1,0 +1,171 @@
+{
+  "deck": "food-tech",
+  "name": "Food Tech",
+  "stage": "pr-open",
+  "created_at": "2026-12-28T14:21:56.732Z",
+  "updated_at": "2026-12-30T14:09:07.062Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-28T14:21:56.732Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-28T16:09:59.469Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-30T13:08:00.954Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-30T14:07:08.628Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-30T14:09:07.062Z"
+    }
+  ],
+  "slugs": {
+    "sicily-dried-pasta-export": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8cc3d069fb0ef9475638a91564d64c4f34cd8eda4fcf82087317124c34d5420b",
+      "updated_at": "2026-12-28T17:07:51.465Z"
+    },
+    "french-food-preservation-prize": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "72c0f6060b389371076e40fa20a634422f7370c9e84393f950ccc73c4625a25a",
+      "updated_at": "2026-12-28T17:07:51.498Z"
+    },
+    "borden-condensed-milk-patent": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9b5973d5c63e8a20def3ec08a2738166ac2e6cfb695832334c7de91ad17e8515",
+      "updated_at": "2026-12-28T17:07:51.533Z"
+    },
+    "pasteur-pasteurisation-process": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "788890ce22faa021875cc2cd0a439b9ecff0df32a4fbe06c6b0b65591388312d",
+      "updated_at": "2026-12-28T17:07:51.568Z"
+    },
+    "liebig-meat-extract-fray-bentos": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "836af43ee364add28180e2a5933005f200dc58c77d5174a324d1a8b50b7de6ff",
+      "updated_at": "2026-12-30T11:07:28.037Z"
+    },
+    "le-frigorifique-refrigerated-ship": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "89a4d0becf1f9b0f0c797e51be69d0a310d0d009cce52a6d70da8405064682a9",
+      "updated_at": "2026-12-28T17:07:51.603Z"
+    },
+    "dunedin-frozen-mutton-shipment": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "34a8160a451128f3a75d32eff03d47341d77114d11f8c9d70498defaa5fa4b9c",
+      "updated_at": "2026-12-28T17:07:51.640Z"
+    },
+    "campbell-condensed-soup": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7b06a3b7dc18b51d067127314d6fb6a201491940504d2c9b28f23e81bf1bdf85",
+      "updated_at": "2026-12-30T11:07:28.068Z"
+    },
+    "ikeda-msg-isolated": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d13476fa4bfebe97d35480294e70cbf9bea020be80ed0ae0d7fc7818dab99c4d",
+      "updated_at": "2026-12-30T11:07:28.099Z"
+    },
+    "crisco-launched": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fba81435e3332723c4a9b6957224afebb88f8221c0c416851c9ac99946e88c58",
+      "updated_at": "2026-12-30T11:07:28.131Z"
+    },
+    "kraft-processed-cheese-patent": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "83483afa50c350b50abdf8f45346518928b284bfe425732250e0a09768c5f05a",
+      "updated_at": "2026-12-30T11:07:28.161Z"
+    },
+    "spam-launched": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "80a5a7b45423bcf29390589e208a85e588ed3eea7ec3b13eccacee3645f357da",
+      "updated_at": "2026-12-30T11:07:28.192Z"
+    },
+    "nescafe-instant-coffee": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e1f002abd4d0cf30478fdb6797d2ee166264027ee73096bc0fce4482e0c52ecc",
+      "updated_at": "2026-12-30T11:07:28.223Z"
+    },
+    "tetra-pak-carton": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "52a1ea6bee304b96b54ff0089a05887b1b1e111165c2e874756eecefad9665c6",
+      "updated_at": "2026-12-30T11:07:28.255Z"
+    },
+    "cup-noodles-launched": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7075a0f6de1ea64ae890e6ab68ee4d0a6bcde1fd92eddea30342e49a3dbf06a2",
+      "updated_at": "2026-12-30T11:07:28.285Z"
+    },
+    "sous-vide-developed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "bd4595625c2b94e740c9d5ac5d955b4cb8e2fc2f719c017bb35be6e7cafedc3a",
+      "updated_at": "2026-12-30T11:07:28.316Z"
+    },
+    "roundup-ready-soybeans": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6dd6c7f5331fd7ff3339aeff5024161d9d9a01559be20a7bc1fe3bf30d1cd232",
+      "updated_at": "2026-12-30T13:08:00.860Z"
+    },
+    "impossible-burger-debut": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c5d353fae5dd0f7ad880f25f94cb515479d3eab7c2d4cfefac139f5a50f6b7d6",
+      "updated_at": "2026-12-30T13:08:00.892Z"
+    },
+    "singapore-cultivated-chicken-approval": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "2c6a40f76e891e6ea33227a76300927df1ba01de37e3672f536446047ff5a062",
+      "updated_at": "2026-12-30T13:08:00.924Z"
+    },
+    "us-cultivated-meat-approval": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7a8a055611fb9bb27f949b06b04b25d566e09a6485b41f569302569379fcb777",
+      "updated_at": "2026-12-30T13:08:00.954Z"
+    }
+  }
+}

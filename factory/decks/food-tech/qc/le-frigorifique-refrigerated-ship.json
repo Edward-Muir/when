@@ -1,0 +1,15 @@
+{
+  "slug": "le-frigorifique-refrigerated-ship",
+  "description": "A painted steamship with a single dark funnel trailing black smoke and tall masts with dark furled-looking sails, under a stormy, dark sky, ploughing through rough dark-green sea with white spray. The hull is cut away along its side, revealing an insulated frosted chamber with pale red carcasses hanging on hooks, and beside it a room of brass pipes, a large flywheel-like machine and a worker lit by a hanging lantern. No visible text, frame or border; the painting fills the canvas edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

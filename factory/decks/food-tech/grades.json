@@ -1,0 +1,22 @@
+{
+  "sicily-dried-pasta-export": {"recognition": "very-low", "inferability": "high", "anchors": ["Arab geographer", "Sicily", "Mediterranean"], "why": "obscure, but an Arab geographer in Sicily points to the medieval era"},
+  "french-food-preservation-prize": {"recognition": "medium", "inferability": "high", "anchors": ["revolutionary government", "armies"], "why": "a revolutionary French government and its armies point to the 1790s"},
+  "borden-condensed-milk-patent": {"recognition": "low", "inferability": "medium", "anchors": ["American inventor", "patent", "vacuum evaporation", "without ice"], "why": "patent, vacuum evaporation and ice-based storage suggest 19th-century industry"},
+  "pasteur-pasteurisation-process": {"recognition": "high", "inferability": "high", "anchors": ["Pasteur", "French chemist", "microbes"], "why": "Pasteur is famous and microbes place it in the 19th century"},
+  "liebig-meat-extract-fray-bentos": {"recognition": "low", "inferability": "medium", "anchors": ["Liebig", "factory", "South American"], "why": "factory and concentrated paste imply industrial era, but nothing narrower"},
+  "le-frigorifique-refrigerated-ship": {"recognition": "low", "inferability": "high", "anchors": ["steamer", "cold-air machinery", "Argentina"], "why": "a steamer with refrigeration machinery places it in the late 19th century"},
+  "dunedin-frozen-mutton-shipment": {"recognition": "low", "inferability": "high", "anchors": ["refrigerated sailing ship", "London", "New Zealand"], "why": "a refrigerated sailing ship implies the late sail and steam era"},
+  "campbell-condensed-soup": {"recognition": "medium", "inferability": "medium", "anchors": ["chemist", "canned", "New Jersey firm"], "why": "canned industrial food implies late 19th or early 20th century"},
+  "ikeda-msg-isolated": {"recognition": "low", "inferability": "medium", "anchors": ["Tokyo chemist", "seasoning"], "why": "a modern chemist in Tokyo suggests the late 19th or early 20th century"},
+  "crisco-launched": {"recognition": "medium", "inferability": "medium", "anchors": ["cottonseed oil", "Cincinnati company", "shortening"], "why": "an industrial brand product suggests the early 20th century"},
+  "kraft-processed-cheese-patent": {"recognition": "medium", "inferability": "medium", "anchors": ["Chicago", "patent", "tin"], "why": "patent and tin packaging imply the industrial era"},
+  "spam-launched": {"recognition": "high", "inferability": "high", "anchors": ["canned pork", "fed whole armies", "meatpacker"], "why": "famous brand, and armies plus canned meat point to the WWII era"},
+  "nescafe-instant-coffee": {"recognition": "high", "inferability": "medium", "anchors": ["Swiss company", "Brazil surplus", "soluble powder"], "why": "an industrial brand and a coffee surplus suggest the early 20th century"},
+  "tetra-pak-carton": {"recognition": "medium", "inferability": "medium", "anchors": ["Swedish company", "machine", "sealed paper packs"], "why": "machine-filled packs imply the 20th century"},
+  "cup-noodles-launched": {"recognition": "high", "inferability": "medium", "anchors": ["instant noodles", "foam cup", "Japan"], "why": "foam cup and instant noodles imply the late 20th century"},
+  "sous-vide-developed": {"recognition": "medium", "inferability": "medium", "anchors": ["vacuum bag", "French chef", "foie gras"], "why": "vacuum bags imply modern times, but not which decade"},
+  "roundup-ready-soybeans": {"recognition": "medium", "inferability": "high", "anchors": ["engineered", "weedkiller", "biotech crops"], "why": "genetic engineering places it in the late 20th century"},
+  "impossible-burger-debut": {"recognition": "high", "inferability": "high", "anchors": ["startup", "plant-based", "yeast-made heme"], "why": "startup and engineered plant-based beef imply the 21st century"},
+  "singapore-cultivated-chicken-approval": {"recognition": "medium", "inferability": "high", "anchors": ["lab-grown chicken", "first country"], "why": "lab-grown meat is distinctly 21st century"},
+  "us-cultivated-meat-approval": {"recognition": "medium", "inferability": "high", "anchors": ["cultivated chicken", "regulators"], "why": "cultivated meat is a very recent technology"}
+}

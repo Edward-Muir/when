@@ -1,0 +1,15 @@
+{
+  "slug": "impossible-burger-debut",
+  "description": "A painterly still life of a burger cut in half on a pewter plate, showing a pink, juicy patty with cheese and pickle slices, on a dark wooden table. A glass flask of red liquid sits to the right. A warm beam of light falls from the upper right onto a dark background. No text, frame or people are visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

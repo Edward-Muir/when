@@ -1,0 +1,15 @@
+{
+  "slug": "nescafe-instant-coffee",
+  "description": "A painted still life in dark, warm oil style. In the foreground left, a glass jar with a cork stopper holds brown granules. At right, a steaming cup of coffee sits on a saucer with a spoon. Through an arched window behind, an industrial scene shows a tall tower with pipes and smokestacks, stacked burlap sacks on a wharf, and boats on dark water. Lab flasks, test tubes and brass weights sit on the left. No visible text, and the painting runs edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

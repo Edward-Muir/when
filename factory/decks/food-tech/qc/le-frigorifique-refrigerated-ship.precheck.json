@@ -1,0 +1,20 @@
+{
+  "slug": "le-frigorifique-refrigerated-ship",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "89a4d0becf1f9b0f0c797e51be69d0a310d0d009cce52a6d70da8405064682a9",
+  "dhash": "b0e461716366eae1",
+  "nearest": {
+    "deck": {
+      "slug": "dunedin-frozen-mutton-shipment",
+      "distance": 20
+    },
+    "catalogue": {
+      "slug": "millennium-dome",
+      "distance": 15
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}
