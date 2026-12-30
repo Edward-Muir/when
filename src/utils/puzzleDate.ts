@@ -77,3 +77,14 @@ export function getDailyPuzzleNumber(isoDate: string): number | null {
   if (!Number.isFinite(days) || days < 0) return null;
   return days + 1;
 }
+
+/**
+ * 49 -> "2026-08-15", the inverse of `getDailyPuzzleNumber`: which day a numbered link names.
+ * Null for anything that is not a whole number from 1 up. The arithmetic stays in UTC from
+ * end to end, so `toISOString` is safe here: no clock is read (see the header note).
+ */
+export function getDateForPuzzleNumber(puzzleNumber: number): string | null {
+  if (!Number.isInteger(puzzleNumber) || puzzleNumber < 1) return null;
+  const date = new Date(Date.parse(DAILY_EPOCH) + (puzzleNumber - 1) * 86400000);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString().slice(0, 10);
+}

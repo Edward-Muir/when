@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Lock, Check, Trophy } from 'lucide-react';
+import { Lock, Check, Share2, Trophy } from 'lucide-react';
 import { HistoricalEvent } from '../types';
 import { ArchiveDay } from '../utils/dailyReplay';
 import { getThemeDisplayName } from '../utils/dailyTheme';
@@ -8,7 +8,7 @@ import { formatShareDate } from '../utils/share';
 import { formatWeekday, formatWeekdayDate } from '../utils/statsDerived';
 import { getImageUrl } from '../utils/cloudinaryImage';
 import CategoryIcon from './CategoryIcon';
-import { LANDSCAPE_CARD_CLASS } from '../utils/cardSize';
+import { LANDSCAPE_CARD_CLASS, SHAREABLE_CARD_CLASS } from '../utils/cardSize';
 
 interface ArchiveDeckRowProps {
   day: ArchiveDay;
@@ -22,6 +22,10 @@ interface ArchiveDeckRowProps {
   onPlay?: () => void;
   /** A locked row's tap: the panel says why it is locked. */
   onLockedTap?: () => void;
+  /** Sends the day to a friend; absent for tomorrow's teaser, which has no button. */
+  onShare?: () => void;
+  /** There is a score to beat, so the button challenges rather than just shares. */
+  challenge?: boolean;
 }
 
 /**
@@ -34,6 +38,12 @@ interface ArchiveDeckRowProps {
  * a locked row gets, without the lock: it is the one the player can still go and fill in.
  * A locked row is `aria-disabled` rather than `disabled`, so a tap still lands: the card
  * shakes and the panel shows `lockedRowText`, instead of the tap doing nothing at all.
+ *
+ * The last 48px of the card is a second button, which sends the day to a friend: gold for a
+ * challenge, plain for a share. It is built into the card rather than set beside it, chosen
+ * from four designs on a phone (2026-12-29), so the frame belongs to the box around both. The
+ * play part keeps the landscape card's size where the screen is wide enough and gives way below
+ * about 415px. Today's button stays bright while the locked part beside it is dimmed.
  * No opacity modifiers on theme tokens anywhere here — those compile to nothing (see
  * CLAUDE.md); dimming is `opacity-70` and `grayscale`.
  */
@@ -44,14 +54,14 @@ const ArchiveDeckRow: React.FC<ArchiveDeckRowProps> = ({
   best,
   onPlay,
   onLockedTap,
+  onShare,
+  challenge = false,
 }) => {
-  const [imageError, setImageError] = useState(false);
   const [shaking, setShaking] = useState(false);
   const { date, status, played, curated } = day;
   const name = getThemeDisplayName(day.theme);
   const locked = !onPlay;
   const missed = !played && status === 'replayable';
-  const hasImage = !!seedEvent?.image_url && !imageError;
 
   const handleClick = () => {
     if (onPlay) {
@@ -75,56 +85,102 @@ const ArchiveDeckRow: React.FC<ArchiveDeckRowProps> = ({
         <div className="w-3 h-1 bg-accent shrink-0" />
       </div>
 
-      {/* Card area - landscape card */}
-      <div className="flex-1 pl-3">
-        <button
-          onClick={handleClick}
+      {/* Card area - landscape card, with the share button on its end */}
+      <div className="flex-1 min-w-0 pl-3 pr-2 flex">
+        <div
+          data-testid="archive-card"
           onAnimationEnd={() => setShaking(false)}
-          aria-disabled={locked}
-          aria-label={rowLabel(day, name, locked)}
-          className={`${LANDSCAPE_CARD_CLASS} rounded-lg overflow-hidden bg-surface flex flex-row shadow-sm text-left touch-manipulation transition-colors duration-200 ${
+          className={`${onShare ? SHAREABLE_CARD_CLASS : LANDSCAPE_CARD_CLASS} flex min-w-0 rounded-lg overflow-hidden bg-surface shadow-sm ${
             curated ? 'border-2 border-accent' : 'border border-border'
-          } ${locked ? 'opacity-70' : 'active:scale-95'} ${shaking ? 'animate-shake-medium' : ''}`}
+          } ${locked && !onShare ? 'opacity-70' : ''} ${shaking ? 'animate-shake-medium' : ''}`}
         >
-          {/* Same face as a game card (see CardFace): art fading into the surface. The art is
-              narrower here and the text stays left-aligned: dark text on a light surface has
-              no halo to lean on, so it must clear the fade. The lock sits over the solid part. */}
-          <div className="relative w-full h-full">
-            {hasImage ? (
-              <img
-                src={getImageUrl(seedEvent.image_url, 'thumbnail')}
-                alt=""
-                loading="lazy"
-                decoding="async"
-                onError={() => setImageError(true)}
-                className={`card-art-fade absolute inset-y-0 left-0 w-[58%] h-full object-cover ${
-                  locked || missed ? 'grayscale' : ''
-                }`}
-              />
-            ) : (
-              <div className="absolute inset-y-0 left-0 w-[40%] flex items-center justify-center bg-border">
-                {seedEvent && (
-                  <CategoryIcon category={seedEvent.category} className="text-text-muted w-8 h-8" />
-                )}
+          <button
+            onClick={handleClick}
+            aria-disabled={locked}
+            aria-label={rowLabel(day, name, locked)}
+            className={`relative flex-1 min-w-0 text-left touch-manipulation focus-visible:outline-offset-[-2px] ${
+              locked ? (onShare ? 'opacity-70' : '') : 'active:brightness-90'
+            }`}
+          >
+            <div className="absolute inset-0">
+              <DayArt seedEvent={seedEvent} locked={locked} missed={missed} />
+              <div className="absolute inset-y-0 right-0 w-[48%] flex flex-col justify-center pl-2 pr-2 py-1 gap-0.5">
+                <span className="font-display font-semibold text-sm leading-tight line-clamp-2 text-text">
+                  {name}
+                </span>
+                <DayLine day={day} themeBest={themeBest} best={best} />
               </div>
-            )}
-            {locked && (
-              <div className="absolute inset-y-0 left-0 w-[40%] flex items-center justify-center">
-                <Lock className="w-6 h-6 text-white drop-shadow-md" />
-              </div>
-            )}
-            <div className="absolute inset-y-0 right-0 w-[48%] flex flex-col justify-center pl-2 pr-2 py-1 gap-0.5">
-              <span className="font-display font-semibold text-sm leading-tight line-clamp-2 text-text">
-                {name}
-              </span>
-              <DayLine day={day} themeBest={themeBest} best={best} />
             </div>
-          </div>
-        </button>
+          </button>
+          {onShare && (
+            <DayShareButton
+              onClick={onShare}
+              challenge={challenge}
+              label={`${name}, ${formatWeekdayDate(date)}`}
+            />
+          )}
+        </div>
       </div>
     </div>
   );
 };
+
+/**
+ * Same face as a game card (see CardFace): art fading into the surface. The art is narrower
+ * here and the text stays left-aligned: dark text on a light surface has no halo to lean on, so
+ * it must clear the fade. The lock sits over the solid part.
+ */
+const DayArt: React.FC<{
+  seedEvent: HistoricalEvent | null;
+  locked: boolean;
+  missed: boolean;
+}> = ({ seedEvent, locked, missed }) => {
+  const [imageError, setImageError] = useState(false);
+  return (
+    <>
+      {seedEvent?.image_url && !imageError ? (
+        <img
+          src={getImageUrl(seedEvent.image_url, 'thumbnail')}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          onError={() => setImageError(true)}
+          className={`card-art-fade absolute inset-y-0 left-0 w-[58%] h-full object-cover ${
+            locked || missed ? 'grayscale' : ''
+          }`}
+        />
+      ) : (
+        <div className="absolute inset-y-0 left-0 w-[40%] flex items-center justify-center bg-border">
+          {seedEvent && (
+            <CategoryIcon category={seedEvent.category} className="text-text-muted w-8 h-8" />
+          )}
+        </div>
+      )}
+      {locked && (
+        <div className="absolute inset-y-0 left-0 w-[40%] flex items-center justify-center">
+          <Lock className="w-6 h-6 text-white drop-shadow-md" />
+        </div>
+      )}
+    </>
+  );
+};
+
+/** The end of the card: gold when there is a score to challenge with, plain to pass a deck on. */
+const DayShareButton: React.FC<{ onClick: () => void; challenge: boolean; label: string }> = ({
+  onClick,
+  challenge,
+  label,
+}) => (
+  <button
+    onClick={onClick}
+    aria-label={challenge ? `Challenge a friend: ${label}` : `Share ${label}`}
+    className={`w-12 shrink-0 flex items-center justify-center touch-manipulation active:brightness-90 focus-visible:outline-offset-[-2px] ${
+      challenge ? 'bg-accent text-white' : 'border-l border-border text-text'
+    }`}
+  >
+    <Share2 className="w-5 h-5" />
+  </button>
+);
 
 /** What a screen reader hears for the row: what tapping it does, and which day it is. */
 function rowLabel({ date, status }: ArchiveDay, name: string, locked: boolean): string {

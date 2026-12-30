@@ -1,8 +1,10 @@
-import { useState, useCallback, useRef } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 import { animate, useMotionValue, useReducedMotion, type MotionValue } from 'framer-motion';
-import { DragStartEvent, DragEndEvent, DragOverEvent, DragMoveEvent } from '@dnd-kit/core';
+import { DragStartEvent, DragEndEvent, DragOverEvent } from '@dnd-kit/core';
 import { HistoricalEvent, PlacementResult } from '../types';
 import { useHaptics } from './useHaptics';
+import { DragScrollZone, ghostCentres, nearestSlot } from '../utils/dragScroll';
+import { boardScroller, measureRows, Point, useDragScroll } from './useDragScroll';
 
 type HapticsType = ReturnType<typeof useHaptics>['haptics'];
 
@@ -18,11 +20,13 @@ interface DragState {
   insertionIndex: number | null;
   isOverHand: boolean;
   isOverTimeline: boolean;
+  /** The edge of the board the card is held at, when that scrolls it (`useDragScroll`). */
+  scrollZone: DragScrollZone;
 }
 
 interface DragHandlers {
   handleDragStart: (event: DragStartEvent) => void;
-  handleDragMove: (event: DragMoveEvent) => void;
+  handleDragMove: () => void;
   handleDragOver: (event: DragOverEvent) => void;
   handleDragEnd: (event: DragEndEvent) => void;
   handleDragCancel: () => void;
@@ -66,7 +70,7 @@ export interface DragGrab {
   height: number;
 }
 
-function pointerOf(e: Event | null): { x: number; y: number } | null {
+function pointerOf(e: Event | null): Point | null {
   if (!e) return null;
   if (typeof TouchEvent !== 'undefined' && e instanceof TouchEvent) {
     const t = e.touches[0];
@@ -108,11 +112,15 @@ export function useDragAndDrop({
   const [insertionIndex, setInsertionIndex] = useState<number | null>(null);
   const [isOverHand, setIsOverHand] = useState(false);
   const [isOverTimeline, setIsOverTimeline] = useState(false);
-  const [yearPositions, setYearPositions] = useState<number[]>([]);
 
   const droppedOnTimelineRef = useRef(false);
   const draggedCardRef = useRef<HistoricalEvent | null>(null);
-  const prevInsertionIndexRef = useRef<number | null>(null);
+  /** The slot on show, for the drop to read: a scroll can move it after the last render. */
+  const slotRef = useRef<number | null>(null);
+  /** The finger, read off the raw events. */
+  const pointerRef = useRef<Point | null>(null);
+  /** Where the ghost would sit for each gap, in the board's own coordinates, taken at pickup. */
+  const ghostsRef = useRef<number[]>([]);
   const grabRef = useRef<DragGrab | null>(null);
   const morph = useMotionValue(0);
   const reduceMotion = useReducedMotion();
@@ -121,15 +129,55 @@ export function useDragAndDrop({
     if (!reduceMotion) animate(morph, 0, RETURN_TWEEN);
   }, [morph, reduceMotion]);
 
-  const calculateInsertionFromPositions = useCallback(
-    (pointerY: number, positions: number[]): number => {
-      if (positions.length === 0) return 0;
-
-      const insertionPoint = positions.findIndex((pos) => pointerY < pos);
-      return insertionPoint === -1 ? positions.length : insertionPoint;
+  const showSlot = useCallback(
+    (slot: number) => {
+      const previous = slotRef.current;
+      if (slot === previous) return;
+      // Haptic feedback: subtle pulse when crossing insertion boundaries
+      if (previous !== null) haptics?.light();
+      slotRef.current = slot;
+      setInsertionIndex(slot);
     },
-    []
+    [haptics]
   );
+
+  /** The slot under the finger, asked again whenever the finger or the board moves. */
+  const updateSlot = useCallback(() => {
+    const pointer = pointerRef.current;
+    if (!pointer) return;
+    const scrolled = boardScroller()?.scrollTop ?? 0;
+    showSlot(nearestSlot(pointer.y + scrolled, ghostsRef.current));
+  }, [showSlot]);
+
+  // Raw events rather than dnd-kit's `delta`, which has any scrolling mixed into it.
+  useEffect(() => {
+    if (!isDragging) return;
+    const track = (e: PointerEvent | TouchEvent) => {
+      if ('touches' in e) pointerRef.current = pointerOf(e) ?? pointerRef.current;
+      else if (e.isPrimary) pointerRef.current = { x: e.clientX, y: e.clientY };
+    };
+    const options = { capture: true, passive: true };
+    window.addEventListener('pointermove', track, options);
+    window.addEventListener('touchmove', track, options);
+    return () => {
+      window.removeEventListener('pointermove', track, options);
+      window.removeEventListener('touchmove', track, options);
+    };
+  }, [isDragging]);
+
+  const scrollZone = useDragScroll({ isDragging, pointer: pointerRef, onScroll: updateSlot });
+
+  const reset = useCallback(() => {
+    setIsDragging(false);
+    // These are only ever written by handleDragOver, so without this a cancel over the board
+    // would leave `isOverTimeline` true into the NEXT drag — long enough for the ghost row and
+    // its rail extension to appear before the pointer had been over the board at all.
+    setIsOverHand(false);
+    setIsOverTimeline(false);
+    setInsertionIndex(null);
+    slotRef.current = null;
+    pointerRef.current = null;
+  }, []);
 
   const handleDragStart = useCallback(
     (event: DragStartEvent) => {
@@ -139,48 +187,21 @@ export function useDragAndDrop({
       if (!reduceMotion) animate(morph, 1, PICKUP_SPRING);
       setIsDragging(true);
       setInsertionIndex(null);
-      prevInsertionIndexRef.current = null;
+      slotRef.current = null;
+      pointerRef.current = pointerOf(event.activatorEvent);
       draggedCardRef.current = activeCard;
 
       // Haptic feedback: light tap to confirm card is grabbed
       haptics?.select();
 
-      const yearElements = document.querySelectorAll('[data-timeline-year]');
-      const positions = Array.from(yearElements).map((el) => {
-        const rect = el.getBoundingClientRect();
-        return rect.top + rect.height / 2;
-      });
-      setYearPositions(positions);
+      const board = boardScroller();
+      const measured = board ? measureRows(board) : null;
+      ghostsRef.current = measured ? ghostCentres(measured.rows, measured.height) : [];
     },
     [activeCard, haptics, morph, reduceMotion]
   );
 
-  const handleDragMove = useCallback(
-    (event: DragMoveEvent) => {
-      const activatorEvent = event.activatorEvent;
-      let initialY: number;
-
-      if (typeof TouchEvent !== 'undefined' && activatorEvent instanceof TouchEvent) {
-        initialY = activatorEvent.touches[0]?.clientY ?? 0;
-      } else if (activatorEvent instanceof MouseEvent || activatorEvent instanceof PointerEvent) {
-        initialY = activatorEvent.clientY;
-      } else {
-        return;
-      }
-
-      const pointerY = initialY + event.delta.y;
-      const newIndex = calculateInsertionFromPositions(pointerY, yearPositions);
-
-      // Haptic feedback: subtle pulse when crossing insertion boundaries
-      if (newIndex !== prevInsertionIndexRef.current && prevInsertionIndexRef.current !== null) {
-        haptics?.light();
-      }
-      prevInsertionIndexRef.current = newIndex;
-
-      setInsertionIndex(newIndex);
-    },
-    [yearPositions, calculateInsertionFromPositions, haptics]
-  );
+  const handleDragMove = updateSlot;
 
   const handleDragOver = useCallback((event: DragOverEvent) => {
     const { over } = event;
@@ -201,44 +222,32 @@ export function useDragAndDrop({
       const { over } = event;
       const isDropOnTimeline = over?.id === 'timeline-zone';
 
-      droppedOnTimelineRef.current = isDropOnTimeline && insertionIndex !== null && !isAnimating;
+      const slot = slotRef.current;
+
+      droppedOnTimelineRef.current = isDropOnTimeline && slot !== null && !isAnimating;
 
       // Haptic feedback: weighted "landing" feel when dropped on timeline
       if (droppedOnTimelineRef.current) {
         haptics?.drop();
       }
 
-      setIsDragging(false);
-      setIsOverHand(false);
-      setIsOverTimeline(false);
-      prevInsertionIndexRef.current = null;
+      reset();
 
       if (droppedOnTimelineRef.current) {
-        onPlacement(insertionIndex!);
-      }
-
-      setInsertionIndex(null);
-      if (!droppedOnTimelineRef.current) {
+        onPlacement(slot!);
+      } else {
         draggedCardRef.current = null;
         morphHome();
       }
     },
-    [insertionIndex, onPlacement, isAnimating, haptics, morphHome]
+    [onPlacement, isAnimating, haptics, morphHome, reset]
   );
 
   const handleDragCancel = useCallback(() => {
-    setIsDragging(false);
-    // Same clean-up as handleDragEnd, and for the same reason: these are only ever written by
-    // handleDragOver, so without this a cancel over the board would leave `isOverTimeline`
-    // true into the NEXT drag — long enough for the ghost row and its rail extension to appear
-    // before the pointer had been over the board at all.
-    setIsOverHand(false);
-    setIsOverTimeline(false);
-    setInsertionIndex(null);
+    reset();
     draggedCardRef.current = null;
-    prevInsertionIndexRef.current = null;
     morphHome();
-  }, [morphHome]);
+  }, [morphHome, reset]);
 
   return {
     state: {
@@ -246,6 +255,7 @@ export function useDragAndDrop({
       insertionIndex,
       isOverHand,
       isOverTimeline,
+      scrollZone,
     },
     handlers: {
       handleDragStart,
