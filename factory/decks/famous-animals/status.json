@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:40:28.453Z",
+  "updated_at": "2026-12-31T02:07:55.103Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,74 +86,74 @@
       "updated_at": "2026-12-31T00:08:05.358Z"
     },
     "rin-tin-tin-screen-star": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "eef669bbf992abd4659b32da3989d0399674265da480ce05d4182de2b7717200",
-      "updated_at": "2026-12-31T01:09:16.597Z"
+      "updated_at": "2026-12-31T02:07:54.830Z"
     },
     "balto-serum-run-nome": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9db8e946fe998d147fe16980e0c06b3b6fe293e0a5e806efcef67a35a6aae3c5",
-      "updated_at": "2026-12-31T01:11:53.174Z"
+      "updated_at": "2026-12-31T02:07:54.860Z"
     },
     "hachiko-statue-unveiled": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "daf6c1f2998a134f9794bfa033902f2cb99469cdf848f6028f3baf1201fee66f",
-      "updated_at": "2026-12-31T01:15:00.959Z"
+      "updated_at": "2026-12-31T02:07:54.891Z"
     },
     "wojtek-bear-monte-cassino": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "90b4b1757790dc612d1f424a2b46564aad7aa4ba5311d40726b74c12d790c089",
-      "updated_at": "2026-12-31T01:17:59.356Z"
+      "updated_at": "2026-12-31T02:07:54.920Z"
     },
     "simon-cat-dickin-medal": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8d4c6f33dc663ab99a14547e88e434dc618a4ef36deeea3d87a3ae4b8a4f58cd",
-      "updated_at": "2026-12-31T01:20:56.785Z"
+      "updated_at": "2026-12-31T02:07:54.950Z"
     },
     "ham-chimp-mercury-flight": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "21257cefebf6ed2331d63fcbae8eea32902b72012bb1b6bfbb1bc03012b68ab9",
-      "updated_at": "2026-12-31T01:23:56.082Z"
+      "updated_at": "2026-12-31T02:07:54.981Z"
     },
     "christian-lion-london-reunion": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "013bbf5c7e2a0622a84a18f3ce976bbcc4b95b031c4b32c2fb6bdc26dd47111b",
-      "updated_at": "2026-12-31T01:26:58.911Z"
+      "updated_at": "2026-12-31T02:07:55.011Z"
     },
     "koko-gorilla-sign-language": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "bb1472786ca010830a2746a0ae164295d4f0436ed53e6fb948c8588a63c223b4",
-      "updated_at": "2026-12-31T01:33:53.063Z"
+      "updated_at": "2026-12-31T02:07:55.042Z"
     },
     "alex-parrot-cognition-study": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "aa7145fefbae653b8566e0a0d4d07e632c805a2e901230d585bb106c34ce7ab8",
-      "updated_at": "2026-12-31T01:37:09.596Z"
+      "updated_at": "2026-12-31T02:07:55.073Z"
     },
     "arctic-ice-trapped-whales": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e187de72685aa83a7e3e0dfe5242bfd5afd49387a0f5fc9584e312f3d32e6cd8",
-      "updated_at": "2026-12-31T01:40:28.453Z"
+      "updated_at": "2026-12-31T02:07:55.103Z"
     },
     "keiko-orca-free-willy": {
       "state": "pending",

@@ -1,0 +1,15 @@
+{
+  "slug": "simon-cat-dickin-medal",
+  "description": "A black-and-white tuxedo cat sits upright on a riveted steel deck inside a ship compartment, lit by a shaft of light from a hatch above. Three smiling sailors in dark caps and collars crouch and stand behind it, with rope coils and shrapnel-like holes on the bulkhead. A small dead rat lies near the cat, beside a medal on a striped ribbon. The painting fills the frame with no visible border, and I see no text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
