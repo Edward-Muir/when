@@ -1,0 +1,15 @@
+{
+  "slug": "grumpy-cat-internet-star",
+  "description": "A painted, oil-style portrait of a cat with a flat, frowning face and blue eyes, sitting on a dark leather couch beside an open silver laptop. The laptop screen shows a grid of small, near-identical cat-face photos. Dark brown background, no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
