@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:09:10.970Z",
+  "updated_at": "2026-12-31T09:11:39.679Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-31T09:09:10.970Z"
     },
     "peoples-crusade-marches": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a44f73e30bfc3ca42dbead43e1e8228fb74dd8f1d8a13dc894912849e0494b90",
+      "updated_at": "2026-12-31T09:11:39.679Z"
     },
     "bernard-preaches-vezelay": {
       "state": "pending",
