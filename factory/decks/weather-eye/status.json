@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:32:05.060Z",
+  "updated_at": "2026-12-31T18:08:13.371Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "aristotle-meteorologica": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6fe5b67d6a266853bf3666b01786145252d13392c75eaa8880d0ecdf18ebadcd",
-      "updated_at": "2026-12-31T17:09:23.717Z"
+      "updated_at": "2026-12-31T18:08:13.092Z"
     },
     "halley-trade-wind-chart": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "952a732eac153453c4036f27caea1620caf8510c8ada4f680f57a8d8c27b2d81",
-      "updated_at": "2026-12-31T17:11:48.616Z"
+      "updated_at": "2026-12-31T18:08:13.124Z"
     },
     "hadley-trade-wind-theory": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6703869d0282e7439a3b7923448e4edf24e7494ce5f33009fbb3f30152875eed",
-      "updated_at": "2026-12-31T17:14:13.384Z"
+      "updated_at": "2026-12-31T18:08:13.157Z"
     },
     "howard-cloud-names": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1587cf764b9e2afc6fb29b9d4c37db80c62ad21cb6fc5d65d4911e6c0ea92d09",
-      "updated_at": "2026-12-31T17:16:37.637Z"
+      "updated_at": "2026-12-31T18:08:13.187Z"
     },
     "fourier-greenhouse-effect": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "d06a339655e68b39f4be7b23cd0aa5a7d572b9964c5bbf87e8b0a67495aaf690",
-      "updated_at": "2026-12-31T17:19:03.373Z"
+      "updated_at": "2026-12-31T18:08:13.218Z"
     },
     "coriolis-effect-described": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a86816cc07837229e048c93b4e309753a430243d6a7e601b3a27bd5d4ffd73f5",
-      "updated_at": "2026-12-31T17:21:27.390Z"
+      "updated_at": "2026-12-31T18:08:13.249Z"
     },
     "british-met-office-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6bf818a0ab7be3d5d9c85ab932f9e51de9f38ae6cfcef6a1a95102546410c05c",
-      "updated_at": "2026-12-31T17:24:20.000Z"
+      "updated_at": "2026-12-31T18:08:13.280Z"
     },
     "us-weather-service-begins": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "69f212b0b52c87b6ba24e0acd305a3da754c47d61c8556de4656c0dc3026688f",
-      "updated_at": "2026-12-31T17:26:53.567Z"
+      "updated_at": "2026-12-31T18:08:13.311Z"
     },
     "arrhenius-co2-warming": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a5223f5f0d4f628d042f94a083d56d8e3642d96ca049f5687a1ab6a84efbfa3e",
-      "updated_at": "2026-12-31T17:29:28.719Z"
+      "updated_at": "2026-12-31T18:08:13.341Z"
     },
     "richardson-forecast-factory": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "994764eb24334028b54746955a55214fc7014d329bd09b2a604b9c1ada74c069",
-      "updated_at": "2026-12-31T17:32:05.060Z"
+      "updated_at": "2026-12-31T18:08:13.371Z"
     },
     "first-radiosonde-launch": {
       "state": "pending",

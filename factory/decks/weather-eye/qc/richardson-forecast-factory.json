@@ -1,0 +1,15 @@
+{
+  "slug": "richardson-forecast-factory",
+  "description": "A bearded man in a dark three-piece suit and round spectacles stands on a curved wooden balcony, one arm flung out and the other holding a glowing lantern. Papers sit on a lectern beside him. Below, in a tiered circular hall with arched galleries, rows of men at curved desks work by lamplight, with pages on their desks. A painted world map covers the domed ceiling, and a beam of light falls across the room. The setting and clothing suggest the early twentieth century. No legible text, frame or border is visible.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
