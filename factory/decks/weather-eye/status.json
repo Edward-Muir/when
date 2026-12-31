@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T19:39:54.853Z",
+  "updated_at": "2026-12-31T20:08:59.977Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,74 +86,74 @@
       "updated_at": "2026-12-31T18:08:13.371Z"
     },
     "first-radiosonde-launch": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ecb6467f8bc9eb4fdd02b24d323a74bf9f7c9953b03fe776b8ec49a5d40100a8",
-      "updated_at": "2026-12-31T19:09:10.776Z"
+      "updated_at": "2026-12-31T20:08:59.704Z"
     },
     "callendar-co2-warming-link": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b82d1f5d5ecd73d317cc1834ba1a6c99718bc5f35ebf8d67be4b4be8dbe9fe61",
-      "updated_at": "2026-12-31T19:13:21.585Z"
+      "updated_at": "2026-12-31T20:08:59.736Z"
     },
     "first-cloud-seeding": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "46d7315034023e29c0f8eadfd4a8a425692f3ac2a7eaeab24e3f2509a98ba9c7",
-      "updated_at": "2026-12-31T19:16:18.737Z"
+      "updated_at": "2026-12-31T20:08:59.765Z"
     },
     "eniac-numerical-forecast": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b04013255462a8591b21c0c56247fe768aeecf05d79799934b366a2e23b283ef",
-      "updated_at": "2026-12-31T19:19:09.721Z"
+      "updated_at": "2026-12-31T20:08:59.796Z"
     },
     "keeling-curve-begins": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f2f46587be37cbbeeb58abe2083a139853d8c282faaee68d45767909a32f6665",
-      "updated_at": "2026-12-31T19:23:49.267Z"
+      "updated_at": "2026-12-31T20:08:59.826Z"
     },
     "tiros-1-weather-satellite": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "66fbb55c8998af768c14c9fd2727da24ca33ff9033fad2d493e03c3a83f091f2",
-      "updated_at": "2026-12-31T19:27:02.125Z"
+      "updated_at": "2026-12-31T20:08:59.856Z"
     },
     "lorenz-butterfly-effect": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5697bca9d74cbb9130307e421a0c2ea856bc6b2611c3fda8e6a04ae3cfbff002",
-      "updated_at": "2026-12-31T19:30:15.993Z"
+      "updated_at": "2026-12-31T20:08:59.887Z"
     },
     "cfcs-linked-ozone-loss": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5c95c11c101c42eb113a350f06385835804f4bddf002987ace8a45301a1fb4b7",
-      "updated_at": "2026-12-31T19:33:29.631Z"
+      "updated_at": "2026-12-31T20:08:59.916Z"
     },
     "ipcc-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e8910295ac454b59500f919957afac10738f6bc19f9a597d23b8f6a5ab5664d3",
-      "updated_at": "2026-12-31T19:36:41.855Z"
+      "updated_at": "2026-12-31T20:08:59.947Z"
     },
     "an-inconvenient-truth-film": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "db2ff95505fadfe2b54ad895b243625533b3b2db99e8d73dd284d28b5d0e80af",
-      "updated_at": "2026-12-31T19:39:54.853Z"
+      "updated_at": "2026-12-31T20:08:59.977Z"
     },
     "nobel-climate-modelling": {
       "state": "pending",

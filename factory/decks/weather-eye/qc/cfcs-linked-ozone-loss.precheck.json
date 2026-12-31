@@ -1,0 +1,20 @@
+{
+  "slug": "cfcs-linked-ozone-loss",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "5c95c11c101c42eb113a350f06385835804f4bddf002987ace8a45301a1fb4b7",
+  "dhash": "ecf8f8e9a8b1f171",
+  "nearest": {
+    "deck": {
+      "slug": "first-radiosonde-launch",
+      "distance": 17
+    },
+    "catalogue": {
+      "slug": "first-solar-cell",
+      "distance": 11
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

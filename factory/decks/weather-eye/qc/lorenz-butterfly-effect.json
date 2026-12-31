@@ -1,0 +1,15 @@
+{
+  "slug": "lorenz-butterfly-effect",
+  "description": "A painted orange-and-black butterfly perches on a thistle bloom at left. Above it, glowing golden looping curves form a double-winged butterfly shape in the dark sky. On the right, a grey swirling storm vortex with lightning bolts turns above a rough, choppy sea at the bottom right. The palette is dark browns and golds, in an oil-painting style, filling the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
