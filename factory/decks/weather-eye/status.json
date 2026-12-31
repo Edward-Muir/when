@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:09:23.717Z",
+  "updated_at": "2026-12-31T17:11:48.616Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2026-12-31T17:09:23.717Z"
     },
     "halley-trade-wind-chart": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "952a732eac153453c4036f27caea1620caf8510c8ada4f680f57a8d8c27b2d81",
+      "updated_at": "2026-12-31T17:11:48.616Z"
     },
     "hadley-trade-wind-theory": {
       "state": "pending",
