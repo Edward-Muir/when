@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:26:58.911Z",
+  "updated_at": "2026-12-31T01:33:53.063Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -135,10 +135,11 @@
       "updated_at": "2026-12-31T01:26:58.911Z"
     },
     "koko-gorilla-sign-language": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "bb1472786ca010830a2746a0ae164295d4f0436ed53e6fb948c8588a63c223b4",
+      "updated_at": "2026-12-31T01:33:53.063Z"
     },
     "alex-parrot-cognition-study": {
       "state": "pending",
