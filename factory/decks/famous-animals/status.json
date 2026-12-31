@@ -1,9 +1,9 @@
 {
   "deck": "famous-animals",
   "name": "Famous Animals",
-  "stage": "uploaded",
+  "stage": "pr-open",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T07:07:23.686Z",
+  "updated_at": "2026-12-31T07:09:21.676Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -20,6 +20,10 @@
     {
       "stage": "uploaded",
       "at": "2026-12-31T07:07:23.686Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-31T07:09:21.676Z"
     }
   ],
   "slugs": {
