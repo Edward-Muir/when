@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:11:53.174Z",
+  "updated_at": "2026-12-31T01:15:00.959Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-31T01:11:53.174Z"
     },
     "hachiko-statue-unveiled": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "daf6c1f2998a134f9794bfa033902f2cb99469cdf848f6028f3baf1201fee66f",
+      "updated_at": "2026-12-31T01:15:00.959Z"
     },
     "wojtek-bear-monte-cassino": {
       "state": "pending",
