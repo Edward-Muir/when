@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:16:58.199Z",
+  "updated_at": "2026-12-31T09:21:42.955Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-31T09:16:58.199Z"
     },
     "crusaders-capture-damietta-1219": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4d4762e18f50da02d1415731e71ae3234dde4cb5a4fb39bfcfe1d58584a5ccb4",
+      "updated_at": "2026-12-31T09:21:42.955Z"
     },
     "battle-on-the-ice-peipus": {
       "state": "pending",
