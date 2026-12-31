@@ -27387,7 +27387,10 @@
     "year": -340,
     "category": "science",
     "description": "A Greek philosopher composed the first great treatise on rain, winds, clouds and other phenomena of the sky.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ]
   },
   {
     "name": "halley-trade-wind-chart",
@@ -27395,7 +27398,10 @@
     "year": 1686,
     "category": "science",
     "description": "An English astronomer published the first meteorological map of the world, showing prevailing winds over the oceans.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "hadley-trade-wind-theory",
@@ -27403,7 +27409,10 @@
     "year": 1735,
     "category": "science",
     "description": "An English amateur scientist described how Earth's rotation bends air flowing between the tropics and the equator.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "howard-cloud-names",
@@ -27411,7 +27420,10 @@
     "year": 1802,
     "category": "science",
     "description": "An amateur English meteorologist proposed Latin names such as cirrus, cumulus and stratus that are still used today.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "fourier-greenhouse-effect",
@@ -27419,7 +27431,10 @@
     "year": 1824,
     "category": "science",
     "description": "A French mathematician argued that Earth's atmosphere traps heat, keeping the planet warmer than it would otherwise be.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "coriolis-effect-described",
@@ -27427,7 +27442,10 @@
     "year": 1835,
     "category": "science",
     "description": "A French engineer published the mathematics of forces on moving bodies in a rotating frame, later key to winds and storms.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "british-met-office-founded",
@@ -27435,7 +27453,10 @@
     "year": 1854,
     "category": "science",
     "description": "A naval officer was put in charge of a new government office to gather weather data for the benefit of sailors.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "us-weather-service-begins",
@@ -27443,7 +27464,10 @@
     "year": 1870,
     "category": "science",
     "description": "A telegraph-based national service began collecting observations and issuing storm warnings across the United States.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "arrhenius-co2-warming",
@@ -27451,7 +27475,10 @@
     "year": 1896,
     "category": "science",
     "description": "A Swedish chemist worked out by hand how much the Earth would warm if carbon dioxide in the air were to change.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Sweden"
+    ]
   },
   {
     "name": "richardson-forecast-factory",
@@ -27459,7 +27486,10 @@
     "year": 1922,
     "category": "science",
     "description": "A British mathematician published a hand-computed numerical forecast and imagined a hall of human calculators doing it daily.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "first-radiosonde-launch",
@@ -27467,7 +27497,11 @@
     "year": 1930,
     "category": "invention",
     "description": "A balloon carried a radio transmitter aloft and sent back temperature and pressure readings from the upper atmosphere.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "callendar-co2-warming-link",
@@ -27475,7 +27509,10 @@
     "year": 1938,
     "category": "science",
     "description": "A British steam engineer showed that burning fossil fuels was raising carbon dioxide and that land temperatures were rising.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "first-cloud-seeding",
@@ -27483,7 +27520,10 @@
     "year": 1946,
     "category": "science",
     "description": "A General Electric scientist dropped dry ice into a supercooled cloud and turned it to snow, the first deliberate weather change.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "eniac-numerical-forecast",
@@ -27491,7 +27531,10 @@
     "year": 1950,
     "category": "science",
     "description": "A team led by Jule Charney used an early electronic computer to produce a weather forecast from physical equations.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "keeling-curve-begins",
@@ -27499,7 +27542,10 @@
     "year": 1958,
     "category": "science",
     "description": "Measurements atop a Hawaiian volcano began a continuous record showing carbon dioxide steadily rising in the air.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "tiros-1-weather-satellite",
@@ -27507,7 +27553,10 @@
     "year": 1960,
     "category": "invention",
     "description": "The first weather satellite sent back television pictures of Earth's cloud cover from orbit.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "lorenz-butterfly-effect",
@@ -27515,7 +27564,10 @@
     "year": 1963,
     "category": "science",
     "description": "A meteorologist found that tiny changes in starting conditions in a weather model lead to wildly different outcomes.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "cfcs-linked-ozone-loss",
@@ -27523,7 +27575,10 @@
     "year": 1974,
     "category": "science",
     "description": "Two chemists warned that chlorine from spray cans and refrigerants could destroy the ozone layer high in the atmosphere.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "ipcc-founded",
@@ -27531,7 +27586,10 @@
     "year": 1988,
     "category": "science",
     "description": "The United Nations and the world's weather body created a panel to assess the science of climate change for governments.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Switzerland"
+    ]
   },
   {
     "name": "an-inconvenient-truth-film",
@@ -27539,7 +27597,10 @@
     "year": 2006,
     "category": "media",
     "description": "A documentary following a former US vice president's slideshow on global warming became a worldwide hit.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "nobel-climate-modelling",
@@ -27547,6 +27608,9 @@
     "year": 2021,
     "category": "science",
     "description": "Two climate modellers shared the physics prize for reliably predicting global warming, alongside a pioneer of complex systems.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Sweden"
+    ]
   }
 ]
