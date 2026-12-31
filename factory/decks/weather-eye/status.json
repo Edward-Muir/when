@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:21:27.390Z",
+  "updated_at": "2026-12-31T17:24:20.000Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -58,10 +58,11 @@
       "updated_at": "2026-12-31T17:21:27.390Z"
     },
     "british-met-office-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "6bf818a0ab7be3d5d9c85ab932f9e51de9f38ae6cfcef6a1a95102546410c05c",
+      "updated_at": "2026-12-31T17:24:20.000Z"
     },
     "us-weather-service-begins": {
       "state": "pending",
