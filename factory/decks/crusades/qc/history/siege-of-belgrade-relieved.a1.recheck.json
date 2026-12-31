@@ -1,0 +1,15 @@
+{
+  "slug": "siege-of-belgrade-relieved",
+  "description": "A bearded armoured knight in a white tabard with a black bird and cross emblem roars and raises a sword, holding a wooden cross-staff. Behind him a stone fortress burns and is breached, with peasants carrying scythes, flails, pitchforks and crosses, cannons on a bank and a burning ship on the water at right. Dark painterly full-bleed scene, no text or frame. Red blood stains are visible on the sword blade, the tabard and the ground.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "Visible blood on the sword blade, the knight's tabard and torn cloth, and the ground. Remake without blood."
+}

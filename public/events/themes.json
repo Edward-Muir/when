@@ -27380,5 +27380,263 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "council-of-clermont-crusade-call",
+    "friendly_name": "Council of Clermont",
+    "year": 1095,
+    "category": "warfare",
+    "description": "A pope urged the knights of Christendom to march east and recover Jerusalem, and the crowd shouted that God wills it.",
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Italy"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/council-of-clermont-crusade-call_g25c11?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "peoples-crusade-marches",
+    "friendly_name": "The People's Crusade Marches",
+    "year": 1096,
+    "category": "warfare",
+    "description": "A preacher in a rough cloak led thousands of poor, ill-armed pilgrims across Europe, and most died to Turkish archers in Anatolia.",
+    "difficulty": "easy",
+    "regions": [
+      "Turkey",
+      "Europe",
+      "Middle East & North Africa"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/peoples-crusade-marches_455dzd?_a=BAMAMikS0",
+    "color": "#272016",
+    "text_color": "light"
+  },
+  {
+    "name": "bernard-preaches-vezelay",
+    "friendly_name": "Bernard Preaches at Vezelay",
+    "year": 1146,
+    "category": "warfare",
+    "description": "The famed abbot preached before the king of France and a huge crowd, rallying Europe to a new crusade.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/bernard-preaches-vezelay_krndk0?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "beziers-massacre-albigensian",
+    "friendly_name": "Massacre at Beziers",
+    "year": 1209,
+    "category": "warfare",
+    "description": "Northern knights stormed a southern French town during a crusade against heretics, killing its people in huge numbers.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/beziers-massacre-albigensian_3avsmp?_a=BAMAMikS0",
+    "color": "#282016",
+    "text_color": "light"
+  },
+  {
+    "name": "crusaders-capture-damietta-1219",
+    "friendly_name": "Crusaders Capture Damietta",
+    "year": 1219,
+    "category": "warfare",
+    "description": "After a long siege on the Nile delta, the crusaders took the port, then lost it again when they pushed inland.",
+    "difficulty": "medium",
+    "regions": [
+      "Egypt"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/crusaders-capture-damietta-1219_fidd2s?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-on-the-ice-peipus",
+    "friendly_name": "Battle on the Ice",
+    "year": 1242,
+    "category": "warfare",
+    "description": "A Russian prince defeated Teutonic knights on the frozen surface of Lake Peipus during the Baltic crusades.",
+    "difficulty": "easy",
+    "regions": [
+      "Estonia",
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-on-the-ice-peipus_f34yca?_a=BAMAMikS0",
+    "color": "#4a453d",
+    "text_color": "light"
+  },
+  {
+    "name": "louis-ix-captured-mansoura",
+    "friendly_name": "Louis IX Captured at Fariskur",
+    "year": 1250,
+    "category": "warfare",
+    "description": "The French king's army was wrecked in the Nile delta, and he was taken prisoner and ransomed.",
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/louis-ix-captured-mansoura_8lfm8x?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "baibars-takes-antioch",
+    "friendly_name": "Baibars Takes Antioch",
+    "year": 1268,
+    "category": "warfare",
+    "description": "The Mamluk sultan captured the ancient city, ending the first crusader principality and slaughtering its garrison.",
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "Turkey",
+      "Middle East & North Africa"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/baibars-takes-antioch_kl2gf3?_a=BAMAMikS0",
+    "color": "#271f18",
+    "text_color": "light"
+  },
+  {
+    "name": "louis-ix-dies-tunis",
+    "friendly_name": "Louis IX Dies at Tunis",
+    "year": 1270,
+    "category": "figures",
+    "description": "The French king, on his second crusade, died of sickness outside the walls of a North African city.",
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Tunisia"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/louis-ix-dies-tunis_leqq0y?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "krak-des-chevaliers-falls",
+    "friendly_name": "Krak des Chevaliers Falls",
+    "year": 1271,
+    "category": "warfare",
+    "description": "The Mamluk sultan forced the surrender of the mightiest crusader castle, held by the Hospitallers.",
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "Syria"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/krak-des-chevaliers-falls_329a19?_a=BAMAMikS0",
+    "color": "#4c3a28",
+    "text_color": "light"
+  },
+  {
+    "name": "hospitallers-take-rhodes",
+    "friendly_name": "Hospitallers Take Rhodes",
+    "year": 1306,
+    "category": "warfare",
+    "description": "The surviving knights of the order made the Aegean island their new home after a campaign of conquest.",
+    "difficulty": "medium",
+    "regions": [
+      "Greece"
+    ],
+    "year_end": 1310,
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hospitallers-take-rhodes_c0iwkt?_a=BAMAMikS0",
+    "color": "#44392d",
+    "text_color": "light"
+  },
+  {
+    "name": "pope-dissolves-templars",
+    "friendly_name": "Pope Dissolves the Templars",
+    "year": 1312,
+    "category": "diplomacy",
+    "description": "A church council suppressed the order of warrior monks and handed most of its property to its rivals, the Hospitallers.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/pope-dissolves-templars_x1eqxa?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "crusaders-capture-smyrna",
+    "friendly_name": "Crusaders Capture Smyrna",
+    "year": 1344,
+    "category": "warfare",
+    "description": "A Latin league's fleet took the harbour from a Turkish emirate, in a crusade aimed at the rising Aegean emirates.",
+    "difficulty": "medium",
+    "regions": [
+      "Turkey",
+      "Middle East & North Africa"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/crusaders-capture-smyrna_4t8uan?_a=BAMAMikS0",
+    "color": "#252018",
+    "text_color": "light"
+  },
+  {
+    "name": "sack-of-alexandria-crusade",
+    "friendly_name": "Sack of Alexandria",
+    "year": 1365,
+    "category": "warfare",
+    "description": "The king of Cyprus led a crusading fleet that plundered the great Egyptian port and then sailed away.",
+    "difficulty": "medium",
+    "regions": [
+      "Cyprus",
+      "Egypt"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/sack-of-alexandria-crusade_5nb9m1?_a=BAMAMikS0",
+    "color": "#473120",
+    "text_color": "light"
+  },
+  {
+    "name": "battle-of-nicopolis",
+    "friendly_name": "Battle of Nicopolis",
+    "year": 1396,
+    "category": "warfare",
+    "description": "A large crusading army of French and Hungarian knights was crushed by the Ottoman sultan on the Danube.",
+    "difficulty": "easy",
+    "regions": [
+      "Bulgaria",
+      "Turkey",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/battle-of-nicopolis_18j8ky?_a=BAMAMikS0",
+    "color": "#2a1f13",
+    "text_color": "light"
+  },
+  {
+    "name": "siege-of-belgrade-relieved",
+    "friendly_name": "Siege of Belgrade Relieved",
+    "year": 1456,
+    "category": "warfare",
+    "description": "A preached crusade of peasants and a Hungarian general broke the sultan's siege of the Danube fortress.",
+    "difficulty": "medium",
+    "regions": [
+      "Hungary",
+      "Serbia",
+      "Turkey",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/siege-of-belgrade-relieved_5uaqzf?_a=BAMAMikS0",
+    "color": "#42311f",
+    "text_color": "light"
   }
 ]

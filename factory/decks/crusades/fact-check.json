@@ -1,0 +1,20 @@
+{
+  "checked": [
+    {"slug":"council-of-clermont-crusade-call","verdict":"ok","field":null,"found":"Council of Clermont, Nov 1095; Urban II's call, 'Deus vult'.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Council_of_Clermont"},
+    {"slug":"peoples-crusade-marches","verdict":"ok","field":null,"found":"People's Crusade set out spring 1096 under Peter the Hermit; destroyed at Civetot Oct 1096.","suggestion":null,"source":"https://en.wikipedia.org/wiki/People%27s_Crusade"},
+    {"slug":"bernard-preaches-vezelay","verdict":"ok","field":null,"found":"Bernard preached at Vezelay before Louis VII at Easter 1146 to launch the Second Crusade.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Second_Crusade"},
+    {"slug":"beziers-massacre-albigensian","verdict":"ok","field":null,"found":"Beziers sacked July 1209 at the start of the Albigensian Crusade.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Albigensian_Crusade"},
+    {"slug":"crusaders-capture-damietta-1219","verdict":"ok","field":null,"found":"Damietta taken 5 Nov 1219 after siege begun 1218; lost 1221 after advance on Cairo.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Siege_of_Damietta_(1218%E2%80%931219)"},
+    {"slug":"battle-on-the-ice-peipus","verdict":"ok","field":null,"found":"Battle on the Ice, 5 April 1242, Alexander Nevsky vs Livonian/Teutonic knights.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Battle_on_the_Ice"},
+    {"slug":"louis-ix-captured-mansoura","verdict":"fix","field":"friendly_name","found":"Year 1250 is right. But the army was defeated at Mansurah in Feb 1250 and Louis was actually captured in the retreat at the Battle of Fariskur (April 1250), then held at Mansurah. The name misplaces the capture.","suggestion":"Louis IX Captured at Fariskur","source":"https://en.wikipedia.org/wiki/Battle_of_Fariskur_(1250)"},
+    {"slug":"baibars-takes-antioch","verdict":"ok","field":null,"found":"Baibars captured Antioch in May 1268, ending the Principality of Antioch.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Siege_of_Antioch_(1268)"},
+    {"slug":"louis-ix-dies-tunis","verdict":"ok","field":null,"found":"Louis IX died of illness at Tunis, 25 Aug 1270, on the Eighth Crusade.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Eighth_Crusade"},
+    {"slug":"krak-des-chevaliers-falls","verdict":"ok","field":null,"found":"Baibars took Krak des Chevaliers in April 1271 by forced surrender.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Krak_des_Chevaliers"},
+    {"slug":"hospitallers-take-rhodes","verdict":"ok","field":null,"found":"Rhodes city surrendered 15 Aug 1310 (conquest began 1306); 1310 is the standard date.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Hospitaller_conquest_of_Rhodes"},
+    {"slug":"pope-dissolves-templars","verdict":"ok","field":null,"found":"Council of Vienne; Clement V suppressed the Templars in 1312 and gave most property to the Hospitallers.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Council_of_Vienne"},
+    {"slug":"crusaders-capture-smyrna","verdict":"ok","field":null,"found":"Harbour of Smyrna taken 28 Oct 1344 by a league fleet from the Aydin emirate.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Smyrniote_crusades"},
+    {"slug":"sack-of-alexandria-crusade","verdict":"ok","field":null,"found":"Peter I of Cyprus sacked Alexandria in October 1365 and withdrew.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Alexandrian_Crusade"},
+    {"slug":"battle-of-nicopolis","verdict":"ok","field":null,"found":"Battle of Nicopolis, 25 Sept 1396, Bayezid I defeated the crusaders on the Danube.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Battle_of_Nicopolis"},
+    {"slug":"siege-of-belgrade-relieved","verdict":"ok","field":null,"found":"Siege of Belgrade lifted July 1456 by Hunyadi and John of Capistrano's peasant crusaders.","suggestion":null,"source":"https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)"}
+  ]
+}

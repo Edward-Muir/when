@@ -1,0 +1,143 @@
+{
+  "deck": "crusades",
+  "name": "The Crusades",
+  "stage": "pr-open",
+  "created_at": "2026-12-31T08:16:45.212Z",
+  "updated_at": "2026-12-31T15:09:00.841Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-31T08:16:45.212Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-31T09:09:10.970Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-31T14:08:02.385Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-31T15:07:07.911Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-31T15:09:00.841Z"
+    }
+  ],
+  "slugs": {
+    "council-of-clermont-crusade-call": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4e11943fe115609227968c856941be4e24297c0649cd0c065636d044fddc87c5",
+      "updated_at": "2026-12-31T10:07:54.623Z"
+    },
+    "peoples-crusade-marches": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a44f73e30bfc3ca42dbead43e1e8228fb74dd8f1d8a13dc894912849e0494b90",
+      "updated_at": "2026-12-31T10:07:54.655Z"
+    },
+    "bernard-preaches-vezelay": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "370168dc764455256d084a22791b87b6337aa38eba11ec88c4ef4926c2f52ae3",
+      "updated_at": "2026-12-31T10:07:54.686Z"
+    },
+    "beziers-massacre-albigensian": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b614a04a30a56ae1ba4191997d4216f66ef1df6cf7ad1531f9e3c5d09bd745d6",
+      "updated_at": "2026-12-31T10:07:54.718Z"
+    },
+    "crusaders-capture-damietta-1219": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4d4762e18f50da02d1415731e71ae3234dde4cb5a4fb39bfcfe1d58584a5ccb4",
+      "updated_at": "2026-12-31T10:07:54.749Z"
+    },
+    "battle-on-the-ice-peipus": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8bc6b3000ef88b9d75565a055cb65455fab86140b886f7a7a79ad193c67049c9",
+      "updated_at": "2026-12-31T10:07:54.779Z"
+    },
+    "louis-ix-captured-mansoura": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5f3c2864d64dd3b13b35b15b7ba8089541a86c28dba02ae9bd829f12f2d484e0",
+      "updated_at": "2026-12-31T10:07:54.809Z"
+    },
+    "baibars-takes-antioch": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c1cebfabfaed3796b0f4c16368d6edd871c522b97711fed0dea96e5183243561",
+      "updated_at": "2026-12-31T10:07:54.838Z"
+    },
+    "louis-ix-dies-tunis": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "02b969bac39836f6518b8d9f7af2461fac6197c2bbc1364d5bd51721869e1461",
+      "updated_at": "2026-12-31T10:07:54.868Z"
+    },
+    "krak-des-chevaliers-falls": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "02922bdf10d2fae0d57772788ac18d4dffeaf74cde1f5e0ec6e6870dc232987a",
+      "updated_at": "2026-12-31T10:07:54.900Z"
+    },
+    "hospitallers-take-rhodes": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "281c2f6f1f3cef8e913fa2844aa1ece70b0952955d2aa19a097856100f1f7355",
+      "updated_at": "2026-12-31T12:09:16.173Z"
+    },
+    "pope-dissolves-templars": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8aab90ce38a8e6e63ba819544abbe2aa76e7c573831bab765ee018f02669b0d0",
+      "updated_at": "2026-12-31T12:09:16.205Z"
+    },
+    "crusaders-capture-smyrna": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "89d7962a2dd3c02202561ed26e2c3d41ac967fb28bb64588228d596a91fd33b3",
+      "updated_at": "2026-12-31T12:09:16.235Z"
+    },
+    "sack-of-alexandria-crusade": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "dfe8f46b6217df29c82846a3c73927df8f40ef4c5949342c5c48760e46f2632b",
+      "updated_at": "2026-12-31T12:09:16.265Z"
+    },
+    "battle-of-nicopolis": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0afbab0f22f646c61e441122231c6f747cbe8827d496c3b597bcff5f1403cd76",
+      "updated_at": "2026-12-31T12:09:16.296Z"
+    },
+    "siege-of-belgrade-relieved": {
+      "state": "qc-pass",
+      "attempts": 2,
+      "reason": null,
+      "sha256": "8b8bd7f3af81e94bf49d88e77f3116251c873b7ae07366f407809838d33b9714",
+      "updated_at": "2026-12-31T14:08:02.385Z"
+    }
+  }
+}

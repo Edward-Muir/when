@@ -1,0 +1,18 @@
+{
+  "council-of-clermont-crusade-call": {"recognition":"medium","inferability":"high","anchors":["pope","knights","Jerusalem","God wills it"],"why":"crusade call by a pope to recover Jerusalem places it in the medieval crusades"},
+  "peoples-crusade-marches": {"recognition":"medium","inferability":"high","anchors":["Crusade","Turkish archers","Anatolia","pilgrims"],"why":"'Crusade' and Turks in Anatolia anchor to the medieval era"},
+  "bernard-preaches-vezelay": {"recognition":"low","inferability":"high","anchors":["abbot","king of France","crusade"],"why":"abbot rallying Europe to a crusade is clearly medieval"},
+  "beziers-massacre-albigensian": {"recognition":"low","inferability":"high","anchors":["crusade against heretics","knights"],"why":"knights and crusade against heretics point to the medieval era"},
+  "crusaders-capture-damietta-1219": {"recognition":"low","inferability":"medium","anchors":["crusaders","Nile delta"],"why":"crusaders anchor to medieval, though which crusade is unclear; the name states a year, but the grade rests on the text"},
+  "battle-on-the-ice-peipus": {"recognition":"medium","inferability":"high","anchors":["Teutonic knights","Russian prince","Baltic crusades"],"why":"Teutonic knights and crusades place it in the medieval era"},
+  "louis-ix-captured-mansoura": {"recognition":"low","inferability":"high","anchors":["French king","Louis IX","Nile","ransomed"],"why":"Louis IX is a medieval anchor and a crusade context"},
+  "baibars-takes-antioch": {"recognition":"low","inferability":"high","anchors":["Mamluk sultan","first crusader principality"],"why":"Mamluk and crusader principality place it in the medieval crusader era"},
+  "louis-ix-dies-tunis": {"recognition":"low","inferability":"high","anchors":["Louis IX","second crusade","French king"],"why":"a French king on crusade is medieval"},
+  "krak-des-chevaliers-falls": {"recognition":"medium","inferability":"high","anchors":["Mamluk","crusader castle","Hospitallers"],"why":"crusader castle and Hospitallers anchor to the medieval era"},
+  "hospitallers-take-rhodes": {"recognition":"low","inferability":"medium","anchors":["knights of the order","Aegean"],"why":"a knightly order suggests medieval, but the era within it is vague"},
+  "pope-dissolves-templars": {"recognition":"medium","inferability":"high","anchors":["Templars","Hospitallers","warrior monks","pope"],"why":"Templars and Hospitallers anchor firmly to the medieval era"},
+  "crusaders-capture-smyrna": {"recognition":"very-low","inferability":"medium","anchors":["crusade","Turkish emirate","Latin league"],"why":"crusade and emirates suggest late medieval, but little pins it"},
+  "sack-of-alexandria-crusade": {"recognition":"low","inferability":"medium","anchors":["king of Cyprus","crusading fleet"],"why":"crusading fleet suggests medieval, with no clear sub-era"},
+  "battle-of-nicopolis": {"recognition":"medium","inferability":"high","anchors":["crusading army","Ottoman sultan","Hungarian knights","Danube"],"why":"knights against the Ottoman sultan point to the late medieval era"},
+  "siege-of-belgrade-relieved": {"recognition":"low","inferability":"medium","anchors":["crusade","sultan","Hungarian general"],"why":"crusade against a sultan suggests late medieval, though Ottoman is not named"}
+}

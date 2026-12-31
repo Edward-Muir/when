@@ -1,0 +1,261 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "council-of-clermont-crusade-call",
+      "why": "written new"
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "peoples-crusade-marches",
+      "why": "written new"
+    },
+    {
+      "beat": 2,
+      "decision": "reuse",
+      "slug": "capture-of-jerusalem-1099",
+      "why": "Same event, same year: Crusaders Storm Jerusalem"
+    },
+    {
+      "beat": 3,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 4,
+      "decision": "reuse",
+      "slug": "knights-templar-founded",
+      "why": "Same event, same year: Knights Templar Founded"
+    },
+    {
+      "beat": 5,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 7,
+      "decision": "reuse",
+      "slug": "fall-of-edessa",
+      "why": "Same event, same year: Fall of Edessa"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "bernard-preaches-vezelay",
+      "why": "written new"
+    },
+    {
+      "beat": 9,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 10,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 11,
+      "decision": "reuse",
+      "slug": "saladin-ends-fatimid-caliphate",
+      "why": "Same event, same year: Saladin Ends the Fatimid Caliphate"
+    },
+    {
+      "beat": 12,
+      "decision": "reuse",
+      "slug": "montgisard-crusaders-saladin",
+      "why": "Same event, same year: Battle of Montgisard"
+    },
+    {
+      "beat": 13,
+      "decision": "reuse",
+      "slug": "battle-of-hattin",
+      "why": "Same event, same year: Battle of Hattin"
+    },
+    {
+      "beat": 14,
+      "decision": "reuse",
+      "slug": "battle-of-arsuf",
+      "why": "Same event, same year: Richard Wins at Arsuf"
+    },
+    {
+      "beat": 15,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 16,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 17,
+      "decision": "reuse",
+      "slug": "fourth-crusade-byzantine",
+      "why": "Same event, same year: Sack of Constantinople"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "beziers-massacre-albigensian",
+      "why": "written new"
+    },
+    {
+      "beat": 19,
+      "decision": "reuse",
+      "slug": "childrens-crusade",
+      "why": "Same event, same year: The Children's Crusade"
+    },
+    {
+      "beat": 20,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "crusaders-capture-damietta-1219",
+      "why": "written new"
+    },
+    {
+      "beat": 22,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 23,
+      "decision": "reuse",
+      "slug": "sixth-crusade-treaty",
+      "why": "Same event, same year: Frederick II Regains Jerusalem"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "battle-on-the-ice-peipus",
+      "why": "written new"
+    },
+    {
+      "beat": 25,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "louis-ix-captured-mansoura",
+      "why": "written new"
+    },
+    {
+      "beat": 27,
+      "decision": "reuse",
+      "slug": "battle-of-ain-jalut",
+      "why": "Same event, same year: Mamluks Win at Ain Jalut"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "baibars-takes-antioch",
+      "why": "written new"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "louis-ix-dies-tunis",
+      "why": "written new"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "krak-des-chevaliers-falls",
+      "why": "written new"
+    },
+    {
+      "beat": 31,
+      "decision": "cut",
+      "slug": null,
+      "why": "Cut for density and to hold 30; weaker on scope or fame, or in a crowded decade"
+    },
+    {
+      "beat": 32,
+      "decision": "reuse",
+      "slug": "acre-final-siege",
+      "why": "Same event, same year: Fall of Acre"
+    },
+    {
+      "beat": 33,
+      "decision": "reuse",
+      "slug": "knights-templar-arrested",
+      "why": "Same event, same year: Templars Arrested in France"
+    },
+    {
+      "beat": 34,
+      "decision": "new",
+      "slug": "hospitallers-take-rhodes",
+      "why": "written new"
+    },
+    {
+      "beat": 35,
+      "decision": "new",
+      "slug": "pope-dissolves-templars",
+      "why": "written new"
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "crusaders-capture-smyrna",
+      "why": "written new"
+    },
+    {
+      "beat": 37,
+      "decision": "new",
+      "slug": "sack-of-alexandria-crusade",
+      "why": "written new"
+    },
+    {
+      "beat": 38,
+      "decision": "new",
+      "slug": "battle-of-nicopolis",
+      "why": "written new"
+    },
+    {
+      "beat": 39,
+      "decision": "reuse",
+      "slug": "battle-of-varna",
+      "why": "Same event, same year: Crusade of Varna"
+    },
+    {
+      "beat": 40,
+      "decision": "new",
+      "slug": "siege-of-belgrade-relieved",
+      "why": "written new"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 1/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1095-1099 (want 3 or fewer in any 10 years)\n  PASS  shared 2 (sieges)      (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 114 earlier themes:\n        2  sieges                 capture-of-jerusalem-1099, fourth-crusade-byzantine\n        1  rome                   fourth-crusade-byzantine\n        1  caliphates             saladin-ends-fatimid-caliphate\n        1  faith-founded          knights-templar-founded\n        1  ottomans               battle-of-varna\n        1  against-the-odds       montgisard-crusaders-saladin\n        1  steppe-riders          battle-of-ain-jalut",
+  "footholds": [
+    "capture-of-jerusalem-1099",
+    "knights-templar-founded",
+    "battle-of-hattin",
+    "fourth-crusade-byzantine",
+    "acre-final-siege",
+    "knights-templar-arrested",
+    "council-of-clermont-crusade-call"
+  ]
+}

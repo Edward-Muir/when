@@ -1,0 +1,3569 @@
+[
+  {
+    "beat": 0,
+    "year": 1095,
+    "title": "Council of Clermont",
+    "candidates": [
+      {
+        "name": "first-crusade",
+        "friendly_name": "First Crusade Begins",
+        "year": 1096,
+        "description": "Pope Urban II called for the first military expedition to the Holy Land.",
+        "score": 1,
+        "shared": [
+          "pope"
+        ]
+      },
+      {
+        "name": "marquesas-settlement-east-polynesia",
+        "friendly_name": "Marquesas Islands Settled",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Polynesian voyagers settled the Marquesas Islands, establishing a hub for further expansion across eastern Polynesia.",
+        "score": 1,
+        "shared": [
+          "east"
+        ]
+      },
+      {
+        "name": "al-ghazali-philosophy",
+        "friendly_name": "Al-Ghazali on Faith and Reason",
+        "year": 1095,
+        "description": "Persian theologian al-Ghazali wrote The Incoherence of the Philosophers, reshaping Islamic thought on faith and reason.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dom-university-oxford",
+        "friendly_name": "University of Oxford Founded",
+        "year": 1096,
+        "description": "Teaching at Oxford began, growing into one of the English-speaking world's oldest universities.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "khorezm-state",
+        "friendly_name": "Khorezm Sultanate Flourishes",
+        "year": 1077,
+        "year_end": 1231,
+        "description": "The Khwarezmian Empire expanded across Central Asia and Persia before its destruction by the Mongols.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1096,
+    "title": "The People's Crusade Marches",
+    "candidates": [
+      {
+        "name": "heavy-plow-adoption",
+        "friendly_name": "Heavy Plow Adoption Europe",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "The heavy plow became widespread across medieval Europe, enabling productive farming on previously uncultivated soils.",
+        "score": 2,
+        "shared": [
+          "across",
+          "europe"
+        ]
+      },
+      {
+        "name": "inuit-thule-culture",
+        "friendly_name": "Thule Culture Inuit Expansion",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Thule people expanded rapidly eastward from Alaska across Arctic Canada, replacing the earlier Dorset culture.",
+        "score": 2,
+        "shared": [
+          "people",
+          "across"
+        ]
+      },
+      {
+        "name": "first-crusade",
+        "friendly_name": "First Crusade Begins",
+        "year": 1096,
+        "description": "Pope Urban II called for the first military expedition to the Holy Land.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "khorezm-state",
+        "friendly_name": "Khorezm Sultanate Flourishes",
+        "year": 1077,
+        "year_end": 1231,
+        "description": "The Khwarezmian Empire expanded across Central Asia and Persia before its destruction by the Mongols.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "chaco-canyon-great-roads",
+        "friendly_name": "Chaco Canyon Road Network",
+        "year": 1050,
+        "year_end": 1100,
+        "description": "Ancestral Puebloans built a network of wide, straight roads radiating from Chaco Canyon across the desert.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "romanesque-architecture-style",
+        "friendly_name": "Romanesque Architecture",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Romanesque style emerged in Western Europe with massive stone churches and decorative arcading.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "marquesas-settlement-east-polynesia",
+        "friendly_name": "Marquesas Islands Settled",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Polynesian voyagers settled the Marquesas Islands, establishing a hub for further expansion across eastern Polynesia.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "trial-by-ordeal-spreads",
+        "friendly_name": "Trial by Ordeal Spreads",
+        "year": 800,
+        "year_end": 1219,
+        "description": "Medieval Europe judged guilt by ordeals of fire or water, trusting divine intervention to reveal the truth.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "lucayan-archipelago",
+        "friendly_name": "Lucayan Settlement of Bahamas",
+        "year": 700,
+        "year_end": 1100,
+        "description": "Taino-related Lucayan people migrated from Hispaniola to settle the Bahamas archipelago by canoe.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1099,
+    "title": "Crusaders Storm Jerusalem",
+    "candidates": [
+      {
+        "name": "capture-of-jerusalem-1099",
+        "friendly_name": "Capture of Jerusalem",
+        "year": 1099,
+        "description": "Crusaders stormed Jerusalem, establishing a Christian kingdom in the Holy Land.",
+        "score": 4,
+        "shared": [
+          "crusaders",
+          "jerusalem",
+          "holy",
+          "kingdom"
+        ]
+      },
+      {
+        "name": "antioch-crusader-conflicts",
+        "friendly_name": "Crusaders Capture Antioch",
+        "year": 1098,
+        "description": "Crusaders captured Antioch after a grueling siege, establishing one of the major Crusader states.",
+        "score": 4,
+        "shared": [
+          "crusaders",
+          "after",
+          "siege",
+          "crusader"
+        ]
+      },
+      {
+        "name": "timbuktu-founded",
+        "friendly_name": "Timbuktu Founded as Trade Hub",
+        "year": 1100,
+        "description": "Timbuktu was established as a seasonal camp by Tuareg nomads, growing into a major Saharan trade and learning center.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "hausa-city-states-formation",
+        "friendly_name": "Hausa City-States Emerge",
+        "year": 1100,
+        "description": "Hausa city-states like Kano and Katsina emerged in northern Nigeria as centers of trade and craft production.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "cistercians-founded-citeaux",
+        "friendly_name": "Cistercians Founded at Cîteaux",
+        "year": 1098,
+        "description": "Monks left a wealthy abbey to follow the Benedictine rule more strictly in a Burgundian marsh, founding a new order.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "trebuchet-invented",
+        "friendly_name": "Counterweight Trebuchet Invented",
+        "year": 1097,
+        "year_end": 1187,
+        "description": "Medieval engineers developed the counterweight trebuchet, a devastating siege weapon capable of hurling stones over 250 meters.",
+        "score": 1,
+        "shared": [
+          "siege"
+        ]
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "chichen-itza-peak",
+        "friendly_name": "Chichen Itza Peak Period",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Maya-Toltec city of Chichen Itza reached its zenith, featuring the iconic El Castillo pyramid.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "dvaravati-period",
+        "friendly_name": "Dvaravati Period",
+        "year": 650,
+        "year_end": 1100,
+        "description": "The Mon Dvaravati kingdom flourished in central Thailand, spreading Theravada Buddhism across mainland Southeast Asia.",
+        "score": 1,
+        "shared": [
+          "kingdom"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1113,
+    "title": "Hospitallers Win Papal Recognition",
+    "candidates": [
+      {
+        "name": "mississippian-cahokia-settlement",
+        "friendly_name": "Mississippian Settlement at Cahokia",
+        "year": 1050,
+        "year_end": 1350,
+        "description": "Cahokia near modern St. Louis became the largest pre-Columbian settlement north of Mexico.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "compass-invention-china",
+        "friendly_name": "Magnetic Compass Invented in China",
+        "year": 1040,
+        "year_end": 1117,
+        "description": "Chinese inventors developed the magnetic compass for navigation during the Song Dynasty, later spreading worldwide.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "heavy-plow-adoption",
+        "friendly_name": "Heavy Plow Adoption Europe",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "The heavy plow became widespread across medieval Europe, enabling productive farming on previously uncultivated soils.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "toltec-civilization",
+        "friendly_name": "Toltec Civilization Flourishes",
+        "year": 950,
+        "year_end": 1150,
+        "description": "The Toltec civilization dominated central Mexico from their capital Tula, later revered by the Aztecs.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "nalanda-university",
+        "friendly_name": "Nalanda University Flourishes",
+        "year": 427,
+        "year_end": 1200,
+        "description": "Nalanda in Bihar, India became one of the world's first residential universities, attracting scholars across Asia.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "high-carbon-steel-wootz",
+        "friendly_name": "High Carbon Steel (Wootz)",
+        "year": -600,
+        "year_end": 1700,
+        "description": "Superior crucible steel produced in India, later renowned worldwide as Damascus steel.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1119,
+    "title": "Knights Templar Founded",
+    "candidates": [
+      {
+        "name": "knights-templar-founded",
+        "friendly_name": "Knights Templar Founded",
+        "year": 1119,
+        "description": "A French knight and a few companions vowed to protect pilgrims in the Holy Land, forming a famed military order.",
+        "score": 10,
+        "shared": [
+          "knights",
+          "templar",
+          "founded",
+          "french",
+          "knight",
+          "few",
+          "companions",
+          "vowed",
+          "pilgrims",
+          "order"
+        ]
+      },
+      {
+        "name": "cistercian-order",
+        "friendly_name": "Cistercian Order Expansion",
+        "year": 1115,
+        "year_end": 1153,
+        "description": "Under Bernard of Clairvaux, the Cistercian monastic order expanded rapidly across Europe emphasizing manual labor and simplicity.",
+        "score": 2,
+        "shared": [
+          "monastic",
+          "order"
+        ]
+      },
+      {
+        "name": "dunhuang-mogao-caves",
+        "friendly_name": "Mogao Caves Expanded",
+        "year": 366,
+        "year_end": 1368,
+        "description": "Buddhist monks expanded the Mogao Caves at Dunhuang with hundreds of painted grottoes along the Silk Road.",
+        "score": 1,
+        "shared": [
+          "road"
+        ]
+      },
+      {
+        "name": "white-ship-sinks",
+        "friendly_name": "White Ship Sinks",
+        "year": 1120,
+        "description": "The sinking of the White Ship off Normandy killed the heir to the English throne, triggering a succession crisis known as The Anarchy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "jurchens-jin-dynasty",
+        "friendly_name": "Jurchen Jin Dynasty",
+        "year": 1115,
+        "year_end": 1234,
+        "description": "The Jurchen people established the Jin dynasty, conquering the Liao and northern Song to rule northern China.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hoysala-dynasty",
+        "friendly_name": "Hoysala Temple Architecture",
+        "year": 1113,
+        "year_end": 1268,
+        "description": "The Hoysala dynasty in southern India produced intricately carved temples at Belur and Halebidu in Karnataka.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1124,
+    "title": "Crusaders Capture Tyre",
+    "candidates": [
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "trebuchet-invented",
+        "friendly_name": "Counterweight Trebuchet Invented",
+        "year": 1097,
+        "year_end": 1187,
+        "description": "Medieval engineers developed the counterweight trebuchet, a devastating siege weapon capable of hurling stones over 250 meters.",
+        "score": 1,
+        "shared": [
+          "siege"
+        ]
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "pueblo-bonito",
+        "friendly_name": "Pueblo Bonito Great House",
+        "year": 1000,
+        "year_end": 1130,
+        "description": "Ancestral Puebloans built Pueblo Bonito in Chaco Canyon, a massive multi-story structure with over 600 rooms.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "kaifeng-night-markets",
+        "friendly_name": "Kaifeng's Night Markets Glow",
+        "year": 965,
+        "year_end": 1127,
+        "description": "Lamp-lit stalls kept the Song capital trading long past dusk, breaking the curfew that had closed Chinese cities at dark.",
+        "score": 1,
+        "shared": [
+          "long"
+        ]
+      },
+      {
+        "name": "japanese-kimono-emerges",
+        "friendly_name": "The Kimono Emerges in Japan",
+        "year": 794,
+        "year_end": 1185,
+        "description": "During the Heian period the straight-cut kimono took shape, becoming Japan's enduring traditional garment.",
+        "score": 1,
+        "shared": [
+          "took"
+        ]
+      },
+      {
+        "name": "fremont-culture",
+        "friendly_name": "Fremont Culture of Great Basin",
+        "year": 1,
+        "year_end": 1301,
+        "description": "The Fremont people developed farming and rock art traditions in Utah's Great Basin region.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1129,
+    "title": "Council of Troyes Backs Templars",
+    "candidates": [
+      {
+        "name": "cistercian-order",
+        "friendly_name": "Cistercian Order Expansion",
+        "year": 1115,
+        "year_end": 1153,
+        "description": "Under Bernard of Clairvaux, the Cistercian monastic order expanded rapidly across Europe emphasizing manual labor and simplicity.",
+        "score": 2,
+        "shared": [
+          "order",
+          "bernard"
+        ]
+      },
+      {
+        "name": "jurchens-jin-dynasty",
+        "friendly_name": "Jurchen Jin Dynasty",
+        "year": 1115,
+        "year_end": 1234,
+        "description": "The Jurchen people established the Jin dynasty, conquering the Liao and northern Song to rule northern China.",
+        "score": 1,
+        "shared": [
+          "rule"
+        ]
+      },
+      {
+        "name": "japanese-kimono-emerges",
+        "friendly_name": "The Kimono Emerges in Japan",
+        "year": 794,
+        "year_end": 1185,
+        "description": "During the Heian period the straight-cut kimono took shape, becoming Japan's enduring traditional garment.",
+        "score": 1,
+        "shared": [
+          "shape"
+        ]
+      },
+      {
+        "name": "dunhuang-mogao-caves",
+        "friendly_name": "Mogao Caves Expanded",
+        "year": 366,
+        "year_end": 1368,
+        "description": "Buddhist monks expanded the Mogao Caves at Dunhuang with hundreds of painted grottoes along the Silk Road.",
+        "score": 1,
+        "shared": [
+          "monks"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hoysala-dynasty",
+        "friendly_name": "Hoysala Temple Architecture",
+        "year": 1113,
+        "year_end": 1268,
+        "description": "The Hoysala dynasty in southern India produced intricately carved temples at Belur and Halebidu in Karnataka.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1144,
+    "title": "Fall of Edessa",
+    "candidates": [
+      {
+        "name": "fall-of-edessa",
+        "friendly_name": "Fall of Edessa",
+        "year": 1144,
+        "description": "Zengi captured the Crusader County of Edessa, the first Crusader state to fall, triggering the Second Crusade.",
+        "score": 5,
+        "shared": [
+          "fall",
+          "edessa",
+          "zengi",
+          "crusader",
+          "state"
+        ]
+      },
+      {
+        "name": "cistercian-order",
+        "friendly_name": "Cistercian Order Expansion",
+        "year": 1115,
+        "year_end": 1153,
+        "description": "Under Bernard of Clairvaux, the Cistercian monastic order expanded rapidly across Europe emphasizing manual labor and simplicity.",
+        "score": 2,
+        "shared": [
+          "under",
+          "europe"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "khorezm-state",
+        "friendly_name": "Khorezm Sultanate Flourishes",
+        "year": 1077,
+        "year_end": 1231,
+        "description": "The Khwarezmian Empire expanded across Central Asia and Persia before its destruction by the Mongols.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "heavy-plow-adoption",
+        "friendly_name": "Heavy Plow Adoption Europe",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "The heavy plow became widespread across medieval Europe, enabling productive farming on previously uncultivated soils.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "romanesque-architecture-style",
+        "friendly_name": "Romanesque Architecture",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Romanesque style emerged in Western Europe with massive stone churches and decorative arcading.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "trial-by-ordeal-spreads",
+        "friendly_name": "Trial by Ordeal Spreads",
+        "year": 800,
+        "year_end": 1219,
+        "description": "Medieval Europe judged guilt by ordeals of fire or water, trusting divine intervention to reveal the truth.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "japanese-kimono-emerges",
+        "friendly_name": "The Kimono Emerges in Japan",
+        "year": 794,
+        "year_end": 1185,
+        "description": "During the Heian period the straight-cut kimono took shape, becoming Japan's enduring traditional garment.",
+        "score": 1,
+        "shared": [
+          "took"
+        ]
+      },
+      {
+        "name": "horse-collar-technology",
+        "friendly_name": "Horse Collar",
+        "year": 477,
+        "year_end": 1200,
+        "description": "The padded horse collar spread from China to Europe, allowing horses to pull heavy loads without choking.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1146,
+    "title": "Bernard Preaches at Vezelay",
+    "candidates": [
+      {
+        "name": "second-crusade",
+        "friendly_name": "Second Crusade Launched",
+        "year": 1147,
+        "year_end": 1149,
+        "description": "Kings Louis VII and Conrad III led a failed crusade to recapture Edessa from Muslim forces.",
+        "score": 2,
+        "shared": [
+          "second",
+          "crusade"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 2,
+        "shared": [
+          "france",
+          "crusade"
+        ]
+      },
+      {
+        "name": "cistercian-order",
+        "friendly_name": "Cistercian Order Expansion",
+        "year": 1115,
+        "year_end": 1153,
+        "description": "Under Bernard of Clairvaux, the Cistercian monastic order expanded rapidly across Europe emphasizing manual labor and simplicity.",
+        "score": 2,
+        "shared": [
+          "bernard",
+          "europe"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "angkor-wat-temple",
+        "friendly_name": "Angkor Wat Construction",
+        "year": 1113,
+        "year_end": 1150,
+        "description": "King Suryavarman II built Angkor Wat, the world's largest religious monument, dedicated to Vishnu.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "khorezm-state",
+        "friendly_name": "Khorezm Sultanate Flourishes",
+        "year": 1077,
+        "year_end": 1231,
+        "description": "The Khwarezmian Empire expanded across Central Asia and Persia before its destruction by the Mongols.",
+        "score": 1,
+        "shared": [
+          "before"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "heavy-plow-adoption",
+        "friendly_name": "Heavy Plow Adoption Europe",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "The heavy plow became widespread across medieval Europe, enabling productive farming on previously uncultivated soils.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "romanesque-architecture-style",
+        "friendly_name": "Romanesque Architecture",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Romanesque style emerged in Western Europe with massive stone churches and decorative arcading.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "trial-by-ordeal-spreads",
+        "friendly_name": "Trial by Ordeal Spreads",
+        "year": 800,
+        "year_end": 1219,
+        "description": "Medieval Europe judged guilt by ordeals of fire or water, trusting divine intervention to reveal the truth.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "horse-collar-technology",
+        "friendly_name": "Horse Collar",
+        "year": 477,
+        "year_end": 1200,
+        "description": "The padded horse collar spread from China to Europe, allowing horses to pull heavy loads without choking.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1147,
+    "title": "Crusaders Take Lisbon",
+    "candidates": [
+      {
+        "name": "second-crusade",
+        "friendly_name": "Second Crusade Launched",
+        "year": 1147,
+        "year_end": 1149,
+        "description": "Kings Louis VII and Conrad III led a failed crusade to recapture Edessa from Muslim forces.",
+        "score": 1,
+        "shared": [
+          "muslim"
+        ]
+      },
+      {
+        "name": "moscow-first-chronicled",
+        "friendly_name": "Moscow First Chronicled",
+        "year": 1147,
+        "description": "Prince Yuri Dolgoruky hosted a banquet at Moscow in the earliest surviving mention of the city by name.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "jurchens-jin-dynasty",
+        "friendly_name": "Jurchen Jin Dynasty",
+        "year": 1115,
+        "year_end": 1234,
+        "description": "The Jurchen people established the Jin dynasty, conquering the Liao and northern Song to rule northern China.",
+        "score": 1,
+        "shared": [
+          "northern"
+        ]
+      },
+      {
+        "name": "angkor-wat-temple",
+        "friendly_name": "Angkor Wat Construction",
+        "year": 1113,
+        "year_end": 1150,
+        "description": "King Suryavarman II built Angkor Wat, the world's largest religious monument, dedicated to Vishnu.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "trebuchet-invented",
+        "friendly_name": "Counterweight Trebuchet Invented",
+        "year": 1097,
+        "year_end": 1187,
+        "description": "Medieval engineers developed the counterweight trebuchet, a devastating siege weapon capable of hurling stones over 250 meters.",
+        "score": 1,
+        "shared": [
+          "siege"
+        ]
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "chichen-itza-peak",
+        "friendly_name": "Chichen Itza Peak Period",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Maya-Toltec city of Chichen Itza reached its zenith, featuring the iconic El Castillo pyramid.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "marquesas-settlement-east-polynesia",
+        "friendly_name": "Marquesas Islands Settled",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Polynesian voyagers settled the Marquesas Islands, establishing a hub for further expansion across eastern Polynesia.",
+        "score": 1,
+        "shared": [
+          "east"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1154,
+    "title": "Nur ad-Din Takes Damascus",
+    "candidates": [
+      {
+        "name": "krak-des-chevaliers-rebuilt",
+        "friendly_name": "Krak des Chevaliers Rebuilt",
+        "year": 1142,
+        "year_end": 1170,
+        "description": "A crusading military order rebuilt this Syrian castle into one of the most formidable fortresses of its era.",
+        "score": 1,
+        "shared": [
+          "syrian"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 1,
+        "shared": [
+          "latin"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "chichen-itza-peak",
+        "friendly_name": "Chichen Itza Peak Period",
+        "year": 1000,
+        "year_end": 1200,
+        "description": "The Maya-Toltec city of Chichen Itza reached its zenith, featuring the iconic El Castillo pyramid.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "high-carbon-steel-wootz",
+        "friendly_name": "High Carbon Steel (Wootz)",
+        "year": -600,
+        "year_end": 1700,
+        "description": "Superior crucible steel produced in India, later renowned worldwide as Damascus steel.",
+        "score": 1,
+        "shared": [
+          "damascus"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1171,
+    "title": "Saladin Ends the Fatimid Caliphate",
+    "candidates": [
+      {
+        "name": "saladin-ends-fatimid-caliphate",
+        "friendly_name": "Saladin Ends the Fatimid Caliphate",
+        "year": 1171,
+        "description": "Saladin had the sermon read in the name of the Abbasid caliph, ending Shia caliphal rule in Egypt.",
+        "score": 6,
+        "shared": [
+          "saladin",
+          "ends",
+          "fatimid",
+          "caliphate",
+          "rule",
+          "egypt"
+        ]
+      },
+      {
+        "name": "ayyubid-saladin-crusades",
+        "friendly_name": "Ayyubid Dynasty Under Saladin",
+        "year": 1171,
+        "description": "Saladin founded the Ayyubid dynasty, uniting Egypt and Syria to challenge the Crusader states.",
+        "score": 2,
+        "shared": [
+          "saladin",
+          "egypt"
+        ]
+      },
+      {
+        "name": "zagwe-dynasty-ethiopian-rule",
+        "friendly_name": "Zagwe Dynasty Rules Ethiopia",
+        "year": 1137,
+        "year_end": 1270,
+        "description": "The Zagwe dynasty seized power in Ethiopia, later famous for the rock-hewn churches of Lalibela.",
+        "score": 2,
+        "shared": [
+          "rule",
+          "power"
+        ]
+      },
+      {
+        "name": "jurchens-jin-dynasty",
+        "friendly_name": "Jurchen Jin Dynasty",
+        "year": 1115,
+        "year_end": 1234,
+        "description": "The Jurchen people established the Jin dynasty, conquering the Liao and northern Song to rule northern China.",
+        "score": 1,
+        "shared": [
+          "rule"
+        ]
+      },
+      {
+        "name": "mississippian-culture",
+        "friendly_name": "Mississippian Culture Peak",
+        "year": 1100,
+        "year_end": 1200,
+        "description": "The Mississippian mound-building civilization centered at Cahokia reached its peak population of up to 20,000 near modern St. Louis.",
+        "score": 1,
+        "shared": [
+          "building"
+        ]
+      },
+      {
+        "name": "water-power-industrial",
+        "friendly_name": "Water Power Drives Early Industries",
+        "year": 900,
+        "year_end": 1384,
+        "description": "Water power was adapted beyond grain milling to drive sawmills, fulling mills, and metalworking hammers.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1177,
+    "title": "Battle of Montgisard",
+    "candidates": [
+      {
+        "name": "montgisard-crusaders-saladin",
+        "friendly_name": "Battle of Montgisard",
+        "year": 1177,
+        "description": "A small Crusader force led by Baldwin IV defeated Saladin's much larger army near Ramla.",
+        "score": 8,
+        "shared": [
+          "battle",
+          "montgisard",
+          "small",
+          "force",
+          "saladin",
+          "much",
+          "larger",
+          "army"
+        ]
+      },
+      {
+        "name": "battle-of-legnano",
+        "friendly_name": "Battle of Legnano",
+        "year": 1176,
+        "description": "The Lombard League defeated Emperor Frederick Barbarossa, securing Italian city independence.",
+        "score": 1,
+        "shared": [
+          "battle"
+        ]
+      },
+      {
+        "name": "buttress-flying-buttress",
+        "friendly_name": "Flying Buttress Refinement",
+        "year": 1160,
+        "year_end": 1300,
+        "description": "Flying buttresses were refined in Gothic architecture, enabling thinner walls and larger stained glass windows.",
+        "score": 1,
+        "shared": [
+          "larger"
+        ]
+      },
+      {
+        "name": "waldensian-movement",
+        "friendly_name": "Waldensian Movement Peter Waldo",
+        "year": 1176,
+        "description": "Peter Waldo of Lyon founded a movement advocating poverty and vernacular Bible reading, predating the Protestant Reformation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cardigan-eisteddfod-1176",
+        "friendly_name": "Cardigan's First Eisteddfod",
+        "year": 1176,
+        "description": "A Welsh prince invited poets and musicians to compete at his newly built castle, the first recorded gathering of its kind.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1187,
+    "title": "Battle of Hattin",
+    "candidates": [
+      {
+        "name": "battle-of-hattin",
+        "friendly_name": "Battle of Hattin",
+        "year": 1187,
+        "description": "Saladin crushed the Crusader army, leaving Jerusalem defenseless.",
+        "score": 5,
+        "shared": [
+          "battle",
+          "hattin",
+          "saladin",
+          "army",
+          "jerusalem"
+        ]
+      },
+      {
+        "name": "saladin-recaptures-jerusalem",
+        "friendly_name": "Saladin Recaptures Jerusalem",
+        "year": 1187,
+        "description": "Saladin retook Jerusalem from the Crusaders after 88 years of Christian rule.",
+        "score": 3,
+        "shared": [
+          "saladin",
+          "jerusalem",
+          "after"
+        ]
+      },
+      {
+        "name": "saladin-tithe-levied",
+        "friendly_name": "Saladin Tithe Raised",
+        "year": 1188,
+        "description": "A levy of a tenth of income and movable goods was ordered across Western Europe to fund a crusade to retake Jerusalem.",
+        "score": 2,
+        "shared": [
+          "saladin",
+          "jerusalem"
+        ]
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "yabusame-established-yoritomo",
+        "friendly_name": "Yabusame Ritual Established",
+        "year": 1187,
+        "description": "Shogun Minamoto no Yoritomo instituted yabusame horseback archery as a Shinto rite at Tsurugaoka Hachimangu.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "newgate-prison-built",
+        "friendly_name": "Newgate Prison Built in London",
+        "year": 1188,
+        "description": "A gatehouse in London's old city wall became a jail, starting centuries as the capital's most notorious prison.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1191,
+    "title": "Richard Wins at Arsuf",
+    "candidates": [
+      {
+        "name": "battle-of-arsuf",
+        "friendly_name": "Battle of Arsuf",
+        "year": 1191,
+        "description": "Richard the Lionheart defeated Saladin's forces during the Third Crusade.",
+        "score": 3,
+        "shared": [
+          "richard",
+          "arsuf",
+          "saladin"
+        ]
+      },
+      {
+        "name": "jaffa-crusades",
+        "friendly_name": "Richard Relieves Jaffa",
+        "year": 1192,
+        "description": "Richard the Lionheart defended Jaffa against Saladin during the Third Crusade, securing a coastal truce.",
+        "score": 2,
+        "shared": [
+          "richard",
+          "saladin"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "ghana-decline",
+        "friendly_name": "Ghana Empire Declines",
+        "year": 1054,
+        "year_end": 1203,
+        "description": "The Ghana Empire weakened after Almoravid attacks and internal pressures eroded its control of trans-Saharan gold trade.",
+        "score": 1,
+        "shared": [
+          "attacks"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "rajasthan-kingdoms",
+        "friendly_name": "Rajasthani Kingdom Wars",
+        "year": 1191,
+        "year_end": 1192,
+        "description": "Rajput kingdoms battled Muslim invaders at the Battles of Tarain, shaping northern India's political future.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1192,
+    "title": "Treaty of Jaffa",
+    "candidates": [
+      {
+        "name": "jaffa-crusades",
+        "friendly_name": "Richard Relieves Jaffa",
+        "year": 1192,
+        "description": "Richard the Lionheart defended Jaffa against Saladin during the Third Crusade, securing a coastal truce.",
+        "score": 4,
+        "shared": [
+          "jaffa",
+          "richard",
+          "saladin",
+          "truce"
+        ]
+      },
+      {
+        "name": "battle-of-arsuf",
+        "friendly_name": "Battle of Arsuf",
+        "year": 1191,
+        "description": "Richard the Lionheart defeated Saladin's forces during the Third Crusade.",
+        "score": 2,
+        "shared": [
+          "richard",
+          "saladin"
+        ]
+      },
+      {
+        "name": "rajasthan-kingdoms",
+        "friendly_name": "Rajasthani Kingdom Wars",
+        "year": 1191,
+        "year_end": 1192,
+        "description": "Rajput kingdoms battled Muslim invaders at the Battles of Tarain, shaping northern India's political future.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "zen-buddhism-development",
+        "friendly_name": "Zen Buddhism Development Japan",
+        "year": 1191,
+        "description": "Monk Eisai introduced Rinzai Zen from China to Japan, profoundly influencing Japanese culture, art, and aesthetics.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "berthold-v-founds-bern",
+        "friendly_name": "Berthold V Founds Bern",
+        "year": 1191,
+        "description": "Duke Berthold V of Zahringen founded a fortified town on a hairpin bend of the Aare river, naming it Bern.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nalanda-destroyed",
+        "friendly_name": "Nalanda University Destroyed",
+        "year": 1193,
+        "description": "A Turkic general's forces sacked and burned the Buddhist university at Nalanda, ending its long run as a center of learning.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1198,
+    "title": "Teutonic Order Becomes Military",
+    "candidates": [
+      {
+        "name": "zagwe-dynasty-ethiopian-rule",
+        "friendly_name": "Zagwe Dynasty Rules Ethiopia",
+        "year": 1137,
+        "year_end": 1270,
+        "description": "The Zagwe dynasty seized power in Ethiopia, later famous for the rock-hewn churches of Lalibela.",
+        "score": 2,
+        "shared": [
+          "later",
+          "famous"
+        ]
+      },
+      {
+        "name": "hospital-of-st-lawrence",
+        "friendly_name": "Ospedale di Santo Spirito",
+        "year": 1198,
+        "year_end": 1204,
+        "description": "Pope Innocent III founded the Hospital of Santo Spirito in Rome, a model for organized charitable care in Europe.",
+        "score": 1,
+        "shared": [
+          "hospital"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "high-carbon-steel-wootz",
+        "friendly_name": "High Carbon Steel (Wootz)",
+        "year": -600,
+        "year_end": 1700,
+        "description": "Superior crucible steel produced in India, later renowned worldwide as Damascus steel.",
+        "score": 1,
+        "shared": [
+          "later"
+        ]
+      },
+      {
+        "name": "fourth-crusade-called",
+        "friendly_name": "Fourth Crusade Called",
+        "year": 1198,
+        "description": "Pope Innocent III called for a new crusade to recapture Jerusalem, which infamously diverted to sack Constantinople instead.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "qutb-minar-begun-aibak",
+        "friendly_name": "Qutb Minar Begun",
+        "year": 1199,
+        "description": "A Delhi commander started a towering red sandstone minaret beside a new mosque to proclaim the arrival of Muslim rule.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1204,
+    "title": "Sack of Constantinople",
+    "candidates": [
+      {
+        "name": "fourth-crusade-byzantine",
+        "friendly_name": "Fourth Crusade Sacks Byzantium",
+        "year": 1204,
+        "description": "Crusaders diverted to sack Constantinople, fatally weakening the Byzantine Empire.",
+        "score": 4,
+        "shared": [
+          "sack",
+          "constantinople",
+          "fourth",
+          "crusade"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 2,
+        "shared": [
+          "great",
+          "city"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 1,
+        "shared": [
+          "latin"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "fremont-culture",
+        "friendly_name": "Fremont Culture of Great Basin",
+        "year": 1,
+        "year_end": 1301,
+        "description": "The Fremont people developed farming and rock art traditions in Utah's Great Basin region.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1209,
+    "title": "Massacre at Beziers",
+    "candidates": [
+      {
+        "name": "albigensian-crusade-begins",
+        "friendly_name": "Albigensian Crusade Begins",
+        "year": 1208,
+        "description": "Pope Innocent III launched a crusade against Cathar heretics in southern France.",
+        "score": 4,
+        "shared": [
+          "southern",
+          "crusade",
+          "against",
+          "heretics"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 2,
+        "shared": [
+          "southern",
+          "crusade"
+        ]
+      },
+      {
+        "name": "jurchens-jin-dynasty",
+        "friendly_name": "Jurchen Jin Dynasty",
+        "year": 1115,
+        "year_end": 1234,
+        "description": "The Jurchen people established the Jin dynasty, conquering the Liao and northern Song to rule northern China.",
+        "score": 2,
+        "shared": [
+          "northern",
+          "people"
+        ]
+      },
+      {
+        "name": "magdeburg-rights-spread",
+        "friendly_name": "Magdeburg Rights Spread",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "This German town law granting self-governance spread to hundreds of cities across Central Europe.",
+        "score": 1,
+        "shared": [
+          "town"
+        ]
+      },
+      {
+        "name": "thule-reach-greenland",
+        "friendly_name": "Thule People Reach Greenland",
+        "year": 1200,
+        "year_end": 1300,
+        "description": "Thule Inuit migrated east across Arctic Canada to Greenland, ancestors of today's Inuit.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "hoysala-dynasty",
+        "friendly_name": "Hoysala Temple Architecture",
+        "year": 1113,
+        "year_end": 1268,
+        "description": "The Hoysala dynasty in southern India produced intricately carved temples at Belur and Halebidu in Karnataka.",
+        "score": 1,
+        "shared": [
+          "southern"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "during"
+        ]
+      },
+      {
+        "name": "inuit-thule-culture",
+        "friendly_name": "Thule Culture Inuit Expansion",
+        "year": 900,
+        "year_end": 1300,
+        "description": "Thule people expanded rapidly eastward from Alaska across Arctic Canada, replacing the earlier Dorset culture.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "fremont-culture",
+        "friendly_name": "Fremont Culture of Great Basin",
+        "year": 1,
+        "year_end": 1301,
+        "description": "The Fremont people developed farming and rock art traditions in Utah's Great Basin region.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1212,
+    "title": "The Children's Crusade",
+    "candidates": [
+      {
+        "name": "childrens-crusade",
+        "friendly_name": "Children's Crusade",
+        "year": 1212,
+        "description": "Thousands of young people marched to reclaim the Holy Land, most dying or being enslaved.",
+        "score": 5,
+        "shared": [
+          "children",
+          "crusade",
+          "young",
+          "holy",
+          "land"
+        ]
+      },
+      {
+        "name": "thule-reach-greenland",
+        "friendly_name": "Thule People Reach Greenland",
+        "year": 1200,
+        "year_end": 1300,
+        "description": "Thule Inuit migrated east across Arctic Canada to Greenland, ancestors of today's Inuit.",
+        "score": 1,
+        "shared": [
+          "reach"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "reach"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "land"
+        ]
+      },
+      {
+        "name": "mongol-conquest-china",
+        "friendly_name": "Mongol Conquest of China Begins",
+        "year": 1211,
+        "description": "Genghis Khan invaded the Jin Dynasty, beginning the Mongol conquest that would eventually unify China.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1217,
+    "title": "Fifth Crusade Sets Out",
+    "candidates": [
+      {
+        "name": "damietta-crusade-fifth",
+        "friendly_name": "Fifth Crusade Takes Damietta",
+        "year": 1218,
+        "description": "Crusaders captured the Egyptian port of Damietta but ultimately failed to advance on Cairo.",
+        "score": 2,
+        "shared": [
+          "fifth",
+          "crusade"
+        ]
+      },
+      {
+        "name": "serbian-kingdom-stefan-crowned",
+        "friendly_name": "Serbia Becomes a Kingdom",
+        "year": 1217,
+        "description": "Stefan Nemanjic was crowned the first king of Serbia, uniting the Serbian lands under a single crown.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "salamanca-university-founded",
+        "friendly_name": "University of Salamanca Founded",
+        "year": 1218,
+        "description": "King Alfonso IX of Leon founded the University of Salamanca, one of the oldest in continuous operation in the world.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "land"
+        ]
+      },
+      {
+        "name": "dominic-founds-dominicans",
+        "friendly_name": "Dominic Founds the Dominicans",
+        "year": 1216,
+        "description": "A Castilian priest won approval for an order of preaching friars devoted to teaching and countering heresy.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1219,
+    "title": "Crusaders Capture Damietta",
+    "candidates": [
+      {
+        "name": "damietta-crusade-fifth",
+        "friendly_name": "Fifth Crusade Takes Damietta",
+        "year": 1218,
+        "description": "Crusaders captured the Egyptian port of Damietta but ultimately failed to advance on Cairo.",
+        "score": 3,
+        "shared": [
+          "crusaders",
+          "damietta",
+          "port"
+        ]
+      },
+      {
+        "name": "mongol-conquest-khwarezm",
+        "friendly_name": "Mongol Conquest of Khwarezm",
+        "year": 1219,
+        "year_end": 1221,
+        "description": "Genghis Khan destroyed the Khwarezmian Empire after its shah executed Mongol envoys.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "jury-trial-replaces-ordeal",
+        "friendly_name": "Trial by Jury Adopted",
+        "year": 1219,
+        "description": "After the church banned ordeals, English courts turned to juries of peers to decide guilt or innocence.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "kamakura-internal-conflicts",
+        "friendly_name": "Kamakura Internal Power Struggles",
+        "year": 1219,
+        "description": "The assassination of Shogun Sanetomo ended the Minamoto line, enabling the Hojo clan to seize full control.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "flag-dannebrog-lyndanisse",
+        "friendly_name": "Dannebrog Falls From the Sky",
+        "year": 1219,
+        "description": "A red banner with a white cross was said to drop from heaven during a crusade battle in Estonia, rallying the Danes.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1228,
+    "title": "Frederick II Sails on Crusade",
+    "candidates": [
+      {
+        "name": "sixth-crusade-treaty",
+        "friendly_name": "Sixth Crusade Treaty",
+        "year": 1229,
+        "description": "Emperor Frederick II negotiated the Treaty of Jaffa with Sultan al-Kamil, peacefully recovering Jerusalem for Christians without major combat.",
+        "score": 3,
+        "shared": [
+          "frederick",
+          "crusade",
+          "emperor"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "death-genghis-khan",
+        "friendly_name": "Death of Genghis Khan",
+        "year": 1227,
+        "description": "Genghis Khan died, leaving an empire that would continue expanding under his successors.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chagatai-khanate-founded",
+        "friendly_name": "Chagatai Khanate Established",
+        "year": 1227,
+        "description": "Following Genghis Khan's death, his son Chagatai inherited Central Asia as one of four Mongol successor states.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hafsid-tunisia-established",
+        "friendly_name": "Hafsid Dynasty Founds Tunis",
+        "year": 1229,
+        "description": "The Hafsid dynasty declared independence from the Almohads, establishing Tunis as a major North African capital.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mongol-yam-relay-network",
+        "friendly_name": "The Mongol Yam Relay",
+        "year": 1229,
+        "description": "The Mongol Empire formalised a vast chain of horse stations letting riders carry orders across Asia at great speed.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1229,
+    "title": "Frederick II Regains Jerusalem",
+    "candidates": [
+      {
+        "name": "sixth-crusade-treaty",
+        "friendly_name": "Sixth Crusade Treaty",
+        "year": 1229,
+        "description": "Emperor Frederick II negotiated the Treaty of Jaffa with Sultan al-Kamil, peacefully recovering Jerusalem for Christians without major combat.",
+        "score": 7,
+        "shared": [
+          "frederick",
+          "jerusalem",
+          "treaty",
+          "sultan",
+          "emperor",
+          "without",
+          "major"
+        ]
+      },
+      {
+        "name": "hafsid-tunisia-established",
+        "friendly_name": "Hafsid Dynasty Founds Tunis",
+        "year": 1229,
+        "description": "The Hafsid dynasty declared independence from the Almohads, establishing Tunis as a major North African capital.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "iltutmish-caliphal-investiture",
+        "friendly_name": "Caliph Recognises Iltutmish",
+        "year": 1229,
+        "description": "A robe of honour and a formal letter from Baghdad confirmed a Delhi sultan as a legitimate Muslim ruler of Hindustan.",
+        "score": 1,
+        "shared": [
+          "sultan"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "mapungubwe-gold-trade",
+        "friendly_name": "Mapungubwe Gold Trade",
+        "year": 1220,
+        "year_end": 1290,
+        "description": "Mapungubwe in southern Africa became the region's first major state, controlling gold trade to the Indian Ocean coast.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "novgorod-republic",
+        "friendly_name": "Novgorod Republic Golden Age",
+        "year": 1136,
+        "year_end": 1478,
+        "description": "The Novgorod Republic flourished as a major Hanseatic trading partner with a unique democratic veche assembly system.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1242,
+    "title": "Battle on the Ice",
+    "candidates": [
+      {
+        "name": "battle-of-legnica",
+        "friendly_name": "Battle of Legnica",
+        "year": 1241,
+        "description": "Mongols annihilated a European army, spreading terror across Christendom.",
+        "score": 1,
+        "shared": [
+          "battle"
+        ]
+      },
+      {
+        "name": "hanseatic-league",
+        "friendly_name": "Hanseatic League Forms",
+        "year": 1241,
+        "description": "Northern German cities formed a commercial alliance dominating Baltic trade.",
+        "score": 1,
+        "shared": [
+          "baltic"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "during"
+        ]
+      },
+      {
+        "name": "golden-horde-establishment",
+        "friendly_name": "Golden Horde Established",
+        "year": 1242,
+        "description": "Batu Khan established the Golden Horde as a Mongol successor state ruling Russia and the western steppe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mongol-invasions-europe",
+        "friendly_name": "Mongol Invasions of Europe",
+        "year": 1241,
+        "description": "Mongol armies swept through Poland and Hungary, devastating European forces at Legnica and Mohi.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "goryeo-tripitaka",
+        "friendly_name": "Goryeo Tripitaka Carved",
+        "year": 1236,
+        "year_end": 1251,
+        "description": "Korean artisans began carving over 80,000 woodblocks of the Buddhist canon, now preserved at Haeinsa Temple.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1244,
+    "title": "Khwarezmians Sack Jerusalem",
+    "candidates": [
+      {
+        "name": "chagatai-trade-routes",
+        "friendly_name": "Chagatai Khanate Trade",
+        "year": 1245,
+        "description": "The Chagatai Khanate controlled key Silk Road segments, facilitating trade between China, Persia, and Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "tran-dynasty-rule",
+        "friendly_name": "Tran Dynasty Rules Vietnam",
+        "year": 1225,
+        "year_end": 1400,
+        "description": "The Tran dynasty took power in Vietnam, later repelling three Mongol invasions and strengthening Vietnamese identity.",
+        "score": 1,
+        "shared": [
+          "took"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "magdeburg-rights-spread",
+        "friendly_name": "Magdeburg Rights Spread",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "This German town law granting self-governance spread to hundreds of cities across Central Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "cathars-heresy",
+        "friendly_name": "Cathar Heresy Languedoc",
+        "year": 1140,
+        "year_end": 1244,
+        "description": "The Cathar dualist movement gained followers in southern France, later provoking the Albigensian Crusade.",
+        "score": 1,
+        "shared": [
+          "crusade"
+        ]
+      },
+      {
+        "name": "toledo-translation-movement",
+        "friendly_name": "Toledo Translation Movement",
+        "year": 1126,
+        "year_end": 1284,
+        "description": "Scholars in Toledo translated Arabic scientific and philosophical texts into Latin, transmitting classical knowledge to Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "paper-technology-spreads",
+        "friendly_name": "Paper Technology Spreads to Europe",
+        "year": 1056,
+        "year_end": 1340,
+        "description": "Papermaking technology, originating in China, spread through the Islamic world to reach Europe via Spain and Italy.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "population-doubling-medieval",
+        "friendly_name": "Medieval Population Doubles",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "Europe's population roughly doubled during the High Middle Ages due to agricultural improvements and warmer climate.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "heavy-plow-adoption",
+        "friendly_name": "Heavy Plow Adoption Europe",
+        "year": 1000,
+        "year_end": 1300,
+        "description": "The heavy plow became widespread across medieval Europe, enabling productive farming on previously uncultivated soils.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1250,
+    "title": "Louis IX Captured at Mansoura",
+    "candidates": [
+      {
+        "name": "seventh-crusade",
+        "friendly_name": "Seventh Crusade Saint Louis",
+        "year": 1248,
+        "year_end": 1250,
+        "description": "King Louis IX of France led a crusade to Egypt but was captured at the Battle of Fariskur.",
+        "score": 3,
+        "shared": [
+          "louis",
+          "captured",
+          "king"
+        ]
+      },
+      {
+        "name": "mississippian-cahokia-decline",
+        "friendly_name": "Cahokia Population Decline Begins",
+        "year": 1250,
+        "description": "Cahokia, once North America's largest pre-Columbian city near modern St. Louis, began losing population.",
+        "score": 1,
+        "shared": [
+          "louis"
+        ]
+      },
+      {
+        "name": "mississippian-cahokia-settlement",
+        "friendly_name": "Mississippian Settlement at Cahokia",
+        "year": 1050,
+        "year_end": 1350,
+        "description": "Cahokia near modern St. Louis became the largest pre-Columbian settlement north of Mexico.",
+        "score": 1,
+        "shared": [
+          "louis"
+        ]
+      },
+      {
+        "name": "mon-khmer-integration",
+        "friendly_name": "Mon Khmer Cultural Integration",
+        "year": 1250,
+        "description": "Mon and Khmer cultural traditions blended across mainland Southeast Asia, influencing religion, art, and statecraft.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mamluks-take-power-egypt",
+        "friendly_name": "Mamluks Take Power in Egypt",
+        "year": 1250,
+        "description": "The Mamluks, former slave soldiers, seized power in Egypt and would later halt the Mongol advance at Ain Jalut.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "maori-land-use-customary",
+        "friendly_name": "Maori Customary Land Use Practices",
+        "year": 1250,
+        "year_end": 1700,
+        "description": "Maori settlers in New Zealand developed customary land use systems based on iwi tribal territories and resource rights.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1260,
+    "title": "Mamluks Win at Ain Jalut",
+    "candidates": [
+      {
+        "name": "battle-of-ain-jalut",
+        "friendly_name": "Battle of Ain Jalut",
+        "year": 1260,
+        "description": "Mamluks defeated the Mongols, halting their advance into the Middle East and Africa.",
+        "score": 6,
+        "shared": [
+          "mamluks",
+          "ain",
+          "jalut",
+          "mongols",
+          "halting",
+          "advance"
+        ]
+      },
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 1,
+        "shared": [
+          "sultan"
+        ]
+      },
+      {
+        "name": "tran-dynasty-rule",
+        "friendly_name": "Tran Dynasty Rules Vietnam",
+        "year": 1225,
+        "year_end": 1400,
+        "description": "The Tran dynasty took power in Vietnam, later repelling three Mongol invasions and strengthening Vietnamese identity.",
+        "score": 1,
+        "shared": [
+          "strengthening"
+        ]
+      },
+      {
+        "name": "mongol-postal-system",
+        "friendly_name": "Mongol Yam Postal System",
+        "year": 1260,
+        "description": "The Mongol yam relay system enabled rapid communication across the empire using horse-mounted couriers and stations.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "kublai-khan-paper-currency",
+        "friendly_name": "Kublai Khan's Paper Money",
+        "year": 1260,
+        "description": "Kublai Khan enforced paper currency across China, amazing Marco Polo with money made from mulberry bark.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "palaiologan-revival",
+        "friendly_name": "Palaiologan Renaissance Learning",
+        "year": 1261,
+        "description": "The Palaiologos dynasty restored Byzantine rule in Constantinople and fostered a cultural revival in art and scholarship.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1268,
+    "title": "Baibars Takes Antioch",
+    "candidates": [
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 2,
+        "shared": [
+          "mamluk",
+          "sultan"
+        ]
+      },
+      {
+        "name": "paris-candlemakers-guild",
+        "friendly_name": "Paris Candlemakers Guild",
+        "year": 1268,
+        "description": "The provost's book of trades set statutes for the tallow and wax chandlers who supplied the city with light.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "mamluk-mosque-lamps",
+        "friendly_name": "Enamelled Mosque Lamps",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "Cairo glassmakers gilded and enamelled oil lamps that hung by the dozen in Mamluk mosques, prized far beyond Egypt.",
+        "score": 1,
+        "shared": [
+          "mamluk"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1270,
+    "title": "Louis IX Dies at Tunis",
+    "candidates": [
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 2,
+        "shared": [
+          "african",
+          "city"
+        ]
+      },
+      {
+        "name": "mississippian-cahokia-settlement",
+        "friendly_name": "Mississippian Settlement at Cahokia",
+        "year": 1050,
+        "year_end": 1350,
+        "description": "Cahokia near modern St. Louis became the largest pre-Columbian settlement north of Mexico.",
+        "score": 2,
+        "shared": [
+          "louis",
+          "north"
+        ]
+      },
+      {
+        "name": "ethiopian-solomonic-dynasty",
+        "friendly_name": "Solomonic Dynasty Restored",
+        "year": 1270,
+        "description": "Yekuno Amlak overthrew the Zagwe dynasty and restored the Solomonic line claiming descent from King Solomon.",
+        "score": 1,
+        "shared": [
+          "king"
+        ]
+      },
+      {
+        "name": "kublai-khan-builds-dadu",
+        "friendly_name": "Kublai Khan Builds Dadu",
+        "year": 1267,
+        "year_end": 1285,
+        "description": "Kublai Khan ordered a walled capital called Dadu built for his Yuan dynasty on the site of modern Beijing.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "african"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "walls"
+        ]
+      },
+      {
+        "name": "hanseatic-cog",
+        "friendly_name": "The Hanseatic Cog",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "The flat bottomed, single masted cog, fitted with a stern rudder and high sides, became the workhorse cargo ship of North Sea trade.",
+        "score": 1,
+        "shared": [
+          "north"
+        ]
+      },
+      {
+        "name": "nan-madol-city-construction",
+        "friendly_name": "Nan Madol City Built in Micronesia",
+        "year": 1180,
+        "year_end": 1628,
+        "description": "Nan Madol was built on artificial islands off Pohnpei using massive basalt columns, a unique feat of engineering.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "buttress-flying-buttress",
+        "friendly_name": "Flying Buttress Refinement",
+        "year": 1160,
+        "year_end": 1300,
+        "description": "Flying buttresses were refined in Gothic architecture, enabling thinner walls and larger stained glass windows.",
+        "score": 1,
+        "shared": [
+          "walls"
+        ]
+      },
+      {
+        "name": "chimor-chan-chan-city",
+        "friendly_name": "Chan Chan Capital City Flourishes",
+        "year": 900,
+        "year_end": 1470,
+        "description": "Chan Chan, the Chimu capital in Peru, became the largest adobe city in the Americas.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1271,
+    "title": "Krak des Chevaliers Falls",
+    "candidates": [
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 2,
+        "shared": [
+          "mamluk",
+          "sultan"
+        ]
+      },
+      {
+        "name": "mamluk-mosque-lamps",
+        "friendly_name": "Enamelled Mosque Lamps",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "Cairo glassmakers gilded and enamelled oil lamps that hung by the dozen in Mamluk mosques, prized far beyond Egypt.",
+        "score": 1,
+        "shared": [
+          "mamluk"
+        ]
+      },
+      {
+        "name": "mongol-administrative-reforms",
+        "friendly_name": "Yuan Administrative Reforms",
+        "year": 1271,
+        "description": "Kublai Khan reorganized China's governance under the Yuan dynasty, blending Mongol and Chinese administrative systems.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "yuan-khanate-founded",
+        "friendly_name": "Yuan Dynasty Founded",
+        "year": 1271,
+        "description": "Kublai Khan proclaimed the Yuan dynasty, making the Mongols rulers of all China for the first time.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ethiopian-solomonic-dynasty",
+        "friendly_name": "Solomonic Dynasty Restored",
+        "year": 1270,
+        "description": "Yekuno Amlak overthrew the Zagwe dynasty and restored the Solomonic line claiming descent from King Solomon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pax-mongolica-trade",
+        "friendly_name": "Pax Mongolica Trade Expansion",
+        "year": 1270,
+        "description": "The Pax Mongolica enabled unprecedented Eurasian trade, allowing merchants like Marco Polo to travel safely across Asia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1289,
+    "title": "Tripoli Falls to Qalawun",
+    "candidates": [
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 2,
+        "shared": [
+          "mamluk",
+          "sultan"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 2,
+        "shared": [
+          "major",
+          "coastal"
+        ]
+      },
+      {
+        "name": "mamluk-mosque-lamps",
+        "friendly_name": "Enamelled Mosque Lamps",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "Cairo glassmakers gilded and enamelled oil lamps that hung by the dozen in Mamluk mosques, prized far beyond Egypt.",
+        "score": 1,
+        "shared": [
+          "mamluk"
+        ]
+      },
+      {
+        "name": "mapungubwe-gold-trade",
+        "friendly_name": "Mapungubwe Gold Trade",
+        "year": 1220,
+        "year_end": 1290,
+        "description": "Mapungubwe in southern Africa became the region's first major state, controlling gold trade to the Indian Ocean coast.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "polynesian-settlement-expansion",
+        "friendly_name": "Last Pacific Islands Settled",
+        "year": 1200,
+        "year_end": 1300,
+        "description": "One rapid push settled the last unpeopled islands on earth, reaching Aotearoa, Hawaii, and Rapa Nui within a century.",
+        "score": 1,
+        "shared": [
+          "last"
+        ]
+      },
+      {
+        "name": "novgorod-republic",
+        "friendly_name": "Novgorod Republic Golden Age",
+        "year": 1136,
+        "year_end": 1478,
+        "description": "The Novgorod Republic flourished as a major Hanseatic trading partner with a unique democratic veche assembly system.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "major"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1291,
+    "title": "Fall of Acre",
+    "candidates": [
+      {
+        "name": "acre-final-siege",
+        "friendly_name": "Final Siege of Acre",
+        "year": 1291,
+        "description": "Mamluk forces captured Acre, the last major Crusader stronghold, ending the Crusader presence in the Holy Land.",
+        "score": 8,
+        "shared": [
+          "acre",
+          "last",
+          "crusader",
+          "stronghold",
+          "ending",
+          "presence",
+          "holy",
+          "land"
+        ]
+      },
+      {
+        "name": "mapungubwe-empire-decline",
+        "friendly_name": "Mapungubwe Declines",
+        "year": 1290,
+        "description": "Mapungubwe declined as Great Zimbabwe rose to replace it as the dominant power in southern Africa.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "ancestral-puebloan-migration",
+        "friendly_name": "Ancestral Puebloan Great Migration",
+        "year": 1276,
+        "year_end": 1300,
+        "description": "Ancestral Puebloans abandoned cliff dwellings at Mesa Verde and Chaco Canyon, migrating south due to prolonged drought.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "maori-land-use-customary",
+        "friendly_name": "Maori Customary Land Use Practices",
+        "year": 1250,
+        "year_end": 1700,
+        "description": "Maori settlers in New Zealand developed customary land use systems based on iwi tribal territories and resource rights.",
+        "score": 1,
+        "shared": [
+          "land"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "polynesian-settlement-expansion",
+        "friendly_name": "Last Pacific Islands Settled",
+        "year": 1200,
+        "year_end": 1300,
+        "description": "One rapid push settled the last unpeopled islands on earth, reaching Aotearoa, Hawaii, and Rapa Nui within a century.",
+        "score": 1,
+        "shared": [
+          "last"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "land"
+        ]
+      },
+      {
+        "name": "fremont-culture",
+        "friendly_name": "Fremont Culture of Great Basin",
+        "year": 1,
+        "year_end": 1301,
+        "description": "The Fremont people developed farming and rock art traditions in Utah's Great Basin region.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1307,
+    "title": "Templars Arrested in France",
+    "candidates": [
+      {
+        "name": "knights-templar-arrested",
+        "friendly_name": "Arrest of the Knights Templar",
+        "year": 1307,
+        "description": "Philip IV of France arrested the Templars on Friday the 13th, beginning their suppression.",
+        "score": 4,
+        "shared": [
+          "templars",
+          "arrested",
+          "france",
+          "knights"
+        ]
+      },
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "order"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "tonga-empire",
+        "friendly_name": "Tongan Empire Peak",
+        "year": 1200,
+        "year_end": 1500,
+        "description": "The Tongan maritime empire reached its peak influence, with political and trade networks extending across the western Pacific islands.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "andean-llama-domestication",
+        "friendly_name": "Andean Llama Herding System Peak",
+        "year": 1200,
+        "year_end": 1532,
+        "description": "Andean civilizations perfected llama herding systems for transport, wool, and meat across highland trade networks.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "magdeburg-rights-spread",
+        "friendly_name": "Magdeburg Rights Spread",
+        "year": 1200,
+        "year_end": 1400,
+        "description": "This German town law granting self-governance spread to hundreds of cities across Central Europe.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1310,
+    "title": "Hospitallers Take Rhodes",
+    "candidates": [
+      {
+        "name": "alauddin-khalji-conquest",
+        "friendly_name": "Alauddin Khalji's Conquests",
+        "year": 1296,
+        "year_end": 1316,
+        "description": "Delhi Sultan Alauddin Khalji conquered much of southern India and repelled multiple Mongol invasions.",
+        "score": 1,
+        "shared": [
+          "conquest"
+        ]
+      },
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "order"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "avignon-papacy-begins",
+        "friendly_name": "Avignon Papacy Begins",
+        "year": 1309,
+        "description": "Pope Clement V moved the papal court to Avignon, beginning 68 years of French influence over the Church.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "duccio-painting-innovation",
+        "friendly_name": "Duccio Creates Maesta Altarpiece",
+        "year": 1311,
+        "description": "Sienese painter Duccio completed the Maesta altarpiece for Siena Cathedral, a masterwork of late medieval Italian painting.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mali-maritime-expansion",
+        "friendly_name": "Mali Maritime Expeditions",
+        "year": 1311,
+        "description": "A Mali Empire ruler is said to have sent fleets into the Atlantic before Mansa Musa took the throne.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1312,
+    "title": "Pope Dissolves the Templars",
+    "candidates": [
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "order"
+        ]
+      },
+      {
+        "name": "duccio-painting-innovation",
+        "friendly_name": "Duccio Creates Maesta Altarpiece",
+        "year": 1311,
+        "description": "Sienese painter Duccio completed the Maesta altarpiece for Siena Cathedral, a masterwork of late medieval Italian painting.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mali-maritime-expansion",
+        "friendly_name": "Mali Maritime Expeditions",
+        "year": 1311,
+        "description": "A Mali Empire ruler is said to have sent fleets into the Atlantic before Mansa Musa took the throne.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-boccaccio",
+        "friendly_name": "Birth of Giovanni Boccaccio",
+        "year": 1313,
+        "description": "The Italian writer whose Decameron, a collection of tales told during the plague, founded Italian prose.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "lincoln-cathedral-spire",
+        "friendly_name": "Lincoln Cathedral Spire",
+        "year": 1311,
+        "description": "The central spire of Lincoln Cathedral in England was finished, ending the Great Pyramid's long reign as the tallest structure on Earth.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "somali-adal-sultanate",
+        "friendly_name": "Adal Sultanate Emerges in Somalia",
+        "year": 1300,
+        "year_end": 1415,
+        "description": "The Adal Sultanate emerged in the Horn of Africa as an Islamic trading state rivaling Christian Ethiopia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 1344,
+    "title": "Crusaders Capture Smyrna",
+    "candidates": [
+      {
+        "name": "tran-dynasty-rule",
+        "friendly_name": "Tran Dynasty Rules Vietnam",
+        "year": 1225,
+        "year_end": 1400,
+        "description": "The Tran dynasty took power in Vietnam, later repelling three Mongol invasions and strengthening Vietnamese identity.",
+        "score": 1,
+        "shared": [
+          "took"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "league"
+        ]
+      },
+      {
+        "name": "birth-chaucer",
+        "friendly_name": "Birth of Geoffrey Chaucer",
+        "year": 1343,
+        "description": "The English poet known as a father of English literature for The Canterbury Tales.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "petrarch-finds-cicero-letters",
+        "friendly_name": "Petrarch Finds Cicero's Letters",
+        "year": 1345,
+        "description": "In a cathedral library at Verona, Petrarch turned up Cicero's private correspondence and lit the fuse of Renaissance humanism.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ponte-vecchio-florence",
+        "friendly_name": "Ponte Vecchio Rebuilt",
+        "year": 1345,
+        "description": "Florence rebuilt its shop-lined stone bridge over the Arno after a flood swept the previous crossing away.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "majapahit-expansion",
+        "friendly_name": "Majapahit Maritime Expansion",
+        "year": 1334,
+        "year_end": 1364,
+        "description": "Under Prime Minister Gajah Mada, the Majapahit Empire expanded to control most of maritime Southeast Asia.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 1365,
+    "title": "Sack of Alexandria",
+    "candidates": [
+      {
+        "name": "mali-decline",
+        "friendly_name": "Mali Empire Decline",
+        "year": 1360,
+        "year_end": 1599,
+        "description": "The Mali Empire entered decline as provinces broke away and the Songhai Empire rose to challenge its dominance.",
+        "score": 1,
+        "shared": [
+          "away"
+        ]
+      },
+      {
+        "name": "timbuktu-learning-center",
+        "friendly_name": "Timbuktu Center of Learning",
+        "year": 1325,
+        "year_end": 1591,
+        "description": "The Malian city became one of the world's great centers of Islamic scholarship.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "crusading"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 1396,
+    "title": "Battle of Nicopolis",
+    "candidates": [
+      {
+        "name": "malbork-castle-built",
+        "friendly_name": "Malbork Castle Built",
+        "year": 1280,
+        "year_end": 1406,
+        "description": "A crusading military order raised what became the largest brick castle in the world beside a northern river.",
+        "score": 1,
+        "shared": [
+          "crusading"
+        ]
+      },
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 1,
+        "shared": [
+          "sultan"
+        ]
+      },
+      {
+        "name": "harpsichord-invented",
+        "friendly_name": "Harpsichord Invented",
+        "year": 1397,
+        "description": "The earliest known reference to a harpsichord appears in Padua, Italy, launching centuries of keyboard music.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "union-kalmar",
+        "friendly_name": "Union of Kalmar",
+        "year": 1397,
+        "description": "Denmark, Norway, and Sweden united under a single monarch.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "medici-banking",
+        "friendly_name": "Medici Banking Family Rise",
+        "year": 1397,
+        "description": "Giovanni di Bicci de' Medici founded the Medici Bank in Florence, launching one of history's most powerful dynasties.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ming-code-issued",
+        "friendly_name": "Great Ming Code Issued",
+        "year": 1397,
+        "description": "China's Ming dynasty issued a detailed legal code that governed the empire for nearly three centuries.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 1444,
+    "title": "Crusade of Varna",
+    "candidates": [
+      {
+        "name": "battle-of-varna",
+        "friendly_name": "Battle of Varna",
+        "year": 1444,
+        "description": "Ottoman forces defeated a crusading army led by King Władysław III of Poland, who was killed in battle, ending the Crusade of Varna.",
+        "score": 5,
+        "shared": [
+          "crusade",
+          "varna",
+          "king",
+          "led",
+          "killed"
+        ]
+      },
+      {
+        "name": "sejong-hangul-invention",
+        "friendly_name": "King Sejong Invents Hangul Alphabet",
+        "year": 1443,
+        "description": "King Sejong the Great of Korea promulgated Hangul, a phonetic alphabet designed to increase literacy among commoners.",
+        "score": 2,
+        "shared": [
+          "king",
+          "great"
+        ]
+      },
+      {
+        "name": "moa-extinct-new-zealand",
+        "friendly_name": "New Zealand's Last Moa Disappear",
+        "year": 1445,
+        "description": "Hunting by the first Polynesian settlers wiped out all nine species of towering flightless birds within about a century.",
+        "score": 1,
+        "shared": [
+          "last"
+        ]
+      },
+      {
+        "name": "benin-edo-palace-system",
+        "friendly_name": "Benin Palace Government",
+        "year": 1440,
+        "year_end": 1473,
+        "description": "The Benin Kingdom developed a sophisticated palace-based government under Oba Ewuare the Great.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "timbuktu-learning-center",
+        "friendly_name": "Timbuktu Center of Learning",
+        "year": 1325,
+        "year_end": 1591,
+        "description": "The Malian city became one of the world's great centers of Islamic scholarship.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "swahili-kilwa-sultanate",
+        "friendly_name": "Kilwa Sultanate Swahili Peak",
+        "year": 1300,
+        "year_end": 1450,
+        "description": "The Kilwa Sultanate reached its apex as a Swahili trading power on the East African coast.",
+        "score": 1,
+        "shared": [
+          "coast"
+        ]
+      },
+      {
+        "name": "zimbabwe-trading-network",
+        "friendly_name": "Great Zimbabwe Trade",
+        "year": 1220,
+        "year_end": 1450,
+        "description": "Great Zimbabwe became a major trading center connecting interior African gold and ivory to Swahili coastal ports.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "great-zimbabwe-stone-construction",
+        "friendly_name": "Great Zimbabwe Stone Architecture",
+        "year": 1200,
+        "year_end": 1450,
+        "description": "Massive dry-stone walls were constructed at Great Zimbabwe, center of a wealthy trading kingdom.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "great-zimbabwe",
+        "friendly_name": "Great Zimbabwe Built",
+        "year": 1100,
+        "year_end": 1450,
+        "description": "The medieval African city's massive stone structures were constructed.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 40,
+    "year": 1456,
+    "title": "Siege of Belgrade Relieved",
+    "candidates": [
+      {
+        "name": "gunpowder-weapons-adoption",
+        "friendly_name": "Gunpowder Weapons Widely Adopted",
+        "year": 1380,
+        "year_end": 1494,
+        "description": "European armies began deploying cannons and early firearms, transforming siege and battlefield tactics.",
+        "score": 1,
+        "shared": [
+          "siege"
+        ]
+      },
+      {
+        "name": "mali-decline",
+        "friendly_name": "Mali Empire Decline",
+        "year": 1360,
+        "year_end": 1599,
+        "description": "The Mali Empire entered decline as provinces broke away and the Songhai Empire rose to challenge its dominance.",
+        "score": 1,
+        "shared": [
+          "broke"
+        ]
+      },
+      {
+        "name": "mamluk-sultanate-splendor",
+        "friendly_name": "Mamluk Cairo Architecture",
+        "year": 1250,
+        "year_end": 1517,
+        "description": "The Mamluk Sultanate produced elaborate mosque-madrasa complexes and mausoleums in Cairo, peaking under Sultan Hassan.",
+        "score": 1,
+        "shared": [
+          "sultan"
+        ]
+      },
+      {
+        "name": "portuguese-cape-verde",
+        "friendly_name": "Portuguese Discover Cape Verde",
+        "year": 1456,
+        "description": "Portuguese explorers discovered the uninhabited Cape Verde islands.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wars-of-roses",
+        "friendly_name": "Wars of the Roses Begin",
+        "year": 1455,
+        "description": "The Houses of York and Lancaster fought for the English throne.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gutenberg-bible",
+        "friendly_name": "Gutenberg Bible Printed",
+        "year": 1455,
+        "description": "The first major book printed using movable type in Europe.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]
