@@ -1,0 +1,23 @@
+{
+  "aristotle-meteorologica": {"recognition": "medium", "inferability": "high", "anchors": ["Greek philosopher", "treatise"], "why": "Greek philosopher places it in antiquity"},
+  "halley-trade-wind-chart": {"recognition": "low", "inferability": "medium", "anchors": ["English astronomer", "ocean winds"], "why": "astronomer mapping ocean winds suggests early modern sailing era, but not firm"},
+  "hadley-trade-wind-theory": {"recognition": "low", "inferability": "medium", "anchors": ["English amateur scientist"], "why": "amateur scientist and Earth's rotation suggest 17th-19th century"},
+  "howard-cloud-names": {"recognition": "low", "inferability": "medium", "anchors": ["amateur English meteorologist", "Latin names"], "why": "Latin naming suggests Enlightenment or early 19th century"},
+  "fourier-greenhouse-effect": {"recognition": "low", "inferability": "medium", "anchors": ["French mathematician", "greenhouse effect"], "why": "Fourier is tied to the Napoleonic era, but the text alone gives a broad modern window"},
+  "coriolis-effect-described": {"recognition": "medium", "inferability": "medium", "anchors": ["French engineer", "rotating frame"], "why": "Coriolis is well known, and engineer plus mathematics suggests the 19th century"},
+  "british-met-office-founded": {"recognition": "medium", "inferability": "medium", "anchors": ["naval officer", "sailors", "government office"], "why": "sailors and a naval officer suggest the age of sail or Victorian era"},
+  "us-weather-service-begins": {"recognition": "low", "inferability": "high", "anchors": ["telegraph"], "why": "telegraph marks the mid-to-late 19th century"},
+  "arrhenius-co2-warming": {"recognition": "medium", "inferability": "medium", "anchors": ["Swedish chemist", "by hand", "carbon dioxide"], "why": "hand calculation of CO2 warming suggests late 19th or early 20th century"},
+  "richardson-forecast-factory": {"recognition": "low", "inferability": "medium", "anchors": ["hand-computed", "human calculators"], "why": "hand computing and numerical forecasting suggest early 20th century"},
+  "first-radiosonde-launch": {"recognition": "low", "inferability": "medium", "anchors": ["radio transmitter", "balloon"], "why": "radio plus balloon suggests the early 20th century"},
+  "callendar-co2-warming-link": {"recognition": "low", "inferability": "medium", "anchors": ["steam engineer", "fossil fuels"], "why": "steam engineer and fossil fuel warming suggest the first half of the 20th century"},
+  "first-cloud-seeding": {"recognition": "low", "inferability": "medium", "anchors": ["General Electric", "dry ice"], "why": "General Electric lab suggests the mid-20th century"},
+  "eniac-numerical-forecast": {"recognition": "low", "inferability": "high", "anchors": ["ENIAC", "early electronic computer"], "why": "ENIAC and early electronic computer place it in the 1940s-50s"},
+  "keeling-curve-begins": {"recognition": "medium", "inferability": "medium", "anchors": ["Hawaiian volcano", "continuous CO2 record"], "why": "continuous CO2 monitoring suggests the mid-20th century"},
+  "tiros-1-weather-satellite": {"recognition": "medium", "inferability": "high", "anchors": ["first weather satellite", "television pictures"], "why": "first satellite with TV pictures anchors it to the early space age"},
+  "lorenz-butterfly-effect": {"recognition": "high", "inferability": "medium", "anchors": ["butterfly effect", "weather model"], "why": "a computer-era weather model suggests the later 20th century"},
+  "cfcs-linked-ozone-loss": {"recognition": "medium", "inferability": "medium", "anchors": ["spray cans", "refrigerants", "ozone layer"], "why": "CFC spray cans suggest the late 20th century"},
+  "ipcc-founded": {"recognition": "medium", "inferability": "high", "anchors": ["United Nations", "climate change", "panel"], "why": "UN climate panel places it in the late 20th century"},
+  "an-inconvenient-truth-film": {"recognition": "high", "inferability": "high", "anchors": ["documentary", "former US vice president", "global warming"], "why": "film, former VP and global warming place it in the 2000s"},
+  "nobel-climate-modelling": {"recognition": "medium", "inferability": "high", "anchors": ["Nobel physics prize", "climate modellers", "global warming"], "why": "Nobel for climate modelling is clearly very recent"}
+}

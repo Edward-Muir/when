@@ -1,0 +1,15 @@
+{
+  "slug": "tiros-1-weather-satellite",
+  "description": "A drum-shaped satellite with dark solar panels covering its cylindrical body, a metal ring of struts and fittings around its lower edge, and thin rods and antennas extending outward. It hangs against a black starfield above a blue-white Earth, where a large spiral of cloud swirls across the lower right. The painting is loose and oil-like, with no visible text, border or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

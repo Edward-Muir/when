@@ -27380,5 +27380,321 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "aristotle-meteorologica",
+    "friendly_name": "Aristotle Writes Meteorologica",
+    "year": -340,
+    "category": "science",
+    "description": "A Greek philosopher composed the first great treatise on rain, winds, clouds and other phenomena of the sky.",
+    "difficulty": "easy",
+    "regions": [
+      "Greece"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/aristotle-meteorologica_ykqf9f?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "halley-trade-wind-chart",
+    "friendly_name": "Halley Charts the Trade Winds",
+    "year": 1686,
+    "category": "science",
+    "description": "An English astronomer published the first meteorological map of the world, showing prevailing winds over the oceans.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/halley-trade-wind-chart_y2yikv?_a=BAMAMikS0",
+    "color": "#242119",
+    "text_color": "light"
+  },
+  {
+    "name": "hadley-trade-wind-theory",
+    "friendly_name": "Hadley Explains the Trade Winds",
+    "year": 1735,
+    "category": "science",
+    "description": "An English amateur scientist described how Earth's rotation bends air flowing between the tropics and the equator.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hadley-trade-wind-theory_odz86o?_a=BAMAMikS0",
+    "color": "#291f15",
+    "text_color": "light"
+  },
+  {
+    "name": "howard-cloud-names",
+    "friendly_name": "Howard Names the Clouds",
+    "year": 1802,
+    "category": "science",
+    "description": "An amateur English meteorologist proposed Latin names such as cirrus, cumulus and stratus that are still used today.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/howard-cloud-names_ylk42f?_a=BAMAMikS0",
+    "color": "#242118",
+    "text_color": "light"
+  },
+  {
+    "name": "fourier-greenhouse-effect",
+    "friendly_name": "Fourier Sees the Greenhouse Effect",
+    "year": 1824,
+    "category": "science",
+    "description": "A French mathematician argued that Earth's atmosphere traps heat, keeping the planet warmer than it would otherwise be.",
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/fourier-greenhouse-effect_sz3wrw?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "coriolis-effect-described",
+    "friendly_name": "Coriolis Effect Described",
+    "year": 1835,
+    "category": "science",
+    "description": "A French engineer published the mathematics of forces on moving bodies in a rotating frame, later key to winds and storms.",
+    "difficulty": "medium",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/coriolis-effect-described_abmhhc?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "british-met-office-founded",
+    "friendly_name": "Britain Founds the Met Office",
+    "year": 1854,
+    "category": "science",
+    "description": "A naval officer was put in charge of a new government office to gather weather data for the benefit of sailors.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/british-met-office-founded_bti7d6?_a=BAMAMikS0",
+    "color": "#24201b",
+    "text_color": "light"
+  },
+  {
+    "name": "us-weather-service-begins",
+    "friendly_name": "US Weather Service Begins",
+    "year": 1870,
+    "category": "science",
+    "description": "A telegraph-based national service began collecting observations and issuing storm warnings across the United States.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/us-weather-service-begins_oepl8e?_a=BAMAMikS0",
+    "color": "#23211d",
+    "text_color": "light"
+  },
+  {
+    "name": "arrhenius-co2-warming",
+    "friendly_name": "Arrhenius Calculates CO2 Warming",
+    "year": 1896,
+    "category": "science",
+    "description": "A Swedish chemist worked out by hand how much the Earth would warm if carbon dioxide in the air were to change.",
+    "difficulty": "medium",
+    "regions": [
+      "Sweden"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/arrhenius-co2-warming_il28f2?_a=BAMAMikS0",
+    "color": "#262019",
+    "text_color": "light"
+  },
+  {
+    "name": "richardson-forecast-factory",
+    "friendly_name": "Richardson's Forecast Factory",
+    "year": 1922,
+    "category": "science",
+    "description": "A British mathematician published a hand-computed numerical forecast and imagined a hall of human calculators doing it daily.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/richardson-forecast-factory_inoyyi?_a=BAMAMikS0",
+    "color": "#392c1e",
+    "text_color": "light"
+  },
+  {
+    "name": "first-radiosonde-launch",
+    "friendly_name": "First Radiosonde Launched",
+    "year": 1930,
+    "category": "invention",
+    "description": "A balloon carried a radio transmitter aloft and sent back temperature and pressure readings from the upper atmosphere.",
+    "difficulty": "medium",
+    "regions": [
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/first-radiosonde-launch_7v0cql?_a=BAMAMikS0",
+    "color": "#424546",
+    "text_color": "light"
+  },
+  {
+    "name": "callendar-co2-warming-link",
+    "friendly_name": "Callendar Links CO2 to Warming",
+    "year": 1938,
+    "category": "science",
+    "description": "A British steam engineer showed that burning fossil fuels was raising carbon dioxide and that land temperatures were rising.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/callendar-co2-warming-link_qsuetw?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "first-cloud-seeding",
+    "friendly_name": "First Cloud Seeding",
+    "year": 1946,
+    "category": "science",
+    "description": "A General Electric scientist dropped dry ice into a supercooled cloud and turned it to snow, the first deliberate weather change.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/first-cloud-seeding_nbukxp?_a=BAMAMikS0",
+    "color": "#b4ad99",
+    "text_color": "dark"
+  },
+  {
+    "name": "eniac-numerical-forecast",
+    "friendly_name": "First Numerical Forecast on ENIAC",
+    "year": 1950,
+    "category": "science",
+    "description": "A team led by Jule Charney used an early electronic computer to produce a weather forecast from physical equations.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/eniac-numerical-forecast_vl0wj9?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
+  },
+  {
+    "name": "keeling-curve-begins",
+    "friendly_name": "Keeling Curve Begins",
+    "year": 1958,
+    "category": "science",
+    "description": "Measurements atop a Hawaiian volcano began a continuous record showing carbon dioxide steadily rising in the air.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/keeling-curve-begins_pd28da?_a=BAMAMikS0",
+    "color": "#1f2124",
+    "text_color": "light"
+  },
+  {
+    "name": "tiros-1-weather-satellite",
+    "friendly_name": "TIROS-1 Weather Satellite",
+    "year": 1960,
+    "category": "invention",
+    "description": "The first weather satellite sent back television pictures of Earth's cloud cover from orbit.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/tiros-1-weather-satellite_qv0e26?_a=BAMAMikS0",
+    "color": "#22211e",
+    "text_color": "light"
+  },
+  {
+    "name": "lorenz-butterfly-effect",
+    "friendly_name": "Lorenz and the Butterfly Effect",
+    "year": 1963,
+    "category": "science",
+    "description": "A meteorologist found that tiny changes in starting conditions in a weather model lead to wildly different outcomes.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/lorenz-butterfly-effect_c2pg0z?_a=BAMAMikS0",
+    "color": "#4a3e2f",
+    "text_color": "light"
+  },
+  {
+    "name": "cfcs-linked-ozone-loss",
+    "friendly_name": "CFCs Linked to Ozone Loss",
+    "year": 1974,
+    "category": "science",
+    "description": "Two chemists warned that chlorine from spray cans and refrigerants could destroy the ozone layer high in the atmosphere.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/cfcs-linked-ozone-loss_op1yo1?_a=BAMAMikS0",
+    "color": "#22211c",
+    "text_color": "light"
+  },
+  {
+    "name": "ipcc-founded",
+    "friendly_name": "IPCC Founded",
+    "year": 1988,
+    "category": "science",
+    "description": "The United Nations and the world's weather body created a panel to assess the science of climate change for governments.",
+    "difficulty": "easy",
+    "regions": [
+      "Switzerland"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ipcc-founded_ysfmbp?_a=BAMAMikS0",
+    "color": "#281f17",
+    "text_color": "light"
+  },
+  {
+    "name": "an-inconvenient-truth-film",
+    "friendly_name": "An Inconvenient Truth Released",
+    "year": 2006,
+    "category": "media",
+    "description": "A documentary following a former US vice president's slideshow on global warming became a worldwide hit.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/an-inconvenient-truth-film_v5dhuu?_a=BAMAMikS0",
+    "color": "#22211d",
+    "text_color": "light"
+  },
+  {
+    "name": "nobel-climate-modelling",
+    "friendly_name": "Nobel Prize for Climate Modelling",
+    "year": 2021,
+    "category": "science",
+    "description": "Two climate modellers shared the physics prize for reliably predicting global warming, alongside a pioneer of complex systems.",
+    "difficulty": "easy",
+    "regions": [
+      "Sweden"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/nobel-climate-modelling_yc6m7i?_a=BAMAMikS0",
+    "color": "#262018",
+    "text_color": "light"
   }
 ]

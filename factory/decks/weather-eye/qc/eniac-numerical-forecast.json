@@ -1,0 +1,15 @@
+{
+  "slug": "eniac-numerical-forecast",
+  "description": "A man with glasses, a grey waistcoat and rolled white sleeves feeds a stack of punched cards into a metal reader on a desk. Behind him are tall dark racks of glowing vacuum tubes and tangled cables, with a second person faintly visible further back. A paper weather map of North America with pressure lines hangs on a wooden panel to the right. The painting is full-bleed, with no frame or border, and no legible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

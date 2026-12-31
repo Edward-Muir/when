@@ -1,0 +1,20 @@
+{
+  "slug": "first-radiosonde-launch",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "ecb6467f8bc9eb4fdd02b24d323a74bf9f7c9953b03fe776b8ec49a5d40100a8",
+  "dhash": "f878d862e9b8b5b9",
+  "nearest": {
+    "deck": {
+      "slug": "cfcs-linked-ozone-loss",
+      "distance": 17
+    },
+    "catalogue": {
+      "slug": "amelia-earhart-atlantic",
+      "distance": 12
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

@@ -1,0 +1,2766 @@
+[
+  {
+    "beat": 0,
+    "year": -340,
+    "title": "Aristotle Writes Meteorologica",
+    "candidates": [
+      {
+        "name": "birth-epicurus",
+        "friendly_name": "Birth of Epicurus",
+        "year": -341,
+        "description": "The Greek philosopher who founded Epicureanism, teaching that pleasure and tranquility are life's aim.",
+        "score": 2,
+        "shared": [
+          "greek",
+          "philosopher"
+        ]
+      },
+      {
+        "name": "bantu-expansion-africa",
+        "friendly_name": "Bantu Migration Across Africa",
+        "year": -400,
+        "year_end": 500,
+        "description": "Farming communities speaking Bantu languages spread outward from West-Central Africa across much of the continent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "blast-furnace-invented",
+        "friendly_name": "Blast Furnace Invented",
+        "year": -400,
+        "year_end": 100,
+        "description": "Chinese metalworkers developed the blast furnace, reaching temperatures high enough to produce cast iron on an industrial scale.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "huangdi-neijing-compiled",
+        "friendly_name": "Huangdi Neijing Compiled",
+        "year": -400,
+        "year_end": 260,
+        "description": "China's foundational medical text outlined theories of the body, disease, and treatment by needling.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "roman-argentarii-banking",
+        "friendly_name": "Roman Argentarii Bankers",
+        "year": -400,
+        "year_end": 350,
+        "description": "Roman argentarii ran private banks that took deposits, made loans, and changed money in the forum.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "warring-states-innovations",
+        "friendly_name": "Warring States Innovations",
+        "year": -475,
+        "year_end": -221,
+        "description": "China's Warring States period drove innovations in iron casting, crossbows, and large-scale irrigation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1643,
+    "title": "Torricelli Invents the Barometer",
+    "candidates": [
+      {
+        "name": "torricelli-barometer",
+        "friendly_name": "Torricelli Invents Barometer",
+        "year": 1643,
+        "description": "Evangelista Torricelli invented the mercury barometer to measure air pressure.",
+        "score": 5,
+        "shared": [
+          "torricelli",
+          "invents",
+          "barometer",
+          "mercury",
+          "air"
+        ]
+      },
+      {
+        "name": "birth-newton",
+        "friendly_name": "Birth of Isaac Newton",
+        "year": 1643,
+        "description": "The English physicist who formulated the laws of motion and universal gravitation, founding classical mechanics.",
+        "score": 1,
+        "shared": [
+          "physicist"
+        ]
+      },
+      {
+        "name": "english-civil-war-start",
+        "friendly_name": "English Civil War Begins",
+        "year": 1642,
+        "description": "Conflict erupted between Parliamentarians and Royalists over governance of England.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "battle-marston-moor",
+        "friendly_name": "Battle of Marston Moor",
+        "year": 1644,
+        "description": "Parliament's largest victory in the English Civil War, showcasing Cromwell's cavalry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "rembrandt-night-watch",
+        "friendly_name": "The Night Watch Painted",
+        "year": 1642,
+        "description": "Rembrandt completed his most famous group portrait.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "qing-dynasty",
+        "friendly_name": "Qing Dynasty Established",
+        "year": 1644,
+        "description": "The Manchu Qing Dynasty conquered Ming China and would rule for nearly three centuries.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1648,
+    "title": "Puy de Dome Barometer Experiment",
+    "candidates": [
+      {
+        "name": "pascal-vacuum-experiments",
+        "friendly_name": "Pascal's Vacuum Experiments",
+        "year": 1648,
+        "description": "Blaise Pascal's Puy-de-Dôme experiment confirmed atmospheric pressure decreases with altitude, advancing vacuum science.",
+        "score": 4,
+        "shared": [
+          "puy",
+          "experiment",
+          "pressure",
+          "altitude"
+        ]
+      },
+      {
+        "name": "fronde-rebellions",
+        "friendly_name": "Fronde Rebellions",
+        "year": 1648,
+        "year_end": 1653,
+        "description": "French nobles and parliamentarians revolted against royal authority during the young Louis XIV's minority.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "peace-westphalia",
+        "friendly_name": "Peace of Westphalia",
+        "year": 1648,
+        "description": "Treaties ending the Thirty Years' War established the modern state system.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hydrochloric-acid-production",
+        "friendly_name": "Hydrochloric Acid Production",
+        "year": 1648,
+        "year_end": 1791,
+        "description": "German chemists refined methods for producing hydrochloric acid, advancing chemical industry processes.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "charles-i-execution",
+        "friendly_name": "King Charles I Executed",
+        "year": 1649,
+        "description": "The English king was beheaded after being convicted of treason.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "putney-debates",
+        "friendly_name": "Putney Debates",
+        "year": 1647,
+        "description": "New Model Army officers and soldiers debated England's future constitution, with radicals arguing for expanded voting rights.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1686,
+    "title": "Halley Charts the Trade Winds",
+    "candidates": [
+      {
+        "name": "navigation-acts-england",
+        "friendly_name": "English Navigation Acts",
+        "year": 1651,
+        "year_end": 1696,
+        "description": "England's Navigation Acts required colonial trade to be carried on English ships, establishing a mercantilist framework for the British Empire.",
+        "score": 2,
+        "shared": [
+          "trade",
+          "english"
+        ]
+      },
+      {
+        "name": "newton-principia",
+        "friendly_name": "Newton Publishes Principia",
+        "year": 1687,
+        "description": "Newton published his laws of motion and universal gravitation.",
+        "score": 1,
+        "shared": [
+          "published"
+        ]
+      },
+      {
+        "name": "dampier-circumnavigation",
+        "friendly_name": "Dampier Circumnavigates",
+        "year": 1679,
+        "year_end": 1711,
+        "description": "William Dampier became the first person to circumnavigate the world three times.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "ukiyo-e-art-development",
+        "friendly_name": "Ukiyo-e Woodblock Art Development",
+        "year": 1670,
+        "year_end": 1868,
+        "description": "Japanese ukiyo-e woodblock printing flourished in Edo, depicting actors, beauties, and landscapes of the floating world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "lunda-empire-formation",
+        "friendly_name": "Lunda Empire Emerges",
+        "year": 1550,
+        "year_end": 1700,
+        "description": "The Lunda Empire emerged in the southern Congo basin, expanding through trade and political alliances.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1735,
+    "title": "Hadley Explains the Trade Winds",
+    "candidates": [
+      {
+        "name": "zenger-libel-acquittal",
+        "friendly_name": "John Peter Zenger Is Acquitted",
+        "year": 1735,
+        "description": "A New York printer won acquittal on a libel charge after his lawyer argued that truth was a defence, a landmark for press freedom.",
+        "score": 1,
+        "shared": [
+          "lawyer"
+        ]
+      },
+      {
+        "name": "voltaire-major-works",
+        "friendly_name": "Voltaire's Philosophical Letters",
+        "year": 1734,
+        "description": "Voltaire published Philosophical Letters, comparing English liberty with French absolutism and sparking controversy.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "caslon-type-specimen",
+        "friendly_name": "Caslon Issues His Type Specimen",
+        "year": 1734,
+        "description": "An English engraver displayed his oldstyle typefaces, which came to dominate printing across Britain and its colonies.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "galleon-trade-route",
+        "friendly_name": "Manila-Acapulco Galleon Trade",
+        "year": 1565,
+        "year_end": 1815,
+        "description": "Spain established the Manila-Acapulco galleon route, linking Asia and the Americas for 250 years of trade.",
+        "score": 1,
+        "shared": [
+          "trade"
+        ]
+      },
+      {
+        "name": "linnaeus-taxonomy",
+        "friendly_name": "Linnaeus Creates Taxonomy",
+        "year": 1735,
+        "description": "Carl Linnaeus published his system for classifying living organisms.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1752,
+    "title": "Franklin's Kite Experiment",
+    "candidates": [
+      {
+        "name": "franklin-kite-experiment",
+        "friendly_name": "Franklin's Kite Experiment",
+        "year": 1752,
+        "description": "Benjamin Franklin proved lightning is electrical with his famous kite experiment.",
+        "score": 4,
+        "shared": [
+          "franklin",
+          "kite",
+          "experiment",
+          "lightning"
+        ]
+      },
+      {
+        "name": "lightning-rod",
+        "friendly_name": "Lightning Rod Invented",
+        "year": 1752,
+        "description": "Benjamin Franklin devised the lightning rod, a pointed iron rod that carries a strike harmlessly to the ground.",
+        "score": 2,
+        "shared": [
+          "franklin",
+          "lightning"
+        ]
+      },
+      {
+        "name": "encyclopedie-diderot",
+        "friendly_name": "Diderot's Encyclopédie Begins",
+        "year": 1751,
+        "description": "Diderot and d'Alembert began the Encyclopédie, a landmark Enlightenment project to systematize all human knowledge.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "british-museum-founded",
+        "friendly_name": "British Museum",
+        "year": 1753,
+        "description": "The British Museum was established by an Act of Parliament, becoming one of the world's first public national museums.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "long-distance-travel-improvement",
+        "friendly_name": "Long-Distance Travel Time Decreases",
+        "year": 1750,
+        "year_end": 1800,
+        "description": "Improvements in road networks, ship design, and navigation reduced journey times across continents and oceans.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "french-enlightenment-peak",
+        "friendly_name": "French Enlightenment Flourishes",
+        "year": 1715,
+        "year_end": 1789,
+        "description": "French philosophes led by Voltaire and Montesquieu championed reason, tolerance, and reform across Europe.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1780,
+    "title": "First International Weather Network",
+    "candidates": [
+      {
+        "name": "french-enlightenment-peak",
+        "friendly_name": "French Enlightenment Flourishes",
+        "year": 1715,
+        "year_end": 1789,
+        "description": "French philosophes led by Voltaire and Montesquieu championed reason, tolerance, and reform across Europe.",
+        "score": 2,
+        "shared": [
+          "across",
+          "europe"
+        ]
+      },
+      {
+        "name": "schiller-major-plays",
+        "friendly_name": "Schiller Writes Major German Dramas",
+        "year": 1781,
+        "description": "Friedrich Schiller wrote The Robbers, launching Sturm und Drang drama and becoming Germany's great dramatist.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "long-distance-travel-improvement",
+        "friendly_name": "Long-Distance Travel Time Decreases",
+        "year": 1750,
+        "year_end": 1800,
+        "description": "Improvements in road networks, ship design, and navigation reduced journey times across continents and oceans.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "famine-cycles-break",
+        "friendly_name": "Famine Cycles End in Europe",
+        "year": 1700,
+        "year_end": 1817,
+        "description": "Agricultural improvements and New World crops helped break the recurring cycle of devastating famines in Western Europe.",
+        "score": 1,
+        "shared": [
+          "europe"
+        ]
+      },
+      {
+        "name": "hydrochloric-acid-production",
+        "friendly_name": "Hydrochloric Acid Production",
+        "year": 1648,
+        "year_end": 1791,
+        "description": "German chemists refined methods for producing hydrochloric acid, advancing chemical industry processes.",
+        "score": 1,
+        "shared": [
+          "german"
+        ]
+      },
+      {
+        "name": "tswana-kingdoms",
+        "friendly_name": "Tswana Kingdoms Consolidation",
+        "year": 1600,
+        "year_end": 1824,
+        "description": "Tswana-speaking chieftains consolidated kingdoms across present-day Botswana and South Africa.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1802,
+    "title": "Howard Names the Clouds",
+    "candidates": [
+      {
+        "name": "dalton-atomic-theory",
+        "friendly_name": "Dalton's Atomic Theory",
+        "year": 1803,
+        "description": "John Dalton proposed that all matter is composed of atoms.",
+        "score": 1,
+        "shared": [
+          "proposed"
+        ]
+      },
+      {
+        "name": "enclosure-movement",
+        "friendly_name": "English Parliamentary Enclosure",
+        "year": 1760,
+        "year_end": 1832,
+        "description": "Acts of Parliament consolidated open fields into private holdings, boosting productivity but displacing the rural poor.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "kuba-kingdom-raffia-currency",
+        "friendly_name": "Kuba Raffia Currency",
+        "year": 1625,
+        "year_end": 1892,
+        "description": "The Kuba Kingdom in the Congo basin used woven raffia cloth as a standardized currency for trade.",
+        "score": 1,
+        "shared": [
+          "used"
+        ]
+      },
+      {
+        "name": "peace-of-amiens",
+        "friendly_name": "Treaty of Amiens",
+        "year": 1802,
+        "description": "Brief peace treaty between Britain and France ending the French Revolutionary Wars temporarily before hostilities resumed.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "high-pressure-steam",
+        "friendly_name": "High-Pressure Steam Engine",
+        "year": 1802,
+        "description": "Richard Trevithick developed high-pressure steam engines, enabling more powerful and compact designs.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-victor-hugo",
+        "friendly_name": "Birth of Victor Hugo",
+        "year": 1802,
+        "description": "The French writer behind Les Miserables and The Hunchback of Notre-Dame, giant of Romantic literature.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1824,
+    "title": "Fourier Sees the Greenhouse Effect",
+    "candidates": [
+      {
+        "name": "carnot-thermodynamics",
+        "friendly_name": "Carnot Develops Thermodynamic Cycle",
+        "year": 1824,
+        "description": "Sadi Carnot published Reflections on the Motive Power of Fire, establishing the theoretical limits of heat engines.",
+        "score": 1,
+        "shared": [
+          "heat"
+        ]
+      },
+      {
+        "name": "battle-of-ayacucho",
+        "friendly_name": "Battle of Ayacucho",
+        "year": 1824,
+        "description": "South American independence forces decisively defeated Spanish royalists in Peru, effectively ending Spanish colonial rule on the continent.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sotho-moshoeshoe-reforms",
+        "friendly_name": "Moshoeshoe Reforms Sotho Army",
+        "year": 1824,
+        "description": "King Moshoeshoe I united the Sotho people at Thaba Bosiu, using diplomacy and defense to survive the Mfecane.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beethoven-ninth",
+        "friendly_name": "Beethoven's Ninth Premieres",
+        "year": 1824,
+        "description": "Beethoven premiered his final symphony, including the Ode to Joy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dinosaur-fossils",
+        "friendly_name": "First Dinosaur Fossils Identified",
+        "year": 1824,
+        "description": "William Buckland described Megalosaurus, the first dinosaur to be scientifically named.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "portland-cement",
+        "friendly_name": "Portland Cement Patented",
+        "year": 1824,
+        "description": "Joseph Aspdin patented Portland cement, the foundation of modern concrete construction.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1835,
+    "title": "Coriolis Effect Described",
+    "candidates": [
+      {
+        "name": "birth-edgar-degas",
+        "friendly_name": "Birth of Edgar Degas",
+        "year": 1834,
+        "description": "The French Impressionist painter and sculptor renowned for his studies of ballet dancers.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "texas-revolution",
+        "friendly_name": "Texas Revolution",
+        "year": 1835,
+        "year_end": 1836,
+        "description": "American settlers in Texas rebelled against Mexico, leading to the famous Battle of the Alamo and Texas independence.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "great-fire-new-york",
+        "friendly_name": "Great Fire of New York",
+        "year": 1835,
+        "description": "A devastating fire destroyed much of lower Manhattan.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "combine-harvester",
+        "friendly_name": "Combine Harvester Invented",
+        "year": 1835,
+        "description": "Hiram Moore built and patented the first combine harvester, unifying reaping, threshing, and winnowing.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "electromechanical-relay",
+        "friendly_name": "Electromechanical Relay",
+        "year": 1835,
+        "description": "Joseph Henry's electrically operated switch, essential for telegraph and early computing systems.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-andrew-carnegie",
+        "friendly_name": "Birth of Andrew Carnegie",
+        "year": 1835,
+        "description": "The Scottish-American steel magnate and philanthropist who funded thousands of public libraries.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1837,
+    "title": "Agassiz Proposes an Ice Age",
+    "candidates": [
+      {
+        "name": "ice-age-theory-proposed",
+        "friendly_name": "Ice Ages Are Discovered",
+        "year": 1837,
+        "description": "Louis Agassiz proposed that vast ice sheets once covered much of Europe and North America.",
+        "score": 9,
+        "shared": [
+          "agassiz",
+          "ice",
+          "age",
+          "vast",
+          "sheets",
+          "once",
+          "covered",
+          "much",
+          "europe"
+        ]
+      },
+      {
+        "name": "victoria-becomes-queen",
+        "friendly_name": "Victoria Becomes Queen",
+        "year": 1837,
+        "description": "A teenage princess succeeded her uncle William IV, beginning a reign that would give its name to an age.",
+        "score": 1,
+        "shared": [
+          "age"
+        ]
+      },
+      {
+        "name": "boers-win-blood-river",
+        "friendly_name": "Boers Win at Blood River",
+        "year": 1838,
+        "description": "Trekking Afrikaner farmers with wagons and guns defeated a vast Zulu army beside a river in Natal.",
+        "score": 1,
+        "shared": [
+          "vast"
+        ]
+      },
+      {
+        "name": "paris-catacombs-created",
+        "friendly_name": "Paris Catacombs Created",
+        "year": 1786,
+        "year_end": 1859,
+        "description": "Paris began transferring remains to underground tunnels, creating the famous Catacombs.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "first-kindergarten",
+        "friendly_name": "First Kindergarten Opens",
+        "year": 1837,
+        "description": "Friedrich Froebel opened the first kindergarten in Germany.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "female-university",
+        "friendly_name": "Mount Holyoke College",
+        "year": 1837,
+        "description": "Mount Holyoke Seminary opened in Massachusetts as one of the first institutions of higher education for women in the United States.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1854,
+    "title": "Britain Founds the Met Office",
+    "candidates": [
+      {
+        "name": "charge-light-brigade",
+        "friendly_name": "Charge of the Light Brigade",
+        "year": 1854,
+        "description": "British cavalry charged Russian guns in a tragic miscommunication during the Crimean War.",
+        "score": 1,
+        "shared": [
+          "charge"
+        ]
+      },
+      {
+        "name": "playfair-cipher-invented",
+        "friendly_name": "The Playfair Cipher",
+        "year": 1854,
+        "description": "Charles Wheatstone devised a cipher that scrambled letters in pairs on a small grid, and Britain took it to war.",
+        "score": 1,
+        "shared": [
+          "britain"
+        ]
+      },
+      {
+        "name": "crimean-war",
+        "friendly_name": "Crimean War Begins",
+        "year": 1853,
+        "description": "Britain, France, and the Ottoman Empire fought against Russian expansion.",
+        "score": 1,
+        "shared": [
+          "britain"
+        ]
+      },
+      {
+        "name": "siege-of-sevastopol",
+        "friendly_name": "Siege of Sevastopol",
+        "year": 1855,
+        "description": "Allied forces besieged the fortified Russian naval base for nearly a year, marked by grinding trench warfare and heavy losses.",
+        "score": 1,
+        "shared": [
+          "naval"
+        ]
+      },
+      {
+        "name": "republican-party-founded",
+        "friendly_name": "Republican Party Founded",
+        "year": 1854,
+        "description": "Anti-slavery activists founded the Republican Party in Wisconsin to oppose slavery's expansion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "commodore-perry-returns-japan",
+        "friendly_name": "Commodore Perry Returns to Japan",
+        "year": 1854,
+        "description": "Perry returned with a larger fleet and signed the Treaty of Kanagawa, opening Japan to American trade.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1859,
+    "title": "Tyndall Measures Greenhouse Gases",
+    "candidates": [
+      {
+        "name": "birth-pierre-curie",
+        "friendly_name": "Birth of Pierre Curie",
+        "year": 1859,
+        "description": "The French physicist who studied radioactivity and magnetism, sharing a Nobel Prize with Marie Curie.",
+        "score": 1,
+        "shared": [
+          "physicist"
+        ]
+      },
+      {
+        "name": "pasteur-disproves-spontaneous",
+        "friendly_name": "Pasteur Disproves Spontaneous Life",
+        "year": 1859,
+        "description": "Louis Pasteur showed that microbes come from other microbes, not from lifeless matter.",
+        "score": 1,
+        "shared": [
+          "showed"
+        ]
+      },
+      {
+        "name": "kirchhoff-stellar-composition",
+        "friendly_name": "Starlight Reveals Its Elements",
+        "year": 1859,
+        "description": "Kirchhoff and Bunsen showed that dark lines in a spectrum name the elements, so the Sun could be read.",
+        "score": 1,
+        "shared": [
+          "showed"
+        ]
+      },
+      {
+        "name": "carbon-fibers",
+        "friendly_name": "Carbon Fibers",
+        "year": 1860,
+        "description": "Joseph Swan produced carbon filaments by carbonizing paper, used in early incandescent light bulbs.",
+        "score": 1,
+        "shared": [
+          "carbon"
+        ]
+      },
+      {
+        "name": "maxwell-kinetic-theory",
+        "friendly_name": "Maxwell's Kinetic Theory",
+        "year": 1860,
+        "description": "James Clerk Maxwell described gas behavior statistically, founding the kinetic theory of gases.",
+        "score": 1,
+        "shared": [
+          "gases"
+        ]
+      },
+      {
+        "name": "birth-max-planck",
+        "friendly_name": "Birth of Max Planck",
+        "year": 1858,
+        "description": "The German physicist who originated quantum theory, transforming science with his idea of energy quanta.",
+        "score": 1,
+        "shared": [
+          "physicist"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1861,
+    "title": "FitzRoy's First Public Forecast",
+    "candidates": [
+      {
+        "name": "first-weather-forecast",
+        "friendly_name": "Weather Forecast Service",
+        "year": 1861,
+        "description": "Robert FitzRoy established the first daily weather forecasts published in The Times newspaper.",
+        "score": 4,
+        "shared": [
+          "fitzroy",
+          "forecast",
+          "weather",
+          "newspaper"
+        ]
+      },
+      {
+        "name": "american-civil-war",
+        "friendly_name": "American Civil War Begins",
+        "year": 1861,
+        "description": "Confederate forces fired on Fort Sumter, beginning a four-year war over slavery and national unity.",
+        "score": 1,
+        "shared": [
+          "national"
+        ]
+      },
+      {
+        "name": "kingdom-of-italy-proclaimed",
+        "friendly_name": "Kingdom of Italy Proclaimed",
+        "year": 1861,
+        "description": "The first national parliament meeting in Turin proclaimed Victor Emmanuel II king of a united Italy.",
+        "score": 1,
+        "shared": [
+          "national"
+        ]
+      },
+      {
+        "name": "homestead-act",
+        "friendly_name": "Homestead Act",
+        "year": 1862,
+        "description": "US law gave settlers 160 acres of public land if they farmed it for five years, spurring western expansion.",
+        "score": 1,
+        "shared": [
+          "public"
+        ]
+      },
+      {
+        "name": "third-plague-pandemic",
+        "friendly_name": "Third Plague Pandemic",
+        "year": 1855,
+        "year_end": 1960,
+        "description": "A bubonic plague pandemic began in China and spread worldwide.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "emancipation-russian-serfs",
+        "friendly_name": "Emancipation of Russian Serfs",
+        "year": 1861,
+        "description": "Tsar Alexander II freed millions of Russian serfs, the largest emancipation in history at the time.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1870,
+    "title": "US Weather Service Begins",
+    "candidates": [
+      {
+        "name": "german-unification",
+        "friendly_name": "German Unification",
+        "year": 1871,
+        "description": "Prussia united German states into the German Empire after defeating France.",
+        "score": 2,
+        "shared": [
+          "united",
+          "states"
+        ]
+      },
+      {
+        "name": "western-union-money-transfer",
+        "friendly_name": "Western Union Money Transfers",
+        "year": 1871,
+        "description": "Western Union began wiring money by telegraph, letting people send funds across the country in minutes.",
+        "score": 2,
+        "shared": [
+          "telegraph",
+          "across"
+        ]
+      },
+      {
+        "name": "wyoming-women-vote",
+        "friendly_name": "Wyoming Women Get the Vote",
+        "year": 1869,
+        "description": "A western territory became the first place in the United States to give women full voting rights.",
+        "score": 2,
+        "shared": [
+          "united",
+          "states"
+        ]
+      },
+      {
+        "name": "franco-prussian-war",
+        "friendly_name": "Franco-Prussian War Begins",
+        "year": 1870,
+        "description": "Prussia and German allies went to war with France over succession disputes.",
+        "score": 1,
+        "shared": [
+          "begins"
+        ]
+      },
+      {
+        "name": "brooklyn-bridge-begins",
+        "friendly_name": "Brooklyn Bridge Construction Begins",
+        "year": 1869,
+        "description": "Work began on the first steel-wire suspension bridge.",
+        "score": 1,
+        "shared": [
+          "begins"
+        ]
+      },
+      {
+        "name": "iwakura-mission-west",
+        "friendly_name": "Iwakura Mission Tours the West",
+        "year": 1871,
+        "description": "A large delegation of Japanese leaders visited America and Europe to study modern states and seek treaty revision.",
+        "score": 1,
+        "shared": [
+          "states"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1873,
+    "title": "International Weather Body Formed",
+    "candidates": [
+      {
+        "name": "kennel-club-founded-britain",
+        "friendly_name": "The Kennel Club Is Founded",
+        "year": 1873,
+        "description": "Britain formed the world's first kennel club to standardize dog breeds and keep a breed registry.",
+        "score": 1,
+        "shared": [
+          "formed"
+        ]
+      },
+      {
+        "name": "first-football-international-1872",
+        "friendly_name": "First Football International",
+        "year": 1872,
+        "description": "Scotland and England drew 0-0 at Hamilton Crescent in Glasgow in the first officially recognised international match.",
+        "score": 1,
+        "shared": [
+          "international"
+        ]
+      },
+      {
+        "name": "information-bureau",
+        "friendly_name": "Tourist Information Bureau",
+        "year": 1873,
+        "description": "Austria established an early tourist information bureau, helping organize the growing phenomenon of leisure travel.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gramme-machine-generator",
+        "friendly_name": "Gramme Machine (Generator)",
+        "year": 1873,
+        "description": "Zénobe Gramme's dynamo was the first commercial electrical generator for industrial power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-sergei-rachmaninoff",
+        "friendly_name": "Birth of Rachmaninoff",
+        "year": 1873,
+        "description": "The Russian composer and virtuoso pianist of sweeping, late-Romantic concertos and preludes.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "levis-blue-jeans-patent",
+        "friendly_name": "Levi's Riveted Blue Jeans",
+        "year": 1873,
+        "description": "Levi Strauss and Jacob Davis patented riveted denim work trousers, the origin of modern blue jeans.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1896,
+    "title": "Arrhenius Calculates CO2 Warming",
+    "candidates": [
+      {
+        "name": "stephens-island-wren-extinct",
+        "friendly_name": "Stephens Island Wren Wiped Out",
+        "year": 1895,
+        "description": "A tiny flightless songbird of a small New Zealand island was destroyed soon after a lighthouse keeper's cat arrived.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "first-modern-olympics",
+        "friendly_name": "First Modern Olympic Games",
+        "year": 1896,
+        "description": "Athens hosted the revival of the ancient Olympic Games.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "klondike-gold-rush",
+        "friendly_name": "Klondike Gold Rush",
+        "year": 1896,
+        "year_end": 1898,
+        "description": "Discovery of gold in Canada's Yukon Territory sparked a massive migration of prospectors to the region.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "plessy-v-ferguson",
+        "friendly_name": "Plessy v. Ferguson",
+        "year": 1896,
+        "description": "Supreme Court upheld 'separate but equal' doctrine, legalizing racial segregation for nearly 60 years.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ethiopian-victory-adwa",
+        "friendly_name": "Ethiopian Victory at Adwa",
+        "year": 1896,
+        "description": "Ethiopia defeated Italian forces at Adwa, preserving independence and becoming a symbol of African resistance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "radioactivity-discovered",
+        "friendly_name": "Radioactivity Discovered",
+        "year": 1896,
+        "description": "Henri Becquerel discovered radioactivity in uranium.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1902,
+    "title": "Stratosphere Discovered",
+    "candidates": [
+      {
+        "name": "blood-types-discovered",
+        "friendly_name": "Blood Types Discovered",
+        "year": 1901,
+        "description": "Karl Landsteiner discovered the ABO blood group system.",
+        "score": 1,
+        "shared": [
+          "discovered"
+        ]
+      },
+      {
+        "name": "marconi-transatlantic-radio-signal",
+        "friendly_name": "Marconi's Transatlantic Signal",
+        "year": 1901,
+        "description": "An Italian inventor received a faint Morse letter sent by wireless across the Atlantic Ocean.",
+        "score": 1,
+        "shared": [
+          "sent"
+        ]
+      },
+      {
+        "name": "end-of-philippine-american-war",
+        "friendly_name": "End of Philippine-American War",
+        "year": 1902,
+        "description": "The US declared victory in the Philippine-American War, though guerrilla resistance continued for years in parts of the archipelago.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "air-conditioner-invented",
+        "friendly_name": "Air Conditioning Invented",
+        "year": 1902,
+        "description": "Willis Carrier invented modern air conditioning, transforming how people live and work in hot climates.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "flatiron-building",
+        "friendly_name": "Flatiron Building Completed",
+        "year": 1902,
+        "description": "The distinctive triangular skyscraper opened in New York City.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "birth-charles-lindbergh",
+        "friendly_name": "Birth of Charles Lindbergh",
+        "year": 1902,
+        "description": "The American aviator who made the first solo nonstop flight across the Atlantic.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1904,
+    "title": "Bjerknes Treats Weather as Physics",
+    "candidates": [
+      {
+        "name": "fifa-founded",
+        "friendly_name": "FIFA Founded",
+        "year": 1904,
+        "description": "Seven nations founded FIFA in Paris to govern international soccer and organize matches between countries.",
+        "score": 1,
+        "shared": [
+          "govern"
+        ]
+      },
+      {
+        "name": "curie-wins-nobel-prize",
+        "friendly_name": "Curie Wins a Nobel Prize",
+        "year": 1903,
+        "description": "Marie Curie shared the Nobel Prize in Physics for work on radioactivity, becoming the first woman awarded a Nobel Prize.",
+        "score": 1,
+        "shared": [
+          "physics"
+        ]
+      },
+      {
+        "name": "russo-japanese-war",
+        "friendly_name": "Russo-Japanese War",
+        "year": 1904,
+        "year_end": 1905,
+        "description": "Japan defeated Russia, becoming the first Asian power to beat a European nation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "herero-genocide",
+        "friendly_name": "Herero Genocide",
+        "year": 1904,
+        "year_end": 1908,
+        "description": "German colonial forces systematically killed tens of thousands of Herero and Nama people in German South-West Africa, considered the first genocide of the modern era.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "entente-cordiale",
+        "friendly_name": "Entente Cordiale",
+        "year": 1904,
+        "description": "Britain and France signed agreements ending centuries of rivalry.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "general-slocum",
+        "friendly_name": "General Slocum Disaster",
+        "year": 1904,
+        "description": "A steamship fire killed over 1,000 in New York's East River.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1922,
+    "title": "Richardson's Forecast Factory",
+    "candidates": [
+      {
+        "name": "ulysses-published",
+        "friendly_name": "Ulysses Published",
+        "year": 1922,
+        "description": "James Joyces modernist masterpiece Ulysses was published, revolutionizing literature.",
+        "score": 1,
+        "shared": [
+          "published"
+        ]
+      },
+      {
+        "name": "ottoman-sultanate-abolished",
+        "friendly_name": "Ottoman Sultanate Abolished",
+        "year": 1922,
+        "description": "Turkey's nationalist assembly ended the sultanate, and the last sultan, Mehmed VI, left Istanbul aboard a British warship.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "munich-beer-hall-putsch",
+        "friendly_name": "Munich Beer Hall Putsch",
+        "year": 1923,
+        "description": "Hitler's failed coup attempt in Munich led to his imprisonment, where he wrote Mein Kampf.",
+        "score": 1,
+        "shared": [
+          "hall"
+        ]
+      },
+      {
+        "name": "eskimo-pie-patented",
+        "friendly_name": "Eskimo Pie Is Launched",
+        "year": 1921,
+        "description": "An Iowa shopkeeper coated ice cream bars in chocolate, creating a hand-held ice cream treat sold nationally.",
+        "score": 1,
+        "shared": [
+          "hand"
+        ]
+      },
+      {
+        "name": "rorschach-inkblot-test",
+        "friendly_name": "Rorschach's Inkblot Test",
+        "year": 1921,
+        "description": "A Swiss psychiatrist published ten symmetrical inkblots that people interpret, meant to reveal hidden personality traits.",
+        "score": 1,
+        "shared": [
+          "published"
+        ]
+      },
+      {
+        "name": "gandhi-non-cooperation-movement",
+        "friendly_name": "Gandhi's Non-Cooperation Movement",
+        "year": 1920,
+        "year_end": 1922,
+        "description": "Mahatma Gandhi launched his first mass civil disobedience campaign against British rule in India.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1930,
+    "title": "First Radiosonde Launched",
+    "candidates": [
+      {
+        "name": "graf-zeppelin-world-circle",
+        "friendly_name": "Graf Zeppelin Circles the Globe",
+        "year": 1929,
+        "description": "The airship Graf Zeppelin carried passengers on a circumnavigation of the world, stopping in Germany, Japan and the US.",
+        "score": 1,
+        "shared": [
+          "carried"
+        ]
+      },
+      {
+        "name": "gandhi-salt-march",
+        "friendly_name": "Gandhis Salt March",
+        "year": 1930,
+        "description": "Mahatma Gandhi led a 200-mile march to protest British salt monopoly in India.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "smoot-hawley-tariff",
+        "friendly_name": "Smoot-Hawley Tariff",
+        "year": 1930,
+        "description": "US tariff act raised import duties dramatically, worsening the Great Depression through trade wars.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "child-allowance",
+        "friendly_name": "Child Allowance",
+        "year": 1930,
+        "description": "Belgium introduced one of the first national child allowance systems, providing financial support to families with children.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sales-tax",
+        "friendly_name": "Sales Tax",
+        "year": 1930,
+        "description": "U.S. states began adopting general sales taxes during the Depression, with Mississippi being the first.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pluto-discovered",
+        "friendly_name": "Pluto Discovered",
+        "year": 1930,
+        "description": "Clyde Tombaugh discovered Pluto at Lowell Observatory.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1938,
+    "title": "Callendar Links CO2 to Warming",
+    "candidates": [
+      {
+        "name": "tutankhamun-fossil-coelacanth",
+        "friendly_name": "Living Fossil Fish Found",
+        "year": 1938,
+        "description": "A coelacanth, a fish thought extinct for millions of years, was caught off South Africa.",
+        "score": 1,
+        "shared": [
+          "fossil"
+        ]
+      },
+      {
+        "name": "kristallnacht",
+        "friendly_name": "Kristallnacht",
+        "year": 1938,
+        "description": "Nazi mobs attacked Jewish businesses and synagogues across Germany.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "munich-agreement",
+        "friendly_name": "Munich Agreement",
+        "year": 1938,
+        "description": "European powers allowed Hitler to annex part of Czechoslovakia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "war-of-worlds-broadcast",
+        "friendly_name": "War of the Worlds Radio Broadcast",
+        "year": 1938,
+        "description": "Orson Welles' radio drama caused panic among listeners who believed Martians were invading.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "germany-absorbs-austria",
+        "friendly_name": "Germany Absorbs Austria",
+        "year": 1938,
+        "description": "Germany annexed Austria in the Anschluss, uniting the two German-speaking nations under Nazi rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nuclear-fission",
+        "friendly_name": "Nuclear Fission Discovered",
+        "year": 1938,
+        "description": "Otto Hahn and Fritz Strassmann discovered nuclear fission.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1939,
+    "title": "Rossby Describes Planetary Waves",
+    "candidates": [
+      {
+        "name": "wizard-of-oz",
+        "friendly_name": "Wizard of Oz Released",
+        "year": 1939,
+        "description": "The classic Technicolor musical fantasy opened in American cinemas after a small-town test screening.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "nylon-stockings-debut",
+        "friendly_name": "Nylon Stockings Go on Sale",
+        "year": 1940,
+        "description": "DuPont's nylon stockings hit American stores and sold millions of pairs, revolutionizing women's hosiery.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "wwii-start",
+        "friendly_name": "World War II Begins",
+        "year": 1939,
+        "description": "Germany invaded Poland, triggering declarations of war from Britain and France.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gone-with-wind-film",
+        "friendly_name": "Gone with the Wind Released",
+        "year": 1939,
+        "description": "The epic Civil War film became the highest-grossing movie of its era.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nazi-soviet-pact",
+        "friendly_name": "Nazi-Soviet Pact",
+        "year": 1939,
+        "description": "Germany and Soviet Union signed non-aggression pact with secret protocols dividing Eastern Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "helicopter-modern",
+        "friendly_name": "Modern Helicopter Invented",
+        "year": 1939,
+        "description": "Igor Sikorsky flew the VS-300, the first practical single-rotor helicopter.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1946,
+    "title": "First Cloud Seeding",
+    "candidates": [
+      {
+        "name": "first-un-general-assembly",
+        "friendly_name": "First UN General Assembly",
+        "year": 1946,
+        "description": "The first General Assembly of the United Nations assembles in London with 51 nations represented.",
+        "score": 1,
+        "shared": [
+          "general"
+        ]
+      },
+      {
+        "name": "first-eniac-computer",
+        "friendly_name": "First ENIAC Computer",
+        "year": 1946,
+        "description": "ENIAC, the first general-purpose electronic computer, was unveiled at the University of Pennsylvania.",
+        "score": 1,
+        "shared": [
+          "general"
+        ]
+      },
+      {
+        "name": "birth-freddie-mercury",
+        "friendly_name": "Birth of Freddie Mercury",
+        "year": 1946,
+        "description": "The British singer and Queen frontman renowned for his vocal range and electric stage presence.",
+        "score": 1,
+        "shared": [
+          "electric"
+        ]
+      },
+      {
+        "name": "hiroshima",
+        "friendly_name": "Atomic Bomb Dropped on Hiroshima",
+        "year": 1945,
+        "description": "The first nuclear weapon used in warfare devastated Hiroshima.",
+        "score": 1,
+        "shared": [
+          "dropped"
+        ]
+      },
+      {
+        "name": "atomic-bomb-nagasaki-ww2",
+        "friendly_name": "Atomic Bomb on Nagasaki",
+        "year": 1945,
+        "description": "The US dropped a plutonium bomb on Nagasaki three days after Hiroshima, hastening Japan's surrender.",
+        "score": 1,
+        "shared": [
+          "dropped"
+        ]
+      },
+      {
+        "name": "tokyo-firebombing",
+        "friendly_name": "Tokyo Firebombing",
+        "year": 1945,
+        "description": "US bombers dropped incendiary bombs on Tokyo, killing over 100,000 civilians in the deadliest air raid.",
+        "score": 1,
+        "shared": [
+          "dropped"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1950,
+    "title": "First Numerical Forecast on ENIAC",
+    "candidates": [
+      {
+        "name": "video-game-bertie-the-brain",
+        "friendly_name": "Video Game (Bertie the Brain)",
+        "year": 1950,
+        "description": "Josef Kates built one of the first electronic games, a tic-tac-toe machine standing four meters tall.",
+        "score": 1,
+        "shared": [
+          "electronic"
+        ]
+      },
+      {
+        "name": "first-thomas-cup-1949",
+        "friendly_name": "First Thomas Cup",
+        "year": 1949,
+        "description": "Malaya won the inaugural Thomas Cup, the world men's team badminton championship donated by former champion George Thomas.",
+        "score": 1,
+        "shared": [
+          "team"
+        ]
+      },
+      {
+        "name": "univac-i-delivered",
+        "friendly_name": "UNIVAC I Delivered",
+        "year": 1951,
+        "description": "The first commercial computer built in the United States went to the Census Bureau and later predicted an election.",
+        "score": 1,
+        "shared": [
+          "computer"
+        ]
+      },
+      {
+        "name": "korean-war-start",
+        "friendly_name": "Korean War Begins",
+        "year": 1950,
+        "description": "North Korea invaded South Korea, beginning a major Cold War conflict.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "tibet-invasion",
+        "friendly_name": "Tibet Invasion",
+        "year": 1950,
+        "description": "The People's Republic of China invaded Tibet, defeating the small Tibetan army and incorporating Tibet into the PRC.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mccarthyism-begins",
+        "friendly_name": "McCarthyism Begins",
+        "year": 1950,
+        "description": "Senator Joseph McCarthy launched his anti-communist campaign, sparking a period of political persecution.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1958,
+    "title": "Keeling Curve Begins",
+    "candidates": [
+      {
+        "name": "sydney-opera-house-begins",
+        "friendly_name": "Sydney Opera House Begun",
+        "year": 1959,
+        "description": "Work began on the iconic Australian performing arts center.",
+        "score": 2,
+        "shared": [
+          "begins",
+          "began"
+        ]
+      },
+      {
+        "name": "munich-air-disaster-1958",
+        "friendly_name": "Munich Air Disaster",
+        "year": 1958,
+        "description": "A plane crash in Munich killed eight Manchester United players, devastating Matt Busby's celebrated young side.",
+        "score": 1,
+        "shared": [
+          "air"
+        ]
+      },
+      {
+        "name": "great-leap-forward-famine",
+        "friendly_name": "Great Chinese Famine Begins",
+        "year": 1959,
+        "description": "Mao's Great Leap Forward policies caused a famine killing tens of millions.",
+        "score": 1,
+        "shared": [
+          "begins"
+        ]
+      },
+      {
+        "name": "fangio-fifth-f1-title-1957",
+        "friendly_name": "Fangio's Fifth F1 Title",
+        "year": 1957,
+        "description": "Juan Manuel Fangio clinched his fifth Formula One title, a record that stood for 46 years until Michael Schumacher.",
+        "score": 1,
+        "shared": [
+          "record"
+        ]
+      },
+      {
+        "name": "miles-davis-kind-of-blue",
+        "friendly_name": "Kind of Blue Recorded",
+        "year": 1959,
+        "description": "A modal jazz session with a sextet became the best-selling jazz record of all time and a touchstone for every genre.",
+        "score": 1,
+        "shared": [
+          "record"
+        ]
+      },
+      {
+        "name": "third-plague-pandemic",
+        "friendly_name": "Third Plague Pandemic",
+        "year": 1855,
+        "year_end": 1960,
+        "description": "A bubonic plague pandemic began in China and spread worldwide.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1960,
+    "title": "TIROS-1 Weather Satellite",
+    "candidates": [
+      {
+        "name": "mariana-trench",
+        "friendly_name": "Mariana Trench Explored",
+        "year": 1960,
+        "description": "Jacques Piccard and Don Walsh descended to the deepest point on Earth.",
+        "score": 1,
+        "shared": [
+          "earth"
+        ]
+      },
+      {
+        "name": "satellite-navigation-transit",
+        "friendly_name": "First Satellite Navigation System",
+        "year": 1960,
+        "description": "The U.S. Navy launched Transit, the first satellite navigation system, a precursor to GPS.",
+        "score": 1,
+        "shared": [
+          "satellite"
+        ]
+      },
+      {
+        "name": "congo-crisis",
+        "friendly_name": "Congo Crisis",
+        "year": 1960,
+        "year_end": 1965,
+        "description": "The newly independent Congo descended into chaos and Cold War proxy conflict.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sharpeville-massacre",
+        "friendly_name": "Sharpeville Massacre",
+        "year": 1960,
+        "description": "South African police killed 69 Black protesters demonstrating against pass laws, galvanizing international opposition to apartheid.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beatles-form",
+        "friendly_name": "Beatles Form",
+        "year": 1960,
+        "description": "John Lennon's band became the Beatles in Liverpool.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "efta-formed",
+        "friendly_name": "EFTA Formed",
+        "year": 1960,
+        "description": "Seven European nations formed a free trade alternative to the EEC.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1963,
+    "title": "Lorenz and the Butterfly Effect",
+    "candidates": [
+      {
+        "name": "jfk-assassination",
+        "friendly_name": "JFK Assassinated",
+        "year": 1963,
+        "description": "President John F. Kennedy was shot and killed in Dallas, Texas.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "south-vietnam-coup",
+        "friendly_name": "South Vietnam Coup",
+        "year": 1963,
+        "description": "South Vietnamese generals overthrew and assassinated President Ngo Dinh Diem with tacit US approval, destabilizing the country during the Vietnam War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "march-on-washington",
+        "friendly_name": "March on Washington",
+        "year": 1963,
+        "description": "250,000 people gathered for civil rights, hearing MLK's I Have a Dream speech.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "test-ban-treaty",
+        "friendly_name": "Nuclear Test Ban Treaty",
+        "year": 1963,
+        "description": "The US, UK, and USSR agreed to ban nuclear tests in the atmosphere.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vajont-dam",
+        "friendly_name": "Vajont Dam Disaster",
+        "year": 1963,
+        "description": "A landslide into a reservoir created a megatsunami that killed 2,000 in Italy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "quasars-discovered",
+        "friendly_name": "Quasars Discovered",
+        "year": 1963,
+        "description": "Astronomers discovered extremely bright and distant quasi-stellar objects.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1974,
+    "title": "CFCs Linked to Ozone Loss",
+    "candidates": [
+      {
+        "name": "uk-joins-eec",
+        "friendly_name": "UK Joins EEC",
+        "year": 1973,
+        "description": "United Kingdom joined the European Economic Community after two earlier applications were vetoed by France.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "ethernet-invented",
+        "friendly_name": "Ethernet Invented",
+        "year": 1973,
+        "description": "Bob Metcalfe invented Ethernet at Xerox PARC, enabling high-speed local area networking.",
+        "score": 1,
+        "shared": [
+          "high"
+        ]
+      },
+      {
+        "name": "watergate",
+        "friendly_name": "Nixon Resigns Over Watergate",
+        "year": 1974,
+        "description": "President Nixon resigned facing impeachment for the Watergate scandal.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ethiopian-revolution",
+        "friendly_name": "Ethiopian Revolution",
+        "year": 1974,
+        "description": "A military junta overthrew Emperor Haile Selassie after 44 years of rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "patty-hearst-kidnapped",
+        "friendly_name": "Patty Hearst Kidnapped",
+        "year": 1974,
+        "description": "The Symbionese Liberation Army kidnaps newspaper heiress Patty Hearst in Berkeley, California.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "disco-era-begins",
+        "friendly_name": "Disco Era Begins",
+        "year": 1974,
+        "description": "Disco music emerged from underground clubs to dominate popular culture.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1975,
+    "title": "First GOES Weather Satellite",
+    "candidates": [
+      {
+        "name": "grameen-microcredit",
+        "friendly_name": "Grameen Microcredit Begins",
+        "year": 1976,
+        "description": "Muhammad Yunus began lending tiny sums to poor villagers in Bangladesh, pioneering modern microfinance.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "vietnam-war-end",
+        "friendly_name": "Fall of Saigon",
+        "year": 1975,
+        "description": "North Vietnamese forces captured Saigon, ending the Vietnam War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cambodian-genocide",
+        "friendly_name": "Khmer Rouge Genocide",
+        "year": 1975,
+        "year_end": 1979,
+        "description": "The Khmer Rouge regime killed well over a million Cambodians through execution, starvation and forced labour.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "angolan-civil-war",
+        "friendly_name": "Angolan Civil War Begins",
+        "year": 1975,
+        "description": "A Cold War proxy conflict erupted as Angola gained independence from Portugal.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "indonesia-invades-east-timor",
+        "friendly_name": "Indonesia Invades East Timor",
+        "year": 1975,
+        "description": "Indonesian troops seized the former Portuguese colony days after it declared independence.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "helsinki-accords",
+        "friendly_name": "Helsinki Accords",
+        "year": 1975,
+        "description": "East and West agreed on security, cooperation, and human rights.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1979,
+    "title": "Charney Report on CO2 and Climate",
+    "candidates": [
+      {
+        "name": "three-mile-island",
+        "friendly_name": "Three Mile Island Accident",
+        "year": 1979,
+        "description": "A partial nuclear meltdown occurred at a Pennsylvania power plant.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "nba-three-point-line-adopted",
+        "friendly_name": "NBA Adopts Three-Point Line",
+        "year": 1979,
+        "description": "The NBA introduced the three-point line, with Chris Ford making the league's first three-pointer.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "pink-floyd-the-wall-album",
+        "friendly_name": "Pink Floyd's The Wall",
+        "year": 1979,
+        "description": "A double concept album about isolation, with a schoolyard chant and a towering story of a rock star, filled stadiums.",
+        "score": 1,
+        "shared": [
+          "about"
+        ]
+      },
+      {
+        "name": "year-three-popes",
+        "friendly_name": "Papal Year of Three Popes",
+        "year": 1978,
+        "description": "Pope Paul VI and John Paul I both died, and John Paul II was elected, all within one year.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "rsa-algorithm-published",
+        "friendly_name": "The RSA Algorithm",
+        "year": 1978,
+        "description": "Three MIT researchers turned public-key cryptography into a working system resting on the difficulty of factoring huge numbers.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "soviet-afghanistan",
+        "friendly_name": "Soviet-Afghan War Begins",
+        "year": 1979,
+        "description": "The Soviet Union invaded Afghanistan to support its communist government.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1985,
+    "title": "Ozone Hole Discovered",
+    "candidates": [
+      {
+        "name": "first-ozone-hole-discovered",
+        "friendly_name": "First Hole in Ozone Layer",
+        "year": 1985,
+        "description": "Scientists discovered severe ozone depletion over Antarctica, leading to global action on CFCs.",
+        "score": 6,
+        "shared": [
+          "ozone",
+          "hole",
+          "discovered",
+          "scientists",
+          "layer",
+          "antarctica"
+        ]
+      },
+      {
+        "name": "titanic-wreck-found",
+        "friendly_name": "Titanic Wreck Discovered",
+        "year": 1985,
+        "description": "Robert Ballard discovered the wreck of the Titanic on the ocean floor.",
+        "score": 1,
+        "shared": [
+          "discovered"
+        ]
+      },
+      {
+        "name": "arm1-processor-first-runs",
+        "friendly_name": "ARM1 Processor First Runs",
+        "year": 1985,
+        "description": "A small British team's low-power RISC chip worked on its first try and later powered most mobile devices.",
+        "score": 1,
+        "shared": [
+          "british"
+        ]
+      },
+      {
+        "name": "live-aid",
+        "friendly_name": "Live Aid Concert",
+        "year": 1985,
+        "description": "A dual-venue rock concert raised millions for Ethiopian famine relief.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gorbachev-becomes-leader",
+        "friendly_name": "Gorbachev Becomes Leader",
+        "year": 1985,
+        "description": "Mikhail Gorbachev became Soviet leader, initiating reforms that would ultimately end the Cold War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "glasnost-perestroika",
+        "friendly_name": "Glasnost and Perestroika",
+        "year": 1985,
+        "description": "Gorbachev introduced policies of openness and restructuring to reform the Soviet system.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1988,
+    "title": "IPCC Founded",
+    "candidates": [
+      {
+        "name": "suleymanoglu-seoul-triple-1988",
+        "friendly_name": "Suleymanoglu's Seoul Triple",
+        "year": 1988,
+        "description": "Turkey's Naim Suleymanoglu set three world records at Seoul, clean and jerking 190 kg at over three times his body weight.",
+        "score": 2,
+        "shared": [
+          "world",
+          "body"
+        ]
+      },
+      {
+        "name": "golden-toad-last-seen",
+        "friendly_name": "The Golden Toad Is Last Seen",
+        "year": 1989,
+        "description": "A brilliant orange amphibian from one Costa Rican cloud forest vanished, a warning sign of climate change and disease.",
+        "score": 2,
+        "shared": [
+          "climate",
+          "change"
+        ]
+      },
+      {
+        "name": "seikan-tunnel",
+        "friendly_name": "Seikan Tunnel Opens",
+        "year": 1988,
+        "description": "The world's longest undersea tunnel connected Japan's main islands.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "flo-jo-100m-world-record-1988",
+        "friendly_name": "Flo-Jo's 100m World Record",
+        "year": 1988,
+        "description": "Florence Griffith-Joyner ran a stunning 10.49 for the 100m, setting a women's world record that still stands.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "montreal-protocol",
+        "friendly_name": "Montreal Protocol Signed",
+        "year": 1987,
+        "description": "Nations agreed to phase out ozone-depleting substances in the most successful environmental treaty.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "world-wide-web",
+        "friendly_name": "World Wide Web Invented",
+        "year": 1989,
+        "description": "Tim Berners-Lee invented the World Wide Web at CERN.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-rugby-world-cup-1987",
+        "friendly_name": "First Rugby World Cup",
+        "year": 1987,
+        "description": "New Zealand's All Blacks beat France in Auckland to win the first Rugby World Cup, co-hosted by New Zealand and Australia.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-vendee-globe-1989",
+        "friendly_name": "First Vendée Globe",
+        "year": 1989,
+        "description": "Titouan Lamazou won the inaugural Vendée Globe, the solo, non-stop, unassisted round-the-world yacht race, in 109 days.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "u2-joshua-tree-album",
+        "friendly_name": "The Joshua Tree Released",
+        "year": 1987,
+        "description": "An Irish band's stadium-sized record of American landscapes and spiritual yearning made them the biggest group in the world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "governments"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1992,
+    "title": "Rio Earth Summit Climate Treaty",
+    "candidates": [
+      {
+        "name": "rio-earth-summit",
+        "friendly_name": "Rio Earth Summit",
+        "year": 1992,
+        "description": "The UN Conference on Environment and Development produced agreements on climate and biodiversity.",
+        "score": 4,
+        "shared": [
+          "rio",
+          "earth",
+          "summit",
+          "climate"
+        ]
+      },
+      {
+        "name": "shanghai-metro-opens",
+        "friendly_name": "Shanghai Metro Opens",
+        "year": 1993,
+        "description": "Shanghai opened its first subway line, the start of what became the longest metro network in the world.",
+        "score": 2,
+        "shared": [
+          "world",
+          "opened"
+        ]
+      },
+      {
+        "name": "maastricht-treaty",
+        "friendly_name": "Maastricht Treaty",
+        "year": 1992,
+        "description": "The treaty created the European Union and planned a common currency.",
+        "score": 1,
+        "shared": [
+          "treaty"
+        ]
+      },
+      {
+        "name": "start-i",
+        "friendly_name": "START I Signed",
+        "year": 1991,
+        "description": "The US and USSR signed the first Strategic Arms Reduction Treaty.",
+        "score": 1,
+        "shared": [
+          "treaty"
+        ]
+      },
+      {
+        "name": "www-goes-public",
+        "friendly_name": "World Wide Web Goes Public",
+        "year": 1991,
+        "description": "Tim Berners-Lee made the World Wide Web available to the general public.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "canary-wharf-tower",
+        "friendly_name": "One Canada Square Completed",
+        "year": 1991,
+        "description": "The UK's tallest building opened in London's Docklands.",
+        "score": 1,
+        "shared": [
+          "opened"
+        ]
+      },
+      {
+        "name": "unicode-standard-released",
+        "friendly_name": "Unicode Standard Released",
+        "year": 1991,
+        "description": "Unicode assigned every character a unique code, letting computers handle the world's writing systems.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-womens-world-cup-1991",
+        "friendly_name": "First Women's World Cup",
+        "year": 1991,
+        "description": "The United States beat Norway 2-1 in China to win the inaugural FIFA Women's World Cup football tournament.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "hassan-ii-mosque-inaugurated",
+        "friendly_name": "Hassan II Mosque Inaugurated",
+        "year": 1993,
+        "description": "A huge mosque rose on a rock above the Atlantic at Casablanca, with one of the tallest minarets in the world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 1997,
+    "title": "Kyoto Protocol Adopted",
+    "candidates": [
+      {
+        "name": "kyoto-protocol",
+        "friendly_name": "Kyoto Protocol",
+        "year": 1997,
+        "description": "Nations agreed to reduce greenhouse gas emissions to combat climate change.",
+        "score": 7,
+        "shared": [
+          "kyoto",
+          "protocol",
+          "nations",
+          "agreed",
+          "greenhouse",
+          "gas",
+          "emissions"
+        ]
+      },
+      {
+        "name": "rome-statute-icc",
+        "friendly_name": "Rome Statute Adopted",
+        "year": 1998,
+        "description": "Nations agreed to establish the International Criminal Court.",
+        "score": 3,
+        "shared": [
+          "adopted",
+          "nations",
+          "agreed"
+        ]
+      },
+      {
+        "name": "akashi-kaikyo-bridge",
+        "friendly_name": "Akashi Kaikyo Bridge Completed",
+        "year": 1998,
+        "description": "The world's longest suspension bridge opened in Japan.",
+        "score": 1,
+        "shared": [
+          "japan"
+        ]
+      },
+      {
+        "name": "harry-potter-published",
+        "friendly_name": "Harry Potter Published",
+        "year": 1997,
+        "description": "J.K. Rowling published the first Harry Potter book, launching a global phenomenon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hong-kong-handover",
+        "friendly_name": "Hong Kong Handover",
+        "year": 1997,
+        "description": "Britain returned Hong Kong to China after 156 years of colonial rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "blair-becomes-pm",
+        "friendly_name": "Blair Becomes PM",
+        "year": 1997,
+        "description": "Tony Blair's Labour Party won a landslide victory, ending 18 years of Conservative government in Britain.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 1998,
+    "title": "The Hockey Stick Graph",
+    "candidates": [
+      {
+        "name": "fall-of-suharto",
+        "friendly_name": "Fall of Suharto",
+        "year": 1998,
+        "description": "Economic collapse and mass protests forced Suharto to resign after 31 years, starting Reformasi.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "paypal-online-payments",
+        "friendly_name": "PayPal Online Payments",
+        "year": 1998,
+        "description": "PayPal launched to let people send money over the internet, helping power the rise of online commerce.",
+        "score": 1,
+        "shared": [
+          "rise"
+        ]
+      },
+      {
+        "name": "harry-potter-published",
+        "friendly_name": "Harry Potter Published",
+        "year": 1997,
+        "description": "J.K. Rowling published the first Harry Potter book, launching a global phenomenon.",
+        "score": 1,
+        "shared": [
+          "published"
+        ]
+      },
+      {
+        "name": "hong-kong-handover",
+        "friendly_name": "Hong Kong Handover",
+        "year": 1997,
+        "description": "Britain returned Hong Kong to China after 156 years of colonial rule.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "macau-handover",
+        "friendly_name": "Macau Handover",
+        "year": 1999,
+        "description": "Portugal returned Macau to China after over 400 years of colonial rule.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "us-embassy-bombings",
+        "friendly_name": "US Embassy Bombings",
+        "year": 1998,
+        "description": "Al-Qaeda bombed US embassies in Kenya and Tanzania, killing 224 people and marking a major escalation in jihadist attacks on America.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 2006,
+    "title": "An Inconvenient Truth Released",
+    "candidates": [
+      {
+        "name": "amy-winehouse-back-to-black-album",
+        "friendly_name": "Back to Black Released",
+        "year": 2006,
+        "description": "A British soul singer's second album, steeped in retro sound and raw heartbreak, made her a global star.",
+        "score": 2,
+        "shared": [
+          "released",
+          "global"
+        ]
+      },
+      {
+        "name": "wii-motion-gaming",
+        "friendly_name": "Nintendo Wii Released",
+        "year": 2006,
+        "description": "Nintendo's Wii used a motion-sensing controller for sports and active games, broadening the gaming audience.",
+        "score": 1,
+        "shared": [
+          "released"
+        ]
+      },
+      {
+        "name": "sirleaf-elected-liberias-president",
+        "friendly_name": "Sirleaf Elected Liberia's Leader",
+        "year": 2006,
+        "description": "Ellen Johnson Sirleaf was inaugurated President of Liberia, becoming the first woman elected head of state anywhere on the continent.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "us-secure-fence-act-signed",
+        "friendly_name": "US Secure Fence Act Signed",
+        "year": 2006,
+        "description": "The US president signed a law authorizing hundreds of miles of new fencing along the border with Mexico.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "iphone-released",
+        "friendly_name": "iPhone Released",
+        "year": 2007,
+        "description": "Apple's smartphone revolutionized mobile technology and communication.",
+        "score": 1,
+        "shared": [
+          "released"
+        ]
+      },
+      {
+        "name": "same-sex-marriage-canada",
+        "friendly_name": "Same-Sex Marriage in Canada",
+        "year": 2005,
+        "description": "Canada became the fourth country to legalize same-sex marriage nationwide.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "lisbon-treaty",
+        "friendly_name": "Treaty of Lisbon",
+        "year": 2007,
+        "description": "The EU reformed its institutions and created a permanent president.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "angela-merkel-elected",
+        "friendly_name": "Angela Merkel Elected",
+        "year": 2005,
+        "description": "Angela Merkel became Germany's first female Chancellor, leading Europe's largest economy for 16 years.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "kindle-ereader",
+        "friendly_name": "Amazon Kindle Released",
+        "year": 2007,
+        "description": "Amazon released the Kindle, popularizing e-readers and transforming how people buy and read books.",
+        "score": 1,
+        "shared": [
+          "released"
+        ]
+      },
+      {
+        "name": "subprime-mortgage-crisis",
+        "friendly_name": "Subprime Mortgage Crisis",
+        "year": 2007,
+        "description": "Defaults on risky US home loans triggered a banking meltdown and the global financial crisis.",
+        "score": 1,
+        "shared": [
+          "global"
+        ]
+      },
+      {
+        "name": "bhutto-assassinated",
+        "friendly_name": "Benazir Bhutto Assassinated",
+        "year": 2007,
+        "description": "The former Pakistani prime minister was killed at an election rally in Rawalpindi after returning from exile.",
+        "score": 1,
+        "shared": [
+          "former"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 2007,
+    "title": "IPCC Shares the Nobel Peace Prize",
+    "candidates": [
+      {
+        "name": "lisbon-treaty",
+        "friendly_name": "Treaty of Lisbon",
+        "year": 2007,
+        "description": "The EU reformed its institutions and created a permanent president.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "bhutto-assassinated",
+        "friendly_name": "Benazir Bhutto Assassinated",
+        "year": 2007,
+        "description": "The former Pakistani prime minister was killed at an election rally in Rawalpindi after returning from exile.",
+        "score": 1,
+        "shared": [
+          "former"
+        ]
+      },
+      {
+        "name": "obama-elected",
+        "friendly_name": "Obama Elected President",
+        "year": 2008,
+        "description": "Barack Obama became the first Black president of the United States.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "hpv-vaccine-approved",
+        "friendly_name": "HPV Vaccine Approved",
+        "year": 2006,
+        "description": "The first vaccine against human papillomavirus was approved, aiming to prevent cervical cancer.",
+        "score": 1,
+        "shared": [
+          "human"
+        ]
+      },
+      {
+        "name": "sirleaf-elected-liberias-president",
+        "friendly_name": "Sirleaf Elected Liberia's Leader",
+        "year": 2006,
+        "description": "Ellen Johnson Sirleaf was inaugurated President of Liberia, becoming the first woman elected head of state anywhere on the continent.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "us-secure-fence-act-signed",
+        "friendly_name": "US Secure Fence Act Signed",
+        "year": 2006,
+        "description": "The US president signed a law authorizing hundreds of miles of new fencing along the border with Mexico.",
+        "score": 1,
+        "shared": [
+          "president"
+        ]
+      },
+      {
+        "name": "baiji-functionally-extinct",
+        "friendly_name": "Baiji Declared Functionally Extinct",
+        "year": 2006,
+        "description": "A survey of the Yangtze failed to find a single freshwater dolphin, the first dolphin lost to human activity.",
+        "score": 1,
+        "shared": [
+          "human"
+        ]
+      },
+      {
+        "name": "amy-winehouse-back-to-black-album",
+        "friendly_name": "Back to Black Released",
+        "year": 2006,
+        "description": "A British soul singer's second album, steeped in retro sound and raw heartbreak, made her a global star.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 2015,
+    "title": "Paris Agreement Adopted",
+    "candidates": [
+      {
+        "name": "paris-climate-agreement",
+        "friendly_name": "Paris Climate Agreement",
+        "year": 2015,
+        "description": "Nearly 200 nations agreed to limit global warming to well below 2°C.",
+        "score": 7,
+        "shared": [
+          "paris",
+          "agreement",
+          "nearly",
+          "global",
+          "warming",
+          "well",
+          "below"
+        ]
+      },
+      {
+        "name": "bangladesh-bank-cyber-heist",
+        "friendly_name": "Bangladesh Bank Cyber Heist",
+        "year": 2016,
+        "description": "Hackers used fraudulent messages on a global banking network to try to steal nearly a billion dollars from a central bank's reserves.",
+        "score": 2,
+        "shared": [
+          "nearly",
+          "global"
+        ]
+      },
+      {
+        "name": "charlie-hebdo-attack",
+        "friendly_name": "Charlie Hebdo Attack",
+        "year": 2015,
+        "description": "Islamist gunmen killed 12 people at the French satirical magazine Charlie Hebdo, sparking global 'Je Suis Charlie' solidarity.",
+        "score": 1,
+        "shared": [
+          "global"
+        ]
+      },
+      {
+        "name": "iran-nuclear-deal",
+        "friendly_name": "Iran Nuclear Deal",
+        "year": 2015,
+        "description": "World powers reached an agreement to limit Iran's nuclear program.",
+        "score": 1,
+        "shared": [
+          "agreement"
+        ]
+      },
+      {
+        "name": "nepal-earthquake",
+        "friendly_name": "Nepal Earthquake",
+        "year": 2015,
+        "description": "A powerful earthquake killed nearly 9,000 people and damaged historic sites.",
+        "score": 1,
+        "shared": [
+          "nearly"
+        ]
+      },
+      {
+        "name": "paris-attacks",
+        "friendly_name": "Paris Terror Attacks",
+        "year": 2015,
+        "description": "Coordinated terrorist attacks killed 130 people across Paris.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      },
+      {
+        "name": "india-mars-mission",
+        "friendly_name": "India's Mars Orbiter Mission",
+        "year": 2014,
+        "description": "India became the first Asian nation to reach Mars orbit on its first attempt.",
+        "score": 1,
+        "shared": [
+          "nation"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 39,
+    "year": 2021,
+    "title": "Nobel Prize for Climate Modelling",
+    "candidates": [
+      {
+        "name": "global-minimum-corporate-tax-deal",
+        "friendly_name": "Global Minimum Tax Deal Agreed",
+        "year": 2021,
+        "description": "More than 130 countries backed a deal setting a floor on corporate tax rates to curb profit shifting to havens.",
+        "score": 1,
+        "shared": [
+          "global"
+        ]
+      },
+      {
+        "name": "alphafold-protein",
+        "friendly_name": "AlphaFold Solves Protein Folding",
+        "year": 2020,
+        "description": "AI solved the 50-year-old problem of predicting protein structures.",
+        "score": 1,
+        "shared": [
+          "predicting"
+        ]
+      },
+      {
+        "name": "depp-v-heard-verdict",
+        "friendly_name": "Depp v. Heard Verdict Delivered",
+        "year": 2022,
+        "description": "A Virginia jury ruled in a livestreamed defamation case between two Hollywood actors that gripped social media.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "capitol-riot-2021",
+        "friendly_name": "Capitol Riot",
+        "year": 2021,
+        "description": "A mob stormed the U.S. Capitol in an attempt to overturn the presidential election results.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "myanmar-coup-2021",
+        "friendly_name": "Myanmar Military Coup",
+        "year": 2021,
+        "description": "Military removes Aung San Suu Kyi and restores military rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "us-withdrawal-afghanistan",
+        "friendly_name": "US Withdrawal from Afghanistan",
+        "year": 2021,
+        "description": "US completed chaotic withdrawal from Afghanistan after 20 years of war, with Taliban rapidly taking control.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]

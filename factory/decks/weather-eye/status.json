@@ -1,0 +1,178 @@
+{
+  "deck": "weather-eye",
+  "name": "Weather Eye",
+  "stage": "pr-open",
+  "created_at": "2026-12-31T16:18:05.090Z",
+  "updated_at": "2026-12-31T23:09:04.574Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-31T16:18:05.090Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-31T17:09:23.717Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-31T22:07:58.977Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-31T23:07:13.396Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-31T23:09:04.574Z"
+    }
+  ],
+  "slugs": {
+    "aristotle-meteorologica": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6fe5b67d6a266853bf3666b01786145252d13392c75eaa8880d0ecdf18ebadcd",
+      "updated_at": "2026-12-31T18:08:13.092Z"
+    },
+    "halley-trade-wind-chart": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "952a732eac153453c4036f27caea1620caf8510c8ada4f680f57a8d8c27b2d81",
+      "updated_at": "2026-12-31T18:08:13.124Z"
+    },
+    "hadley-trade-wind-theory": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6703869d0282e7439a3b7923448e4edf24e7494ce5f33009fbb3f30152875eed",
+      "updated_at": "2026-12-31T18:08:13.157Z"
+    },
+    "howard-cloud-names": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1587cf764b9e2afc6fb29b9d4c37db80c62ad21cb6fc5d65d4911e6c0ea92d09",
+      "updated_at": "2026-12-31T18:08:13.187Z"
+    },
+    "fourier-greenhouse-effect": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "d06a339655e68b39f4be7b23cd0aa5a7d572b9964c5bbf87e8b0a67495aaf690",
+      "updated_at": "2026-12-31T18:08:13.218Z"
+    },
+    "coriolis-effect-described": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a86816cc07837229e048c93b4e309753a430243d6a7e601b3a27bd5d4ffd73f5",
+      "updated_at": "2026-12-31T18:08:13.249Z"
+    },
+    "british-met-office-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6bf818a0ab7be3d5d9c85ab932f9e51de9f38ae6cfcef6a1a95102546410c05c",
+      "updated_at": "2026-12-31T18:08:13.280Z"
+    },
+    "us-weather-service-begins": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "69f212b0b52c87b6ba24e0acd305a3da754c47d61c8556de4656c0dc3026688f",
+      "updated_at": "2026-12-31T18:08:13.311Z"
+    },
+    "arrhenius-co2-warming": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a5223f5f0d4f628d042f94a083d56d8e3642d96ca049f5687a1ab6a84efbfa3e",
+      "updated_at": "2026-12-31T18:08:13.341Z"
+    },
+    "richardson-forecast-factory": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "994764eb24334028b54746955a55214fc7014d329bd09b2a604b9c1ada74c069",
+      "updated_at": "2026-12-31T18:08:13.371Z"
+    },
+    "first-radiosonde-launch": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ecb6467f8bc9eb4fdd02b24d323a74bf9f7c9953b03fe776b8ec49a5d40100a8",
+      "updated_at": "2026-12-31T20:08:59.704Z"
+    },
+    "callendar-co2-warming-link": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b82d1f5d5ecd73d317cc1834ba1a6c99718bc5f35ebf8d67be4b4be8dbe9fe61",
+      "updated_at": "2026-12-31T20:08:59.736Z"
+    },
+    "first-cloud-seeding": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "46d7315034023e29c0f8eadfd4a8a425692f3ac2a7eaeab24e3f2509a98ba9c7",
+      "updated_at": "2026-12-31T20:08:59.765Z"
+    },
+    "eniac-numerical-forecast": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b04013255462a8591b21c0c56247fe768aeecf05d79799934b366a2e23b283ef",
+      "updated_at": "2026-12-31T20:08:59.796Z"
+    },
+    "keeling-curve-begins": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f2f46587be37cbbeeb58abe2083a139853d8c282faaee68d45767909a32f6665",
+      "updated_at": "2026-12-31T20:08:59.826Z"
+    },
+    "tiros-1-weather-satellite": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "66fbb55c8998af768c14c9fd2727da24ca33ff9033fad2d493e03c3a83f091f2",
+      "updated_at": "2026-12-31T20:08:59.856Z"
+    },
+    "lorenz-butterfly-effect": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5697bca9d74cbb9130307e421a0c2ea856bc6b2611c3fda8e6a04ae3cfbff002",
+      "updated_at": "2026-12-31T20:08:59.887Z"
+    },
+    "cfcs-linked-ozone-loss": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5c95c11c101c42eb113a350f06385835804f4bddf002987ace8a45301a1fb4b7",
+      "updated_at": "2026-12-31T20:08:59.916Z"
+    },
+    "ipcc-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e8910295ac454b59500f919957afac10738f6bc19f9a597d23b8f6a5ab5664d3",
+      "updated_at": "2026-12-31T20:08:59.947Z"
+    },
+    "an-inconvenient-truth-film": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "db2ff95505fadfe2b54ad895b243625533b3b2db99e8d73dd284d28b5d0e80af",
+      "updated_at": "2026-12-31T20:08:59.977Z"
+    },
+    "nobel-climate-modelling": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "54a62b3199601871c97f9f9d95aa733fd8ca97bf44f559e9c4fa24961802b03c",
+      "updated_at": "2026-12-31T22:07:58.977Z"
+    }
+  }
+}
