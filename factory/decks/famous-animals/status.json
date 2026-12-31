@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T00:08:05.358Z",
+  "updated_at": "2026-12-31T01:09:16.597Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-31T00:08:05.358Z"
     },
     "rin-tin-tin-screen-star": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "eef669bbf992abd4659b32da3989d0399674265da480ce05d4182de2b7717200",
+      "updated_at": "2026-12-31T01:09:16.597Z"
     },
     "balto-serum-run-nome": {
       "state": "pending",
