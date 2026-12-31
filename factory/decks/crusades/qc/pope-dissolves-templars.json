@@ -1,0 +1,15 @@
+{
+  "slug": "pope-dissolves-templars",
+  "description": "An elderly man in a gold papal tiara and a red-and-gold embroidered cope sits on a carved Gothic throne, one hand raised. Rows of mitred clergy in gold and red sit in the dim vaulted hall behind him, with candles along the walls. In the foreground, a white cloth with a red Templar cross lies over a wooden table beside a sealed parchment and a large iron key. There is a tiny multicolored mark in the bottom-right corner, and no other visible text, frame or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

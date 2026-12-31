@@ -1,0 +1,15 @@
+{
+  "slug": "sack-of-alexandria-crusade",
+  "description": "A crowned armoured knight in a white tabard with a red lion emblem stands in the foreground, pointing right and holding a long axe. Behind him a walled city burns under a dark smoky sky, with minarets and domes. Galleys with sails are moored at a harbour, and men carry sacks, a chest and rolled cloth along a stone quay. Red streaks mark the tabard and axe head.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "unsure",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "unsure",
+  "reason": "The red marks on the tabard and axe head read as blood splatter. Confirm they are not blood, or remake the image without them. Otherwise the picture matches the scene: galleys in a harbour, burning city with minarets, crusaders carrying chests and cloth."
+}

@@ -68,5 +68,47 @@
     "by": "review",
     "attempts": 1,
     "description": "A large stone castle with round towers and crenellated walls sits on a hilltop, with a white flag on the highest tower. Smoke and small fires rise around its walls, and a section of the wall looks broken. In the foreground are wooden siege catapults, a camp of tents with banners, and armoured mounted riders with lances and shields. The painting is in a dark, painterly oil style with no visible text and no frame."
+  },
+  "hospitallers-take-rhodes": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A bearded armored knight in chainmail and a black mantle with a white cross stands on wet rocks by the sea, holding a red flag with a white cross and bracing a dark shield with a white cross. Behind him are a walled hilltop fortress, two wooden galleys with oars and red-and-white flags, and small armored figures on a gangplank under a stormy sky. There is no visible text, frame or border, and nothing graphic."
+  },
+  "pope-dissolves-templars": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An elderly man in a gold papal tiara and a red-and-gold embroidered cope sits on a carved Gothic throne, one hand raised. Rows of mitred clergy in gold and red sit in the dim vaulted hall behind him, with candles along the walls. In the foreground, a white cloth with a red Templar cross lies over a wooden table beside a sealed parchment and a large iron key. There is a tiny multicolored mark in the bottom-right corner, and no other visible text, frame or border."
+  },
+  "crusaders-capture-smyrna": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A knight in a white tabard with a red cross and a kite shield leaps from the broken prow of a wooden ship onto a stone quay, sword raised. Behind him a ship with a red-and-white flag sits in churning water, and defenders in mail and turbans fight on the quay. A walled citadel on a hill burns under a dark smoky sky with light rays breaking through."
+  },
+  "sack-of-alexandria-crusade": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A crowned knight in plate and mail with a lion-emblem tabard strides in the foreground, pointing right and holding a battle axe. Behind him a walled city with minarets and a dome burns under a smoky sky, galleys are moored at a quay, and men carry sacks, a chest and a rolled carpet. The tabard and axe head have faint reddish stains, but there are no wounds, bodies or gore. No text, frame or border."
+  },
+  "battle-of-nicopolis": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A mounted knight in plate armour and a blue fleur-de-lis caparison charges across muddy ground on a rearing brown horse, a lance levelled forward. Behind him to the right, archers draw bows on a slope beyond a line of broken sharpened wooden stakes. On the left, a river runs past a cliff with a hilltop fortress, smoke rising from it. Sunlight breaks through dark clouds. Oil-painting style, edge to edge, no text."
+  },
+  "siege-of-belgrade-relieved": {
+    "state": "qc-fail",
+    "reason": "Visible blood on the sword blade, the knight's tabard and torn cloth, and the ground. Remake without blood.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A bearded armoured knight in a white tabard with a black bird and cross emblem roars and raises a sword, holding a wooden cross-staff. Behind him a stone fortress burns and is breached, with peasants carrying scythes, flails, pitchforks and crosses, cannons on a bank and a burning ship on the water at right. Dark painterly full-bleed scene, no text or frame. Red blood stains are visible on the sword blade, the tabard and the ground."
   }
 }

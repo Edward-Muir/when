@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T11:26:23.863Z",
+  "updated_at": "2026-12-31T12:09:16.326Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,46 +86,46 @@
       "updated_at": "2026-12-31T10:07:54.900Z"
     },
     "hospitallers-take-rhodes": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "281c2f6f1f3cef8e913fa2844aa1ece70b0952955d2aa19a097856100f1f7355",
-      "updated_at": "2026-12-31T11:09:27.766Z"
+      "updated_at": "2026-12-31T12:09:16.173Z"
     },
     "pope-dissolves-templars": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8aab90ce38a8e6e63ba819544abbe2aa76e7c573831bab765ee018f02669b0d0",
-      "updated_at": "2026-12-31T11:12:04.830Z"
+      "updated_at": "2026-12-31T12:09:16.205Z"
     },
     "crusaders-capture-smyrna": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "89d7962a2dd3c02202561ed26e2c3d41ac967fb28bb64588228d596a91fd33b3",
-      "updated_at": "2026-12-31T11:17:25.626Z"
+      "updated_at": "2026-12-31T12:09:16.235Z"
     },
     "sack-of-alexandria-crusade": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "dfe8f46b6217df29c82846a3c73927df8f40ef4c5949342c5c48760e46f2632b",
-      "updated_at": "2026-12-31T11:20:13.814Z"
+      "updated_at": "2026-12-31T12:09:16.265Z"
     },
     "battle-of-nicopolis": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0afbab0f22f646c61e441122231c6f747cbe8827d496c3b597bcff5f1403cd76",
-      "updated_at": "2026-12-31T11:23:28.164Z"
+      "updated_at": "2026-12-31T12:09:16.296Z"
     },
     "siege-of-belgrade-relieved": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "Visible blood on the sword blade, the knight's tabard and torn cloth, and the ground. Remake without blood.",
       "sha256": "3ecf397cf66f7364b68f3ed2e83b1e514c8bf04bb9f2a2bc03cb55eeee4d6487",
-      "updated_at": "2026-12-31T11:26:23.863Z"
+      "updated_at": "2026-12-31T12:09:16.326Z"
     }
   }
 }
