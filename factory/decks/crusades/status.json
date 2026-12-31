@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:37:01.540Z",
+  "updated_at": "2026-12-31T10:07:54.900Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "council-of-clermont-crusade-call": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4e11943fe115609227968c856941be4e24297c0649cd0c065636d044fddc87c5",
-      "updated_at": "2026-12-31T09:09:10.970Z"
+      "updated_at": "2026-12-31T10:07:54.623Z"
     },
     "peoples-crusade-marches": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a44f73e30bfc3ca42dbead43e1e8228fb74dd8f1d8a13dc894912849e0494b90",
-      "updated_at": "2026-12-31T09:11:39.679Z"
+      "updated_at": "2026-12-31T10:07:54.655Z"
     },
     "bernard-preaches-vezelay": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "370168dc764455256d084a22791b87b6337aa38eba11ec88c4ef4926c2f52ae3",
-      "updated_at": "2026-12-31T09:14:03.918Z"
+      "updated_at": "2026-12-31T10:07:54.686Z"
     },
     "beziers-massacre-albigensian": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b614a04a30a56ae1ba4191997d4216f66ef1df6cf7ad1531f9e3c5d09bd745d6",
-      "updated_at": "2026-12-31T09:16:58.199Z"
+      "updated_at": "2026-12-31T10:07:54.718Z"
     },
     "crusaders-capture-damietta-1219": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4d4762e18f50da02d1415731e71ae3234dde4cb5a4fb39bfcfe1d58584a5ccb4",
-      "updated_at": "2026-12-31T09:21:42.955Z"
+      "updated_at": "2026-12-31T10:07:54.749Z"
     },
     "battle-on-the-ice-peipus": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "8bc6b3000ef88b9d75565a055cb65455fab86140b886f7a7a79ad193c67049c9",
-      "updated_at": "2026-12-31T09:24:47.535Z"
+      "updated_at": "2026-12-31T10:07:54.779Z"
     },
     "louis-ix-captured-mansoura": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5f3c2864d64dd3b13b35b15b7ba8089541a86c28dba02ae9bd829f12f2d484e0",
-      "updated_at": "2026-12-31T09:27:58.995Z"
+      "updated_at": "2026-12-31T10:07:54.809Z"
     },
     "baibars-takes-antioch": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "c1cebfabfaed3796b0f4c16368d6edd871c522b97711fed0dea96e5183243561",
-      "updated_at": "2026-12-31T09:30:59.330Z"
+      "updated_at": "2026-12-31T10:07:54.838Z"
     },
     "louis-ix-dies-tunis": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "02b969bac39836f6518b8d9f7af2461fac6197c2bbc1364d5bd51721869e1461",
-      "updated_at": "2026-12-31T09:33:59.593Z"
+      "updated_at": "2026-12-31T10:07:54.868Z"
     },
     "krak-des-chevaliers-falls": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "02922bdf10d2fae0d57772788ac18d4dffeaf74cde1f5e0ec6e6870dc232987a",
-      "updated_at": "2026-12-31T09:37:01.540Z"
+      "updated_at": "2026-12-31T10:07:54.900Z"
     },
     "hospitallers-take-rhodes": {
       "state": "pending",
