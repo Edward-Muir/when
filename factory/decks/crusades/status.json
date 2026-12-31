@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:11:39.679Z",
+  "updated_at": "2026-12-31T09:14:03.918Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -30,10 +30,11 @@
       "updated_at": "2026-12-31T09:11:39.679Z"
     },
     "bernard-preaches-vezelay": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "370168dc764455256d084a22791b87b6337aa38eba11ec88c4ef4926c2f52ae3",
+      "updated_at": "2026-12-31T09:14:03.918Z"
     },
     "beziers-massacre-albigensian": {
       "state": "pending",
