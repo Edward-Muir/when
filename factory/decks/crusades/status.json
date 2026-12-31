@@ -1,9 +1,9 @@
 {
   "deck": "crusades",
   "name": "The Crusades",
-  "stage": "ready-to-ship",
+  "stage": "uploaded",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T14:08:02.385Z",
+  "updated_at": "2026-12-31T15:07:07.911Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,6 +16,10 @@
     {
       "stage": "ready-to-ship",
       "at": "2026-12-31T14:08:02.385Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-31T15:07:07.911Z"
     }
   ],
   "slugs": {
