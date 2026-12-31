@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T11:12:04.830Z",
+  "updated_at": "2026-12-31T11:17:25.626Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-31T11:12:04.830Z"
     },
     "crusaders-capture-smyrna": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "89d7962a2dd3c02202561ed26e2c3d41ac967fb28bb64588228d596a91fd33b3",
+      "updated_at": "2026-12-31T11:17:25.626Z"
     },
     "sack-of-alexandria-crusade": {
       "state": "pending",
