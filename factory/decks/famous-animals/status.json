@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T03:20:54.603Z",
+  "updated_at": "2026-12-31T03:23:15.320Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -183,10 +183,11 @@
       "updated_at": "2026-12-31T03:20:54.603Z"
     },
     "grumpy-cat-internet-star": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8b0ce905f53b79e79c1aaf35beb72bf62c0306e8f850db5455322b84edae37d2",
+      "updated_at": "2026-12-31T03:23:15.320Z"
     },
     "hvaldimir-beluga-found-norway": {
       "state": "pending",
