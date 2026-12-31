@@ -27391,7 +27391,8 @@
     "regions": [
       "France",
       "Italy"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "peoples-crusade-marches",
@@ -27404,7 +27405,8 @@
       "Turkey",
       "Europe",
       "Middle East & North Africa"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "bernard-preaches-vezelay",
@@ -27415,7 +27417,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "beziers-massacre-albigensian",
@@ -27426,7 +27429,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "crusaders-capture-damietta-1219",
@@ -27437,7 +27441,8 @@
     "difficulty": "medium",
     "regions": [
       "Egypt"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-on-the-ice-peipus",
@@ -27450,7 +27455,8 @@
       "Estonia",
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "louis-ix-captured-mansoura",
@@ -27462,7 +27468,8 @@
     "regions": [
       "Egypt",
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "baibars-takes-antioch",
@@ -27475,7 +27482,8 @@
       "Egypt",
       "Turkey",
       "Middle East & North Africa"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "louis-ix-dies-tunis",
@@ -27487,7 +27495,8 @@
     "regions": [
       "France",
       "Tunisia"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "krak-des-chevaliers-falls",
@@ -27499,7 +27508,8 @@
     "regions": [
       "Egypt",
       "Syria"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "hospitallers-take-rhodes",
@@ -27511,7 +27521,8 @@
     "regions": [
       "Greece"
     ],
-    "year_end": 1310
+    "year_end": 1310,
+    "has_detail": true
   },
   {
     "name": "pope-dissolves-templars",
@@ -27522,7 +27533,8 @@
     "difficulty": "easy",
     "regions": [
       "France"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "crusaders-capture-smyrna",
@@ -27534,7 +27546,8 @@
     "regions": [
       "Turkey",
       "Middle East & North Africa"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "sack-of-alexandria-crusade",
@@ -27546,7 +27559,8 @@
     "regions": [
       "Cyprus",
       "Egypt"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "battle-of-nicopolis",
@@ -27559,7 +27573,8 @@
       "Bulgaria",
       "Turkey",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "siege-of-belgrade-relieved",
@@ -27573,6 +27588,7 @@
       "Serbia",
       "Turkey",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   }
 ]
