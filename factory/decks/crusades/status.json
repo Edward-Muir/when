@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T10:07:54.900Z",
+  "updated_at": "2026-12-31T11:09:27.766Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-31T10:07:54.900Z"
     },
     "hospitallers-take-rhodes": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "281c2f6f1f3cef8e913fa2844aa1ece70b0952955d2aa19a097856100f1f7355",
+      "updated_at": "2026-12-31T11:09:27.766Z"
     },
     "pope-dissolves-templars": {
       "state": "pending",
