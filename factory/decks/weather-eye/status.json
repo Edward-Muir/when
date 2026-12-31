@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:26:53.567Z",
+  "updated_at": "2026-12-31T17:29:28.719Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-12-31T17:26:53.567Z"
     },
     "arrhenius-co2-warming": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a5223f5f0d4f628d042f94a083d56d8e3642d96ca049f5687a1ab6a84efbfa3e",
+      "updated_at": "2026-12-31T17:29:28.719Z"
     },
     "richardson-forecast-factory": {
       "state": "pending",
