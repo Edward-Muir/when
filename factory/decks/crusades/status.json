@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:30:59.330Z",
+  "updated_at": "2026-12-31T09:33:59.593Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2026-12-31T09:30:59.330Z"
     },
     "louis-ix-dies-tunis": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "02b969bac39836f6518b8d9f7af2461fac6197c2bbc1364d5bd51721869e1461",
+      "updated_at": "2026-12-31T09:33:59.593Z"
     },
     "krak-des-chevaliers-falls": {
       "state": "pending",
