@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T11:20:13.814Z",
+  "updated_at": "2026-12-31T11:23:28.164Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-31T11:20:13.814Z"
     },
     "battle-of-nicopolis": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "0afbab0f22f646c61e441122231c6f747cbe8827d496c3b597bcff5f1403cd76",
+      "updated_at": "2026-12-31T11:23:28.164Z"
     },
     "siege-of-belgrade-relieved": {
       "state": "pending",
