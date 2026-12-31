@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:14:13.384Z",
+  "updated_at": "2026-12-31T17:16:37.637Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-31T17:14:13.384Z"
     },
     "howard-cloud-names": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1587cf764b9e2afc6fb29b9d4c37db80c62ad21cb6fc5d65d4911e6c0ea92d09",
+      "updated_at": "2026-12-31T17:16:37.637Z"
     },
     "fourier-greenhouse-effect": {
       "state": "pending",
