@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:19:03.373Z",
+  "updated_at": "2026-12-31T17:21:27.390Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2026-12-31T17:19:03.373Z"
     },
     "coriolis-effect-described": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "a86816cc07837229e048c93b4e309753a430243d6a7e601b3a27bd5d4ffd73f5",
+      "updated_at": "2026-12-31T17:21:27.390Z"
     },
     "british-met-office-founded": {
       "state": "pending",
