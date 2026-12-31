@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:33:53.063Z",
+  "updated_at": "2026-12-31T01:37:09.596Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2026-12-31T01:33:53.063Z"
     },
     "alex-parrot-cognition-study": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "aa7145fefbae653b8566e0a0d4d07e632c805a2e901230d585bb106c34ce7ab8",
+      "updated_at": "2026-12-31T01:37:09.596Z"
     },
     "arctic-ice-trapped-whales": {
       "state": "pending",
