@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T19:23:49.267Z",
+  "updated_at": "2026-12-31T19:27:02.125Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2026-12-31T19:23:49.267Z"
     },
     "tiros-1-weather-satellite": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "66fbb55c8998af768c14c9fd2727da24ca33ff9033fad2d493e03c3a83f091f2",
+      "updated_at": "2026-12-31T19:27:02.125Z"
     },
     "lorenz-butterfly-effect": {
       "state": "pending",
