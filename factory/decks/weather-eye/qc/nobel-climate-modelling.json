@@ -1,0 +1,15 @@
+{
+  "slug": "nobel-climate-modelling",
+  "description": "A gold medal with a bearded man's profile in relief sits on a dark cloth at left. Behind it stands a glass globe with continents visible and a fine grid of lines over it. In the lower centre a sheet of paper lies on a wooden table, with a single dark curved line drawn across it. Warm light falls from the upper left onto a dark, moody background. No people are present, and no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
