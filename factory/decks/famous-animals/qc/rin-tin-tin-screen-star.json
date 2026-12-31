@@ -1,0 +1,15 @@
+{
+  "slug": "rin-tin-tin-screen-star",
+  "description": "A German shepherd stands on a rocky ledge in a painted studio-like scene: a spotlight beams from the upper left, a mountain backdrop sits behind, and a vintage movie camera on a tripod with a cameraman in a flat cap is on the right. Era cues are early film-studio equipment. No visible text, frame or border; the painting fills the canvas edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

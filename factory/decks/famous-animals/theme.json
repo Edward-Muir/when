@@ -1,0 +1,39 @@
+{
+  "id": "famous-animals",
+  "name": "Famous Animals",
+  "scope": "Yes if it is a moment in the life of a famous individual animal",
+  "boundary": "Famous Animals owns named individual animals, space dogs, sled dogs and clones included; species-level stories go to Newfound Beasts, the last of a species to Gone Forever, kinds of animal put to work to Tamed.",
+  "neighbours": [
+    "tamed",
+    "gone-forever",
+    "newfound-beasts"
+  ],
+  "grid": {
+    "categories": [
+      "nature",
+      "media"
+    ],
+    "eras": [
+      "industrial",
+      "worldWars",
+      "modern"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Jumbo arrives at London Zoo (1865)",
+    "Greyfriars Bobby dies (1872)",
+    "Clever Hans the counting horse (1904)",
+    "Balto and the serum run (1925)",
+    "Hachiko's statue unveiled (1934)",
+    "Laika orbits the Earth (1957)",
+    "Ham the chimp flies into space (1961)",
+    "Koko the gorilla starts learning sign language (1972)",
+    "Dolly the sheep is cloned (1996)",
+    "Knut the polar bear cub (2007)"
+  ],
+  "appeal": 3,
+  "status": "authoring"
+}

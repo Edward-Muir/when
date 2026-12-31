@@ -1,0 +1,15 @@
+{
+  "slug": "snuppy-first-cloned-dog",
+  "description": "Two brindle, long-coated sighthound-type dogs sit on a dark-toned, polished steel lab table: a smaller puppy in front and a larger adult behind it. A spotlight falls from the upper left. Behind them are a rack of glass test tubes with pipettes, an Erlenmeyer flask and a small white microscope on a shelf. Oil-painting style, dark background, filling the frame edge to edge. No visible text or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,220 @@
+{
+  "deck": "famous-animals",
+  "name": "Famous Animals",
+  "stage": "pr-open",
+  "created_at": "2026-12-30T22:18:35.473Z",
+  "updated_at": "2026-12-31T07:09:21.676Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2026-12-30T22:18:35.473Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-30T23:09:51.071Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2026-12-31T06:07:56.043Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2026-12-31T07:07:23.686Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-31T07:09:21.676Z"
+    }
+  ],
+  "slugs": {
+    "bucephalus-dies-hydaspes": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f1d5a575efe30d06f917be39ac4833b8e4278638013ed3a1207c2c2d784b276f",
+      "updated_at": "2026-12-31T00:08:05.083Z"
+    },
+    "ganda-rhinoceros-arrives-lisbon": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f36f7984c470b594fdf2774a73404d571d66107ce6ec9edfa52ac930a0a1d3da",
+      "updated_at": "2026-12-31T00:08:05.113Z"
+    },
+    "montgolfier-barnyard-animals-balloon": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cd765bb6ebe3523f067b95420b683acd819c9d8d14e4f0b997796a3f3dbe0e68",
+      "updated_at": "2026-12-31T00:08:05.145Z"
+    },
+    "copenhagen-horse-wellington-waterloo": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "41a5d5c710ab9dfc0bcb06da2eb5ed3e071c6b64db71538061a707d130958e89",
+      "updated_at": "2026-12-31T00:08:05.177Z"
+    },
+    "obaysch-hippo-london-zoo": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4fad5939fa730655dd350572d4b53b7510f705eccf2f747c4e18392d3f81f2f8",
+      "updated_at": "2026-12-31T00:08:05.207Z"
+    },
+    "jumbo-elephant-london-zoo": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "2060d5b1ce8bee5ac9ea66d0255600c0ebe19583bd2c3f0d18be3de0ac470236",
+      "updated_at": "2026-12-31T00:08:05.237Z"
+    },
+    "greyfriars-bobby-dies": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "13a01938671570692e09eac575a121eff219255b291371f25e7bce1316e2bbf8",
+      "updated_at": "2026-12-31T00:08:05.267Z"
+    },
+    "punxsutawney-phil-first-forecast": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "794564f5d5ce9382dc46278afcb8755b4ad83f069439d7e959194f3a8eced5ed",
+      "updated_at": "2026-12-31T00:08:05.297Z"
+    },
+    "clever-hans-counting-horse": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3bbcb1c36eb6e860ada947ea121df9085c53c6f48cc1b45b89a9f4d97e3b4cb9",
+      "updated_at": "2026-12-31T00:08:05.328Z"
+    },
+    "sergeant-stubby-western-front": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4c20183785bf85130b690203c0d07674104dbd783e7d1c1137ab3bba6b8a9b5c",
+      "updated_at": "2026-12-31T00:08:05.358Z"
+    },
+    "rin-tin-tin-screen-star": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "eef669bbf992abd4659b32da3989d0399674265da480ce05d4182de2b7717200",
+      "updated_at": "2026-12-31T02:07:54.830Z"
+    },
+    "balto-serum-run-nome": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "9db8e946fe998d147fe16980e0c06b3b6fe293e0a5e806efcef67a35a6aae3c5",
+      "updated_at": "2026-12-31T02:07:54.860Z"
+    },
+    "hachiko-statue-unveiled": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "daf6c1f2998a134f9794bfa033902f2cb99469cdf848f6028f3baf1201fee66f",
+      "updated_at": "2026-12-31T02:07:54.891Z"
+    },
+    "wojtek-bear-monte-cassino": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "90b4b1757790dc612d1f424a2b46564aad7aa4ba5311d40726b74c12d790c089",
+      "updated_at": "2026-12-31T02:07:54.920Z"
+    },
+    "simon-cat-dickin-medal": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8d4c6f33dc663ab99a14547e88e434dc618a4ef36deeea3d87a3ae4b8a4f58cd",
+      "updated_at": "2026-12-31T02:07:54.950Z"
+    },
+    "ham-chimp-mercury-flight": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "21257cefebf6ed2331d63fcbae8eea32902b72012bb1b6bfbb1bc03012b68ab9",
+      "updated_at": "2026-12-31T02:07:54.981Z"
+    },
+    "christian-lion-london-reunion": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "013bbf5c7e2a0622a84a18f3ce976bbcc4b95b031c4b32c2fb6bdc26dd47111b",
+      "updated_at": "2026-12-31T02:07:55.011Z"
+    },
+    "koko-gorilla-sign-language": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "bb1472786ca010830a2746a0ae164295d4f0436ed53e6fb948c8588a63c223b4",
+      "updated_at": "2026-12-31T02:07:55.042Z"
+    },
+    "alex-parrot-cognition-study": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "aa7145fefbae653b8566e0a0d4d07e632c805a2e901230d585bb106c34ce7ab8",
+      "updated_at": "2026-12-31T02:07:55.073Z"
+    },
+    "arctic-ice-trapped-whales": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "e187de72685aa83a7e3e0dfe5242bfd5afd49387a0f5fc9584e312f3d32e6cd8",
+      "updated_at": "2026-12-31T02:07:55.103Z"
+    },
+    "keiko-orca-free-willy": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4a242ed8cfb784f3348704d98d31b111c2483f62557039d3b0329d2dfe4e6fbb",
+      "updated_at": "2026-12-31T04:08:08.346Z"
+    },
+    "cc-cat-first-cloned-pet": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "27c07c8556af26f3d1c83fbbc994b94b33fff340b11587246ed15499e0da3fd1",
+      "updated_at": "2026-12-31T06:07:56.043Z"
+    },
+    "snuppy-first-cloned-dog": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "c9e91c4cdcaa47cc43cce437ecc2ffc5a4b365779107402685086b3c076d137a",
+      "updated_at": "2026-12-31T04:08:08.377Z"
+    },
+    "knut-polar-bear-cub-debut": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "87ccecac2f34b2af7ea180dd3a901ac42cdb0d7f0202967ad920516eef3fbe68",
+      "updated_at": "2026-12-31T04:08:08.407Z"
+    },
+    "grumpy-cat-internet-star": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "8b0ce905f53b79e79c1aaf35beb72bf62c0306e8f850db5455322b84edae37d2",
+      "updated_at": "2026-12-31T04:08:08.437Z"
+    },
+    "hvaldimir-beluga-found-norway": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "011563b9a836c6f269d5f06f3043d0be630fab808a432d21484a32a1d8b50697",
+      "updated_at": "2026-12-31T04:08:08.467Z"
+    },
+    "moo-deng-pygmy-hippo-viral": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "75de9be0f84adb6f5fddd2f7737529be2602039d4ac8120880cc5e9a1507c964",
+      "updated_at": "2026-12-31T04:08:08.496Z"
+    }
+  }
+}

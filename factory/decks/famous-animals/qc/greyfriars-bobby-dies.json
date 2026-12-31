@@ -1,0 +1,15 @@
+{
+  "slug": "greyfriars-bobby-dies",
+  "description": "A shaggy grey-and-black dog lies curled asleep on snowy, muddy ground in a graveyard. Behind it a dark stone church with pointed gothic windows and a steep slate roof rises, with bare trees, leaning headstones and a glowing lamp on a post at right. Snow falls under a dark night sky, and the painting is edge to edge with no frame or text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

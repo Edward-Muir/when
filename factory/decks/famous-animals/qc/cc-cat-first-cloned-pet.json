@@ -1,0 +1,15 @@
+{
+  "slug": "cc-cat-first-cloned-pet",
+  "description": "Two cats sit on a wooden laboratory bench. A tabby kitten is on the left and a larger calico cat is on the right. Behind them are a brass and black microscope, glass pipettes, a test-tube rack, petri dishes and a bottle of amber liquid, against a dark painterly background in an oil-painting style. No text, frame or border is visible, and nothing is graphic.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

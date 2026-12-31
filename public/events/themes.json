@@ -27380,5 +27380,418 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "bucephalus-dies-hydaspes",
+    "friendly_name": "Bucephalus Dies After Hydaspes",
+    "year": -326,
+    "category": "figures",
+    "description": "The great warhorse that carried a conqueror across Asia died after his last battle in India, and a city was named for him.",
+    "difficulty": "easy",
+    "regions": [
+      "Greece",
+      "Pakistan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/bucephalus-dies-hydaspes_vxhtxf?_a=BAMAMikS0",
+    "color": "#362818",
+    "text_color": "light"
+  },
+  {
+    "name": "ganda-rhinoceros-arrives-lisbon",
+    "friendly_name": "A Rhinoceros Arrives in Lisbon",
+    "year": 1515,
+    "category": "nature",
+    "description": "An Indian rhinoceros landed in Portugal, and a German artist who never saw it drew a print that shaped Europe's image of the beast.",
+    "difficulty": "medium",
+    "regions": [
+      "Portugal"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ganda-rhinoceros-arrives-lisbon_zdu5jt?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "montgolfier-barnyard-animals-balloon",
+    "friendly_name": "Barnyard Animals Fly in a Balloon",
+    "year": 1783,
+    "category": "invention",
+    "description": "A sheep, a duck and a rooster became the first passengers of a hot air balloon, floating above a royal palace crowd.",
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/montgolfier-barnyard-animals-balloon_r1446m?_a=BAMAMikS0",
+    "color": "#3a2e21",
+    "text_color": "light"
+  },
+  {
+    "name": "copenhagen-horse-wellington-waterloo",
+    "friendly_name": "Copenhagen Carries Wellington",
+    "year": 1815,
+    "category": "warfare",
+    "description": "A chestnut stallion bore his commander through a full day of battle against Napoleon and was buried with honours.",
+    "difficulty": "easy",
+    "regions": [
+      "Belgium",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/copenhagen-horse-wellington-waterloo_ll92j7?_a=BAMAMikS0",
+    "color": "#4d4234",
+    "text_color": "light"
+  },
+  {
+    "name": "obaysch-hippo-london-zoo",
+    "friendly_name": "Obaysch the Hippo Arrives in London",
+    "year": 1850,
+    "category": "nature",
+    "description": "The first hippopotamus seen in Europe in centuries drew huge crowds to the zoo and started a craze.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/obaysch-hippo-london-zoo_futtps?_a=BAMAMikS0",
+    "color": "#3c2d1d",
+    "text_color": "light"
+  },
+  {
+    "name": "jumbo-elephant-london-zoo",
+    "friendly_name": "Jumbo Arrives at London Zoo",
+    "year": 1865,
+    "category": "nature",
+    "description": "A young African elephant captured in the wild was shipped to London and grew into the zoo's biggest star.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/jumbo-elephant-london-zoo_cdazk0?_a=BAMAMikS0",
+    "color": "#483825",
+    "text_color": "light"
+  },
+  {
+    "name": "greyfriars-bobby-dies",
+    "friendly_name": "Greyfriars Bobby Dies",
+    "year": 1872,
+    "category": "figures",
+    "description": "A loyal Skye terrier who guarded his master's grave for years in an Edinburgh churchyard finally died there.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/greyfriars-bobby-dies_ywk7dm?_a=BAMAMikS0",
+    "color": "#212120",
+    "text_color": "light"
+  },
+  {
+    "name": "punxsutawney-phil-first-forecast",
+    "friendly_name": "Punxsutawney Phil's First Forecast",
+    "year": 1887,
+    "category": "nature",
+    "description": "A Pennsylvania town's club declared its groundhog the official weather prophet, starting a yearly ritual.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/punxsutawney-phil-first-forecast_zodh82?_a=BAMAMikS0",
+    "color": "#25201a",
+    "text_color": "light"
+  },
+  {
+    "name": "clever-hans-counting-horse",
+    "friendly_name": "Clever Hans the Counting Horse",
+    "year": 1904,
+    "category": "science",
+    "description": "A horse that seemed to do arithmetic by tapping a hoof was investigated and found to be reading his trainer's cues.",
+    "difficulty": "hard",
+    "regions": [
+      "Germany"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/clever-hans-counting-horse_fdd14v?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "sergeant-stubby-western-front",
+    "friendly_name": "Sergeant Stubby in the Trenches",
+    "year": 1918,
+    "category": "warfare",
+    "description": "A stray mascot dog warned of gas attacks and caught a spy, becoming a decorated hero of the western front.",
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/sergeant-stubby-western-front_5kscc0?_a=BAMAMikS0",
+    "color": "#24211b",
+    "text_color": "light"
+  },
+  {
+    "name": "rin-tin-tin-screen-star",
+    "friendly_name": "Rin Tin Tin Stars on the Screen",
+    "year": 1923,
+    "category": "media",
+    "description": "A German shepherd rescued from a battlefield became a box-office hero who reportedly saved a film studio.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/rin-tin-tin-screen-star_b2two1?_a=BAMAMikS0",
+    "color": "#252119",
+    "text_color": "light"
+  },
+  {
+    "name": "balto-serum-run-nome",
+    "friendly_name": "Balto and the Serum Run",
+    "year": 1925,
+    "category": "medicine",
+    "description": "A sled dog team relayed diphtheria antitoxin across Alaska's frozen wilderness to a stricken town, and the lead dog became a hero.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/balto-serum-run-nome_17gq8p?_a=BAMAMikS0",
+    "color": "#25272d",
+    "text_color": "light"
+  },
+  {
+    "name": "hachiko-statue-unveiled",
+    "friendly_name": "Hachiko's Statue Is Unveiled",
+    "year": 1934,
+    "category": "art",
+    "description": "A bronze statue honoured an Akita who waited daily at a Tokyo station for his master long after the man's death.",
+    "difficulty": "easy",
+    "regions": [
+      "Japan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hachiko-statue-unveiled_xmbr3v?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "wojtek-bear-monte-cassino",
+    "friendly_name": "Wojtek the Bear at Monte Cassino",
+    "year": 1944,
+    "category": "warfare",
+    "description": "A bear adopted by Polish soldiers carried artillery shells during a fierce Italian battle and became their emblem.",
+    "difficulty": "easy",
+    "regions": [
+      "Italy",
+      "Poland"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/wojtek-bear-monte-cassino_14xkpj?_a=BAMAMikS0",
+    "color": "#4c3d2c",
+    "text_color": "light"
+  },
+  {
+    "name": "simon-cat-dickin-medal",
+    "friendly_name": "Simon the Cat Wins a Medal",
+    "year": 1949,
+    "category": "warfare",
+    "description": "A ship's cat wounded in a river shelling kept hunting rats and boosting morale, earning an animal bravery medal.",
+    "difficulty": "medium",
+    "regions": [
+      "China",
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/simon-cat-dickin-medal_i3lo2g?_a=BAMAMikS0",
+    "color": "#23211c",
+    "text_color": "light"
+  },
+  {
+    "name": "ham-chimp-mercury-flight",
+    "friendly_name": "Ham the Chimp Flies into Space",
+    "year": 1961,
+    "category": "science",
+    "description": "A trained chimpanzee rode a rocket on a suborbital flight and pulled levers in flight, proving humans could work in space.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ham-chimp-mercury-flight_wo0nlh?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "christian-lion-london-reunion",
+    "friendly_name": "Christian the Lion Bought in London",
+    "year": 1969,
+    "category": "nature",
+    "description": "Two young men bought a lion cub from a department store and raised him in London before returning him to Africa.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/christian-lion-london-reunion_4ap5x9?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "koko-gorilla-sign-language",
+    "friendly_name": "Koko Starts Learning Sign Language",
+    "year": 1972,
+    "category": "science",
+    "description": "A young gorilla began lessons in a modified sign language and went on to use hundreds of signs with her teacher.",
+    "difficulty": "hard",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/koko-gorilla-sign-language_e9qr87?_a=BAMAMikS0",
+    "color": "#25201a",
+    "text_color": "light"
+  },
+  {
+    "name": "alex-parrot-cognition-study",
+    "friendly_name": "Alex the Parrot Joins a Study",
+    "year": 1977,
+    "category": "science",
+    "description": "An African grey parrot was bought from a pet shop for research and showed he could name objects, colours and shapes.",
+    "difficulty": "very-hard",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/alex-parrot-cognition-study_pmajzw?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "arctic-ice-trapped-whales",
+    "friendly_name": "Three Whales Trapped in Arctic Ice",
+    "year": 1988,
+    "category": "nature",
+    "description": "Three grey whales trapped by sea ice off Alaska drew a global rescue effort involving icebreakers and rival powers.",
+    "difficulty": "medium",
+    "regions": [
+      "Russia",
+      "United States",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/arctic-ice-trapped-whales_hc8qkk?_a=BAMAMikS0",
+    "color": "#363535",
+    "text_color": "light"
+  },
+  {
+    "name": "keiko-orca-free-willy",
+    "friendly_name": "Keiko the Orca Stars in a Hit Film",
+    "year": 1993,
+    "category": "media",
+    "description": "A captive killer whale played the star of a family film, and a public campaign to free him followed.",
+    "difficulty": "medium",
+    "regions": [
+      "Mexico",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/keiko-orca-free-willy_cbain3?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "cc-cat-first-cloned-pet",
+    "friendly_name": "CC the Cat Is the First Cloned Pet",
+    "year": 2001,
+    "category": "science",
+    "description": "A tabby-and-white kitten was born as the first cloned pet, a genetic copy of a calico donor she did not resemble.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/cc-cat-first-cloned-pet_3csoft?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "snuppy-first-cloned-dog",
+    "friendly_name": "Snuppy the First Cloned Dog",
+    "year": 2005,
+    "category": "science",
+    "description": "South Korean scientists produced an Afghan hound pup by cloning, the first dog made by that method.",
+    "difficulty": "easy",
+    "regions": [
+      "South Korea"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/snuppy-first-cloned-dog_nht6rw?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
+  },
+  {
+    "name": "knut-polar-bear-cub-debut",
+    "friendly_name": "Knut the Polar Bear Cub Debuts",
+    "year": 2007,
+    "category": "nature",
+    "description": "A polar bear cub hand-reared by keepers after rejection by his mother became a Berlin zoo celebrity and a global star.",
+    "difficulty": "medium",
+    "regions": [
+      "Germany"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/knut-polar-bear-cub-debut_ohbqm1?_a=BAMAMikS0",
+    "color": "#25211a",
+    "text_color": "light"
+  },
+  {
+    "name": "grumpy-cat-internet-star",
+    "friendly_name": "Grumpy Cat Becomes an Internet Star",
+    "year": 2012,
+    "category": "media",
+    "description": "A cat with a permanent scowl became an internet sensation after her owner's brother posted a photo online.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/grumpy-cat-internet-star_8vwdok?_a=BAMAMikS0",
+    "color": "#252019",
+    "text_color": "light"
+  },
+  {
+    "name": "hvaldimir-beluga-found-norway",
+    "friendly_name": "Hvaldimir the Beluga Is Found",
+    "year": 2019,
+    "category": "nature",
+    "description": "A beluga wearing a camera harness appeared off Norway, suspected of having been trained by a foreign navy.",
+    "difficulty": "medium",
+    "regions": [
+      "Norway"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/hvaldimir-beluga-found-norway_nvdjuc?_a=BAMAMikS0",
+    "color": "#22211b",
+    "text_color": "light"
+  },
+  {
+    "name": "moo-deng-pygmy-hippo-viral",
+    "friendly_name": "Moo Deng the Baby Hippo Goes Viral",
+    "year": 2024,
+    "category": "media",
+    "description": "A baby pygmy hippo at a Thai zoo became a worldwide meme and drew huge crowds of visitors.",
+    "difficulty": "easy",
+    "regions": [
+      "Thailand"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/moo-deng-pygmy-hippo-viral_k6hmzf?_a=BAMAMikS0",
+    "color": "#24211a",
+    "text_color": "light"
   }
 ]
