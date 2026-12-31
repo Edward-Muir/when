@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T18:08:13.371Z",
+  "updated_at": "2026-12-31T19:09:10.776Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2026-12-31T18:08:13.371Z"
     },
     "first-radiosonde-launch": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ecb6467f8bc9eb4fdd02b24d323a74bf9f7c9953b03fe776b8ec49a5d40100a8",
+      "updated_at": "2026-12-31T19:09:10.776Z"
     },
     "callendar-co2-warming-link": {
       "state": "pending",
