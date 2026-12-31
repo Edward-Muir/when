@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:09:16.597Z",
+  "updated_at": "2026-12-31T01:11:53.174Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2026-12-31T01:09:16.597Z"
     },
     "balto-serum-run-nome": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9db8e946fe998d147fe16980e0c06b3b6fe293e0a5e806efcef67a35a6aae3c5",
+      "updated_at": "2026-12-31T01:11:53.174Z"
     },
     "hachiko-statue-unveiled": {
       "state": "pending",
