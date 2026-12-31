@@ -1,21 +1,26 @@
 {
   "deck": "crusades",
   "name": "The Crusades",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T08:16:45.212Z",
+  "updated_at": "2026-12-31T09:09:10.970Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-31T08:16:45.212Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-31T09:09:10.970Z"
     }
   ],
   "slugs": {
     "council-of-clermont-crusade-call": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4e11943fe115609227968c856941be4e24297c0649cd0c065636d044fddc87c5",
+      "updated_at": "2026-12-31T09:09:10.970Z"
     },
     "peoples-crusade-marches": {
       "state": "pending",
