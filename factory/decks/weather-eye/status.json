@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:29:28.719Z",
+  "updated_at": "2026-12-31T17:32:05.060Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-31T17:29:28.719Z"
     },
     "richardson-forecast-factory": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "994764eb24334028b54746955a55214fc7014d329bd09b2a604b9c1ada74c069",
+      "updated_at": "2026-12-31T17:32:05.060Z"
     },
     "first-radiosonde-launch": {
       "state": "pending",
