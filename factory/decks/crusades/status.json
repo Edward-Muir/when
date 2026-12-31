@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:33:59.593Z",
+  "updated_at": "2026-12-31T09:37:01.540Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2026-12-31T09:33:59.593Z"
     },
     "krak-des-chevaliers-falls": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "02922bdf10d2fae0d57772788ac18d4dffeaf74cde1f5e0ec6e6870dc232987a",
+      "updated_at": "2026-12-31T09:37:01.540Z"
     },
     "hospitallers-take-rhodes": {
       "state": "pending",
