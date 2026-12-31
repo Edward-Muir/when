@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-30T23:37:38.613Z",
+  "updated_at": "2026-12-31T00:08:05.358Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "bucephalus-dies-hydaspes": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f1d5a575efe30d06f917be39ac4833b8e4278638013ed3a1207c2c2d784b276f",
-      "updated_at": "2026-12-30T23:09:51.071Z"
+      "updated_at": "2026-12-31T00:08:05.083Z"
     },
     "ganda-rhinoceros-arrives-lisbon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f36f7984c470b594fdf2774a73404d571d66107ce6ec9edfa52ac930a0a1d3da",
-      "updated_at": "2026-12-30T23:12:34.995Z"
+      "updated_at": "2026-12-31T00:08:05.113Z"
     },
     "montgolfier-barnyard-animals-balloon": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cd765bb6ebe3523f067b95420b683acd819c9d8d14e4f0b997796a3f3dbe0e68",
-      "updated_at": "2026-12-30T23:15:15.915Z"
+      "updated_at": "2026-12-31T00:08:05.145Z"
     },
     "copenhagen-horse-wellington-waterloo": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "41a5d5c710ab9dfc0bcb06da2eb5ed3e071c6b64db71538061a707d130958e89",
-      "updated_at": "2026-12-30T23:18:21.224Z"
+      "updated_at": "2026-12-31T00:08:05.177Z"
     },
     "obaysch-hippo-london-zoo": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4fad5939fa730655dd350572d4b53b7510f705eccf2f747c4e18392d3f81f2f8",
-      "updated_at": "2026-12-30T23:21:24.358Z"
+      "updated_at": "2026-12-31T00:08:05.207Z"
     },
     "jumbo-elephant-london-zoo": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2060d5b1ce8bee5ac9ea66d0255600c0ebe19583bd2c3f0d18be3de0ac470236",
-      "updated_at": "2026-12-30T23:24:28.602Z"
+      "updated_at": "2026-12-31T00:08:05.237Z"
     },
     "greyfriars-bobby-dies": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "13a01938671570692e09eac575a121eff219255b291371f25e7bce1316e2bbf8",
-      "updated_at": "2026-12-30T23:27:33.070Z"
+      "updated_at": "2026-12-31T00:08:05.267Z"
     },
     "punxsutawney-phil-first-forecast": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "794564f5d5ce9382dc46278afcb8755b4ad83f069439d7e959194f3a8eced5ed",
-      "updated_at": "2026-12-30T23:31:11.070Z"
+      "updated_at": "2026-12-31T00:08:05.297Z"
     },
     "clever-hans-counting-horse": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "3bbcb1c36eb6e860ada947ea121df9085c53c6f48cc1b45b89a9f4d97e3b4cb9",
-      "updated_at": "2026-12-30T23:34:25.402Z"
+      "updated_at": "2026-12-31T00:08:05.328Z"
     },
     "sergeant-stubby-western-front": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4c20183785bf85130b690203c0d07674104dbd783e7d1c1137ab3bba6b8a9b5c",
-      "updated_at": "2026-12-30T23:37:38.613Z"
+      "updated_at": "2026-12-31T00:08:05.358Z"
     },
     "rin-tin-tin-screen-star": {
       "state": "pending",
