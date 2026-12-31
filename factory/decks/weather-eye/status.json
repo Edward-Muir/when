@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T19:13:21.585Z",
+  "updated_at": "2026-12-31T19:16:18.737Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2026-12-31T19:13:21.585Z"
     },
     "first-cloud-seeding": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "46d7315034023e29c0f8eadfd4a8a425692f3ac2a7eaeab24e3f2509a98ba9c7",
+      "updated_at": "2026-12-31T19:16:18.737Z"
     },
     "eniac-numerical-forecast": {
       "state": "pending",
