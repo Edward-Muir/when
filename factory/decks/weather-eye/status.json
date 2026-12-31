@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T17:16:37.637Z",
+  "updated_at": "2026-12-31T17:19:03.373Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2026-12-31T17:16:37.637Z"
     },
     "fourier-greenhouse-effect": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "d06a339655e68b39f4be7b23cd0aa5a7d572b9964c5bbf87e8b0a67495aaf690",
+      "updated_at": "2026-12-31T17:19:03.373Z"
     },
     "coriolis-effect-described": {
       "state": "pending",
