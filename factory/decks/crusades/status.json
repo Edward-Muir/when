@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:27:58.995Z",
+  "updated_at": "2026-12-31T09:30:59.330Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2026-12-31T09:27:58.995Z"
     },
     "baibars-takes-antioch": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "c1cebfabfaed3796b0f4c16368d6edd871c522b97711fed0dea96e5183243561",
+      "updated_at": "2026-12-31T09:30:59.330Z"
     },
     "louis-ix-dies-tunis": {
       "state": "pending",
