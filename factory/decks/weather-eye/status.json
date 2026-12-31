@@ -1,9 +1,9 @@
 {
   "deck": "weather-eye",
   "name": "Weather Eye",
-  "stage": "uploaded",
+  "stage": "pr-open",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T23:07:13.396Z",
+  "updated_at": "2026-12-31T23:09:04.574Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -20,6 +20,10 @@
     {
       "stage": "uploaded",
       "at": "2026-12-31T23:07:13.396Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2026-12-31T23:09:04.574Z"
     }
   ],
   "slugs": {
