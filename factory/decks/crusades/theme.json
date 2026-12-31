@@ -1,0 +1,38 @@
+{
+  "id": "crusades",
+  "name": "The Crusades",
+  "scope": "Yes if it is a moment in the Crusades",
+  "boundary": "The Crusades owns the holy wars; its great sieges (Jerusalem, Antioch, Acre) share with Under Siege, the caliphate's story goes to The Caliphs, popes to Habemus Papam.",
+  "neighbours": [
+    "habemus-papam",
+    "caliphates",
+    "sieges"
+  ],
+  "grid": {
+    "categories": [
+      "warfare",
+      "empires"
+    ],
+    "eras": [
+      "medieval"
+    ],
+    "regions": [
+      "Middle East & North Africa",
+      "Europe"
+    ]
+  },
+  "example_beats": [
+    "Council of Clermont (1095)",
+    "Knights Templar founded (1119)",
+    "Bernard preaches the Second Crusade at Vezelay (1146)",
+    "Saladin becomes sultan of Egypt (1171)",
+    "Battle of Hattin (1187)",
+    "Richard I wins at Arsuf (1191)",
+    "Children's Crusade (1212)",
+    "Frederick II regains Jerusalem by treaty (1229)",
+    "Louis IX captured at Mansoura (1250)",
+    "Fall of Acre (1291)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
