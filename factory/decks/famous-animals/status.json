@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:37:09.596Z",
+  "updated_at": "2026-12-31T01:40:28.453Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,10 +149,11 @@
       "updated_at": "2026-12-31T01:37:09.596Z"
     },
     "arctic-ice-trapped-whales": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "e187de72685aa83a7e3e0dfe5242bfd5afd49387a0f5fc9584e312f3d32e6cd8",
+      "updated_at": "2026-12-31T01:40:28.453Z"
     },
     "keiko-orca-free-willy": {
       "state": "pending",
