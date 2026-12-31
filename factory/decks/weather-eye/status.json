@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T19:19:09.721Z",
+  "updated_at": "2026-12-31T19:23:49.267Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-31T19:19:09.721Z"
     },
     "keeling-curve-begins": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f2f46587be37cbbeeb58abe2083a139853d8c282faaee68d45767909a32f6665",
+      "updated_at": "2026-12-31T19:23:49.267Z"
     },
     "tiros-1-weather-satellite": {
       "state": "pending",
