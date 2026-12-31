@@ -27387,7 +27387,11 @@
     "year": 1095,
     "category": "warfare",
     "description": "A pope urged the knights of Christendom to march east and recover Jerusalem, and the crowd shouted that God wills it.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Italy"
+    ]
   },
   {
     "name": "peoples-crusade-marches",
@@ -27395,7 +27399,12 @@
     "year": 1096,
     "category": "warfare",
     "description": "A preacher in a rough cloak led thousands of poor, ill-armed pilgrims across Europe, and most died to Turkish archers in Anatolia.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Turkey",
+      "Europe",
+      "Middle East & North Africa"
+    ]
   },
   {
     "name": "bernard-preaches-vezelay",
@@ -27403,7 +27412,10 @@
     "year": 1146,
     "category": "warfare",
     "description": "The famed abbot preached before the king of France and a huge crowd, rallying Europe to a new crusade.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "beziers-massacre-albigensian",
@@ -27411,7 +27423,10 @@
     "year": 1209,
     "category": "warfare",
     "description": "Northern knights stormed a southern French town during a crusade against heretics, killing its people in huge numbers.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "crusaders-capture-damietta-1219",
@@ -27419,7 +27434,10 @@
     "year": 1219,
     "category": "warfare",
     "description": "After a long siege on the Nile delta, the crusaders took the port, then lost it again when they pushed inland.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Egypt"
+    ]
   },
   {
     "name": "battle-on-the-ice-peipus",
@@ -27427,7 +27445,12 @@
     "year": 1242,
     "category": "warfare",
     "description": "A Russian prince defeated Teutonic knights on the frozen surface of Lake Peipus during the Baltic crusades.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Estonia",
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "louis-ix-captured-mansoura",
@@ -27435,7 +27458,11 @@
     "year": 1250,
     "category": "warfare",
     "description": "The French king's army was wrecked in the Nile delta, and he was taken prisoner and ransomed.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "France"
+    ]
   },
   {
     "name": "baibars-takes-antioch",
@@ -27443,7 +27470,12 @@
     "year": 1268,
     "category": "warfare",
     "description": "The Mamluk sultan captured the ancient city, ending the first crusader principality and slaughtering its garrison.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "Turkey",
+      "Middle East & North Africa"
+    ]
   },
   {
     "name": "louis-ix-dies-tunis",
@@ -27451,7 +27483,11 @@
     "year": 1270,
     "category": "figures",
     "description": "The French king, on his second crusade, died of sickness outside the walls of a North African city.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France",
+      "Tunisia"
+    ]
   },
   {
     "name": "krak-des-chevaliers-falls",
@@ -27459,15 +27495,23 @@
     "year": 1271,
     "category": "warfare",
     "description": "The Mamluk sultan forced the surrender of the mightiest crusader castle, held by the Hospitallers.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Egypt",
+      "Syria"
+    ]
   },
   {
     "name": "hospitallers-take-rhodes",
     "friendly_name": "Hospitallers Take Rhodes",
-    "year": 1310,
+    "year": 1306,
     "category": "warfare",
     "description": "The surviving knights of the order made the Aegean island their new home after a campaign of conquest.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Greece"
+    ],
+    "year_end": 1310
   },
   {
     "name": "pope-dissolves-templars",
@@ -27475,7 +27519,10 @@
     "year": 1312,
     "category": "diplomacy",
     "description": "A church council suppressed the order of warrior monks and handed most of its property to its rivals, the Hospitallers.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "France"
+    ]
   },
   {
     "name": "crusaders-capture-smyrna",
@@ -27483,7 +27530,11 @@
     "year": 1344,
     "category": "warfare",
     "description": "A Latin league's fleet took the harbour from a Turkish emirate, in a crusade aimed at the rising Aegean emirates.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Turkey",
+      "Middle East & North Africa"
+    ]
   },
   {
     "name": "sack-of-alexandria-crusade",
@@ -27491,7 +27542,11 @@
     "year": 1365,
     "category": "warfare",
     "description": "The king of Cyprus led a crusading fleet that plundered the great Egyptian port and then sailed away.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Cyprus",
+      "Egypt"
+    ]
   },
   {
     "name": "battle-of-nicopolis",
@@ -27499,7 +27554,12 @@
     "year": 1396,
     "category": "warfare",
     "description": "A large crusading army of French and Hungarian knights was crushed by the Ottoman sultan on the Danube.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Bulgaria",
+      "Turkey",
+      "Europe"
+    ]
   },
   {
     "name": "siege-of-belgrade-relieved",
@@ -27507,6 +27567,12 @@
     "year": 1456,
     "category": "warfare",
     "description": "A preached crusade of peasants and a Hungarian general broke the sultan's siege of the Danube fortress.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Hungary",
+      "Serbia",
+      "Turkey",
+      "Europe"
+    ]
   }
 ]
