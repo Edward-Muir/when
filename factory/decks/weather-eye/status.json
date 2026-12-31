@@ -1,21 +1,26 @@
 {
   "deck": "weather-eye",
   "name": "Weather Eye",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T16:18:05.090Z",
+  "updated_at": "2026-12-31T17:09:23.717Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2026-12-31T16:18:05.090Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2026-12-31T17:09:23.717Z"
     }
   ],
   "slugs": {
     "aristotle-meteorologica": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "6fe5b67d6a266853bf3666b01786145252d13392c75eaa8880d0ecdf18ebadcd",
+      "updated_at": "2026-12-31T17:09:23.717Z"
     },
     "halley-trade-wind-chart": {
       "state": "pending",
