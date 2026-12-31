@@ -3,7 +3,7 @@
   "name": "Famous Animals",
   "stage": "art-in-progress",
   "created_at": "2026-12-30T22:18:35.473Z",
-  "updated_at": "2026-12-31T01:17:59.356Z",
+  "updated_at": "2026-12-31T01:20:56.785Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2026-12-31T01:17:59.356Z"
     },
     "simon-cat-dickin-medal": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8d4c6f33dc663ab99a14547e88e434dc618a4ef36deeea3d87a3ae4b8a4f58cd",
+      "updated_at": "2026-12-31T01:20:56.785Z"
     },
     "ham-chimp-mercury-flight": {
       "state": "pending",
