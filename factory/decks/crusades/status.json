@@ -3,7 +3,7 @@
   "name": "The Crusades",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T08:16:45.212Z",
-  "updated_at": "2026-12-31T09:14:03.918Z",
+  "updated_at": "2026-12-31T09:16:58.199Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2026-12-31T09:14:03.918Z"
     },
     "beziers-massacre-albigensian": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b614a04a30a56ae1ba4191997d4216f66ef1df6cf7ad1531f9e3c5d09bd745d6",
+      "updated_at": "2026-12-31T09:16:58.199Z"
     },
     "crusaders-capture-damietta-1219": {
       "state": "pending",
