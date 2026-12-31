@@ -1,0 +1,39 @@
+{
+  "id": "weather-eye",
+  "name": "Weather Eye",
+  "scope": "Yes if it is a landmark in understanding or forecasting weather and climate",
+  "boundary": "Weather Eye owns weather and climate science; extreme events go to Wild Weather, units and scales to Taking Measure, protecting wildlife to Back from the Brink.",
+  "neighbours": [
+    "wild-weather",
+    "taking-measure",
+    "back-from-the-brink"
+  ],
+  "grid": {
+    "categories": [
+      "science",
+      "invention"
+    ],
+    "eras": [
+      "earlyModern",
+      "industrial",
+      "modern"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Torricelli invents the barometer (1643)",
+    "Howard names the clouds (1802)",
+    "FitzRoy issues the first public forecast (1861)",
+    "Arrhenius calculates CO2 warming (1896)",
+    "First numerical forecast on ENIAC (1950)",
+    "Keeling curve begins (1958)",
+    "TIROS-1 weather satellite (1960)",
+    "Ozone hole discovered (1985)",
+    "IPCC founded (1988)",
+    "Paris Agreement (2015)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
