@@ -3,7 +3,7 @@
   "name": "Weather Eye",
   "stage": "art-in-progress",
   "created_at": "2026-12-31T16:18:05.090Z",
-  "updated_at": "2026-12-31T20:08:59.977Z",
+  "updated_at": "2026-12-31T21:09:22.279Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,10 +156,11 @@
       "updated_at": "2026-12-31T20:08:59.977Z"
     },
     "nobel-climate-modelling": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "54a62b3199601871c97f9f9d95aa733fd8ca97bf44f559e9c4fa24961802b03c",
+      "updated_at": "2026-12-31T21:09:22.279Z"
     }
   }
 }
