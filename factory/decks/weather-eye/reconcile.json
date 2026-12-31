@@ -1,0 +1,236 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "aristotle-meteorologica"
+    },
+    {
+      "beat": 1,
+      "decision": "reuse",
+      "slug": "torricelli-barometer",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 2,
+      "decision": "reuse",
+      "slug": "pascal-vacuum-experiments",
+      "why": "Same Puy-de-Dome experiment by Pascal, same year"
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "halley-trade-wind-chart"
+    },
+    {
+      "beat": 4,
+      "decision": "new",
+      "slug": "hadley-trade-wind-theory"
+    },
+    {
+      "beat": 5,
+      "decision": "reuse",
+      "slug": "franklin-kite-experiment",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 6,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 7,
+      "decision": "new",
+      "slug": "howard-cloud-names"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "fourier-greenhouse-effect"
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "coriolis-effect-described"
+    },
+    {
+      "beat": 10,
+      "decision": "reuse",
+      "slug": "ice-age-theory-proposed",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "british-met-office-founded"
+    },
+    {
+      "beat": 12,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 13,
+      "decision": "reuse",
+      "slug": "first-weather-forecast",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 14,
+      "decision": "new",
+      "slug": "us-weather-service-begins"
+    },
+    {
+      "beat": 15,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "arrhenius-co2-warming"
+    },
+    {
+      "beat": 17,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 18,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "richardson-forecast-factory"
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "first-radiosonde-launch"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "callendar-co2-warming-link"
+    },
+    {
+      "beat": 22,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "first-cloud-seeding"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "eniac-numerical-forecast"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "keeling-curve-begins"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "tiros-1-weather-satellite"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "lorenz-butterfly-effect"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "cfcs-linked-ozone-loss"
+    },
+    {
+      "beat": 29,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 30,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 31,
+      "decision": "reuse",
+      "slug": "first-ozone-hole-discovered",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 32,
+      "decision": "new",
+      "slug": "ipcc-founded"
+    },
+    {
+      "beat": 33,
+      "decision": "reuse",
+      "slug": "rio-earth-summit",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 34,
+      "decision": "reuse",
+      "slug": "kyoto-protocol",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 35,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 36,
+      "decision": "new",
+      "slug": "an-inconvenient-truth-film"
+    },
+    {
+      "beat": 37,
+      "decision": "spare",
+      "slug": null,
+      "why": "Spare: dropped to keep the deck at 30 and avoid crowding the modern decades"
+    },
+    {
+      "beat": 38,
+      "decision": "reuse",
+      "slug": "paris-climate-agreement",
+      "why": "Same event in the same year"
+    },
+    {
+      "beat": 39,
+      "decision": "new",
+      "slug": "nobel-climate-modelling"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 6/8               (advisory, 6+ is spread)\n  PASS  band 0 9               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1958-1963 (want 3 or fewer in any 10 years)\n  PASS  shared 1 (eureka)      (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 115 earlier themes:\n        1  eureka                 franklin-kite-experiment",
+  "footholds": [
+    "aristotle-meteorologica",
+    "franklin-kite-experiment",
+    "howard-cloud-names",
+    "first-cloud-seeding",
+    "keeling-curve-begins",
+    "tiros-1-weather-satellite",
+    "ipcc-founded",
+    "an-inconvenient-truth-film",
+    "paris-climate-agreement"
+  ]
+}
