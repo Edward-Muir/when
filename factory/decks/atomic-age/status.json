@@ -3,7 +3,7 @@
   "name": "The Atomic Age",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T10:16:43.165Z",
-  "updated_at": "2027-01-01T11:17:55.724Z",
+  "updated_at": "2027-01-01T11:20:45.550Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2027-01-01T11:17:55.724Z"
     },
     "windscale-reactor-fire": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "11bfff20c6c3d691276c5c4125884119a5738c4465490b43e4ae25a38990628c",
+      "updated_at": "2027-01-01T11:20:45.550Z"
     },
     "tsar-bomba-detonated": {
       "state": "pending",
