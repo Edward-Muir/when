@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:43:06.706Z",
+  "updated_at": "2027-01-01T21:46:43.712Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2027-01-01T21:43:06.706Z"
     },
     "saturday-night-fever-film": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "2dc3157ce783638d80edc63f93f590ee9dd8f35ca509affe716ff97d5a36d5b1",
+      "updated_at": "2027-01-01T21:46:43.712Z"
     },
     "ymca-village-people-dance": {
       "state": "pending",
