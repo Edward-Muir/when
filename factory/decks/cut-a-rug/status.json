@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:27:26.828Z",
+  "updated_at": "2027-01-01T19:30:12.472Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,10 +65,11 @@
       "updated_at": "2027-01-01T19:27:26.828Z"
     },
     "polka-craze-paris": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "73d8dabe575ea5956320272743fa700087a9ce6ebc7a3b2fdc04e2dd15b2db30",
+      "updated_at": "2027-01-01T19:30:12.472Z"
     },
     "hula-revived-kalakaua": {
       "state": "pending",
