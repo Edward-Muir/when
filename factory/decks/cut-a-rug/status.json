@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:11:38.311Z",
+  "updated_at": "2027-01-01T21:14:24.737Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2027-01-01T21:11:38.311Z"
     },
     "foxtrot-debuts": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "cc815cbd6de05575a850513c230b3301ffee9158618a7876ae0b982051662f7a",
+      "updated_at": "2027-01-01T21:14:24.737Z"
     },
     "charleston-dance-craze": {
       "state": "pending",
