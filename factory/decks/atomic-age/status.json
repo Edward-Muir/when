@@ -3,7 +3,7 @@
   "name": "The Atomic Age",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T10:16:43.165Z",
-  "updated_at": "2027-01-01T13:19:43.621Z",
+  "updated_at": "2027-01-01T14:08:23.960Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,11 +16,11 @@
   ],
   "slugs": {
     "einstein-szilard-letter": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The typed letter shows readable painted words (address lines, 'Dear ...', paragraphs, a signature) and the sheets carry numerals and equations. Keep the letter and papers but render the marks as illegible scribble or blank lines, with no readable letters or numbers.",
+      "reason": null,
       "sha256": "cb052e35d8e8366b89c2503fb3db4c915cdc6015b7ae68b9436bfc8d6f75c5e0",
-      "updated_at": "2027-01-01T13:09:31.533Z"
+      "updated_at": "2027-01-01T14:08:23.870Z"
     },
     "bikini-atoll-crossroads-tests": {
       "state": "qc-pass",
@@ -86,11 +86,11 @@
       "updated_at": "2027-01-01T12:09:24.491Z"
     },
     "ctbt-opened-for-signature": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "21f54506c995a5fd476349c1fe19edbee9ecc774dd2043931c77c48eaaf0f0a9",
-      "updated_at": "2027-01-01T13:11:48.472Z"
+      "updated_at": "2027-01-01T14:08:23.900Z"
     },
     "tokaimura-criticality-accident": {
       "state": "pending",
@@ -99,18 +99,18 @@
       "sha256": null
     },
     "new-start-signed-prague": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "f744890825d07ae8421432f22d0b97a8c1e39fd4dae09641a65a9efd5b082ab1",
-      "updated_at": "2027-01-01T13:16:51.173Z"
+      "updated_at": "2027-01-01T14:08:23.930Z"
     },
     "nuclear-ban-treaty-adopted": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "47d58c19c25c796e9e73cae0f30f45b3f9be0271ae7f311b876c70e7884fb2e7",
-      "updated_at": "2027-01-01T13:19:43.621Z"
+      "updated_at": "2027-01-01T14:08:23.960Z"
     }
   }
 }

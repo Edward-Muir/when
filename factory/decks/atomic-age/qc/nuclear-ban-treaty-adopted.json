@@ -1,0 +1,15 @@
+{
+  "slug": "nuclear-ban-treaty-adopted",
+  "description": "A dim, painterly assembly hall with rows of empty leather chairs and wooden delegate desks, each with a microphone and a nameplate. A large green LED-dot display on the back wall shows glowing, garbled letter-like shapes. In the foreground, an open book lies on a dark draped table beside a gavel, with a shaft of light falling across the scene. No people are shown.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The LED voting board on the back wall is filled with letter-like glyphs, which reads as text painted into the picture. The nameplates on the desks are also small marks that may be read as labels. Regenerate the image without lettering on the board or nameplates; the rest (empty UN-style hall, open treaty book, gavel, draped table) fits the scene."
+}

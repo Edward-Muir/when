@@ -1,10 +1,10 @@
 {
   "einstein-szilard-letter": {
-    "state": "qc-fail",
-    "reason": "The typed letter shows readable painted words (address lines, 'Dear ...', paragraphs, a signature) and the sheets carry numerals and equations. Keep the letter and papers but render the marks as illegible scribble or blank lines, with no readable letters or numbers.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A worn wooden desk in a corner by a sunlit window, with loose papers: a typed letter with a salutation, paragraphs and a signature, and sheets of written equations with numerals. A pipe and a black-and-gold fountain pen lie on the papers. A chalkboard behind has atomic-style diagrams. No people; the painting fills the image with no frame."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A dim study with a worn wooden desk covered in scattered handwritten pages, a fountain pen, a pipe in a stand with a tobacco dish, an ink bottle and a pair of eyeglasses. Sunlight slants through a window on the left, and a chalkboard with faint scribbled marks fills the back wall. No people are visible. The paper scribbles and chalk marks are illegible, and the painting runs edge to edge."
   },
   "bikini-atoll-crossroads-tests": {
     "state": "qc-pass",
@@ -68,5 +68,26 @@
     "by": "recheck",
     "attempts": 1,
     "description": "A three-masted steel-hulled sailing ship with a green hull, rainbow and white dove near the bow, listing heavily against a wooden pier at night. The hull is torn open near the stern with white water churning, some smoke rises, and a stormy sky hangs over a harbour with modern city lights and a street lamp. Oil-painting style, edge to edge, no frame, text or people."
+  },
+  "ctbt-opened-for-signature": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A large, empty assembly hall with steeply tiered wooden seating and small name placards on the desks, lit by a shaft of light from above. In the foreground a polished wooden table holds an open leather-bound book, a brass-and-wood tray of pens or a desk set, an ink pot and a rubber stamp. A podium and a raised dais sit at the far end. No people are visible, and there is no visible text."
+  },
+  "new-start-signed-prague": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "An ornate gilded hall with a crystal chandelier and arched galleries over a parquet floor. A long table draped in white cloth holds two leather-bound books, one red and one blue, each with a pen beside it. Two red velvet chairs sit at the far side, and an American flag stands on the left with a Russian tricolour on the right. No people are visible, and there is no visible text."
+  },
+  "nuclear-ban-treaty-adopted": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A dim, painterly assembly hall with tiered rows of empty curved wooden delegate desks, chairs, microphones and blank brass nameplates. A large board of green glowing dots (a voting display) hangs on the back wall, with one red dot. In the foreground a cloth-draped table holds an open book and a gavel under a shaft of light. No people, no frame, no legible letters or numbers."
   }
 }
