@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T03:13:40.214Z",
+  "updated_at": "2027-01-01T03:16:10.398Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -93,10 +93,11 @@
       "updated_at": "2027-01-01T03:13:40.214Z"
     },
     "vienna-secession-founded": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "038a0951355434146c369c8c5faaa75d2dc5322924aa58e6ffea9a229cc044e9",
+      "updated_at": "2027-01-01T03:16:10.398Z"
     },
     "fauvism-salon-automne": {
       "state": "pending",
