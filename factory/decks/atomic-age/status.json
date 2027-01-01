@@ -3,7 +3,7 @@
   "name": "The Atomic Age",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T10:16:43.165Z",
-  "updated_at": "2027-01-01T11:20:45.550Z",
+  "updated_at": "2027-01-01T11:23:25.812Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -44,10 +44,11 @@
       "updated_at": "2027-01-01T11:20:45.550Z"
     },
     "tsar-bomba-detonated": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "88e255dbdea74dfc6614220c738d4d671e5ab0faf79293b9f9515fa8de1a96ba",
+      "updated_at": "2027-01-01T11:23:25.812Z"
     },
     "china-first-nuclear-test": {
       "state": "pending",
