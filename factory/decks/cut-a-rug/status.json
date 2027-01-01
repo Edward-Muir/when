@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:46:43.712Z",
+  "updated_at": "2027-01-01T21:49:53.781Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,10 +149,11 @@
       "updated_at": "2027-01-01T21:46:43.712Z"
     },
     "ymca-village-people-dance": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "64f1801d391c3dc401c317aad9cd1b243e80d4d011004da881335a4f2cb37062",
+      "updated_at": "2027-01-01T21:49:53.781Z"
     },
     "moonwalk-motown-25": {
       "state": "pending",
