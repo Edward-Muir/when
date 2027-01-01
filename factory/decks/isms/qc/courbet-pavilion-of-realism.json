@@ -1,0 +1,15 @@
+{
+  "slug": "courbet-pavilion-of-realism",
+  "description": "A bearded man in a dark coat and waistcoat stands in a wooden-walled room with a skylight, leaning on a large canvas on an easel showing men breaking stones with hammers and a figure carrying a basket. Top-hatted and bowler-hatted men and a woman in a dark dress look at framed paintings hung on the walls. The clothing looks mid-19th century. There is no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "fail",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The picture is a room interior, not a painting filling the frame edge to edge: the wooden walls, skylight, rafters and hung framed pictures all surround the large canvas, which sits on an easel inside the room. The scene asks for a hut interior, but the card needs the artwork itself to fill the image, so the room counts as a room around the painting."
+}

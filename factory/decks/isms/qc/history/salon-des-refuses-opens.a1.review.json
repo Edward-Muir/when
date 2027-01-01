@@ -1,0 +1,15 @@
+{
+  "slug": "salon-des-refuses-opens",
+  "description": "A crowded 19th-century gallery room with dense gilt-framed paintings covering the walls. In the centre, a crowd of top-hatted men and women in crinolines look and point at a large forest picnic painting, where a nude woman sits beside two clothed men. A man with a pointer stands in front, and a uniformed guard stands at right. There is no legible text, and the image fills the frame edge to edge, with a small coloured mark in the bottom-right corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The picnic painting within the scene shows a clearly visible nude woman, which breaks the no-nudity rule. Repaint the canvas within the gallery scene so the figure is clothed or removed from view, keeping the crowd and the gallery setting."
+}

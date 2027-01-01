@@ -1,0 +1,213 @@
+{
+  "deck": "isms",
+  "name": "Isms",
+  "stage": "pr-open",
+  "created_at": "2027-01-01T00:18:58.555Z",
+  "updated_at": "2027-01-01T09:09:09.065Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2027-01-01T00:18:58.555Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2027-01-01T01:09:35.151Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2027-01-01T08:07:58.288Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2027-01-01T09:07:18.840Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2027-01-01T09:09:09.065Z"
+    }
+  ],
+  "slugs": {
+    "suger-saint-denis-gothic-choir": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f855b02a1563294c599c2ef9ba068b476c688dc225dea9a03a9e0101414a3cb2",
+      "updated_at": "2027-01-01T02:07:40.568Z"
+    },
+    "neoclassicism-winckelmann-greek-ideals": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "17996d482fac717452c5cd4273ea61054f6c1871ff7005d58b3a966e4d1b0abb",
+      "updated_at": "2027-01-01T02:07:40.601Z"
+    },
+    "nazarene-brotherhood-vienna": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0b94a50d77ca0bb39dcbb1c50a0fc344d0882a51ca012257be59d00209ca3304",
+      "updated_at": "2027-01-01T02:07:40.631Z"
+    },
+    "hudson-river-school-begins": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5ad719f8379119cc60178e5c9b72c28edd68da5a3ecc9b34e3b692e5c30e063c",
+      "updated_at": "2027-01-01T02:07:40.660Z"
+    },
+    "pre-raphaelite-brotherhood-formed": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ecdb58a462d633b278723963c179d284fb767e50f7d72d01115c39e169a3b490",
+      "updated_at": "2027-01-01T02:07:40.691Z"
+    },
+    "courbet-pavilion-of-realism": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b2023e85e76008bddd71b844b2605a7c970d617f9e4c7ffd5057e5d13245447a",
+      "updated_at": "2027-01-01T02:07:40.721Z"
+    },
+    "morris-and-co-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "3e83535642712d08a684a7297fa20731f37bbd72cef5df189056bdb438eb503a",
+      "updated_at": "2027-01-01T02:07:40.751Z"
+    },
+    "salon-des-refuses-opens": {
+      "state": "qc-pass",
+      "attempts": 2,
+      "reason": null,
+      "sha256": "26df5ed928a5ce491bcebf8f8330ad5b3869342c93c92f809ddbd6ef460c03b3",
+      "updated_at": "2027-01-01T04:08:15.526Z"
+    },
+    "japonisme-paris-exposition": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fd7201fc3fa8eb30731ffedc01d174edcb6867dca996b187cabf9c2a71e13189",
+      "updated_at": "2027-01-01T02:07:40.812Z"
+    },
+    "symbolist-manifesto-moreas": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "939b6a926327c6b42b5266ef2827f45ed4cdffae74d1e176b3af7c8acd261298",
+      "updated_at": "2027-01-01T02:07:40.843Z"
+    },
+    "maison-art-nouveau-bing": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "cd481fad1a2db4d1fbcee60e922b65f9bad5c32639ee074af25241504698ee1d",
+      "updated_at": "2027-01-01T04:08:15.566Z"
+    },
+    "vienna-secession-founded": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "038a0951355434146c369c8c5faaa75d2dc5322924aa58e6ffea9a229cc044e9",
+      "updated_at": "2027-01-01T04:08:15.600Z"
+    },
+    "fauvism-salon-automne": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "4eaab6871f7fab6d81694f8955d2621d4ca7cac04b86a743851d3dfc160c48f9",
+      "updated_at": "2027-01-01T04:08:15.632Z"
+    },
+    "futurist-manifesto-marinetti": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "17b94b2c0bf10d804f9aa0d0fdab380aa4b089451fde609e5d1244c01ebb6def",
+      "updated_at": "2027-01-01T04:08:15.670Z"
+    },
+    "armory-show-new-york": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "7d249b1b2dda768990c808f5a81cc79bd0effbb978a896336742f49eb9461b58",
+      "updated_at": "2027-01-01T04:08:15.702Z"
+    },
+    "abstract-expressionism-named-1946": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "1eeb30aa6259803968f8285eedef693f19bf34a3317e0d8d81dc77f6f64d1e68",
+      "updated_at": "2027-01-01T04:08:15.736Z"
+    },
+    "cobra-group-founded-paris": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "023ddc58573edd600865176749e734043ef20c5dfee9e548970a3fc4a007d963",
+      "updated_at": "2027-01-01T04:08:15.769Z"
+    },
+    "gutai-group-founded-japan": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "81fae44a9ac59a5f7e7cae2eaf3ac1553096a3f6b676d0c3750163fa0d863170",
+      "updated_at": "2027-01-01T04:08:15.801Z"
+    },
+    "hamilton-just-what-is-it-pop-art": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "72c0917c0217810e8ba62210e585c616fe4b61d59e9df2c1578bfb0415c56715",
+      "updated_at": "2027-01-01T04:08:15.833Z"
+    },
+    "responsive-eye-op-art-moma": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "dc95ef6d0896646032f8eb8b59ba55645801ecf09c42fc4ee46dc688b3a8653a",
+      "updated_at": "2027-01-01T06:10:10.394Z"
+    },
+    "earthworks-show-land-art": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "281b412e195b4e4287b7d60e73dfbe5ad6683f1145d05d2e8823f250f7c6b10c",
+      "updated_at": "2027-01-01T06:10:10.426Z"
+    },
+    "taki-183-graffiti-newspaper": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "ca43e5ddc573bb9ace499d17c5443c9dc565e8353aec5ae99b1932139cd3a2d7",
+      "updated_at": "2027-01-01T06:10:10.457Z"
+    },
+    "new-spirit-in-painting-royal-academy": {
+      "state": "qc-pass",
+      "attempts": 2,
+      "reason": null,
+      "sha256": "5d5fd2868981a82de29d152121bfb09f31ce005a94cad04d4f400944b5010fae",
+      "updated_at": "2027-01-01T08:07:58.288Z"
+    },
+    "freeze-exhibition-yba-london": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "b59a5a722ecaf75390a99606d593c03a2ed2c50f0502df7c760e186599bb6d3c",
+      "updated_at": "2027-01-01T06:10:10.518Z"
+    },
+    "stuckism-founded-london": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "0463406e3a7f357e9c5c8490a6cc9f59f63c9b25140a74e7585d5ad3ee0d6008",
+      "updated_at": "2027-01-01T06:10:10.549Z"
+    },
+    "murakami-superflat-exhibition": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "fae60b8fba82b95341ef1e86f1a166cf9c70e098259cf044d18af8fa51abc701",
+      "updated_at": "2027-01-01T06:10:10.578Z"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+ "beats": [
+  {
+   "beat": 0,
+   "decision": "new",
+   "slug": "suger-saint-denis-gothic-choir"
+  },
+  {
+   "beat": 1,
+   "decision": "cut",
+   "slug": null,
+   "why": "not a movement launch; weakest on scope"
+  },
+  {
+   "beat": 2,
+   "decision": "cut",
+   "slug": null,
+   "why": "a treatise, not a movement launch"
+  },
+  {
+   "beat": 3,
+   "decision": "cut",
+   "slug": null,
+   "why": "an academy, not a movement launch"
+  },
+  {
+   "beat": 4,
+   "decision": "cut",
+   "slug": null,
+   "why": "an academy, not a movement launch"
+  },
+  {
+   "beat": 5,
+   "decision": "cut",
+   "slug": null,
+   "why": "an academy, not a movement launch"
+  },
+  {
+   "beat": 6,
+   "decision": "new",
+   "slug": "neoclassicism-winckelmann-greek-ideals"
+  },
+  {
+   "beat": 7,
+   "decision": "cut",
+   "slug": null,
+   "why": "an institution, not a movement launch"
+  },
+  {
+   "beat": 8,
+   "decision": "new",
+   "slug": "nazarene-brotherhood-vienna"
+  },
+  {
+   "beat": 9,
+   "decision": "new",
+   "slug": "hudson-river-school-begins"
+  },
+  {
+   "beat": 10,
+   "decision": "new",
+   "slug": "pre-raphaelite-brotherhood-formed"
+  },
+  {
+   "beat": 11,
+   "decision": "new",
+   "slug": "courbet-pavilion-of-realism"
+  },
+  {
+   "beat": 12,
+   "decision": "new",
+   "slug": "morris-and-co-founded"
+  },
+  {
+   "beat": 13,
+   "decision": "new",
+   "slug": "salon-des-refuses-opens"
+  },
+  {
+   "beat": 14,
+   "decision": "new",
+   "slug": "japonisme-paris-exposition"
+  },
+  {
+   "beat": 15,
+   "decision": "reuse",
+   "slug": "first-impressionist-exhibition",
+   "why": "same event and year (1874)"
+  },
+  {
+   "beat": 16,
+   "decision": "new",
+   "slug": "symbolist-manifesto-moreas"
+  },
+  {
+   "beat": 17,
+   "decision": "cut",
+   "slug": null,
+   "why": "fame 1 and crowds 1886-1895 decade"
+  },
+  {
+   "beat": 18,
+   "decision": "new",
+   "slug": "maison-art-nouveau-bing"
+  },
+  {
+   "beat": 19,
+   "decision": "new",
+   "slug": "vienna-secession-founded"
+  },
+  {
+   "beat": 20,
+   "decision": "new",
+   "slug": "fauvism-salon-automne"
+  },
+  {
+   "beat": 21,
+   "decision": "new",
+   "slug": "futurist-manifesto-marinetti"
+  },
+  {
+   "beat": 22,
+   "decision": "new",
+   "slug": "armory-show-new-york"
+  },
+  {
+   "beat": 23,
+   "decision": "reuse",
+   "slug": "dada-movement",
+   "why": "same event and year (1916)"
+  },
+  {
+   "beat": 24,
+   "decision": "reuse",
+   "slug": "bauhaus-founded",
+   "why": "same event and year (1919)"
+  },
+  {
+   "beat": 25,
+   "decision": "reuse",
+   "slug": "surrealist-manifesto",
+   "why": "same event and year (1924)"
+  },
+  {
+   "beat": 26,
+   "decision": "cut",
+   "slug": null,
+   "why": "fame 1 association; dense-ish, least famous"
+  },
+  {
+   "beat": 27,
+   "decision": "cut",
+   "slug": null,
+   "why": "an exhibition about existing movements, not a launch"
+  },
+  {
+   "beat": 28,
+   "decision": "new",
+   "slug": "abstract-expressionism-named-1946"
+  },
+  {
+   "beat": 29,
+   "decision": "new",
+   "slug": "cobra-group-founded-paris"
+  },
+  {
+   "beat": 30,
+   "decision": "new",
+   "slug": "gutai-group-founded-japan"
+  },
+  {
+   "beat": 31,
+   "decision": "new",
+   "slug": "hamilton-just-what-is-it-pop-art"
+  },
+  {
+   "beat": 32,
+   "decision": "new",
+   "slug": "responsive-eye-op-art-moma"
+  },
+  {
+   "beat": 33,
+   "decision": "new",
+   "slug": "earthworks-show-land-art"
+  },
+  {
+   "beat": 34,
+   "decision": "new",
+   "slug": "taki-183-graffiti-newspaper"
+  },
+  {
+   "beat": 35,
+   "decision": "cut",
+   "slug": null,
+   "why": "fame 1 street scene, cut to reach 30"
+  },
+  {
+   "beat": 36,
+   "decision": "new",
+   "slug": "new-spirit-in-painting-royal-academy"
+  },
+  {
+   "beat": 37,
+   "decision": "new",
+   "slug": "freeze-exhibition-yba-london"
+  },
+  {
+   "beat": 38,
+   "decision": "new",
+   "slug": "stuckism-founded-london"
+  },
+  {
+   "beat": 39,
+   "decision": "new",
+   "slug": "murakami-superflat-exhibition"
+  }
+ ],
+ "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 6/8               (advisory, 6+ is spread)\n  PASS  band 0 7               (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1855-1863 (want 3 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)",
+ "overlap": "Overlap against 116 earlier themes:\n  no card is shared with any earlier theme",
+ "footholds": [
+  "suger-saint-denis-gothic-choir",
+  "fauvism-salon-automne",
+  "futurist-manifesto-marinetti",
+  "hamilton-just-what-is-it-pop-art",
+  "abstract-expressionism-named-1946",
+  "armory-show-new-york",
+  "taki-183-graffiti-newspaper"
+ ]
+}

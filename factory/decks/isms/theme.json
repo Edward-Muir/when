@@ -1,0 +1,38 @@
+{
+  "id": "isms",
+  "name": "Isms",
+  "scope": "Yes if it is the launch of an art movement",
+  "boundary": "Isms: the birth of a movement; single famous paintings go to Gallery Greats, modern buildings to Modern Marvels.",
+  "neighbours": [
+    "gallery-greats",
+    "modern-marvels"
+  ],
+  "grid": {
+    "categories": [
+      "art"
+    ],
+    "eras": [
+      "industrial",
+      "worldWars",
+      "coldWar"
+    ],
+    "regions": [
+      "Europe",
+      "North America"
+    ]
+  },
+  "example_beats": [
+    "Pre-Raphaelite Brotherhood formed (1848)",
+    "First Impressionist exhibition (1874)",
+    "Fauvism debuts at the Salon d'Automne (1905)",
+    "Futurist Manifesto published (1909)",
+    "Armory Show brings modern art to America (1913)",
+    "Dada begins at Cabaret Voltaire (1916)",
+    "Bauhaus founded (1919)",
+    "Surrealist Manifesto (1924)",
+    "Pop art's first collage (1956)",
+    "Fluxus festival in Wiesbaden (1962)"
+  ],
+  "appeal": 1,
+  "status": "authoring"
+}
