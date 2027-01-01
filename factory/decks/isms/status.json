@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:11:44.229Z",
+  "updated_at": "2027-01-01T05:19:15.966Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -163,10 +163,11 @@
       "updated_at": "2027-01-01T05:11:44.229Z"
     },
     "taki-183-graffiti-newspaper": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ca43e5ddc573bb9ace499d17c5443c9dc565e8353aec5ae99b1932139cd3a2d7",
+      "updated_at": "2027-01-01T05:19:15.966Z"
     },
     "new-spirit-in-painting-royal-academy": {
       "state": "pending",
