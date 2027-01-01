@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T01:30:28.569Z",
+  "updated_at": "2027-01-01T01:33:08.700Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2027-01-01T01:30:28.569Z"
     },
     "japonisme-paris-exposition": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fd7201fc3fa8eb30731ffedc01d174edcb6867dca996b187cabf9c2a71e13189",
+      "updated_at": "2027-01-01T01:33:08.700Z"
     },
     "symbolist-manifesto-moreas": {
       "state": "pending",
