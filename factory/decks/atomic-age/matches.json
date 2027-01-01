@@ -1,0 +1,3186 @@
+[
+  {
+    "beat": 0,
+    "year": 1939,
+    "title": "Einstein Letter Warns Roosevelt",
+    "candidates": [
+      {
+        "name": "wizard-of-oz",
+        "friendly_name": "Wizard of Oz Released",
+        "year": 1939,
+        "description": "The classic Technicolor musical fantasy opened in American cinemas after a small-town test screening.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "nylon-stockings-debut",
+        "friendly_name": "Nylon Stockings Go on Sale",
+        "year": 1940,
+        "description": "DuPont's nylon stockings hit American stores and sold millions of pairs, revolutionizing women's hosiery.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "wwii-start",
+        "friendly_name": "World War II Begins",
+        "year": 1939,
+        "description": "Germany invaded Poland, triggering declarations of war from Britain and France.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gone-with-wind-film",
+        "friendly_name": "Gone with the Wind Released",
+        "year": 1939,
+        "description": "The epic Civil War film became the highest-grossing movie of its era.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nazi-soviet-pact",
+        "friendly_name": "Nazi-Soviet Pact",
+        "year": 1939,
+        "description": "Germany and Soviet Union signed non-aggression pact with secret protocols dividing Eastern Europe.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "helicopter-modern",
+        "friendly_name": "Modern Helicopter Invented",
+        "year": 1939,
+        "description": "Igor Sikorsky flew the VS-300, the first practical single-rotor helicopter.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1942,
+    "title": "First Chain Reaction in Chicago",
+    "candidates": [
+      {
+        "name": "first-nuclear-reactor",
+        "friendly_name": "First Nuclear Reactor",
+        "year": 1942,
+        "description": "Enrico Fermi achieved the first controlled nuclear chain reaction at Chicago Pile-1 beneath Stagg Field.",
+        "score": 6,
+        "shared": [
+          "chain",
+          "reaction",
+          "chicago",
+          "beneath",
+          "nuclear",
+          "pile"
+        ]
+      },
+      {
+        "name": "hamburg-firestorm",
+        "friendly_name": "Hamburg Firestorm",
+        "year": 1943,
+        "description": "Allied bombing raids on Hamburg created a self sustaining firestorm that killed tens of thousands of people within days.",
+        "score": 2,
+        "shared": [
+          "self",
+          "sustaining"
+        ]
+      },
+      {
+        "name": "penicillin-mass-produced",
+        "friendly_name": "Penicillin Mass Produced",
+        "year": 1942,
+        "description": "Scientists developed methods to mass produce the life-saving antibiotic.",
+        "score": 1,
+        "shared": [
+          "scientists"
+        ]
+      },
+      {
+        "name": "pay-as-you-go-withholding",
+        "friendly_name": "Pay-As-You-Go Withholding Begins",
+        "year": 1943,
+        "description": "American employers started deducting income tax straight from wages, so that millions of workers paid as they earned.",
+        "score": 1,
+        "shared": [
+          "started"
+        ]
+      },
+      {
+        "name": "maslow-hierarchy-of-needs",
+        "friendly_name": "Maslow's Hierarchy of Needs",
+        "year": 1943,
+        "description": "An American psychologist arranged human motivations in a pyramid, from food and safety up to self-fulfilment.",
+        "score": 1,
+        "shared": [
+          "self"
+        ]
+      },
+      {
+        "name": "battle-el-alamein",
+        "friendly_name": "Battle of El Alamein",
+        "year": 1942,
+        "description": "Montgomery's victory over Rommel turned the tide in North Africa.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1943,
+    "title": "Los Alamos Laboratory Opens",
+    "candidates": [
+      {
+        "name": "oklahoma-premieres",
+        "friendly_name": "Oklahoma Opens on Broadway",
+        "year": 1943,
+        "description": "A Broadway musical set on the American frontier fully integrated song, dance and story, defining the modern book musical.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "birth-stephen-hawking",
+        "friendly_name": "Birth of Stephen Hawking",
+        "year": 1942,
+        "description": "The English physicist who advanced black hole theory and wrote the bestseller A Brief History of Time.",
+        "score": 1,
+        "shared": [
+          "physicist"
+        ]
+      },
+      {
+        "name": "bracero-program-begins",
+        "friendly_name": "Bracero Program Begins",
+        "year": 1942,
+        "description": "The US recruited millions of Mexican guest workers under the Bracero labor migration program.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "great-migration-black-americans",
+        "friendly_name": "The Great Migration",
+        "year": 1916,
+        "year_end": 1970,
+        "description": "Millions of Black Americans moved from the rural South to northern cities seeking work and freedom.",
+        "score": 1,
+        "shared": [
+          "work"
+        ]
+      },
+      {
+        "name": "third-plague-pandemic",
+        "friendly_name": "Third Plague Pandemic",
+        "year": 1855,
+        "year_end": 1960,
+        "description": "A bubonic plague pandemic began in China and spread worldwide.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "stalingrad",
+        "friendly_name": "Battle of Stalingrad Ends",
+        "year": 1943,
+        "description": "Soviet forces defeated Germany in a turning point of World War II.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1945,
+    "title": "Hiroshima Is Bombed",
+    "candidates": [
+      {
+        "name": "hiroshima",
+        "friendly_name": "Atomic Bomb Dropped on Hiroshima",
+        "year": 1945,
+        "description": "The first nuclear weapon used in warfare devastated Hiroshima.",
+        "score": 6,
+        "shared": [
+          "hiroshima",
+          "dropped",
+          "bomb",
+          "nuclear",
+          "weapon",
+          "used"
+        ]
+      },
+      {
+        "name": "atomic-bomb-nagasaki-ww2",
+        "friendly_name": "Atomic Bomb on Nagasaki",
+        "year": 1945,
+        "description": "The US dropped a plutonium bomb on Nagasaki three days after Hiroshima, hastening Japan's surrender.",
+        "score": 3,
+        "shared": [
+          "hiroshima",
+          "dropped",
+          "bomb"
+        ]
+      },
+      {
+        "name": "trinity-nuclear-test",
+        "friendly_name": "First Nuclear Bomb Tested",
+        "year": 1945,
+        "description": "The Trinity test in New Mexico detonated the first nuclear weapon, ushering in the atomic age.",
+        "score": 3,
+        "shared": [
+          "bomb",
+          "nuclear",
+          "weapon"
+        ]
+      },
+      {
+        "name": "battle-of-the-philippine-sea",
+        "friendly_name": "Battle of the Philippine Sea",
+        "year": 1944,
+        "description": "US Navy destroyed Japanese naval aviation in the 'Great Marianas Turkey Shoot,' securing air superiority in the Pacific War.",
+        "score": 2,
+        "shared": [
+          "japanese",
+          "war"
+        ]
+      },
+      {
+        "name": "tokyo-war-crimes-trials",
+        "friendly_name": "Tokyo War Crimes Trials",
+        "year": 1946,
+        "year_end": 1948,
+        "description": "An Allied tribunal tried Japanese leaders for wartime atrocities, the Pacific counterpart to Nuremberg.",
+        "score": 2,
+        "shared": [
+          "japanese",
+          "war"
+        ]
+      },
+      {
+        "name": "internment-japanese-americans",
+        "friendly_name": "Internment of Japanese Americans",
+        "year": 1942,
+        "year_end": 1946,
+        "description": "US government forcibly relocated 120,000 Japanese Americans to internment camps during World War II.",
+        "score": 2,
+        "shared": [
+          "japanese",
+          "war"
+        ]
+      },
+      {
+        "name": "sino-japanese-war",
+        "friendly_name": "Second Sino-Japanese War",
+        "year": 1937,
+        "year_end": 1945,
+        "description": "Japan launched a full-scale invasion of China, killing millions of civilians.",
+        "score": 2,
+        "shared": [
+          "japanese",
+          "war"
+        ]
+      },
+      {
+        "name": "wwii-end-europe",
+        "friendly_name": "V-E Day",
+        "year": 1945,
+        "description": "Nazi Germany surrendered unconditionally, ending World War II in Europe.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "nuremberg-trials",
+        "friendly_name": "Nuremberg Trials Begin",
+        "year": 1945,
+        "description": "Nazi war criminals were prosecuted for crimes against humanity.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "wwii-end",
+        "friendly_name": "World War II Ends",
+        "year": 1945,
+        "description": "Japan surrendered following the atomic bombings, ending WWII.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      },
+      {
+        "name": "dresden-bombing",
+        "friendly_name": "Dresden Bombing",
+        "year": 1945,
+        "description": "Allied firebombing of Dresden killed approximately 25,000 people and destroyed the historic city center, becoming one of WWII's most controversial attacks.",
+        "score": 1,
+        "shared": [
+          "city"
+        ]
+      },
+      {
+        "name": "post-war-german-expulsions",
+        "friendly_name": "German Expulsions From the East",
+        "year": 1945,
+        "year_end": 1950,
+        "description": "Millions of ethnic Germans were expelled from Eastern Europe at the close of the Second World War.",
+        "score": 1,
+        "shared": [
+          "war"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1946,
+    "title": "Bomb Tests at Bikini Atoll",
+    "candidates": [
+      {
+        "name": "trinity-nuclear-test",
+        "friendly_name": "First Nuclear Bomb Tested",
+        "year": 1945,
+        "description": "The Trinity test in New Mexico detonated the first nuclear weapon, ushering in the atomic age.",
+        "score": 4,
+        "shared": [
+          "bomb",
+          "atomic",
+          "detonated",
+          "test"
+        ]
+      },
+      {
+        "name": "bikini-introduced",
+        "friendly_name": "The Bikini Unveiled",
+        "year": 1946,
+        "description": "Designer Louis Reard debuted the two-piece bikini in Paris, named after a nuclear test site for its impact.",
+        "score": 2,
+        "shared": [
+          "bikini",
+          "test"
+        ]
+      },
+      {
+        "name": "hiroshima",
+        "friendly_name": "Atomic Bomb Dropped on Hiroshima",
+        "year": 1945,
+        "description": "The first nuclear weapon used in warfare devastated Hiroshima.",
+        "score": 2,
+        "shared": [
+          "bomb",
+          "atomic"
+        ]
+      },
+      {
+        "name": "atomic-bomb-nagasaki-ww2",
+        "friendly_name": "Atomic Bomb on Nagasaki",
+        "year": 1945,
+        "description": "The US dropped a plutonium bomb on Nagasaki three days after Hiroshima, hastening Japan's surrender.",
+        "score": 2,
+        "shared": [
+          "bomb",
+          "atomic"
+        ]
+      },
+      {
+        "name": "tokyo-war-crimes-trials",
+        "friendly_name": "Tokyo War Crimes Trials",
+        "year": 1946,
+        "year_end": 1948,
+        "description": "An Allied tribunal tried Japanese leaders for wartime atrocities, the Pacific counterpart to Nuremberg.",
+        "score": 1,
+        "shared": [
+          "pacific"
+        ]
+      },
+      {
+        "name": "wwii-end",
+        "friendly_name": "World War II Ends",
+        "year": 1945,
+        "description": "Japan surrendered following the atomic bombings, ending WWII.",
+        "score": 1,
+        "shared": [
+          "atomic"
+        ]
+      },
+      {
+        "name": "tokyo-firebombing",
+        "friendly_name": "Tokyo Firebombing",
+        "year": 1945,
+        "description": "US bombers dropped incendiary bombs on Tokyo, killing over 100,000 civilians in the deadliest air raid.",
+        "score": 1,
+        "shared": [
+          "bombs"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1947,
+    "title": "Doomsday Clock Is Unveiled",
+    "candidates": [
+      {
+        "name": "bikini-introduced",
+        "friendly_name": "The Bikini Unveiled",
+        "year": 1946,
+        "description": "Designer Louis Reard debuted the two-piece bikini in Paris, named after a nuclear test site for its impact.",
+        "score": 2,
+        "shared": [
+          "unveiled",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "transistor-invented",
+        "friendly_name": "Transistor Invented",
+        "year": 1947,
+        "description": "Bell Labs scientists Bardeen, Brattain, and Shockley invented the transistor, enabling modern electronics.",
+        "score": 1,
+        "shared": [
+          "scientists"
+        ]
+      },
+      {
+        "name": "flag-india-tricolour-adopted",
+        "friendly_name": "India's Tricolour Adopted",
+        "year": 1947,
+        "description": "The constituent assembly approved a saffron, white and green flag, with a wheel of law at its centre, just before freedom.",
+        "score": 1,
+        "shared": [
+          "before"
+        ]
+      },
+      {
+        "name": "french-indochina-war-begins",
+        "friendly_name": "French-Indochina War Begins",
+        "year": 1946,
+        "description": "Ho Chi Minh's Viet Minh began armed resistance against French colonial rule, starting an eight-year war that ended with French defeat at Dien Bien Phu.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "apartheid-begins",
+        "friendly_name": "Apartheid Begins",
+        "year": 1948,
+        "description": "South Africa's National Party began implementing apartheid, a system of institutionalized racial segregation.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "israel-founded",
+        "friendly_name": "State of Israel Founded",
+        "year": 1948,
+        "description": "Israel declared independence as a Jewish homeland.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "first-eniac-computer",
+        "friendly_name": "First ENIAC Computer",
+        "year": 1946,
+        "description": "ENIAC, the first general-purpose electronic computer, was unveiled at the University of Pennsylvania.",
+        "score": 1,
+        "shared": [
+          "unveiled"
+        ]
+      },
+      {
+        "name": "who-founded",
+        "friendly_name": "WHO Founded",
+        "year": 1948,
+        "description": "World Health Organization was established as a UN agency to coordinate international public health.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "palestinian-exodus",
+        "friendly_name": "Palestinian Exodus",
+        "year": 1948,
+        "description": "Around 700,000 Palestinians fled or were expelled during the war that founded Israel, the Nakba.",
+        "score": 1,
+        "shared": [
+          "founded"
+        ]
+      },
+      {
+        "name": "gamow-hot-big-bang",
+        "friendly_name": "Gamow's Hot Early Universe",
+        "year": 1946,
+        "description": "Gamow argued the expanding universe began hot and dense enough to forge the lightest chemical elements.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "third-plague-pandemic",
+        "friendly_name": "Third Plague Pandemic",
+        "year": 1855,
+        "year_end": 1960,
+        "description": "A bubonic plague pandemic began in China and spread worldwide.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1949,
+    "title": "First Soviet Atomic Bomb",
+    "candidates": [
+      {
+        "name": "first-soviet-nuclear-test",
+        "friendly_name": "First Soviet Nuclear Test",
+        "year": 1949,
+        "description": "The Soviet Union detonated its first atomic bomb, codenamed 'First Lightning,' ending the American nuclear monopoly.",
+        "score": 8,
+        "shared": [
+          "soviet",
+          "atomic",
+          "bomb",
+          "detonated",
+          "nuclear",
+          "ending",
+          "american",
+          "monopoly"
+        ]
+      },
+      {
+        "name": "tokamak-fusion-reactor",
+        "friendly_name": "Tokamak Fusion Reactor",
+        "year": 1950,
+        "description": "Tamm and Sakharov designed a magnetic confinement device for controlled nuclear fusion.",
+        "score": 2,
+        "shared": [
+          "nuclear",
+          "device"
+        ]
+      },
+      {
+        "name": "indonesia-independence",
+        "friendly_name": "Indonesia Independence",
+        "year": 1949,
+        "description": "Netherlands recognized Indonesian independence after four years of armed struggle against colonial rule.",
+        "score": 1,
+        "shared": [
+          "years"
+        ]
+      },
+      {
+        "name": "atomic-clock-first",
+        "friendly_name": "Atomic Clock Invented",
+        "year": 1949,
+        "description": "NIST built the first atomic clock, using ammonia molecules for unprecedented timekeeping accuracy.",
+        "score": 1,
+        "shared": [
+          "atomic"
+        ]
+      },
+      {
+        "name": "berlin-airlift",
+        "friendly_name": "Berlin Airlift Begins",
+        "year": 1948,
+        "description": "Western powers supplied West Berlin by air during the Soviet blockade.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "ashgabat-earthquake",
+        "friendly_name": "Ashgabat Earthquake",
+        "year": 1948,
+        "description": "A massive earthquake destroyed most of Ashgabat in Soviet Turkmenistan, and the state hid the true toll for decades.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1952,
+    "title": "First Hydrogen Bomb Tested",
+    "candidates": [
+      {
+        "name": "first-hydrogen-bomb-test",
+        "friendly_name": "First Hydrogen Bomb Test",
+        "year": 1952,
+        "description": "The United States detonated Ivy Mike, the first thermonuclear device, at Enewetak Atoll with a 10.4 megaton yield.",
+        "score": 4,
+        "shared": [
+          "hydrogen",
+          "bomb",
+          "device",
+          "mike"
+        ]
+      },
+      {
+        "name": "east-german-uprising",
+        "friendly_name": "East German Uprising",
+        "year": 1953,
+        "description": "Workers in East Berlin and across East Germany rose up against the communist government before Soviet tanks crushed the rebellion.",
+        "score": 1,
+        "shared": [
+          "before"
+        ]
+      },
+      {
+        "name": "anzus-treaty",
+        "friendly_name": "ANZUS Treaty",
+        "year": 1951,
+        "description": "Security alliance between Australia, New Zealand, and the United States for Pacific defense.",
+        "score": 1,
+        "shared": [
+          "pacific"
+        ]
+      },
+      {
+        "name": "cochran-sound-barrier",
+        "friendly_name": "Cochran Breaks the Sound Barrier",
+        "year": 1953,
+        "description": "Jacqueline Cochran became the first woman to fly faster than sound, piloting an F-86 Sabre over the Mojave Desert.",
+        "score": 1,
+        "shared": [
+          "than"
+        ]
+      },
+      {
+        "name": "batista-cuba-coup",
+        "friendly_name": "Batista Cuba Coup",
+        "year": 1952,
+        "description": "Fulgencio Batista leads a successful coup in Cuba, seizing power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nbc-today-debuts",
+        "friendly_name": "NBC Today Debuts",
+        "year": 1952,
+        "description": "NBCs long-running morning news program Today debuts with host Dave Garroway.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1953,
+    "title": "Atoms for Peace Speech",
+    "candidates": [
+      {
+        "name": "cia-coup-in-guatemala",
+        "friendly_name": "CIA Coup in Guatemala",
+        "year": 1954,
+        "description": "The CIA overthrew democratically elected President Arbenz to protect United Fruit Company interests, beginning decades of military rule and civil war.",
+        "score": 2,
+        "shared": [
+          "president",
+          "united"
+        ]
+      },
+      {
+        "name": "united-nations-hq",
+        "friendly_name": "UN Headquarters Completed",
+        "year": 1952,
+        "description": "The UN complex opened on the East River in New York City.",
+        "score": 2,
+        "shared": [
+          "united",
+          "nations"
+        ]
+      },
+      {
+        "name": "korean-war-armistice",
+        "friendly_name": "Korean War Armistice",
+        "year": 1953,
+        "description": "An armistice halted fighting on the Korean Peninsula, though no peace treaty was signed.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "cia-coup-in-iran",
+        "friendly_name": "CIA Coup in Iran",
+        "year": 1953,
+        "description": "The CIA and MI6 orchestrated a coup that overthrew democratically elected Prime Minister Mosaddegh, restoring Shah Pahlavi to power.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "batista-cuba-coup",
+        "friendly_name": "Batista Cuba Coup",
+        "year": 1952,
+        "description": "Fulgencio Batista leads a successful coup in Cuba, seizing power.",
+        "score": 1,
+        "shared": [
+          "power"
+        ]
+      },
+      {
+        "name": "mccarthy-hearings",
+        "friendly_name": "McCarthy Hearings",
+        "year": 1954,
+        "description": "The televised Army-McCarthy hearings exposed McCarthy's tactics, leading to his political downfall.",
+        "score": 1,
+        "shared": [
+          "leading"
+        ]
+      },
+      {
+        "name": "elizabeth-ii-becomes-queen",
+        "friendly_name": "Elizabeth II Becomes Queen",
+        "year": 1952,
+        "description": "Elizabeth II becomes Queen of the United Kingdom upon the death of her father, George VI.",
+        "score": 1,
+        "shared": [
+          "united"
+        ]
+      },
+      {
+        "name": "seato-formed",
+        "friendly_name": "SEATO Formed",
+        "year": 1954,
+        "description": "Southeast Asian nations formed a collective defense treaty with Western powers.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "first-hydrogen-bomb-test",
+        "friendly_name": "First Hydrogen Bomb Test",
+        "year": 1952,
+        "description": "The United States detonated Ivy Mike, the first thermonuclear device, at Enewetak Atoll with a 10.4 megaton yield.",
+        "score": 1,
+        "shared": [
+          "united"
+        ]
+      },
+      {
+        "name": "uss-nautilus-launched",
+        "friendly_name": "USS Nautilus Launched",
+        "year": 1954,
+        "description": "The first nuclear-powered submarine, USS Nautilus, is launched in Groton, Connecticut.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "dick-button-first-triple-jump-1952",
+        "friendly_name": "First Triple Jump on Ice",
+        "year": 1952,
+        "description": "American Dick Button landed the first triple jump in figure skating competition at the Oslo Winter Olympics.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "apgar-score-newborns",
+        "friendly_name": "Apgar Scores Newborns",
+        "year": 1952,
+        "description": "An American anaesthesiologist devised a quick five-point check of a baby's health in the first minutes after birth.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1954,
+    "title": "Castle Bravo Fallout Disaster",
+    "candidates": [
+      {
+        "name": "le-mans-disaster-1955",
+        "friendly_name": "Le Mans Disaster",
+        "year": 1955,
+        "description": "Pierre Levegh's Mercedes crashed into the crowd at Le Mans, killing over 80 spectators in motorsport's deadliest accident.",
+        "score": 1,
+        "shared": [
+          "disaster"
+        ]
+      },
+      {
+        "name": "cochran-sound-barrier",
+        "friendly_name": "Cochran Breaks the Sound Barrier",
+        "year": 1953,
+        "description": "Jacqueline Cochran became the first woman to fly faster than sound, piloting an F-86 Sabre over the Mojave Desert.",
+        "score": 1,
+        "shared": [
+          "than"
+        ]
+      },
+      {
+        "name": "battle-dien-bien-phu",
+        "friendly_name": "Battle of Điện Biên Phủ",
+        "year": 1954,
+        "description": "Viet Minh forces defeated France, ending French colonial rule in Indochina.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "algerian-war-begins",
+        "friendly_name": "Algerian War Begins",
+        "year": 1954,
+        "description": "The FLN launched attacks against French rule in Algeria, beginning a brutal eight-year war that ended with Algerian independence.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cia-coup-in-guatemala",
+        "friendly_name": "CIA Coup in Guatemala",
+        "year": 1954,
+        "description": "The CIA overthrew democratically elected President Arbenz to protect United Fruit Company interests, beginning decades of military rule and civil war.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "elvis-first-single",
+        "friendly_name": "Elvis Records First Single",
+        "year": 1954,
+        "description": "Elvis Presley recorded That's All Right, launching rock and roll.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1955,
+    "title": "USS Nautilus Goes to Sea",
+    "candidates": [
+      {
+        "name": "uss-nautilus-launched",
+        "friendly_name": "USS Nautilus Launched",
+        "year": 1954,
+        "description": "The first nuclear-powered submarine, USS Nautilus, is launched in Groton, Connecticut.",
+        "score": 4,
+        "shared": [
+          "uss",
+          "nautilus",
+          "submarine",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "first-nuclear-power-plant",
+        "friendly_name": "First Nuclear Power Plant",
+        "year": 1956,
+        "description": "Calder Hall in the UK became the world's first commercial nuclear power station.",
+        "score": 2,
+        "shared": [
+          "nuclear",
+          "power"
+        ]
+      },
+      {
+        "name": "highsmith-talented-mr-ripley",
+        "friendly_name": "Tom Ripley Debuts",
+        "year": 1955,
+        "description": "Patricia Highsmith's charming con man murders his way into a rich man's life in a chilling crime novel set in Italy.",
+        "score": 1,
+        "shared": [
+          "way"
+        ]
+      },
+      {
+        "name": "morocco-independence",
+        "friendly_name": "Morocco Independence",
+        "year": 1956,
+        "description": "Morocco gained independence from France and Spain, restoring the monarchy under Mohammed V.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "bannister-four-minute-mile",
+        "friendly_name": "Bannister's Four-Minute Mile",
+        "year": 1954,
+        "description": "Roger Bannister ran a mile in under four minutes in Oxford, breaking a barrier long thought impossible.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      },
+      {
+        "name": "blood-in-the-water-1956",
+        "friendly_name": "Blood in the Water Match",
+        "year": 1956,
+        "description": "Hungary beat the USSR 4-0 in a violent Olympic water polo semi-final weeks after the crushed Hungarian Revolution.",
+        "score": 1,
+        "shared": [
+          "weeks"
+        ]
+      },
+      {
+        "name": "siege-of-dien-bien-phu",
+        "friendly_name": "Siege of Dien Bien Phu",
+        "year": 1954,
+        "description": "Viet Minh forces besieged a French fortress in the highlands for weeks, a defeat that ended French colonial rule in the region.",
+        "score": 1,
+        "shared": [
+          "weeks"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1956,
+    "title": "Calder Hall Nuclear Plant Opens",
+    "candidates": [
+      {
+        "name": "first-nuclear-power-plant",
+        "friendly_name": "First Nuclear Power Plant",
+        "year": 1956,
+        "description": "Calder Hall in the UK became the world's first commercial nuclear power station.",
+        "score": 6,
+        "shared": [
+          "calder",
+          "hall",
+          "nuclear",
+          "plant",
+          "station",
+          "commercial"
+        ]
+      },
+      {
+        "name": "rome-metro-opens",
+        "friendly_name": "Rome Metro Opens",
+        "year": 1955,
+        "description": "Rome opened its first metro line, linking the central station with a planned district south of the city.",
+        "score": 2,
+        "shared": [
+          "opens",
+          "station"
+        ]
+      },
+      {
+        "name": "ss-ideal-x-sails",
+        "friendly_name": "SS Ideal X Sails",
+        "year": 1956,
+        "description": "The converted tanker Ideal X carried dozens of truck trailers from Newark to Houston on the first commercial voyage of a container ship.",
+        "score": 1,
+        "shared": [
+          "commercial"
+        ]
+      },
+      {
+        "name": "disneyland-opens",
+        "friendly_name": "Disneyland Opens",
+        "year": 1955,
+        "description": "Walt Disney opened his first theme park in Anaheim, California.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "west-side-story-opens",
+        "friendly_name": "West Side Story Opens",
+        "year": 1957,
+        "description": "The groundbreaking musical reimagining Romeo and Juliet opened on Broadway.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "mackinac-bridge",
+        "friendly_name": "Mackinac Bridge Opens",
+        "year": 1957,
+        "description": "A five-mile suspension bridge joined Michigan's upper and lower peninsulas across the storm-swept Straits.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "mir-siberian-diamond-pipe",
+        "friendly_name": "Diamonds Found in Siberia",
+        "year": 1955,
+        "description": "A Soviet prospecting team found the first major diamond-bearing kimberlite pipe, opening a huge mine in frozen ground.",
+        "score": 1,
+        "shared": [
+          "opening"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1957,
+    "title": "Windscale Reactor Fire",
+    "candidates": [
+      {
+        "name": "mackinac-bridge",
+        "friendly_name": "Mackinac Bridge Opens",
+        "year": 1957,
+        "description": "A five-mile suspension bridge joined Michigan's upper and lower peninsulas across the storm-swept Straits.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "helvetica-released",
+        "friendly_name": "Helvetica Released",
+        "year": 1957,
+        "description": "A Swiss foundry issued a neutral sans-serif typeface that spread across corporate logos and street signs worldwide.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "first-nuclear-power-plant",
+        "friendly_name": "First Nuclear Power Plant",
+        "year": 1956,
+        "description": "Calder Hall in the UK became the world's first commercial nuclear power station.",
+        "score": 1,
+        "shared": [
+          "plant"
+        ]
+      },
+      {
+        "name": "west-side-story-opens",
+        "friendly_name": "West Side Story Opens",
+        "year": 1957,
+        "description": "The groundbreaking musical reimagining Romeo and Juliet opened on Broadway.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ghana-independence",
+        "friendly_name": "Ghana Independence",
+        "year": 1957,
+        "description": "Ghana became the first sub-Saharan African nation to gain independence from colonial rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "treaty-rome",
+        "friendly_name": "Treaty of Rome",
+        "year": 1957,
+        "description": "Six nations created the European Economic Community.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1960,
+    "title": "France Tests Its First Bomb",
+    "candidates": [
+      {
+        "name": "ns-lenin-enters-service",
+        "friendly_name": "NS Lenin Enters Service",
+        "year": 1959,
+        "description": "The Soviet Union commissioned Lenin, the first nuclear powered surface ship, an icebreaker built to keep Arctic shipping lanes open year round.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "miles-davis-kind-of-blue",
+        "friendly_name": "Kind of Blue Recorded",
+        "year": 1959,
+        "description": "A modal jazz session with a sextet became the best-selling jazz record of all time and a touchstone for every genre.",
+        "score": 1,
+        "shared": [
+          "blue"
+        ]
+      },
+      {
+        "name": "congo-crisis",
+        "friendly_name": "Congo Crisis",
+        "year": 1960,
+        "year_end": 1965,
+        "description": "The newly independent Congo descended into chaos and Cold War proxy conflict.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sharpeville-massacre",
+        "friendly_name": "Sharpeville Massacre",
+        "year": 1960,
+        "description": "South African police killed 69 Black protesters demonstrating against pass laws, galvanizing international opposition to apartheid.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beatles-form",
+        "friendly_name": "Beatles Form",
+        "year": 1960,
+        "description": "John Lennon's band became the Beatles in Liverpool.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "efta-formed",
+        "friendly_name": "EFTA Formed",
+        "year": 1960,
+        "description": "Seven European nations formed a free trade alternative to the EEC.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1961,
+    "title": "Tsar Bomba Is Detonated",
+    "candidates": [
+      {
+        "name": "cuban-missile-crisis-1962",
+        "friendly_name": "Cuban Missile Crisis",
+        "year": 1962,
+        "description": "A 13-day nuclear standoff between the US and Soviet Union over missiles in Cuba brought the world to the brink of war.",
+        "score": 3,
+        "shared": [
+          "soviet",
+          "union",
+          "over"
+        ]
+      },
+      {
+        "name": "u2-incident",
+        "friendly_name": "U-2 Incident",
+        "year": 1960,
+        "description": "Soviet Union shot down American U-2 spy plane, capturing pilot Gary Powers and escalating Cold War tensions.",
+        "score": 2,
+        "shared": [
+          "soviet",
+          "union"
+        ]
+      },
+      {
+        "name": "first-european-nations-cup-1960",
+        "friendly_name": "First European Nations' Cup",
+        "year": 1960,
+        "description": "The Soviet Union won the first European Nations' Cup, beating Yugoslavia 2-1 in the final in Paris.",
+        "score": 2,
+        "shared": [
+          "soviet",
+          "union"
+        ]
+      },
+      {
+        "name": "world-food-programme-founded",
+        "friendly_name": "World Food Programme Founded",
+        "year": 1961,
+        "description": "The United Nations created a dedicated agency to deliver emergency food aid, now the world's largest hunger relief operation.",
+        "score": 1,
+        "shared": [
+          "largest"
+        ]
+      },
+      {
+        "name": "vienna-summit-kennedy-khrushchev",
+        "friendly_name": "Kennedy Meets Khrushchev in Vienna",
+        "year": 1961,
+        "description": "The young American president and the Soviet premier held a tense two-day summit that left Kennedy shaken.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "valdivia-earthquake",
+        "friendly_name": "Valdivia Earthquake",
+        "year": 1960,
+        "description": "The most powerful earthquake ever recorded struck Chile.",
+        "score": 1,
+        "shared": [
+          "ever"
+        ]
+      },
+      {
+        "name": "led-invented",
+        "friendly_name": "Visible LED Demonstrated",
+        "year": 1962,
+        "description": "Nick Holonyak Jr. demonstrated the first practical visible-spectrum light-emitting diode at General Electric.",
+        "score": 1,
+        "shared": [
+          "visible"
+        ]
+      },
+      {
+        "name": "aral-sea-drying",
+        "friendly_name": "Aral Sea Begins Drying",
+        "year": 1960,
+        "description": "Soviet irrigation projects began diverting rivers, eventually shrinking the Aral Sea to 10% of its size.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1963,
+    "title": "Partial Test Ban Treaty",
+    "candidates": [
+      {
+        "name": "test-ban-treaty",
+        "friendly_name": "Nuclear Test Ban Treaty",
+        "year": 1963,
+        "description": "The US, UK, and USSR agreed to ban nuclear tests in the atmosphere.",
+        "score": 6,
+        "shared": [
+          "test",
+          "ban",
+          "treaty",
+          "agreed",
+          "nuclear",
+          "tests"
+        ]
+      },
+      {
+        "name": "march-on-washington",
+        "friendly_name": "March on Washington",
+        "year": 1963,
+        "description": "250,000 people gathered for civil rights, hearing MLK's I Have a Dream speech.",
+        "score": 1,
+        "shared": [
+          "washington"
+        ]
+      },
+      {
+        "name": "first-woman-space",
+        "friendly_name": "First Woman in Space",
+        "year": 1963,
+        "description": "Soviet cosmonaut Valentina Tereshkova became the first woman to fly in space.",
+        "score": 1,
+        "shared": [
+          "space"
+        ]
+      },
+      {
+        "name": "electronic-cigarette",
+        "friendly_name": "Electronic Cigarette",
+        "year": 1963,
+        "description": "Herbert Gilbert patented a smokeless, non-tobacco electronic device that heated flavored air.",
+        "score": 1,
+        "shared": [
+          "air"
+        ]
+      },
+      {
+        "name": "lbj-sworn-in-air-force-one",
+        "friendly_name": "LBJ Sworn In on Air Force One",
+        "year": 1963,
+        "description": "A Texan took the oath aboard a parked aircraft, with the widow of the slain president standing at his side.",
+        "score": 1,
+        "shared": [
+          "air"
+        ]
+      },
+      {
+        "name": "cuban-missile-crisis-1962",
+        "friendly_name": "Cuban Missile Crisis",
+        "year": 1962,
+        "description": "A 13-day nuclear standoff between the US and Soviet Union over missiles in Cuba brought the world to the brink of war.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "seattle-space-needle",
+        "friendly_name": "Space Needle Completed",
+        "year": 1962,
+        "description": "Seattle's iconic tower was built for the World's Fair.",
+        "score": 1,
+        "shared": [
+          "space"
+        ]
+      },
+      {
+        "name": "fraser-sub-minute-1962",
+        "friendly_name": "Fraser First Woman Under a Minute",
+        "year": 1962,
+        "description": "Dawn Fraser became the first woman to break one minute for 100m freestyle, swimming 59.9 in Melbourne.",
+        "score": 1,
+        "shared": [
+          "under"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1964,
+    "title": "China Tests Its First Bomb",
+    "candidates": [
+      {
+        "name": "test-ban-treaty",
+        "friendly_name": "Nuclear Test Ban Treaty",
+        "year": 1963,
+        "description": "The US, UK, and USSR agreed to ban nuclear tests in the atmosphere.",
+        "score": 2,
+        "shared": [
+          "tests",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "compact-cassette",
+        "friendly_name": "Compact Cassette Invented",
+        "year": 1963,
+        "description": "Philips introduced the compact cassette tape, making portable music recording and playback widely accessible.",
+        "score": 1,
+        "shared": [
+          "making"
+        ]
+      },
+      {
+        "name": "electronic-cigarette",
+        "friendly_name": "Electronic Cigarette",
+        "year": 1963,
+        "description": "Herbert Gilbert patented a smokeless, non-tobacco electronic device that heated flavored air.",
+        "score": 1,
+        "shared": [
+          "device"
+        ]
+      },
+      {
+        "name": "miniskirt-popularized",
+        "friendly_name": "The Miniskirt Takes Off",
+        "year": 1965,
+        "description": "Mary Quant popularized the miniskirt in swinging London, making the daring hemline a symbol of the era.",
+        "score": 1,
+        "shared": [
+          "making"
+        ]
+      },
+      {
+        "name": "zanzibar-revolution",
+        "friendly_name": "Zanzibar Revolution",
+        "year": 1964,
+        "description": "Rebels in Zanzibar begin a revolt and proclaim a republic.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "beatles-ed-sullivan",
+        "friendly_name": "Beatles on Ed Sullivan",
+        "year": 1964,
+        "description": "The Beatles' American TV debut launched the British Invasion.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1966,
+    "title": "Palomares Bomb Accident",
+    "candidates": [
+      {
+        "name": "malcolm-x-assassinated",
+        "friendly_name": "Malcolm X Assassinated",
+        "year": 1965,
+        "description": "Black nationalist leader Malcolm X was shot dead in New York by members of the Nation of Islam, from which he had recently split.",
+        "score": 1,
+        "shared": [
+          "which"
+        ]
+      },
+      {
+        "name": "miranda-v-arizona",
+        "friendly_name": "Miranda v. Arizona",
+        "year": 1966,
+        "description": "Supreme Court required police to inform suspects of their rights before interrogation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "aberfan-disaster",
+        "friendly_name": "Aberfan Disaster",
+        "year": 1966,
+        "description": "A coal waste tip collapsed onto a Welsh village school, killing 144 people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "luna-9-launched",
+        "friendly_name": "Luna 9 Launched",
+        "year": 1966,
+        "description": "The Soviet Union launches the unmanned Luna 9 spacecraft to achieve first soft landing on the Moon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "fiber-optics",
+        "friendly_name": "Fiber Optic Communication Proposed",
+        "year": 1966,
+        "description": "Charles Kao proposed that optical fibers could carry telecommunication signals, earning a Nobel Prize.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "vehicle-assembly-building",
+        "friendly_name": "Vehicle Assembly Building Completed",
+        "year": 1966,
+        "description": "NASA's massive rocket assembly building was completed at Kennedy Space Center.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1967,
+    "title": "Treaty of Tlatelolco Signed",
+    "candidates": [
+      {
+        "name": "nuclear-non-proliferation",
+        "friendly_name": "Nuclear Non-Proliferation Treaty",
+        "year": 1968,
+        "description": "Nations agreed to prevent the spread of nuclear weapons.",
+        "score": 4,
+        "shared": [
+          "treaty",
+          "agreed",
+          "nuclear",
+          "weapons"
+        ]
+      },
+      {
+        "name": "apollo-11-treaty",
+        "friendly_name": "Outer Space Treaty",
+        "year": 1967,
+        "description": "Nations agreed that space should be free for exploration and cannot be claimed.",
+        "score": 3,
+        "shared": [
+          "treaty",
+          "agreed",
+          "free"
+        ]
+      },
+      {
+        "name": "thule-b52-crash",
+        "friendly_name": "Thule Air Base B-52 Crash",
+        "year": 1968,
+        "description": "A B-52 bomber crashes near Thule Air Base, Greenland, contaminating the area when its nuclear payload ruptures.",
+        "score": 2,
+        "shared": [
+          "area",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "tlatelolco-massacre",
+        "friendly_name": "Tlatelolco Massacre",
+        "year": 1968,
+        "description": "Mexican security forces killed hundreds of student protesters in Mexico City's Tlatelolco plaza, days before the Mexico City Olympics.",
+        "score": 1,
+        "shared": [
+          "tlatelolco"
+        ]
+      },
+      {
+        "name": "celtics-eighth-straight-title-1966",
+        "friendly_name": "Celtics Win Eighth Straight Title",
+        "year": 1966,
+        "description": "The Bill Russell-led Boston Celtics won their eighth consecutive NBA championship, a record dynasty in North American sports.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "first-ascent-vinson-massif",
+        "friendly_name": "First Ascent of Vinson Massif",
+        "year": 1966,
+        "description": "An American expedition made the first ascent of Vinson Massif, the highest peak on the Antarctic continent.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1968,
+    "title": "Non-Proliferation Treaty Signed",
+    "candidates": [
+      {
+        "name": "nuclear-non-proliferation",
+        "friendly_name": "Nuclear Non-Proliferation Treaty",
+        "year": 1968,
+        "description": "Nations agreed to prevent the spread of nuclear weapons.",
+        "score": 5,
+        "shared": [
+          "non",
+          "proliferation",
+          "treaty",
+          "nations",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "apollo-11-treaty",
+        "friendly_name": "Outer Space Treaty",
+        "year": 1967,
+        "description": "Nations agreed that space should be free for exploration and cannot be claimed.",
+        "score": 2,
+        "shared": [
+          "treaty",
+          "nations"
+        ]
+      },
+      {
+        "name": "thule-b52-crash",
+        "friendly_name": "Thule Air Base B-52 Crash",
+        "year": 1968,
+        "description": "A B-52 bomber crashes near Thule Air Base, Greenland, contaminating the area when its nuclear payload ruptures.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "world-trade-center-begins",
+        "friendly_name": "World Trade Center Begun",
+        "year": 1968,
+        "description": "Work began on the Twin Towers in Lower Manhattan.",
+        "score": 1,
+        "shared": [
+          "work"
+        ]
+      },
+      {
+        "name": "six-day-war",
+        "friendly_name": "Six-Day War",
+        "year": 1967,
+        "description": "Israel defeated Arab nations and captured the Sinai, Gaza, West Bank, and Golan Heights.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "che-guevara-killed",
+        "friendly_name": "Che Guevara Killed",
+        "year": 1967,
+        "description": "Revolutionary Che Guevara was captured and executed by Bolivian forces with CIA assistance while trying to foment revolution in South America.",
+        "score": 1,
+        "shared": [
+          "while"
+        ]
+      },
+      {
+        "name": "asean-founded",
+        "friendly_name": "ASEAN Founded",
+        "year": 1967,
+        "description": "Five Southeast Asian nations formed an association for regional cooperation.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "nixon-doctrine",
+        "friendly_name": "Nixon Doctrine",
+        "year": 1969,
+        "description": "Nixon declared allies must take primary responsibility for their own defense while US provided support.",
+        "score": 1,
+        "shared": [
+          "while"
+        ]
+      },
+      {
+        "name": "great-migration-black-americans",
+        "friendly_name": "The Great Migration",
+        "year": 1916,
+        "year_end": 1970,
+        "description": "Millions of Black Americans moved from the rural South to northern cities seeking work and freedom.",
+        "score": 1,
+        "shared": [
+          "work"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1970,
+    "title": "NPT Enters Into Force",
+    "candidates": [
+      {
+        "name": "boeing-747-enters-service",
+        "friendly_name": "Boeing 747 Enters Service",
+        "year": 1970,
+        "description": "The worlds first jumbo jet enters commercial service for Pan Am from New York to London.",
+        "score": 1,
+        "shared": [
+          "enters"
+        ]
+      },
+      {
+        "name": "alekseyev-600kg-total-1970",
+        "friendly_name": "Alekseyev Tops 600 kg Total",
+        "year": 1970,
+        "description": "Soviet weightlifter Vasily Alekseyev became the first man to total 600 kg across the three lifts, starting a run of 80 world records.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "low-loss-optical-fibre",
+        "friendly_name": "Low-Loss Optical Fibre",
+        "year": 1970,
+        "description": "Corning drew glass fibre pure enough to carry light for kilometres, turning optical communication into engineering.",
+        "score": 1,
+        "shared": [
+          "enough"
+        ]
+      },
+      {
+        "name": "moon-landing",
+        "friendly_name": "First Moon Landing",
+        "year": 1969,
+        "description": "Neil Armstrong became the first human to walk on the Moon.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "first-arcade-video-game",
+        "friendly_name": "First Arcade Video Game",
+        "year": 1971,
+        "description": "Computer Space, created by Nolan Bushnell, became the first commercially sold arcade video game.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "starbucks-coffee-chain",
+        "friendly_name": "Starbucks Coffee Chain Founded",
+        "year": 1971,
+        "description": "Starbucks opened in Seattle, growing into a global chain that spread café coffee culture worldwide.",
+        "score": 1,
+        "shared": [
+          "spread"
+        ]
+      },
+      {
+        "name": "cadbury-creme-egg-named",
+        "friendly_name": "Cadbury Creme Egg Is Named",
+        "year": 1971,
+        "description": "Cadbury renamed its fondant-filled chocolate egg, which became the spring treat sold by the hundreds of millions.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "nixon-first-inauguration",
+        "friendly_name": "Richard Nixon Takes Office",
+        "year": 1969,
+        "description": "A California Republican who had narrowly lost eight years earlier was sworn in amid deep divisions over a distant war.",
+        "score": 1,
+        "shared": [
+          "had"
+        ]
+      },
+      {
+        "name": "beatles-abbey-road",
+        "friendly_name": "Abbey Road Released",
+        "year": 1969,
+        "description": "The Beatles' last recorded album, with its medley and a zebra-crossing cover, became one of the most copied images in music.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "led-zeppelin-iv-album",
+        "friendly_name": "Led Zeppelin IV Released",
+        "year": 1971,
+        "description": "An untitled record with four runic symbols on the label held the band's most famous song and became a hard rock landmark.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "microwave-meals-spread",
+        "friendly_name": "Microwave Cooking Spreads",
+        "year": 1967,
+        "year_end": 1985,
+        "description": "Affordable countertop microwave ovens reached homes, changing how families reheated and cooked food.",
+        "score": 1,
+        "shared": [
+          "spread"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1972,
+    "title": "SALT I Arms Limits Signed",
+    "candidates": [
+      {
+        "name": "salt-i",
+        "friendly_name": "SALT I Signed",
+        "year": 1972,
+        "description": "The US and USSR signed the first Strategic Arms Limitation Treaty.",
+        "score": 4,
+        "shared": [
+          "salt",
+          "arms",
+          "signed",
+          "strategic"
+        ]
+      },
+      {
+        "name": "club-of-rome-report",
+        "friendly_name": "Club of Rome Report",
+        "year": 1972,
+        "description": "Limits to Growth report warned that economic growth would deplete Earth's resources within a century.",
+        "score": 1,
+        "shared": [
+          "limits"
+        ]
+      },
+      {
+        "name": "paris-peace-accords-1973",
+        "friendly_name": "Paris Peace Accords",
+        "year": 1973,
+        "description": "The agreement led to a ceasefire and U.S. withdrawal from Vietnam.",
+        "score": 1,
+        "shared": [
+          "agreement"
+        ]
+      },
+      {
+        "name": "uk-joins-eec",
+        "friendly_name": "UK Joins EEC",
+        "year": 1973,
+        "description": "United Kingdom joined the European Economic Community after two earlier applications were vetoed by France.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "smithsonian-agreement",
+        "friendly_name": "Smithsonian Agreement",
+        "year": 1971,
+        "description": "Major nations realigned currencies after the US ended dollar-gold convertibility, ending fixed Bretton Woods rates.",
+        "score": 1,
+        "shared": [
+          "agreement"
+        ]
+      },
+      {
+        "name": "golf-played-on-the-moon-1971",
+        "friendly_name": "Golf Played on the Moon",
+        "year": 1971,
+        "description": "Apollo 14 astronaut Alan Shepard hit two golf balls on the lunar surface, the first time golf was played off Earth.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1974,
+    "title": "India's Smiling Buddha Test",
+    "candidates": [
+      {
+        "name": "disco-era-begins",
+        "friendly_name": "Disco Era Begins",
+        "year": 1974,
+        "description": "Disco music emerged from underground clubs to dominate popular culture.",
+        "score": 1,
+        "shared": [
+          "underground"
+        ]
+      },
+      {
+        "name": "carnation-revolution",
+        "friendly_name": "Carnation Revolution",
+        "year": 1974,
+        "description": "Peaceful military coup ended decades of dictatorship in Portugal, named for flowers placed in gun barrels.",
+        "score": 1,
+        "shared": [
+          "peaceful"
+        ]
+      },
+      {
+        "name": "watergate",
+        "friendly_name": "Nixon Resigns Over Watergate",
+        "year": 1974,
+        "description": "President Nixon resigned facing impeachment for the Watergate scandal.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ethiopian-revolution",
+        "friendly_name": "Ethiopian Revolution",
+        "year": 1974,
+        "description": "A military junta overthrew Emperor Haile Selassie after 44 years of rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "patty-hearst-kidnapped",
+        "friendly_name": "Patty Hearst Kidnapped",
+        "year": 1974,
+        "description": "The Symbionese Liberation Army kidnaps newspaper heiress Patty Hearst in Berkeley, California.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cyprus-divided",
+        "friendly_name": "Cyprus Divided",
+        "year": 1974,
+        "description": "Turkish invasion following Greek coup divided Cyprus into Greek and Turkish zones that remain today.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1979,
+    "title": "Three Mile Island Accident",
+    "candidates": [
+      {
+        "name": "three-mile-island",
+        "friendly_name": "Three Mile Island Accident",
+        "year": 1979,
+        "description": "A partial nuclear meltdown occurred at a Pennsylvania power plant.",
+        "score": 8,
+        "shared": [
+          "three",
+          "mile",
+          "island",
+          "accident",
+          "partial",
+          "meltdown",
+          "pennsylvania",
+          "plant"
+        ]
+      },
+      {
+        "name": "nba-three-point-line-adopted",
+        "friendly_name": "NBA Adopts Three-Point Line",
+        "year": 1979,
+        "description": "The NBA introduced the three-point line, with Chris Ford making the league's first three-pointer.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "year-three-popes",
+        "friendly_name": "Papal Year of Three Popes",
+        "year": 1978,
+        "description": "Pope Paul VI and John Paul I both died, and John Paul II was elected, all within one year.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "birth-kobe-bryant",
+        "friendly_name": "Birth of Kobe Bryant",
+        "year": 1978,
+        "description": "The American basketball star who won five NBA titles with the Lakers across a 20-year career.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "lake-peigneur-sinkhole",
+        "friendly_name": "Lake Peigneur Disappears",
+        "year": 1980,
+        "description": "A drilling mishap caused Lake Peigneur in Louisiana to drain into a salt mine, swallowing barges whole.",
+        "score": 1,
+        "shared": [
+          "caused"
+        ]
+      },
+      {
+        "name": "rsa-algorithm-published",
+        "friendly_name": "The RSA Algorithm",
+        "year": 1978,
+        "description": "Three MIT researchers turned public-key cryptography into a working system resting on the difficulty of factoring huge numbers.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1981,
+    "title": "Israel Bombs Osirak Reactor",
+    "candidates": [
+      {
+        "name": "sadat-assassinated",
+        "friendly_name": "Anwar Sadat Assassinated",
+        "year": 1981,
+        "description": "The Egyptian president was killed by soldiers during a military parade after making peace with Israel.",
+        "score": 1,
+        "shared": [
+          "israel"
+        ]
+      },
+      {
+        "name": "cats-opens-west-end",
+        "friendly_name": "Cats Opens in the West End",
+        "year": 1981,
+        "description": "A musical built from poems about a tribe of cats opened in London, becoming one of the longest running musicals in stage history.",
+        "score": 1,
+        "shared": [
+          "built"
+        ]
+      },
+      {
+        "name": "iran-iraq-war",
+        "friendly_name": "Iran-Iraq War Begins",
+        "year": 1980,
+        "description": "Saddam Hussein invaded Iran, beginning an eight-year war killing over a million.",
+        "score": 1,
+        "shared": [
+          "iraq"
+        ]
+      },
+      {
+        "name": "lebanon-war-1982",
+        "friendly_name": "Lebanon War",
+        "year": 1982,
+        "description": "Israel invaded Lebanon to expel the PLO, beginning an 18-year occupation of southern Lebanon and reshaping Middle Eastern politics.",
+        "score": 1,
+        "shared": [
+          "israel"
+        ]
+      },
+      {
+        "name": "laptop-computer",
+        "friendly_name": "Laptop Computer",
+        "year": 1982,
+        "description": "The Epson HX-20 was the first full-featured portable computer with a built-in screen and printer.",
+        "score": 1,
+        "shared": [
+          "built"
+        ]
+      },
+      {
+        "name": "assassination-attempt-on-reagan",
+        "friendly_name": "Assassination Attempt on Reagan",
+        "year": 1981,
+        "description": "John Hinckley Jr. shot President Reagan outside a Washington hotel, seriously wounding him. Reagan recovered and served two full terms.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1983,
+    "title": "Petrov and the False Alarm",
+    "candidates": [
+      {
+        "name": "grenada-invasion",
+        "friendly_name": "US Invasion of Grenada",
+        "year": 1983,
+        "description": "American forces invaded the Caribbean island after a Marxist coup.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "korean-air-lines-007-shot-down",
+        "friendly_name": "Korean Air Lines 007 Shot Down",
+        "year": 1983,
+        "description": "Soviet fighters shot down a Korean passenger jet that strayed into Soviet airspace, killing all 269 aboard and escalating Cold War tensions.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "beirut-barracks-bombing",
+        "friendly_name": "Beirut Barracks Bombing",
+        "year": 1983,
+        "description": "Truck bombs killed 241 US Marines and 58 French paratroopers in Beirut, the deadliest single attack on US Marines since Iwo Jima.",
+        "score": 1,
+        "shared": [
+          "attack"
+        ]
+      },
+      {
+        "name": "sdi-announced",
+        "friendly_name": "SDI Announced",
+        "year": 1983,
+        "description": "Reagan proposed the Strategic Defense Initiative to protect against nuclear missiles, dubbed Star Wars.",
+        "score": 1,
+        "shared": [
+          "missiles"
+        ]
+      },
+      {
+        "name": "f-117-stealth-fighter-service",
+        "friendly_name": "F-117 Stealth Fighter in Service",
+        "year": 1983,
+        "description": "A faceted black American jet designed to be nearly invisible to radar became operational in secret.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1985,
+    "title": "Rainbow Warrior Is Sunk",
+    "candidates": [
+      {
+        "name": "plaza-accord-signed",
+        "friendly_name": "Plaza Accord Signed",
+        "year": 1985,
+        "description": "Five major economies agreed to weaken the US dollar against the yen and mark to fix trade imbalances.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "chernobyl-disaster",
+        "friendly_name": "Chernobyl Nuclear Disaster",
+        "year": 1986,
+        "description": "The world's worst nuclear accident occurred at a Soviet power plant in Ukraine.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "maradona-hand-of-god-1986",
+        "friendly_name": "Maradona's Hand of God",
+        "year": 1986,
+        "description": "Diego Maradona scored the Hand of God and Goal of the Century against England en route to Argentina's World Cup win.",
+        "score": 1,
+        "shared": [
+          "against"
+        ]
+      },
+      {
+        "name": "reykjavik-summit-reagan-gorbachev",
+        "friendly_name": "Reagan and Gorbachev at Reykjavik",
+        "year": 1986,
+        "description": "The American and Soviet leaders met in an Icelandic house and nearly agreed to abolish all nuclear weapons.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "live-aid",
+        "friendly_name": "Live Aid Concert",
+        "year": 1985,
+        "description": "A dual-venue rock concert raised millions for Ethiopian famine relief.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gorbachev-becomes-leader",
+        "friendly_name": "Gorbachev Becomes Leader",
+        "year": 1985,
+        "description": "Mikhail Gorbachev became Soviet leader, initiating reforms that would ultimately end the Cold War.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1986,
+    "title": "Chernobyl Disaster",
+    "candidates": [
+      {
+        "name": "chernobyl-disaster",
+        "friendly_name": "Chernobyl Nuclear Disaster",
+        "year": 1986,
+        "description": "The world's worst nuclear accident occurred at a Soviet power plant in Ukraine.",
+        "score": 4,
+        "shared": [
+          "chernobyl",
+          "disaster",
+          "soviet",
+          "ukraine"
+        ]
+      },
+      {
+        "name": "challenger-disaster",
+        "friendly_name": "Challenger Disaster",
+        "year": 1986,
+        "description": "The Space Shuttle Challenger exploded shortly after launch, killing seven astronauts.",
+        "score": 2,
+        "shared": [
+          "disaster",
+          "exploded"
+        ]
+      },
+      {
+        "name": "lake-nyos",
+        "friendly_name": "Lake Nyos Disaster",
+        "year": 1986,
+        "description": "A volcanic lake released CO2 that suffocated 1,700 people in Cameroon.",
+        "score": 1,
+        "shared": [
+          "disaster"
+        ]
+      },
+      {
+        "name": "mir-space-station",
+        "friendly_name": "Mir Space Station Launched",
+        "year": 1986,
+        "description": "The Soviet Union launched the first modular space station, which operated for 15 years.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "reykjavik-summit-reagan-gorbachev",
+        "friendly_name": "Reagan and Gorbachev at Reykjavik",
+        "year": 1986,
+        "description": "The American and Soviet leaders met in an Icelandic house and nearly agreed to abolish all nuclear weapons.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "gorbachev-becomes-leader",
+        "friendly_name": "Gorbachev Becomes Leader",
+        "year": 1985,
+        "description": "Mikhail Gorbachev became Soviet leader, initiating reforms that would ultimately end the Cold War.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "glasnost-perestroika",
+        "friendly_name": "Glasnost and Perestroika",
+        "year": 1985,
+        "description": "Gorbachev introduced policies of openness and restructuring to reform the Soviet system.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "dona-paz-disaster",
+        "friendly_name": "Doña Paz Disaster",
+        "year": 1987,
+        "description": "The deadliest peacetime maritime disaster killed over 4,000 in the Philippines.",
+        "score": 1,
+        "shared": [
+          "disaster"
+        ]
+      },
+      {
+        "name": "cox-bering-strait-1987",
+        "friendly_name": "Cox Swims the Bering Strait",
+        "year": 1987,
+        "description": "Lynne Cox swam the icy Bering Strait from Alaska to a Soviet island, helping thaw Cold War tensions.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "first-hiv-blood-test",
+        "friendly_name": "First HIV Blood Test",
+        "year": 1985,
+        "description": "Blood banks began screening donations with an antibody test for the virus that causes AIDS.",
+        "score": 1,
+        "shared": [
+          "test"
+        ]
+      },
+      {
+        "name": "reagan-tear-down-this-wall",
+        "friendly_name": "\"Tear Down This Wall\"",
+        "year": 1987,
+        "description": "At a divided city's famous gate, the US president called on the Soviet leader to open it and tear down the barrier.",
+        "score": 1,
+        "shared": [
+          "soviet"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1987,
+    "title": "INF Treaty Signed",
+    "candidates": [
+      {
+        "name": "inf-treaty",
+        "friendly_name": "INF Treaty",
+        "year": 1987,
+        "description": "US and USSR agreed to eliminate intermediate-range nuclear missiles, a major arms control achievement.",
+        "score": 7,
+        "shared": [
+          "inf",
+          "treaty",
+          "agreed",
+          "intermediate",
+          "range",
+          "nuclear",
+          "missiles"
+        ]
+      },
+      {
+        "name": "montreal-protocol",
+        "friendly_name": "Montreal Protocol Signed",
+        "year": 1987,
+        "description": "Nations agreed to phase out ozone-depleting substances in the most successful environmental treaty.",
+        "score": 3,
+        "shared": [
+          "treaty",
+          "signed",
+          "agreed"
+        ]
+      },
+      {
+        "name": "reykjavik-summit-reagan-gorbachev",
+        "friendly_name": "Reagan and Gorbachev at Reykjavik",
+        "year": 1986,
+        "description": "The American and Soviet leaders met in an Icelandic house and nearly agreed to abolish all nuclear weapons.",
+        "score": 2,
+        "shared": [
+          "agreed",
+          "nuclear"
+        ]
+      },
+      {
+        "name": "aids-quilt",
+        "friendly_name": "AIDS Quilt Displayed",
+        "year": 1987,
+        "description": "The NAMES Project AIDS Memorial Quilt was first displayed in Washington.",
+        "score": 1,
+        "shared": [
+          "washington"
+        ]
+      },
+      {
+        "name": "european-union-precursor",
+        "friendly_name": "Single European Act",
+        "year": 1986,
+        "description": "European nations agreed to create a single market.",
+        "score": 1,
+        "shared": [
+          "agreed"
+        ]
+      },
+      {
+        "name": "chernobyl-disaster",
+        "friendly_name": "Chernobyl Nuclear Disaster",
+        "year": 1986,
+        "description": "The world's worst nuclear accident occurred at a Soviet power plant in Ukraine.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 1991,
+    "title": "START I Signed",
+    "candidates": [
+      {
+        "name": "start-i",
+        "friendly_name": "START I Signed",
+        "year": 1991,
+        "description": "The US and USSR signed the first Strategic Arms Reduction Treaty.",
+        "score": 3,
+        "shared": [
+          "start",
+          "signed",
+          "treaty"
+        ]
+      },
+      {
+        "name": "yugoslavia-wars-start",
+        "friendly_name": "Yugoslav Wars Begin",
+        "year": 1991,
+        "description": "Yugoslavia began to dissolve amid ethnic conflicts and declarations of independence.",
+        "score": 1,
+        "shared": [
+          "start"
+        ]
+      },
+      {
+        "name": "maastricht-treaty",
+        "friendly_name": "Maastricht Treaty",
+        "year": 1992,
+        "description": "The treaty created the European Union and planned a common currency.",
+        "score": 1,
+        "shared": [
+          "treaty"
+        ]
+      },
+      {
+        "name": "nafta-signed",
+        "friendly_name": "NAFTA Signed",
+        "year": 1992,
+        "description": "The North American Free Trade Agreement created a trade bloc between the US, Canada, and Mexico.",
+        "score": 1,
+        "shared": [
+          "signed"
+        ]
+      },
+      {
+        "name": "japanese-asset-bubble-bursts",
+        "friendly_name": "Japan's Bubble Bursts",
+        "year": 1990,
+        "description": "Japan's inflated stock and property prices collapsed, beginning a long economic stagnation.",
+        "score": 1,
+        "shared": [
+          "long"
+        ]
+      },
+      {
+        "name": "gardner-museum-art-heist",
+        "friendly_name": "Gardner Museum Art Heist",
+        "year": 1990,
+        "description": "Two men disguised as police officers talked their way into a Boston museum overnight and stole thirteen artworks that remain missing.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 1993,
+    "title": "Megatons to Megawatts Deal",
+    "candidates": [
+      {
+        "name": "nafta-signed",
+        "friendly_name": "NAFTA Signed",
+        "year": 1992,
+        "description": "The North American Free Trade Agreement created a trade bloc between the US, Canada, and Mexico.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "crypto-ag-rigged-machines",
+        "friendly_name": "Rigged Cipher Machines Sold",
+        "year": 1970,
+        "year_end": 2018,
+        "description": "American and West German spy agencies secretly bought a Swiss cipher firm and sold weakened machines to scores of governments.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "oslo-accords",
+        "friendly_name": "Oslo Accords",
+        "year": 1993,
+        "description": "Israel and the PLO signed agreements toward Palestinian self-governance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "eritrea-independence",
+        "friendly_name": "Eritrea Independence",
+        "year": 1993,
+        "description": "Eritrea gained independence from Ethiopia after 30 years of armed struggle.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "waco-siege",
+        "friendly_name": "Waco Siege",
+        "year": 1993,
+        "description": "A federal siege of a religious compound ended in a fire killing 76 people.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mosaic-web-browser",
+        "friendly_name": "Mosaic Web Browser Released",
+        "year": 1993,
+        "description": "NCSA Mosaic launched as the first widely popular graphical web browser, making the Web accessible to ordinary users.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 1996,
+    "title": "Test Ban Treaty Opens for Signing",
+    "candidates": [
+      {
+        "name": "denver-airport",
+        "friendly_name": "Denver International Airport Opens",
+        "year": 1995,
+        "description": "The distinctive tent-roofed airport opened as America's largest.",
+        "score": 2,
+        "shared": [
+          "opens",
+          "opened"
+        ]
+      },
+      {
+        "name": "bilbao-metro",
+        "friendly_name": "Bilbao Metro Opens",
+        "year": 1995,
+        "description": "Norman Foster's futuristic metro system opened in Spain.",
+        "score": 2,
+        "shared": [
+          "opens",
+          "opened"
+        ]
+      },
+      {
+        "name": "commercial-genetic-test",
+        "friendly_name": "Commercial Genetic Test",
+        "year": 1996,
+        "description": "BRACAnalysis became the first commercially available genetic test for hereditary cancer risk.",
+        "score": 1,
+        "shared": [
+          "test"
+        ]
+      },
+      {
+        "name": "truth-reconciliation-commission",
+        "friendly_name": "Truth Commission Hearings",
+        "year": 1996,
+        "description": "South Africa's Truth and Reconciliation Commission opened hearings into apartheid-era crimes and abuses.",
+        "score": 1,
+        "shared": [
+          "opened"
+        ]
+      },
+      {
+        "name": "olympic-softball-debut-1996",
+        "friendly_name": "Olympic Softball Debuts",
+        "year": 1996,
+        "description": "Women's fast-pitch softball debuted at the Atlanta Olympics, with the United States winning the first gold medal.",
+        "score": 1,
+        "shared": [
+          "united"
+        ]
+      },
+      {
+        "name": "schengen-area",
+        "friendly_name": "Schengen Area Expands",
+        "year": 1995,
+        "description": "European nations abolished border controls for passport-free travel.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "kyoto-protocol",
+        "friendly_name": "Kyoto Protocol",
+        "year": 1997,
+        "description": "Nations agreed to reduce greenhouse gas emissions to combat climate change.",
+        "score": 1,
+        "shared": [
+          "nations"
+        ]
+      },
+      {
+        "name": "guggenheim-bilbao",
+        "friendly_name": "Guggenheim Bilbao Opens",
+        "year": 1997,
+        "description": "Frank Gehry's titanium-clad museum transformed the Spanish city.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "confederation-bridge",
+        "friendly_name": "Confederation Bridge Opens",
+        "year": 1997,
+        "description": "The longest bridge over ice-covered water connected PEI to mainland Canada.",
+        "score": 1,
+        "shared": [
+          "opens"
+        ]
+      },
+      {
+        "name": "oj-simpson-trial",
+        "friendly_name": "O.J. Simpson Trial",
+        "year": 1995,
+        "description": "A televised murder trial of the former football star gripped the United States before his acquittal.",
+        "score": 1,
+        "shared": [
+          "united"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 1998,
+    "title": "India and Pakistan Test Bombs",
+    "candidates": [
+      {
+        "name": "india-nuclear-tests",
+        "friendly_name": "India Nuclear Tests",
+        "year": 1998,
+        "description": "India conducted nuclear tests, declaring itself a nuclear weapons state.",
+        "score": 3,
+        "shared": [
+          "india",
+          "nuclear",
+          "tests"
+        ]
+      },
+      {
+        "name": "budweiser-whassup-ad",
+        "friendly_name": "Budweiser's Whassup?",
+        "year": 1999,
+        "description": "Friends on the phone greeted each other with a drawn-out catchphrase in a beer ad that swept popular culture.",
+        "score": 3,
+        "shared": [
+          "out",
+          "each",
+          "other"
+        ]
+      },
+      {
+        "name": "exxon-mobil-merger",
+        "friendly_name": "Exxon and Mobil Agree to Merge",
+        "year": 1998,
+        "description": "Two descendants of Standard Oil announced a union that would create the largest oil company in the world.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "asian-financial-crisis",
+        "friendly_name": "Asian Financial Crisis",
+        "year": 1997,
+        "year_end": 1999,
+        "description": "A currency crisis devastated economies across East and Southeast Asia.",
+        "score": 1,
+        "shared": [
+          "asian"
+        ]
+      },
+      {
+        "name": "columbine-shooting",
+        "friendly_name": "Columbine School Shooting",
+        "year": 1999,
+        "description": "Two students killed 13 people at a Colorado high school in a mass shooting.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "blackberry-email-device",
+        "friendly_name": "BlackBerry Email Device",
+        "year": 1999,
+        "description": "A Canadian company's two-way device with a tiny keyboard let business people read and answer email on the move.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "first-coachella-festival",
+        "friendly_name": "Coachella Is First Held",
+        "year": 1999,
+        "description": "A two-day music festival in a California desert polo field launched what became one of the world's biggest annual festivals.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 1999,
+    "title": "Tokaimura Criticality Accident",
+    "candidates": [
+      {
+        "name": "columbine-shooting",
+        "friendly_name": "Columbine School Shooting",
+        "year": 1999,
+        "description": "Two students killed 13 people at a Colorado high school in a mass shooting.",
+        "score": 2,
+        "shared": [
+          "killed",
+          "two"
+        ]
+      },
+      {
+        "name": "first-emoji-created",
+        "friendly_name": "First Emoji Created",
+        "year": 1999,
+        "description": "Shigetaka Kurita designed a set of small pictographs for Japanese phones, the first emoji.",
+        "score": 2,
+        "shared": [
+          "japanese",
+          "set"
+        ]
+      },
+      {
+        "name": "blackberry-email-device",
+        "friendly_name": "BlackBerry Email Device",
+        "year": 1999,
+        "description": "A Canadian company's two-way device with a tiny keyboard let business people read and answer email on the move.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "first-coachella-festival",
+        "friendly_name": "Coachella Is First Held",
+        "year": 1999,
+        "description": "A two-day music festival in a California desert polo field launched what became one of the world's biggest annual festivals.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "hurricane-mitch",
+        "friendly_name": "Hurricane Mitch",
+        "year": 1998,
+        "description": "The deadliest Atlantic hurricane in over 200 years killed over 11,000 in Central America.",
+        "score": 1,
+        "shared": [
+          "killed"
+        ]
+      },
+      {
+        "name": "first-hand-transplant",
+        "friendly_name": "First Hand Transplant",
+        "year": 1998,
+        "description": "Surgeons in Lyon grafted a donor hand onto a recipient's arm, the first hand transplant, though it was later removed at the patient's own request.",
+        "score": 1,
+        "shared": [
+          "hand"
+        ]
+      },
+      {
+        "name": "exxon-mobil-merger",
+        "friendly_name": "Exxon and Mobil Agree to Merge",
+        "year": 1998,
+        "description": "Two descendants of Standard Oil announced a union that would create the largest oil company in the world.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 34,
+    "year": 2006,
+    "title": "North Korea's First Nuclear Test",
+    "candidates": [
+      {
+        "name": "north-korea-nuclear-test",
+        "friendly_name": "North Korea Nuclear Test",
+        "year": 2006,
+        "description": "North Korea conducted its first underground nuclear test, becoming the eighth country to detonate a nuclear device.",
+        "score": 5,
+        "shared": [
+          "north",
+          "korea",
+          "nuclear",
+          "test",
+          "underground"
+        ]
+      },
+      {
+        "name": "incandescent-bulb-phase-out",
+        "friendly_name": "Incandescent Bulbs Phased Out",
+        "year": 2007,
+        "year_end": 2014,
+        "description": "Australia announced a national ban on filament bulbs, and Europe and America soon legislated their own switch-off.",
+        "score": 1,
+        "shared": [
+          "announced"
+        ]
+      },
+      {
+        "name": "twitter-launched",
+        "friendly_name": "Twitter Launched",
+        "year": 2006,
+        "description": "The microblogging platform began with its 140-character posts.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "montenegro-independence",
+        "friendly_name": "Montenegro Independence",
+        "year": 2006,
+        "description": "Montenegro voted for independence from Serbia, completing Yugoslavia's dissolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cloud-computing-amazon",
+        "friendly_name": "Cloud Computing (Amazon)",
+        "year": 2006,
+        "description": "Amazon Web Services launched, pioneering scalable on-demand cloud computing infrastructure.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "three-gorges-dam",
+        "friendly_name": "Three Gorges Dam Completed",
+        "year": 2006,
+        "description": "The world's largest hydroelectric dam was finished on China's Yangtze River.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 35,
+    "year": 2010,
+    "title": "New START Signed in Prague",
+    "candidates": [
+      {
+        "name": "lady-gaga-meat-dress",
+        "friendly_name": "Lady Gaga's Meat Dress",
+        "year": 2010,
+        "description": "A pop star arrived at a music awards ceremony wearing a dress made of raw beef, sparking global debate.",
+        "score": 1,
+        "shared": [
+          "ceremony"
+        ]
+      },
+      {
+        "name": "ibm-watson-jeopardy",
+        "friendly_name": "IBM Watson Wins at Jeopardy",
+        "year": 2011,
+        "description": "IBM's question-answering supercomputer beat two champions on a televised quiz show.",
+        "score": 1,
+        "shared": [
+          "two"
+        ]
+      },
+      {
+        "name": "flag-south-sudan-raised",
+        "friendly_name": "South Sudan Raises Its Flag",
+        "year": 2011,
+        "description": "The world's newest country hoisted a black, red and green flag with a blue triangle and gold star at its birth ceremony.",
+        "score": 1,
+        "shared": [
+          "ceremony"
+        ]
+      },
+      {
+        "name": "instagram-launched",
+        "friendly_name": "Instagram Launched",
+        "year": 2010,
+        "description": "The photo-sharing app that transformed social media was released.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "wikileaks-cables",
+        "friendly_name": "WikiLeaks Cables",
+        "year": 2010,
+        "description": "WikiLeaks released thousands of classified US diplomatic cables, embarrassing governments worldwide.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chilean-mine-rescue",
+        "friendly_name": "Chilean Mine Rescue",
+        "year": 2010,
+        "description": "All 33 miners trapped underground for 69 days were rescued in a dramatic televised operation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 36,
+    "year": 2011,
+    "title": "Fukushima Disaster",
+    "candidates": [
+      {
+        "name": "fukushima-disaster",
+        "friendly_name": "Fukushima Nuclear Disaster",
+        "year": 2011,
+        "description": "An earthquake and tsunami caused meltdowns at a Japanese nuclear plant.",
+        "score": 7,
+        "shared": [
+          "fukushima",
+          "disaster",
+          "earthquake",
+          "tsunami",
+          "japanese",
+          "plant",
+          "meltdowns"
+        ]
+      },
+      {
+        "name": "tohoku-earthquake",
+        "friendly_name": "Tōhoku Earthquake and Tsunami",
+        "year": 2011,
+        "description": "A massive earthquake and tsunami killed over 18,000 people in Japan.",
+        "score": 2,
+        "shared": [
+          "earthquake",
+          "tsunami"
+        ]
+      },
+      {
+        "name": "christchurch-earthquake",
+        "friendly_name": "Christchurch Earthquake",
+        "year": 2011,
+        "description": "An earthquake killed 185 people and devastated New Zealand's second-largest city.",
+        "score": 1,
+        "shared": [
+          "earthquake"
+        ]
+      },
+      {
+        "name": "haiti-earthquake",
+        "friendly_name": "Haiti Earthquake",
+        "year": 2010,
+        "description": "A catastrophic earthquake killed over 200,000 people and devastated Port-au-Prince.",
+        "score": 1,
+        "shared": [
+          "earthquake"
+        ]
+      },
+      {
+        "name": "costa-concordia",
+        "friendly_name": "Costa Concordia Disaster",
+        "year": 2012,
+        "description": "A cruise ship capsized off the Italian coast, killing 32 people.",
+        "score": 1,
+        "shared": [
+          "disaster"
+        ]
+      },
+      {
+        "name": "hurricane-sandy",
+        "friendly_name": "Hurricane Sandy",
+        "year": 2012,
+        "description": "Hurricane Sandy devastated the northeastern U.S. coast, causing over $70 billion in damage and killing more than 230 people.",
+        "score": 1,
+        "shared": [
+          "causing"
+        ]
+      },
+      {
+        "name": "marina-bay-sands",
+        "friendly_name": "Marina Bay Sands Opens",
+        "year": 2010,
+        "description": "The iconic three-tower hotel with rooftop infinity pool opened in Singapore.",
+        "score": 1,
+        "shared": [
+          "three"
+        ]
+      },
+      {
+        "name": "emoji-added-to-unicode",
+        "friendly_name": "Emoji Added to Unicode",
+        "year": 2010,
+        "description": "The universal text standard adopted hundreds of Japanese-origin pictograms, making them part of everyday writing worldwide.",
+        "score": 1,
+        "shared": [
+          "japanese"
+        ]
+      },
+      {
+        "name": "incandescent-bulb-phase-out",
+        "friendly_name": "Incandescent Bulbs Phased Out",
+        "year": 2007,
+        "year_end": 2014,
+        "description": "Australia announced a national ban on filament bulbs, and Europe and America soon legislated their own switch-off.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 37,
+    "year": 2015,
+    "title": "Iran Nuclear Deal Reached",
+    "candidates": [
+      {
+        "name": "iran-nuclear-deal",
+        "friendly_name": "Iran Nuclear Deal",
+        "year": 2015,
+        "description": "World powers reached an agreement to limit Iran's nuclear program.",
+        "score": 6,
+        "shared": [
+          "iran",
+          "nuclear",
+          "deal",
+          "reached",
+          "world",
+          "powers"
+        ]
+      },
+      {
+        "name": "paris-climate-agreement",
+        "friendly_name": "Paris Climate Agreement",
+        "year": 2015,
+        "description": "Nearly 200 nations agreed to limit global warming to well below 2°C.",
+        "score": 1,
+        "shared": [
+          "agreed"
+        ]
+      },
+      {
+        "name": "ledecky-1500-wr-2015",
+        "friendly_name": "Ledecky's 1500m Freestyle Record",
+        "year": 2015,
+        "description": "Katie Ledecky smashed the 1500m freestyle world record at the Kazan Worlds, extending her long-distance reign.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "american-pharoah-triple-crown-2015",
+        "friendly_name": "American Pharoah's Triple Crown",
+        "year": 2015,
+        "description": "American Pharoah won the Belmont Stakes to claim the first US Triple Crown in 37 years, since Affirmed.",
+        "score": 1,
+        "shared": [
+          "years"
+        ]
+      },
+      {
+        "name": "solar-impulse-2-circles-globe",
+        "friendly_name": "Solar Impulse Circles the Globe",
+        "year": 2015,
+        "year_end": 2016,
+        "description": "Bertrand Piccard and Andre Borschberg flew a solar-powered plane around the world on sunlight alone, finishing in Abu Dhabi.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "hamilton-opens-broadway",
+        "friendly_name": "Hamilton Opens on Broadway",
+        "year": 2015,
+        "description": "A hip hop musical about an American founding father transferred to Broadway after an earlier off-Broadway run, becoming a cultural phenomenon.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "one-world-trade",
+        "friendly_name": "One World Trade Center Completed",
+        "year": 2014,
+        "description": "The tallest building in the Western Hemisphere opened on the WTC site.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "gotthard-base-tunnel",
+        "friendly_name": "Gotthard Base Tunnel Opens",
+        "year": 2016,
+        "description": "The world's longest railway tunnel opened through the Swiss Alps.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "panama-papers-leak",
+        "friendly_name": "Panama Papers Leaked",
+        "year": 2016,
+        "description": "A massive leak of financial documents exposed offshore tax havens used by world leaders and celebrities.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 38,
+    "year": 2017,
+    "title": "UN Adopts Nuclear Ban Treaty",
+    "candidates": [
+      {
+        "name": "first-gene-therapy-approved-west",
+        "friendly_name": "First Gene Therapy Approved",
+        "year": 2017,
+        "description": "US regulators approved a therapy that reprograms a patient's own cells to attack their cancer.",
+        "score": 1,
+        "shared": [
+          "approved"
+        ]
+      },
+      {
+        "name": "south-sudan-famine-declared",
+        "friendly_name": "Famine Declared in South Sudan",
+        "year": 2017,
+        "description": "The United Nations declared its first famine in six years amid civil war, striking parts of Unity state in South Sudan.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      },
+      {
+        "name": "mother-of-all-bombs-combat",
+        "friendly_name": "Mother of All Bombs Used in Combat",
+        "year": 2017,
+        "description": "The largest non-nuclear bomb in the American arsenal was dropped in anger for the first time.",
+        "score": 1,
+        "shared": [
+          "nuclear"
+        ]
+      },
+      {
+        "name": "battle-to-retake-mosul",
+        "friendly_name": "Battle to Retake Mosul",
+        "year": 2016,
+        "description": "Iraqi and coalition forces surrounded an Islamic State stronghold and fought street by street for months to retake the city.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      },
+      {
+        "name": "smartwatch-ecg-approved",
+        "friendly_name": "Smartwatch Takes an ECG",
+        "year": 2018,
+        "description": "A wrist-worn consumer watch gained approval to record a heart tracing and flag an irregular rhythm.",
+        "score": 1,
+        "shared": [
+          "approved"
+        ]
+      },
+      {
+        "name": "golden-state-killer-identified",
+        "friendly_name": "Golden State Killer Identified",
+        "year": 2018,
+        "description": "Investigators matched crime-scene DNA to relatives on a public ancestry database to arrest a suspect in decades-old cases.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      },
+      {
+        "name": "solid-state-lidar",
+        "friendly_name": "Solid-State Lidar",
+        "year": 2010,
+        "year_end": 2019,
+        "description": "Compact laser-based sensors without moving parts, enabling autonomous vehicle navigation.",
+        "score": 1,
+        "shared": [
+          "state"
+        ]
+      }
+    ]
+  }
+]
