@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T03:31:20.792Z",
+  "updated_at": "2027-01-01T03:34:17.351Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -142,10 +142,11 @@
       "updated_at": "2027-01-01T03:31:20.792Z"
     },
     "hamilton-just-what-is-it-pop-art": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "72c0917c0217810e8ba62210e585c616fe4b61d59e9df2c1578bfb0415c56715",
+      "updated_at": "2027-01-01T03:34:17.351Z"
     },
     "responsive-eye-op-art-moma": {
       "state": "pending",
