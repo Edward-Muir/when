@@ -1,0 +1,41 @@
+{
+  "id": "cut-a-rug",
+  "name": "Cut a Rug",
+  "scope": "Yes if it is a dance or dance craze",
+  "boundary": "Cut a Rug: the dances themselves, folk, court and craze; music styles go to Born to Groove, ballet and stage premieres to On Stage, carnivals and parades to Let's Celebrate.",
+  "neighbours": [
+    "born-to-groove",
+    "on-stage",
+    "lets-celebrate"
+  ],
+  "grid": {
+    "categories": [
+      "art",
+      "craft"
+    ],
+    "eras": [
+      "earlyModern",
+      "industrial",
+      "worldWars"
+    ],
+    "regions": [
+      "Europe",
+      "North America",
+      "South America"
+    ]
+  },
+  "example_beats": [
+    "Dancing plague of Strasbourg (1518)",
+    "Louis XIV founds the Royal Academy of Dance (1661)",
+    "The waltz sweeps the Congress of Vienna (1815)",
+    "Polka craze reaches Paris (1840)",
+    "Can-can at the new Moulin Rouge (1889)",
+    "Tango arrives in Paris (1912)",
+    "The Charleston (1923)",
+    "The Twist (1960)",
+    "Michael Jackson's moonwalk (1983)",
+    "Macarena (1996)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
