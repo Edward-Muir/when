@@ -27390,7 +27390,8 @@
     "difficulty": "easy",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "bikini-atoll-crossroads-tests",
@@ -27402,7 +27403,8 @@
     "regions": [
       "Marshall Islands",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "castle-bravo-fallout",
@@ -27414,7 +27416,8 @@
     "regions": [
       "Marshall Islands",
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "windscale-reactor-fire",
@@ -27425,7 +27428,8 @@
     "difficulty": "medium",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "tsar-bomba-detonated",
@@ -27437,7 +27441,8 @@
     "regions": [
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "china-first-nuclear-test",
@@ -27448,7 +27453,8 @@
     "difficulty": "easy",
     "regions": [
       "China"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "smiling-buddha-test",
@@ -27459,7 +27465,8 @@
     "difficulty": "medium",
     "regions": [
       "India"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "osirak-reactor-raid",
@@ -27471,7 +27478,8 @@
     "regions": [
       "Iraq",
       "Israel"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "petrov-false-alarm",
@@ -27483,7 +27491,8 @@
     "regions": [
       "Russia",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "rainbow-warrior-sinking",
@@ -27495,7 +27504,8 @@
     "regions": [
       "France",
       "New Zealand"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ctbt-opened-for-signature",
@@ -27506,7 +27516,8 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "tokaimura-criticality-accident",
@@ -27517,7 +27528,8 @@
     "difficulty": "medium",
     "regions": [
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "new-start-signed-prague",
@@ -27531,7 +27543,8 @@
       "Russia",
       "United States",
       "Europe"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "nuclear-ban-treaty-adopted",
@@ -27542,6 +27555,7 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   }
 ]
