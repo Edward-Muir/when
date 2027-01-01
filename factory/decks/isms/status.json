@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T01:09:35.151Z",
+  "updated_at": "2027-01-01T01:12:22.444Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2027-01-01T01:09:35.151Z"
     },
     "neoclassicism-winckelmann-greek-ideals": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "17996d482fac717452c5cd4273ea61054f6c1871ff7005d58b3a966e4d1b0abb",
+      "updated_at": "2027-01-01T01:12:22.444Z"
     },
     "nazarene-brotherhood-vienna": {
       "state": "pending",
