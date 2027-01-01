@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:21:46.866Z",
+  "updated_at": "2027-01-01T19:24:37.651Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2027-01-01T19:21:46.866Z"
     },
     "waltz-congress-vienna": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "da64480e76d036d13fffd8b6b37865faa7df28484e593de111efd4d7a1a1fb1e",
+      "updated_at": "2027-01-01T19:24:37.651Z"
     },
     "ka-mate-haka-composed": {
       "state": "pending",
