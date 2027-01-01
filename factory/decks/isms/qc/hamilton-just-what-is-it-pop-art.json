@@ -1,0 +1,15 @@
+{
+  "slug": "hamilton-just-what-is-it-pop-art",
+  "description": "A muscular shirtless man in grey briefs holds a white ball-on-a-pole object (a lollipop or vacuum head) in a dim, wood-panelled 1950s living room. A woman in a grey dress reclines on a sofa, another woman vacuums on a staircase, a ham sits on a coffee table, a reel-to-reel tape recorder is on the floor, a boxy old TV stands at right, and a planet or globe hangs in the upper dark. Warm oil-painting style, edge to edge, no visible text or frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

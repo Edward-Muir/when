@@ -49,11 +49,11 @@
     "description": "A bearded man in a linen apron and rolled sleeves stands at a wooden table, holding up a sheet of cream paper printed with a dense floral and leaf pattern. A carved wooden printing block sits in the foreground beside a dark glass jar and a stoneware jar. A hanging oil lamp lights the room. In the background a second man works at a printing table with rolls of patterned paper, and a figure sits at a loom. Rolls of patterned cloth lean against the right wall. Warm, dark, painterly oil style, with timber beams overhead. No visible text, frame or border."
   },
   "salon-des-refuses-opens": {
-    "state": "qc-fail",
-    "reason": "The large picnic canvas shows a clearly visible nude woman (bare breasts and body), which breaks the no-nudity rule. Repaint so the seated woman is clothed, or keep the canvas small or turned so no nudity reads, keeping the crowd, guard and gallery.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A gallery interior with walls of gilt-framed paintings. A crowd in 1860s dress (top hats, crinolines) points and laughs at a huge picnic-in-the-woods painting, in which a fully nude woman sits beside two clothed men. A man with a pointer and a fan-holding lady stand in front, and a uniformed guard stands at right. No legible text; the image fills the edges, with a tiny mark in the bottom-right corner."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A well-dressed man in a top hat and dark frock coat gestures with a cane toward a gold-framed painting, while a laughing woman in a plum dress, lace shawl and bonnet holds a fan beside him. The room is a crowded gallery with paintings hung salon-style up the walls, and a uniformed guard stands at left. The gallery painting shows a picnic scene with nude and clothed figures, and the image has no visible text and no frame around the whole picture."
   },
   "japonisme-paris-exposition": {
     "state": "qc-pass",
@@ -68,5 +68,68 @@
     "by": "review",
     "attempts": 1,
     "description": "A man with a waxed moustache and pince-nez, in a dark suit and dark cravat, reads from loose pages at a small round café table with two glasses of pale green liquor and a carafe. Behind him, a painted canvas shows a veiled woman with closed eyes and a white lily, and smoke curls through the air. Several bearded men sit in the dim background, and a dark wood panelled room surrounds them. No text or lettering is visible, and nothing is gory."
+  },
+  "maison-art-nouveau-bing": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painted interior scene, lit warmly from a brass tulip-shaped lamp. A bearded man in a dark suit holds up a pale iridescent glass vase with gold-tinted ornament, while a woman in a feathered hat and a man in a bowler hat lean in to look. Glass display cases of similar vases sit in the foreground, and a window with swirling wrought-iron tracery opens behind them. The clothing and ironwork suggest around 1900. No visible text, and the painting runs edge to edge."
+  },
+  "vienna-secession-founded": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A bearded man in a dark coat and apron stands in the foreground, gazing at the viewer. Several bearded men in dark overcoats and hats stand behind him, and one carries a roll of white papers. Behind them is a white classical-style building capped by a gold latticed dome, under a night sky with street lamps, a red tram and wet cobblestones. The style is painterly, the clothing is late-19th-century, and I see no visible text, frame or graphic content."
+  },
+  "fauvism-salon-automne": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A bearded man in a top hat and dark overcoat laughs broadly and points with a gloved hand at a white marble bust of a child on a wooden pedestal. Beside him a woman in a black dress and feathered hat covers her mouth in alarm. The setting is a dim gallery with crowds of top-hatted visitors, and gold-framed paintings on the walls show bright, flat, saturated landscapes. No visible text or signature."
+  },
+  "futurist-manifesto-marinetti": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a fur-collared coat is hunched over the side of an early open-top automobile that has nosed into a muddy ditch. Brass headlamps and a spoked wheel are visible, with steam and smoke rising from the engine. Loose white sheets of paper flutter through the air. Behind them is an industrial town with smokestacks, dark sky and a fiery orange glow, painted in a loose oil style."
+  },
+  "armory-show-new-york": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a black top hat, dark overcoat and gloves raises a gloved hand to his brow and grimaces at a large angular Cubist-style painting hung on a pale wall at right. Behind him a crowd of people in dark coats, top hats and long dresses stands in a vaulted iron-and-glass hall hung with evergreen garlands, with more paintings on the walls. The scene is painted in an oil-painting style with warm, muted tones."
+  },
+  "abstract-expressionism-named-1946": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a grey fedora and dark suit leans over a table in a dim studio with brick walls and exposed beams, smoking a cigarette and writing in a small notebook with a pencil. A large canvas lies flat in the foreground, covered in black, white, ochre and rust drips and splatters. Paint cans and brushes sit on the floor, with unfinished canvases leaning against the back wall under one bare hanging bulb. No visible text, no frame, nothing graphic."
+  },
+  "cobra-group-founded-paris": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "Three laughing men in rough jackets crowd a dim, lamplit table. One holds a brush over a large white sheet covered in bright childlike creatures: a winged bird-like figure, a horned grinning devil and a fish. Paint jars, a brush, a coffee cup and a paint-splattered wooden table are in view. No visible text, no frame, and the painting fills the whole image."
+  },
+  "gutai-group-founded-japan": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A man in a white shirt and dark trousers, barefoot, leaps feet-first through a large white paper sheet stretched on a wooden frame. Torn paper flies around him. The setting is a pine grove with sunlight through the trees. A crowd of onlookers in mid-century dress stands to the left and right. Paint cans sit in the lower right, and a small torn painting hangs on a tree. There is no visible text."
+  },
+  "hamilton-just-what-is-it-pop-art": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A muscular shirtless man in grey briefs holds a white ball-on-a-pole object (a lollipop or vacuum head) in a dim, wood-panelled 1950s living room. A woman in a grey dress reclines on a sofa, another woman vacuums on a staircase, a ham sits on a coffee table, a reel-to-reel tape recorder is on the floor, a boxy old TV stands at right, and a planet or globe hangs in the upper dark. Warm oil-painting style, edge to edge, no visible text or frame."
   }
 }

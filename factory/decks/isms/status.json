@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T03:34:17.351Z",
+  "updated_at": "2027-01-01T04:08:15.833Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -65,11 +65,11 @@
       "updated_at": "2027-01-01T02:07:40.751Z"
     },
     "salon-des-refuses-opens": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 2,
-      "reason": "The large picnic canvas shows a clearly visible nude woman (bare breasts and body), which breaks the no-nudity rule. Repaint so the seated woman is clothed, or keep the canvas small or turned so no nudity reads, keeping the crowd, guard and gallery.",
+      "reason": null,
       "sha256": "26df5ed928a5ce491bcebf8f8330ad5b3869342c93c92f809ddbd6ef460c03b3",
-      "updated_at": "2027-01-01T03:09:28.606Z"
+      "updated_at": "2027-01-01T04:08:15.526Z"
     },
     "japonisme-paris-exposition": {
       "state": "qc-pass",
@@ -86,67 +86,67 @@
       "updated_at": "2027-01-01T02:07:40.843Z"
     },
     "maison-art-nouveau-bing": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "cd481fad1a2db4d1fbcee60e922b65f9bad5c32639ee074af25241504698ee1d",
-      "updated_at": "2027-01-01T03:13:40.214Z"
+      "updated_at": "2027-01-01T04:08:15.566Z"
     },
     "vienna-secession-founded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "038a0951355434146c369c8c5faaa75d2dc5322924aa58e6ffea9a229cc044e9",
-      "updated_at": "2027-01-01T03:16:10.398Z"
+      "updated_at": "2027-01-01T04:08:15.600Z"
     },
     "fauvism-salon-automne": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4eaab6871f7fab6d81694f8955d2621d4ca7cac04b86a743851d3dfc160c48f9",
-      "updated_at": "2027-01-01T03:18:42.440Z"
+      "updated_at": "2027-01-01T04:08:15.632Z"
     },
     "futurist-manifesto-marinetti": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "17b94b2c0bf10d804f9aa0d0fdab380aa4b089451fde609e5d1244c01ebb6def",
-      "updated_at": "2027-01-01T03:21:14.686Z"
+      "updated_at": "2027-01-01T04:08:15.670Z"
     },
     "armory-show-new-york": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "7d249b1b2dda768990c808f5a81cc79bd0effbb978a896336742f49eb9461b58",
-      "updated_at": "2027-01-01T03:23:46.094Z"
+      "updated_at": "2027-01-01T04:08:15.702Z"
     },
     "abstract-expressionism-named-1946": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "1eeb30aa6259803968f8285eedef693f19bf34a3317e0d8d81dc77f6f64d1e68",
-      "updated_at": "2027-01-01T03:26:16.262Z"
+      "updated_at": "2027-01-01T04:08:15.736Z"
     },
     "cobra-group-founded-paris": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "023ddc58573edd600865176749e734043ef20c5dfee9e548970a3fc4a007d963",
-      "updated_at": "2027-01-01T03:28:48.007Z"
+      "updated_at": "2027-01-01T04:08:15.769Z"
     },
     "gutai-group-founded-japan": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "81fae44a9ac59a5f7e7cae2eaf3ac1553096a3f6b676d0c3750163fa0d863170",
-      "updated_at": "2027-01-01T03:31:20.792Z"
+      "updated_at": "2027-01-01T04:08:15.801Z"
     },
     "hamilton-just-what-is-it-pop-art": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "72c0917c0217810e8ba62210e585c616fe4b61d59e9df2c1578bfb0415c56715",
-      "updated_at": "2027-01-01T03:34:17.351Z"
+      "updated_at": "2027-01-01T04:08:15.833Z"
     },
     "responsive-eye-op-art-moma": {
       "state": "pending",

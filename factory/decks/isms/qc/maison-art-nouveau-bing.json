@@ -1,0 +1,15 @@
+{
+  "slug": "maison-art-nouveau-bing",
+  "description": "A painted interior scene, lit warmly from a brass tulip-shaped lamp. A bearded man in a dark suit holds up a pale iridescent glass vase with gold-tinted ornament, while a woman in a feathered hat and a man in a bowler hat lean in to look. Glass display cases of similar vases sit in the foreground, and a window with swirling wrought-iron tracery opens behind them. The clothing and ironwork suggest around 1900. No visible text, and the painting runs edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

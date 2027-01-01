@@ -1,0 +1,15 @@
+{
+  "slug": "abstract-expressionism-named-1946",
+  "description": "A man in a grey fedora and dark suit leans over a table in a dim studio with brick walls and exposed beams, smoking a cigarette and writing in a small notebook with a pencil. A large canvas lies flat in the foreground, covered in black, white, ochre and rust drips and splatters. Paint cans and brushes sit on the floor, with unfinished canvases leaning against the back wall under one bare hanging bulb. No visible text, no frame, nothing graphic.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
