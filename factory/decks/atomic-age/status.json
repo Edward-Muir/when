@@ -3,7 +3,7 @@
   "name": "The Atomic Age",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T10:16:43.165Z",
-  "updated_at": "2027-01-01T11:23:25.812Z",
+  "updated_at": "2027-01-01T11:26:05.504Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -51,10 +51,11 @@
       "updated_at": "2027-01-01T11:23:25.812Z"
     },
     "china-first-nuclear-test": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "83c65e695ecc632e5cf8e90f2b75eb2055a5b6ea86b7c68c3254b0bff7fbde9b",
+      "updated_at": "2027-01-01T11:26:05.504Z"
     },
     "smiling-buddha-test": {
       "state": "pending",
