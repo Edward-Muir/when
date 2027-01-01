@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:30:12.472Z",
+  "updated_at": "2027-01-01T19:32:59.908Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -72,10 +72,11 @@
       "updated_at": "2027-01-01T19:30:12.472Z"
     },
     "hula-revived-kalakaua": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b710802b526923c3840f8d7022f04d9c4bc09be11bf18f75e85717c6959cfc16",
+      "updated_at": "2027-01-01T19:32:59.908Z"
     },
     "can-can-moulin-rouge": {
       "state": "pending",
