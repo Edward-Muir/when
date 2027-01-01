@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:14:24.737Z",
+  "updated_at": "2027-01-01T21:17:13.819Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2027-01-01T21:14:24.737Z"
     },
     "charleston-dance-craze": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1f6472c9452c99afb2c85294dc400e64930cfff3c1ab5a480c51ca6b86695787",
+      "updated_at": "2027-01-01T21:17:13.819Z"
     },
     "lindy-hop-named": {
       "state": "pending",
