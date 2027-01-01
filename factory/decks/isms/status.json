@@ -1,21 +1,26 @@
 {
   "deck": "isms",
   "name": "Isms",
-  "stage": "authored",
+  "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T00:18:58.555Z",
+  "updated_at": "2027-01-01T01:09:35.151Z",
   "stage_history": [
     {
       "stage": "authored",
       "at": "2027-01-01T00:18:58.555Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2027-01-01T01:09:35.151Z"
     }
   ],
   "slugs": {
     "suger-saint-denis-gothic-choir": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "f855b02a1563294c599c2ef9ba068b476c688dc225dea9a03a9e0101414a3cb2",
+      "updated_at": "2027-01-01T01:09:35.151Z"
     },
     "neoclassicism-winckelmann-greek-ideals": {
       "state": "pending",
