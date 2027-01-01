@@ -1,0 +1,99 @@
+{
+  "deck": "atomic-age",
+  "name": "The Atomic Age",
+  "stage": "authored",
+  "created_at": "2027-01-01T10:16:43.165Z",
+  "updated_at": "2027-01-01T10:16:43.165Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2027-01-01T10:16:43.165Z"
+    }
+  ],
+  "slugs": {
+    "einstein-szilard-letter": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "bikini-atoll-crossroads-tests": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "castle-bravo-fallout": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "windscale-reactor-fire": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "tsar-bomba-detonated": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "china-first-nuclear-test": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "smiling-buddha-test": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "osirak-reactor-raid": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "petrov-false-alarm": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "rainbow-warrior-sinking": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "ctbt-opened-for-signature": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "tokaimura-criticality-accident": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "new-start-signed-prague": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    },
+    "nuclear-ban-treaty-adopted": {
+      "state": "pending",
+      "attempts": 0,
+      "reason": null,
+      "sha256": null
+    }
+  }
+}
