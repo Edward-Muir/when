@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T01:33:08.700Z",
+  "updated_at": "2027-01-01T01:36:19.759Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2027-01-01T01:33:08.700Z"
     },
     "symbolist-manifesto-moreas": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "939b6a926327c6b42b5266ef2827f45ed4cdffae74d1e176b3af7c8acd261298",
+      "updated_at": "2027-01-01T01:36:19.759Z"
     },
     "maison-art-nouveau-bing": {
       "state": "pending",
