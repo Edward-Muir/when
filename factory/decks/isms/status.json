@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T03:23:46.094Z",
+  "updated_at": "2027-01-01T03:26:16.262Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2027-01-01T03:23:46.094Z"
     },
     "abstract-expressionism-named-1946": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1eeb30aa6259803968f8285eedef693f19bf34a3317e0d8d81dc77f6f64d1e68",
+      "updated_at": "2027-01-01T03:26:16.262Z"
     },
     "cobra-group-founded-paris": {
       "state": "pending",
