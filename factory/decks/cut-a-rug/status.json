@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:21:54.073Z",
+  "updated_at": "2027-01-01T21:28:24.023Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -114,10 +114,11 @@
       "updated_at": "2027-01-01T21:21:54.073Z"
     },
     "lambeth-walk-craze": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "76da6143fd8c65675ed0d05179a96a6ba7385668c871031515865451f407e5ff",
+      "updated_at": "2027-01-01T21:28:24.023Z"
     },
     "cha-cha-cha-havana": {
       "state": "pending",
