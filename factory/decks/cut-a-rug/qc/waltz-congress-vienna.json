@@ -1,0 +1,15 @@
+{
+  "slug": "waltz-congress-vienna",
+  "description": "A formal ballroom with crystal chandeliers and an orchestra in a balcony gallery above. A woman in a white Empire-style gown with a tiara and red shawl dances close with a man in a dark dress uniform with gold epaulettes, red sash and white gloves. Older men in black tailcoats with medals stand at the edges, and other couples turn in the background. The painting fills the frame edge to edge, with no visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

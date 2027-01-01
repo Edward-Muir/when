@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:35:45.997Z",
+  "updated_at": "2027-01-01T20:08:20.875Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "sema-whirling-dervishes": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "2476e9f5ad60d7358ce57470aa6c9cc65f519321bc0cc0f7caa6138eb36fdcd2",
-      "updated_at": "2027-01-01T19:10:06.187Z"
+      "updated_at": "2027-01-01T20:08:20.600Z"
     },
     "dancing-mania-rhineland": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5815e4c98cef6a4b5cf6f9339eea73636674491b790a1438c96cf5308429fe0b",
-      "updated_at": "2027-01-01T19:13:05.768Z"
+      "updated_at": "2027-01-01T20:08:20.630Z"
     },
     "morris-dancing-first-recorded": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "4ad1a205278a3e3024391a9a9043e38f67b65f6224250e96cbc8f9546e75ae4b",
-      "updated_at": "2027-01-01T19:15:55.499Z"
+      "updated_at": "2027-01-01T20:08:20.660Z"
     },
     "arbeau-orchesographie": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "9d8cc739e1f6174b6d3b5599211fdb8fd5c965e302d13607441214e7fc118bb5",
-      "updated_at": "2027-01-01T19:18:49.423Z"
+      "updated_at": "2027-01-01T20:08:20.691Z"
     },
     "flamenco-first-written": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "e45bd7a48741602952c8bec90f6ef1f26dc4db92da9985b1bc717931c6ba5362",
-      "updated_at": "2027-01-01T19:21:46.866Z"
+      "updated_at": "2027-01-01T20:08:20.721Z"
     },
     "waltz-congress-vienna": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "da64480e76d036d13fffd8b6b37865faa7df28484e593de111efd4d7a1a1fb1e",
-      "updated_at": "2027-01-01T19:24:37.651Z"
+      "updated_at": "2027-01-01T20:08:20.753Z"
     },
     "ka-mate-haka-composed": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "332a168451d486a719a15ab87f72304f12db36ab31905eb407e75628c7419377",
-      "updated_at": "2027-01-01T19:27:26.828Z"
+      "updated_at": "2027-01-01T20:08:20.783Z"
     },
     "polka-craze-paris": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "73d8dabe575ea5956320272743fa700087a9ce6ebc7a3b2fdc04e2dd15b2db30",
-      "updated_at": "2027-01-01T19:30:12.472Z"
+      "updated_at": "2027-01-01T20:08:20.813Z"
     },
     "hula-revived-kalakaua": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b710802b526923c3840f8d7022f04d9c4bc09be11bf18f75e85717c6959cfc16",
-      "updated_at": "2027-01-01T19:32:59.908Z"
+      "updated_at": "2027-01-01T20:08:20.844Z"
     },
     "can-can-moulin-rouge": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "27cc2f433339e293076d26a205f08c868ce64b62b2b8a8b4288c1f71ff1fdd7e",
-      "updated_at": "2027-01-01T19:35:45.997Z"
+      "updated_at": "2027-01-01T20:08:20.875Z"
     },
     "tango-arrives-paris": {
       "state": "pending",

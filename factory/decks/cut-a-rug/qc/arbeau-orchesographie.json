@@ -1,0 +1,15 @@
+{
+  "slug": "arbeau-orchesographie",
+  "description": "An elderly bearded man in a black gown with a fur collar and a dark cap sits at a carved wooden table, gesturing with one hand toward an open book. A young man in dark clothing leans in and points at the page. A lit oil lamp stands on the table beside a second closed book. In the background, a man in a dark striped doublet and a woman in a gold gown with a lace ruff hold hands. The room is dark stone with arches. The painting is painterly and fills the frame edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}
