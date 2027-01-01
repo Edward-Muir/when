@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:28:24.023Z",
+  "updated_at": "2027-01-01T21:35:59.402Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -121,10 +121,11 @@
       "updated_at": "2027-01-01T21:28:24.023Z"
     },
     "cha-cha-cha-havana": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "8893f70d6c4e729670e0cc16e7d032d5b96e9014a70e06475275bd20c7a6d454",
+      "updated_at": "2027-01-01T21:35:59.402Z"
     },
     "american-bandstand-national": {
       "state": "pending",
