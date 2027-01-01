@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T03:16:10.398Z",
+  "updated_at": "2027-01-01T03:18:42.440Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -100,10 +100,11 @@
       "updated_at": "2027-01-01T03:16:10.398Z"
     },
     "fauvism-salon-automne": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "4eaab6871f7fab6d81694f8955d2621d4ca7cac04b86a743851d3dfc160c48f9",
+      "updated_at": "2027-01-01T03:18:42.440Z"
     },
     "futurist-manifesto-marinetti": {
       "state": "pending",
