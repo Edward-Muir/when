@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:15:55.499Z",
+  "updated_at": "2027-01-01T19:18:49.423Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -37,10 +37,11 @@
       "updated_at": "2027-01-01T19:15:55.499Z"
     },
     "arbeau-orchesographie": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "9d8cc739e1f6174b6d3b5599211fdb8fd5c965e302d13607441214e7fc118bb5",
+      "updated_at": "2027-01-01T19:18:49.423Z"
     },
     "flamenco-first-written": {
       "state": "pending",
