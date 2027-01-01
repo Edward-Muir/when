@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T21:35:59.402Z",
+  "updated_at": "2027-01-01T21:39:33.117Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -128,10 +128,11 @@
       "updated_at": "2027-01-01T21:35:59.402Z"
     },
     "american-bandstand-national": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "42b7b0bc723c60457582669fb659d18bdc39c048f4098db9d2a34e68a39ee7d2",
+      "updated_at": "2027-01-01T21:39:33.117Z"
     },
     "the-twist-craze": {
       "state": "pending",
