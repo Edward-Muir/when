@@ -1,0 +1,198 @@
+{
+  "beats": [
+    {
+      "beat": 0,
+      "decision": "new",
+      "slug": "sema-whirling-dervishes"
+    },
+    {
+      "beat": 1,
+      "decision": "new",
+      "slug": "dancing-mania-rhineland"
+    },
+    {
+      "beat": 2,
+      "decision": "cut",
+      "slug": null,
+      "why": "Danse Macabre is a mural motif, not a dance itself; weakest on scope."
+    },
+    {
+      "beat": 3,
+      "decision": "new",
+      "slug": "morris-dancing-first-recorded"
+    },
+    {
+      "beat": 4,
+      "decision": "reuse",
+      "slug": "dancing-plague",
+      "why": "Same dancing plague, same year"
+    },
+    {
+      "beat": 5,
+      "decision": "new",
+      "slug": "arbeau-orchesographie"
+    },
+    {
+      "beat": 6,
+      "decision": "cut",
+      "slug": null,
+      "why": "Playford manual is obscure and close to Arbeau and the 1661 academy."
+    },
+    {
+      "beat": 7,
+      "decision": "reuse",
+      "slug": "louis-xiv-ballet",
+      "why": "Same academy for dance founded by Louis XIV, same year"
+    },
+    {
+      "beat": 8,
+      "decision": "new",
+      "slug": "flamenco-first-written"
+    },
+    {
+      "beat": 9,
+      "decision": "new",
+      "slug": "waltz-congress-vienna"
+    },
+    {
+      "beat": 10,
+      "decision": "new",
+      "slug": "ka-mate-haka-composed"
+    },
+    {
+      "beat": 11,
+      "decision": "new",
+      "slug": "polka-craze-paris"
+    },
+    {
+      "beat": 12,
+      "decision": "new",
+      "slug": "hula-revived-kalakaua"
+    },
+    {
+      "beat": 13,
+      "decision": "new",
+      "slug": "can-can-moulin-rouge"
+    },
+    {
+      "beat": 14,
+      "decision": "cut",
+      "slug": null,
+      "why": "Little Egypt is obscure and the weakest fit; 1889 and 1893 crowd the decade."
+    },
+    {
+      "beat": 15,
+      "decision": "new",
+      "slug": "tango-arrives-paris"
+    },
+    {
+      "beat": 16,
+      "decision": "new",
+      "slug": "foxtrot-debuts"
+    },
+    {
+      "beat": 17,
+      "decision": "new",
+      "slug": "charleston-dance-craze"
+    },
+    {
+      "beat": 18,
+      "decision": "new",
+      "slug": "lindy-hop-named"
+    },
+    {
+      "beat": 19,
+      "decision": "new",
+      "slug": "lambeth-walk-craze"
+    },
+    {
+      "beat": 20,
+      "decision": "new",
+      "slug": "cha-cha-cha-havana"
+    },
+    {
+      "beat": 21,
+      "decision": "new",
+      "slug": "american-bandstand-national"
+    },
+    {
+      "beat": 22,
+      "decision": "new",
+      "slug": "the-twist-craze"
+    },
+    {
+      "beat": 23,
+      "decision": "new",
+      "slug": "saturday-night-fever-film"
+    },
+    {
+      "beat": 24,
+      "decision": "new",
+      "slug": "ymca-village-people-dance"
+    },
+    {
+      "beat": 25,
+      "decision": "new",
+      "slug": "moonwalk-motown-25"
+    },
+    {
+      "beat": 26,
+      "decision": "new",
+      "slug": "madonna-vogue-dance"
+    },
+    {
+      "beat": 27,
+      "decision": "new",
+      "slug": "riverdance-eurovision"
+    },
+    {
+      "beat": 28,
+      "decision": "new",
+      "slug": "macarena-takes-over"
+    },
+    {
+      "beat": 29,
+      "decision": "new",
+      "slug": "crank-that-viral-dance"
+    },
+    {
+      "beat": 30,
+      "decision": "new",
+      "slug": "gangnam-style-billion-views"
+    },
+    {
+      "beat": 31,
+      "decision": "new",
+      "slug": "harlem-shake-meme"
+    },
+    {
+      "beat": 32,
+      "decision": "cut",
+      "slug": null,
+      "why": "Renegade year flagged approximate and crowds the late viral cluster."
+    },
+    {
+      "beat": 33,
+      "decision": "new",
+      "slug": "wednesday-dance-viral"
+    }
+  ],
+  "gates": "Gates:\n  PASS  size 30                (want exactly 30)\n  INFO  bins 6/8               (advisory, 6+ is spread)\n  PASS  band 0 10              (want 7+, publish needs 5)\n  PASS  same-year pairs 0      (want 0)\n  PASS  bunching 3 in 1953-1960 (want 3 or fewer in any 10 years)\n  PASS  shared 0               (want 4 or fewer with any one theme)",
+  "overlap": "Overlap against 118 earlier themes:\n  no card is shared with any earlier theme",
+  "footholds": [
+    "waltz-congress-vienna",
+    "can-can-moulin-rouge",
+    "tango-arrives-paris",
+    "charleston-dance-craze",
+    "the-twist-craze",
+    "saturday-night-fever-film",
+    "ymca-village-people-dance",
+    "moonwalk-motown-25",
+    "madonna-vogue-dance",
+    "riverdance-eurovision",
+    "macarena-takes-over",
+    "gangnam-style-billion-views",
+    "wednesday-dance-viral",
+    "dancing-plague"
+  ]
+}
