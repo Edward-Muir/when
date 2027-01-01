@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:19:15.966Z",
+  "updated_at": "2027-01-01T05:22:19.792Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -170,10 +170,11 @@
       "updated_at": "2027-01-01T05:19:15.966Z"
     },
     "new-spirit-in-painting-royal-academy": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "ef7416a6f39c8a1352b1caa1cbd2c14d26148135f75a473fc418e1fd3df7474d",
+      "updated_at": "2027-01-01T05:22:19.792Z"
     },
     "freeze-exhibition-yba-london": {
       "state": "pending",
