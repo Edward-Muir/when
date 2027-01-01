@@ -1,0 +1,15 @@
+{
+  "slug": "osirak-reactor-raid",
+  "description": "A dark, painterly scene of a large cracked concrete dome-shaped structure sitting on a flat dusty site with sandy berm walls. A fiery orange explosion and a tall column of black smoke rise from the top of the dome. Five or six dark fighter jets with streaking contrail lines fly in formation overhead against a brownish-orange sky. A winding river and flat landscape stretch into the distance. No visible text, frame or border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

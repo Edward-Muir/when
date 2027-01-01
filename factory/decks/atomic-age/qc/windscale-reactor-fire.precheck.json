@@ -1,0 +1,20 @@
+{
+  "slug": "windscale-reactor-fire",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "11bfff20c6c3d691276c5c4125884119a5738c4465490b43e4ae25a38990628c",
+  "dhash": "e8c1e4f0d082b0f8",
+  "nearest": {
+    "deck": {
+      "slug": "tsar-bomba-detonated",
+      "distance": 16
+    },
+    "catalogue": {
+      "slug": "carbon-14-discovered",
+      "distance": 13
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

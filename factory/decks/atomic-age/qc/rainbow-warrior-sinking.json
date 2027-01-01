@@ -1,0 +1,15 @@
+{
+  "slug": "rainbow-warrior-sinking",
+  "description": "A three-masted sailing ship listing heavily to one side at a wooden pier at night, green hull with a white dove and rainbow painted near the bow. Smoke rises from the deck, water churns white at the broken stern, and a dark stormy sky hangs over a harbour with city lights on the far shore. Oil-painting style, filling the whole image with no visible frame or text.",
+  "checks": {
+    "subject": "pass",
+    "era": "fail",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The ship reads as a 19th-century square-rigged sailing vessel with yards and sails, but the card is 1985. The Rainbow Warrior of that year was a steel former trawler with a small rig. The artist followed the card's scene wording of a three-masted ship, so the scene brief itself needs changing to a modern steel vessel with a small mast, and the image should be remade to match."
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "petrov-false-alarm",
+  "description": "A dim, dark underground room with a caged red warning lamp glowing on a metal desk. A black rotary telephone sits beside an open logbook with a pen, and an empty leather swivel chair is pulled up to the desk. Behind are old CRT monitors on consoles, and pipes and cables run along the ceiling. The style is painterly, with no visible text and no people.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

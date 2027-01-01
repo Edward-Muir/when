@@ -1,0 +1,15 @@
+{
+  "slug": "castle-bravo-fallout",
+  "description": "A weathered wooden fishing boat with rigging, a mast and a small deckhouse sits on dark, calm open water. Behind it on the horizon a large orange mushroom cloud rises under a ring of cloud, lit by a glowing red-orange sky. No people, text or frame are visible; the painting fills the full image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "bikini-atoll-crossroads-tests",
+  "description": "A painting of a massive white column of water and spray rising from a dark sea beside a palm-fringed island, under a stormy dark sky. Several grey warships sit in the lagoon near the blast, and palm trees frame the foreground shoreline. The scene has no people, no visible text, and no frame; it is an oil-painting style image edge to edge.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

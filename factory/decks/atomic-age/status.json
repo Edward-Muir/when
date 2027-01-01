@@ -3,7 +3,7 @@
   "name": "The Atomic Age",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T10:16:43.165Z",
-  "updated_at": "2027-01-01T11:36:55.310Z",
+  "updated_at": "2027-01-01T12:09:24.491Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -16,74 +16,74 @@
   ],
   "slugs": {
     "einstein-szilard-letter": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The typed letter shows readable painted words (address lines, 'Dear ...', paragraphs, a signature) and the sheets carry numerals and equations. Keep the letter and papers but render the marks as illegible scribble or blank lines, with no readable letters or numbers.",
       "sha256": "cbcabe04269efe562eb7afadc21342b9fead8a7ede24cbe610cec088cb052a0f",
-      "updated_at": "2027-01-01T11:11:35.721Z"
+      "updated_at": "2027-01-01T12:09:24.211Z"
     },
     "bikini-atoll-crossroads-tests": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "6e40dfb50170a440748a996c6aedaff33c85b837b5e2b6d8fb32801dc4edf65f",
-      "updated_at": "2027-01-01T11:14:21.150Z"
+      "updated_at": "2027-01-01T12:09:24.242Z"
     },
     "castle-bravo-fallout": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "a5e2ab0039dc2f58c61a3124db8f8807a3001f01bdbbaff66dfa99b46db1e70f",
-      "updated_at": "2027-01-01T11:17:55.724Z"
+      "updated_at": "2027-01-01T12:09:24.274Z"
     },
     "windscale-reactor-fire": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "11bfff20c6c3d691276c5c4125884119a5738c4465490b43e4ae25a38990628c",
-      "updated_at": "2027-01-01T11:20:45.550Z"
+      "updated_at": "2027-01-01T12:09:24.304Z"
     },
     "tsar-bomba-detonated": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "88e255dbdea74dfc6614220c738d4d671e5ab0faf79293b9f9515fa8de1a96ba",
-      "updated_at": "2027-01-01T11:23:25.812Z"
+      "updated_at": "2027-01-01T12:09:24.335Z"
     },
     "china-first-nuclear-test": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "83c65e695ecc632e5cf8e90f2b75eb2055a5b6ea86b7c68c3254b0bff7fbde9b",
-      "updated_at": "2027-01-01T11:26:05.504Z"
+      "updated_at": "2027-01-01T12:09:24.364Z"
     },
     "smiling-buddha-test": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "5156c2f6f3d90d8ff64e57ff189293a4913bc7090c8e4d08e79385f4873d74ee",
-      "updated_at": "2027-01-01T11:28:46.295Z"
+      "updated_at": "2027-01-01T12:09:24.394Z"
     },
     "osirak-reactor-raid": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "98d3ff68ac40b4613450c1f7d87ed9e2d1d24b64e083462a5871c6d6ef67cff2",
-      "updated_at": "2027-01-01T11:31:26.915Z"
+      "updated_at": "2027-01-01T12:09:24.426Z"
     },
     "petrov-false-alarm": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "eb34e04828e1bcbdad3120e5f581933b4c4b6efa577879ef684a19b9c451b9fd",
-      "updated_at": "2027-01-01T11:34:08.580Z"
+      "updated_at": "2027-01-01T12:09:24.459Z"
     },
     "rainbow-warrior-sinking": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "02d9f0b55dd7a912d8f234e43247a817dc7c963486586db08f075f6faa812653",
-      "updated_at": "2027-01-01T11:36:55.310Z"
+      "updated_at": "2027-01-01T12:09:24.491Z"
     },
     "ctbt-opened-for-signature": {
       "state": "pending",
