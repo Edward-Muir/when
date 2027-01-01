@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:10:06.187Z",
+  "updated_at": "2027-01-01T19:13:05.768Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -23,10 +23,11 @@
       "updated_at": "2027-01-01T19:10:06.187Z"
     },
     "dancing-mania-rhineland": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "5815e4c98cef6a4b5cf6f9339eea73636674491b790a1438c96cf5308429fe0b",
+      "updated_at": "2027-01-01T19:13:05.768Z"
     },
     "morris-dancing-first-recorded": {
       "state": "pending",
