@@ -1,0 +1,15 @@
+{
+  "slug": "freeze-exhibition-yba-london",
+  "description": "A man with dark hair and a dark jacket stands with his back to the camera in a large, derelict brick warehouse with exposed steel beams and broken factory windows. Sunbeams fall across a huge multi-panel abstract painting in thick cream, ochre, grey and black impasto on the far wall. A few people are scattered in the background among other canvases, and a small stone block sculpture sits on the concrete floor at right. A blank cardboard sheet is on the left wall. No visible text.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "fail",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The picture is a whole interior of a warehouse with a man standing in it, not a painting filling the frame edge to edge. The card's scene asked for a room, but the no_frame rule still fails a room around the painting, so the art needs a close, full-bleed view of the work or the exhibition."
+}

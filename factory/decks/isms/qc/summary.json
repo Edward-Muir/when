@@ -131,5 +131,54 @@
     "by": "review",
     "attempts": 1,
     "description": "A muscular shirtless man in grey briefs holds a white ball-on-a-pole object (a lollipop or vacuum head) in a dim, wood-panelled 1950s living room. A woman in a grey dress reclines on a sofa, another woman vacuums on a staircase, a ham sits on a coffee table, a reel-to-reel tape recorder is on the floor, a boxy old TV stands at right, and a planet or globe hangs in the upper dark. Warm oil-painting style, edge to edge, no visible text or frame."
+  },
+  "responsive-eye-op-art-moma": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A woman in a dark coat and beige gloves grimaces, hand pressed to her temple, in a gallery. Before her is a large black-and-white canvas of concentric circles and distorted checkerboard squares. Behind her, a smaller concentric-circle canvas hangs on a white wall, and a seated visitor sits on a bench. The room has bare white walls and a wooden floor. No text or frame is visible."
+  },
+  "earthworks-show-land-art": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A yellow crawler bulldozer pushes soil across a dry desert plain, leaving a long straight trench, with dust and smoke rising. A man in a wide-brimmed hat and work clothes stands at the trench edge on the right. In the foreground, on a wooden floor, a low wooden frame holds a heap of soil and rocks. Dramatic sunbeams break through a dark, cloudy sky, and mesas sit on the horizon."
+  },
+  "taki-183-graffiti-newspaper": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A painterly, dimly lit subway platform. A metal subway car with graffiti tags covering its side sits in the background. In the foreground, a wooden bench holds a folded newspaper, a spray can and a marker. Tiled walls and a turnstile are at the right. No people are visible."
+  },
+  "new-spirit-in-painting-royal-academy": {
+    "state": "qc-fail",
+    "reason": "The central painted figure is a full frontal nude male with genitals visible, which breaks the no-nudity rule. The image is also a room view of gilt-framed canvases hung on gallery walls, not a painting that fills the image edge to edge. Repaint with the figure clothed or cropped, and show the canvas edge to edge with no frames or walls.",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A dim, grand museum gallery with a herringbone wood floor. A huge thickly painted canvas of a nude male figure with visible genitals hangs in a gilt frame on the wall. Visitors in overcoats look up at it, a uniformed guard sits on a chair at right, and other framed paintings line the walls."
+  },
+  "freeze-exhibition-yba-london": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A man in a dark jacket stands with his back to us in a derelict brick warehouse with steel girders and broken factory windows. Sunbeams fall across a huge multi-panel abstract painting in thick cream, ochre and black impasto on the wall. A few people stand in the background among other canvases, and a rough stone block sculpture sits at right. A blank cardboard sheet is on the left wall. No text. The image fills the frame edge to edge, with no border, mat or easel."
+  },
+  "stuckism-founded-london": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 1,
+    "description": "A dim attic studio lit by a skylight shaft. A man stands on a wooden crate hanging a portrait on a wall crowded with painted portraits, a dog and an autumn tree. A second man in dark clothes holds a cloth and looks up. On the right, broken framed glass and frames lie on the floor. A palette, brushes in jars and paint tubes sit on a stool at lower left. Painterly oil style, no visible text."
+  },
+  "murakami-superflat-exhibition": {
+    "state": "qc-pass",
+    "reason": "",
+    "by": "recheck",
+    "attempts": 1,
+    "description": "A gallery interior with a skylight. A giant glossy pearlescent cartoon bear-like figure with big eyes and swirl ears stands at left, and a huge wall-sized painting of smiling multicoloured flower faces and small anime characters fills the right. Several visitors stand in silhouette on a polished floor. No letters, frame, or gore."
   }
 }

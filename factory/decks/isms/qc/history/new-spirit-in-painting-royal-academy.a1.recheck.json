@@ -1,0 +1,15 @@
+{
+  "slug": "new-spirit-in-painting-royal-academy",
+  "description": "A dim, grand museum gallery with a herringbone wood floor. A huge thickly painted canvas of a nude male figure with visible genitals hangs in a gilt frame on the wall. Visitors in overcoats look up at it, a uniformed guard sits on a chair at right, and other framed paintings line the walls.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "fail",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The central painted figure is a full frontal nude male with genitals visible, which breaks the no-nudity rule. The image is also a room view of gilt-framed canvases hung on gallery walls, not a painting that fills the image edge to edge. Repaint with the figure clothed or cropped, and show the canvas edge to edge with no frames or walls."
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "murakami-superflat-exhibition",
+  "description": "A large glossy white fibreglass cartoon figure with big eyes and round ears stands on a polished floor in a gallery. Behind it a huge wall painting covered in rows of smiling flower faces and small cartoon characters fills the right side. Several visitors stand in silhouette, and a skylight and bright white walls fill the room.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "fail",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The picture is a whole gallery room, with white walls, a skylight, a polished floor and visitors in silhouette around the artwork, not the painting filling the image edge to edge. The painting hangs on a wall, which the no_frame rule rules out."
+}

@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:30:55.500Z",
+  "updated_at": "2027-01-01T06:10:10.578Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -149,53 +149,53 @@
       "updated_at": "2027-01-01T04:08:15.833Z"
     },
     "responsive-eye-op-art-moma": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "dc95ef6d0896646032f8eb8b59ba55645801ecf09c42fc4ee46dc688b3a8653a",
-      "updated_at": "2027-01-01T05:08:57.527Z"
+      "updated_at": "2027-01-01T06:10:10.394Z"
     },
     "earthworks-show-land-art": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "281b412e195b4e4287b7d60e73dfbe5ad6683f1145d05d2e8823f250f7c6b10c",
-      "updated_at": "2027-01-01T05:11:44.229Z"
+      "updated_at": "2027-01-01T06:10:10.426Z"
     },
     "taki-183-graffiti-newspaper": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "ca43e5ddc573bb9ace499d17c5443c9dc565e8353aec5ae99b1932139cd3a2d7",
-      "updated_at": "2027-01-01T05:19:15.966Z"
+      "updated_at": "2027-01-01T06:10:10.457Z"
     },
     "new-spirit-in-painting-royal-academy": {
-      "state": "downloaded",
+      "state": "qc-fail",
       "attempts": 1,
-      "reason": null,
+      "reason": "The central painted figure is a full frontal nude male with genitals visible, which breaks the no-nudity rule. The image is also a room view of gilt-framed canvases hung on gallery walls, not a painting that fills the image edge to edge. Repaint with the figure clothed or cropped, and show the canvas edge to edge with no frames or walls.",
       "sha256": "ef7416a6f39c8a1352b1caa1cbd2c14d26148135f75a473fc418e1fd3df7474d",
-      "updated_at": "2027-01-01T05:22:19.792Z"
+      "updated_at": "2027-01-01T06:10:10.487Z"
     },
     "freeze-exhibition-yba-london": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "b59a5a722ecaf75390a99606d593c03a2ed2c50f0502df7c760e186599bb6d3c",
-      "updated_at": "2027-01-01T05:25:12.437Z"
+      "updated_at": "2027-01-01T06:10:10.518Z"
     },
     "stuckism-founded-london": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "0463406e3a7f357e9c5c8490a6cc9f59f63c9b25140a74e7585d5ad3ee0d6008",
-      "updated_at": "2027-01-01T05:28:03.801Z"
+      "updated_at": "2027-01-01T06:10:10.549Z"
     },
     "murakami-superflat-exhibition": {
-      "state": "downloaded",
+      "state": "qc-pass",
       "attempts": 1,
       "reason": null,
       "sha256": "fae60b8fba82b95341ef1e86f1a166cf9c70e098259cf044d18af8fa51abc701",
-      "updated_at": "2027-01-01T05:30:55.500Z"
+      "updated_at": "2027-01-01T06:10:10.578Z"
     }
   }
 }
