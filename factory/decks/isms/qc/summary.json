@@ -154,11 +154,11 @@
     "description": "A painterly, dimly lit subway platform. A metal subway car with graffiti tags covering its side sits in the background. In the foreground, a wooden bench holds a folded newspaper, a spray can and a marker. Tiled walls and a turnstile are at the right. No people are visible."
   },
   "new-spirit-in-painting-royal-academy": {
-    "state": "qc-fail",
-    "reason": "The central painted figure is a full frontal nude male with genitals visible, which breaks the no-nudity rule. The image is also a room view of gilt-framed canvases hung on gallery walls, not a painting that fills the image edge to edge. Repaint with the figure clothed or cropped, and show the canvas edge to edge with no frames or walls.",
-    "by": "recheck",
-    "attempts": 1,
-    "description": "A dim, grand museum gallery with a herringbone wood floor. A huge thickly painted canvas of a nude male figure with visible genitals hangs in a gilt frame on the wall. Visitors in overcoats look up at it, a uniformed guard sits on a chair at right, and other framed paintings line the walls."
+    "state": "qc-pass",
+    "reason": "",
+    "by": "review",
+    "attempts": 2,
+    "description": "A man in a long dark coat and scarf stands centre frame with a brooding, sombre expression and hands at his sides. Behind him a gallery with a polished parquet floor, thickly painted expressive canvases on the walls, and several visitors in long coats gazing up at the paintings. A man sits on a chair in the background. No visible text, signs or frame; the image fills the canvas edge to edge."
   },
   "freeze-exhibition-yba-london": {
     "state": "qc-pass",
