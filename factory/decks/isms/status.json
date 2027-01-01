@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:08:57.527Z",
+  "updated_at": "2027-01-01T05:11:44.229Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -156,10 +156,11 @@
       "updated_at": "2027-01-01T05:08:57.527Z"
     },
     "earthworks-show-land-art": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "281b412e195b4e4287b7d60e73dfbe5ad6683f1145d05d2e8823f250f7c6b10c",
+      "updated_at": "2027-01-01T05:11:44.229Z"
     },
     "taki-183-graffiti-newspaper": {
       "state": "pending",
