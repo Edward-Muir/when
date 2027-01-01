@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T20:08:20.875Z",
+  "updated_at": "2027-01-01T21:11:38.311Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -86,10 +86,11 @@
       "updated_at": "2027-01-01T20:08:20.875Z"
     },
     "tango-arrives-paris": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "1911535b8a26e5cd5dbf2ea518f7cbad77c48da004275512f06e8783779de634",
+      "updated_at": "2027-01-01T21:11:38.311Z"
     },
     "foxtrot-debuts": {
       "state": "pending",
