@@ -3,7 +3,7 @@
   "name": "Cut a Rug",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T18:20:01.973Z",
-  "updated_at": "2027-01-01T19:32:59.908Z",
+  "updated_at": "2027-01-01T19:35:45.997Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -79,10 +79,11 @@
       "updated_at": "2027-01-01T19:32:59.908Z"
     },
     "can-can-moulin-rouge": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "27cc2f433339e293076d26a205f08c868ce64b62b2b8a8b4288c1f71ff1fdd7e",
+      "updated_at": "2027-01-01T19:35:45.997Z"
     },
     "tango-arrives-paris": {
       "state": "pending",
