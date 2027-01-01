@@ -1,0 +1,15 @@
+{
+  "slug": "japonisme-paris-exposition",
+  "description": "Two figures in a dim, warmly lit room. A bearded man in a top hat and dark coat sketches in an open notebook, and a woman in a lace cap and dark dress holds an open fan. On a table before them are Japanese-style prints (a large wave, Mount Fuji, blossoming branches), black lacquer boxes, a porcelain bowl and vase. Behind them are gold-leaf folding screens, framed prints on the walls, a paper lantern overhead, and a few blurred figures in top hats in the background.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "courbet-pavilion-of-realism",
+  "description": "A stocky bearded man in a dark frock coat stands with a hand on his hip, leaning on an easel, inside a rough wooden hut with a skylight. Behind him is a huge canvas of stone breakers and a basket carrier. Top-hatted and bowler-hatted men and a woman look at gilt-framed paintings hung on the plank walls. Mid-19th-century dress, no text, no border around the image, nothing graphic.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

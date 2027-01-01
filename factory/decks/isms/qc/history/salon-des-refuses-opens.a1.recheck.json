@@ -1,0 +1,15 @@
+{
+  "slug": "salon-des-refuses-opens",
+  "description": "A gallery interior with walls of gilt-framed paintings. A crowd in 1860s dress (top hats, crinolines) points and laughs at a huge picnic-in-the-woods painting, in which a fully nude woman sits beside two clothed men. A man with a pointer and a fan-holding lady stand in front, and a uniformed guard stands at right. No legible text; the image fills the edges, with a tiny mark in the bottom-right corner.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "fail",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The large picnic canvas shows a clearly visible nude woman (bare breasts and body), which breaks the no-nudity rule. Repaint so the seated woman is clothed, or keep the canvas small or turned so no nudity reads, keeping the crowd, guard and gallery."
+}
