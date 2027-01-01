@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:22:19.792Z",
+  "updated_at": "2027-01-01T05:25:12.437Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -177,10 +177,11 @@
       "updated_at": "2027-01-01T05:22:19.792Z"
     },
     "freeze-exhibition-yba-london": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "b59a5a722ecaf75390a99606d593c03a2ed2c50f0502df7c760e186599bb6d3c",
+      "updated_at": "2027-01-01T05:25:12.437Z"
     },
     "stuckism-founded-london": {
       "state": "pending",
