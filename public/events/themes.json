@@ -27387,7 +27387,10 @@
     "year": 1939,
     "category": "science",
     "description": "Emigre physicists persuaded a famous scientist to warn the American president that a uranium bomb was possible.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "bikini-atoll-crossroads-tests",
@@ -27395,7 +27398,11 @@
     "year": 1946,
     "category": "warfare",
     "description": "Warships were anchored around a Pacific atoll as atomic bombs were detonated to test their effects on a fleet.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Marshall Islands",
+      "United States"
+    ]
   },
   {
     "name": "castle-bravo-fallout",
@@ -27403,7 +27410,11 @@
     "year": 1954,
     "category": "disasters",
     "description": "A hydrogen bomb test yielded far more than predicted, dusting a Japanese fishing boat and islanders with fallout.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Marshall Islands",
+      "United States"
+    ]
   },
   {
     "name": "windscale-reactor-fire",
@@ -27411,7 +27422,10 @@
     "year": 1957,
     "category": "disasters",
     "description": "A graphite reactor caught fire at a British plutonium plant, releasing radioactive iodine across the countryside.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ]
   },
   {
     "name": "tsar-bomba-detonated",
@@ -27419,7 +27433,11 @@
     "year": 1961,
     "category": "warfare",
     "description": "The Soviet Union exploded the largest bomb ever made over an Arctic island, its flash visible a thousand kilometres away.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "china-first-nuclear-test",
@@ -27427,7 +27445,10 @@
     "year": 1964,
     "category": "warfare",
     "description": "A device exploded at Lop Nur in the Xinjiang desert made China the fifth nuclear-armed state.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "China"
+    ]
   },
   {
     "name": "smiling-buddha-test",
@@ -27435,7 +27456,10 @@
     "year": 1974,
     "category": "warfare",
     "description": "India detonated an underground device in the Rajasthan desert that it described as a peaceful explosion.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "India"
+    ]
   },
   {
     "name": "osirak-reactor-raid",
@@ -27443,7 +27467,11 @@
     "year": 1981,
     "category": "warfare",
     "description": "Warplanes destroyed Iraq's nearly complete French-built research reactor near Baghdad in a surprise raid.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Iraq",
+      "Israel"
+    ]
   },
   {
     "name": "petrov-false-alarm",
@@ -27451,7 +27479,11 @@
     "year": 1983,
     "category": "warfare",
     "description": "A Soviet officer judged a satellite warning of incoming American missiles to be a malfunction and did not report an attack.",
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ]
   },
   {
     "name": "rainbow-warrior-sinking",
@@ -27459,7 +27491,11 @@
     "year": 1985,
     "category": "disasters",
     "description": "French agents bombed a Greenpeace ship in Auckland harbour as it prepared to protest against nuclear tests.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "New Zealand"
+    ]
   },
   {
     "name": "ctbt-opened-for-signature",
@@ -27467,7 +27503,10 @@
     "year": 1996,
     "category": "diplomacy",
     "description": "A treaty banning all nuclear explosions was opened for signature at the United Nations, though it has never taken effect.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   },
   {
     "name": "tokaimura-criticality-accident",
@@ -27475,7 +27514,10 @@
     "year": 1999,
     "category": "disasters",
     "description": "Workers mixing uranium fuel by hand in buckets at a Japanese plant set off a chain reaction that killed two of them.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Japan"
+    ]
   },
   {
     "name": "new-start-signed-prague",
@@ -27483,7 +27525,13 @@
     "year": 2010,
     "category": "diplomacy",
     "description": "Two presidents signed a treaty cutting deployed strategic warheads, in a ceremony in the Czech capital.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "Czechia",
+      "Russia",
+      "United States",
+      "Europe"
+    ]
   },
   {
     "name": "nuclear-ban-treaty-adopted",
@@ -27491,6 +27539,9 @@
     "year": 2017,
     "category": "diplomacy",
     "description": "A majority of UN member states approved a treaty prohibiting nuclear weapons outright, opposed by every nuclear-armed state.",
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ]
   }
 ]
