@@ -1,0 +1,2397 @@
+[
+  {
+    "beat": 0,
+    "year": 1273,
+    "title": "Whirling Dervish Sema Takes Shape",
+    "candidates": [
+      {
+        "name": "thomas-aquinas-synthesis",
+        "friendly_name": "Aquinas Completes Summa",
+        "year": 1274,
+        "description": "Thomas Aquinas completed his Summa Theologica, harmonizing Aristotelian philosophy with Christian theology.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "birth-robert-bruce",
+        "friendly_name": "Birth of Robert the Bruce",
+        "year": 1274,
+        "description": "The king who secured Scottish independence with his victory at Bannockburn.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "kublai-khan-builds-dadu",
+        "friendly_name": "Kublai Khan Builds Dadu",
+        "year": 1267,
+        "year_end": 1285,
+        "description": "Kublai Khan ordered a walled capital called Dadu built for his Yuan dynasty on the site of modern Beijing.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "mayapan-league-cities",
+        "friendly_name": "Mayapan League of Cities Formed",
+        "year": 1220,
+        "year_end": 1441,
+        "description": "The League of Mayapan united major Yucatan Maya cities under a confederacy dominated by the Cocom dynasty.",
+        "score": 1,
+        "shared": [
+          "formed"
+        ]
+      },
+      {
+        "name": "maya-postclassic-conflicts",
+        "friendly_name": "Maya Postclassic Period Conflicts",
+        "year": 1200,
+        "year_end": 1441,
+        "description": "Postclassic Maya city-states like Mayapan waged wars for dominance after the Classic period collapse.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "mongol-naval-expeditions",
+        "friendly_name": "First Mongol Invasion of Japan",
+        "year": 1274,
+        "description": "Kublai Khan launched the first Mongol naval invasion of Japan, which was repelled by storms and resistance.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 1,
+    "year": 1374,
+    "title": "Dancing Mania Sweeps the Rhineland",
+    "candidates": [
+      {
+        "name": "noh-theater-emergence",
+        "friendly_name": "Noh Theater Emerges",
+        "year": 1375,
+        "description": "Kan'ami and his son Zeami transformed popular sarugaku into the refined Noh theater tradition under Ashikaga patronage.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "catalan-atlas",
+        "friendly_name": "The Catalan Atlas",
+        "year": 1375,
+        "description": "A Majorcan workshop produced a lavish sea atlas showing Mansa Musa, the roads to Asia and a drawn compass rose.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "timurid-renaissance",
+        "friendly_name": "Timurid Renaissance",
+        "year": 1370,
+        "year_end": 1507,
+        "description": "The Timurid dynasty fostered a cultural golden age of Persian miniature painting, architecture, and literature in Central Asia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mali-decline",
+        "friendly_name": "Mali Empire Decline",
+        "year": 1360,
+        "year_end": 1599,
+        "description": "The Mali Empire entered decline as provinces broke away and the Songhai Empire rose to challenge its dominance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "gunpowder-europe",
+        "friendly_name": "Gunpowder Warfare in Europe",
+        "year": 1350,
+        "year_end": 1450,
+        "description": "The introduction of gunpowder weapons revolutionized European warfare.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chimú-chan-chan-peak",
+        "friendly_name": "Chan Chan Urban Development",
+        "year": 1350,
+        "year_end": 1470,
+        "description": "Chan Chan reached its urban peak as the Chimu Empire's capital, housing an estimated 30,000 people.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 2,
+    "year": 1424,
+    "title": "Danse Macabre Painted in Paris",
+    "candidates": [
+      {
+        "name": "timurid-dynasty",
+        "friendly_name": "Timurid Dynasty Power",
+        "year": 1405,
+        "year_end": 1507,
+        "description": "The Timurid dynasty ruled Central Asia after Timur's death, fostering a golden age of Persian art and science.",
+        "score": 1,
+        "shared": [
+          "death"
+        ]
+      },
+      {
+        "name": "chatham-islands-settlement",
+        "friendly_name": "Chatham Islands Settled",
+        "year": 1400,
+        "year_end": 1500,
+        "description": "Polynesian voyagers settled the remote Chatham Islands east of New Zealand, becoming the Moriori people.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "chimú-chan-chan-peak",
+        "friendly_name": "Chan Chan Urban Development",
+        "year": 1350,
+        "year_end": 1470,
+        "description": "Chan Chan reached its urban peak as the Chimu Empire's capital, housing an estimated 30,000 people.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "double-entry-bookkeeping",
+        "friendly_name": "Double-Entry Bookkeeping",
+        "year": 1300,
+        "year_end": 1494,
+        "description": "Accounting method recording every transaction as both a debit and credit, refined by medieval Italian merchants.",
+        "score": 1,
+        "shared": [
+          "every"
+        ]
+      },
+      {
+        "name": "walls-of-benin-city-built",
+        "friendly_name": "Walls of Benin City Built",
+        "year": 1280,
+        "year_end": 1460,
+        "description": "Over generations the Edo people raised an enormous system of earthen walls and moats around Benin City.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "hohokam-canal-network",
+        "friendly_name": "Hohokam Canals Spread",
+        "year": 700,
+        "year_end": 1450,
+        "description": "The Hohokam people expanded a major canal network off a desert river, irrigating land in the Sonoran Desert near modern Phoenix.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 3,
+    "year": 1448,
+    "title": "Morris Dancing First Recorded",
+    "candidates": [
+      {
+        "name": "birth-lorenzo-medici",
+        "friendly_name": "Birth of Lorenzo de Medici",
+        "year": 1449,
+        "description": "The Florentine statesman called the Magnificent, a leading patron of the Italian Renaissance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ming-emperor-captured-tumu",
+        "friendly_name": "Ming Emperor Captured at Tumu",
+        "year": 1449,
+        "description": "Mongol forces routed a Ming army and seized the reigning emperor at a frontier fortress, a rare blow to imperial prestige.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "constantine-xi-last-emperor",
+        "friendly_name": "Constantine XI, Last Emperor",
+        "year": 1449,
+        "description": "The final Byzantine emperor took the throne of a city-state ringed by Ottoman power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "aztec-expansion-conquests",
+        "friendly_name": "Aztec Expansion Military Campaigns",
+        "year": 1440,
+        "year_end": 1469,
+        "description": "Under Montezuma I, the Aztec Triple Alliance expanded aggressively through central Mexico.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "benin-edo-palace-system",
+        "friendly_name": "Benin Palace Government",
+        "year": 1440,
+        "year_end": 1473,
+        "description": "The Benin Kingdom developed a sophisticated palace-based government under Oba Ewuare the Great.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "inca-empire-expansion",
+        "friendly_name": "Inca Empire Rise",
+        "year": 1438,
+        "year_end": 1471,
+        "description": "Under Pachacuti, the Inca rapidly expanded from the Cusco valley to build the largest empire in pre-Columbian Americas.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 4,
+    "year": 1518,
+    "title": "The Dancing Plague of Strasbourg",
+    "candidates": [
+      {
+        "name": "dancing-plague",
+        "friendly_name": "Dancing Plague of Strasbourg",
+        "year": 1518,
+        "description": "A strange outbreak caused hundreds to dance uncontrollably for days in Strasbourg.",
+        "score": 4,
+        "shared": [
+          "dancing",
+          "plague",
+          "strasbourg",
+          "hundreds"
+        ]
+      },
+      {
+        "name": "open-field-system-abandonment",
+        "friendly_name": "Open Field System Declines",
+        "year": 1400,
+        "year_end": 1600,
+        "description": "England's medieval open field system began declining as landowners consolidated strips into enclosed private farms.",
+        "score": 1,
+        "shared": [
+          "began"
+        ]
+      },
+      {
+        "name": "qutb-shahi-dynasty",
+        "friendly_name": "Qutb Shahi Dynasty Golconda",
+        "year": 1518,
+        "description": "Sultan Quli founded the Qutb Shahi dynasty at Golconda, which became famous for its diamond trade.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "trithemius-polygraphia",
+        "friendly_name": "First Printed Book On Ciphers",
+        "year": 1518,
+        "description": "The abbot Trithemius left a printed manual whose square table enciphered each letter of a message with a fresh alphabet.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "protestant-reformation",
+        "friendly_name": "Protestant Reformation Begins",
+        "year": 1517,
+        "description": "Martin Luther posted his 95 Theses, challenging Catholic Church practices.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "death-leonardo-da-vinci",
+        "friendly_name": "Death of Leonardo da Vinci",
+        "year": 1519,
+        "description": "The Renaissance polymath died in France, leaving behind masterpieces and notebooks of inventions.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 5,
+    "year": 1589,
+    "title": "Arbeau Publishes Orchesographie",
+    "candidates": [
+      {
+        "name": "christopher-marlowe",
+        "friendly_name": "Marlowe's Major Dramas",
+        "year": 1587,
+        "year_end": 1593,
+        "description": "Marlowe wrote Tamburlaine and Doctor Faustus, pioneering English blank verse tragedy before Shakespeare.",
+        "score": 1,
+        "shared": [
+          "wrote"
+        ]
+      },
+      {
+        "name": "wars-of-religion-france",
+        "friendly_name": "Wars of Religion in France",
+        "year": 1562,
+        "year_end": 1598,
+        "description": "Decades of civil war between French Catholics and Huguenots devastated France and killed millions.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "knitting-machine",
+        "friendly_name": "Knitting Machine Invented",
+        "year": 1589,
+        "description": "William Lee invented the stocking frame, the first hand-operated knitting machine.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "spanish-armada",
+        "friendly_name": "Spanish Armada Defeated",
+        "year": 1588,
+        "description": "England repelled Spain's massive invasion fleet, securing Protestant rule.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "russo-swedish-wars",
+        "friendly_name": "Russo-Swedish Wars",
+        "year": 1590,
+        "description": "Russia and Sweden fought over Baltic territory, with Sweden seizing Ingria and parts of Karelia.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "spenser-faerie-queene",
+        "friendly_name": "Spenser Writes The Faerie Queene",
+        "year": 1590,
+        "description": "Edmund Spenser published The Faerie Queene, an allegorical epic celebrating Queen Elizabeth and English virtues.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 6,
+    "year": 1651,
+    "title": "The English Dancing Master Appears",
+    "candidates": [
+      {
+        "name": "navigation-acts-england",
+        "friendly_name": "English Navigation Acts",
+        "year": 1651,
+        "year_end": 1696,
+        "description": "England's Navigation Acts required colonial trade to be carried on English ships, establishing a mercantilist framework for the British Empire.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "baroque-church-architecture",
+        "friendly_name": "Baroque Churches Spread",
+        "year": 1650,
+        "description": "Elaborate Baroque churches spread across Catholic Europe with dramatic facades, domes, and ornate interiors.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "great-level-fens-drained",
+        "friendly_name": "England's Great Level Drained",
+        "year": 1652,
+        "description": "An engineer finished draining a vast stretch of eastern English marshland into new channels, turning fen into farmland.",
+        "score": 1,
+        "shared": [
+          "english"
+        ]
+      },
+      {
+        "name": "baroque-period-peak",
+        "friendly_name": "Baroque Period Artistic Peak",
+        "year": 1625,
+        "year_end": 1675,
+        "description": "Baroque art reached its peak across Europe with dramatic works by Bernini, Rubens, and Rembrandt.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "tswana-kingdoms",
+        "friendly_name": "Tswana Kingdoms Consolidation",
+        "year": 1600,
+        "year_end": 1824,
+        "description": "Tswana-speaking chieftains consolidated kingdoms across present-day Botswana and South Africa.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "maori-land-use-customary",
+        "friendly_name": "Maori Customary Land Use Practices",
+        "year": 1250,
+        "year_end": 1700,
+        "description": "Maori settlers in New Zealand developed customary land use systems based on iwi tribal territories and resource rights.",
+        "score": 1,
+        "shared": [
+          "land"
+        ]
+      },
+      {
+        "name": "hawaiian-kingdoms",
+        "friendly_name": "Hawaiian Kingdoms Emerge",
+        "year": 1200,
+        "year_end": 1795,
+        "description": "Hawaiian ali'i (chiefs) established competing kingdoms across the islands with complex social hierarchies.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 7,
+    "year": 1661,
+    "title": "Louis XIV Founds a Dance Academy",
+    "candidates": [
+      {
+        "name": "louis-xiv-ballet",
+        "friendly_name": "Louis XIV Founds Ballet Academy",
+        "year": 1661,
+        "description": "Louis XIV founded the Académie Royale de Danse, professionalizing ballet and establishing formal technique.",
+        "score": 4,
+        "shared": [
+          "louis",
+          "xiv",
+          "founds",
+          "academy"
+        ]
+      },
+      {
+        "name": "louis-xiv-personal-rule",
+        "friendly_name": "Louis XIV Begins Personal Rule",
+        "year": 1661,
+        "description": "After Mazarin's death, Louis XIV declared he would rule without a chief minister, beginning his era of absolute monarchy.",
+        "score": 2,
+        "shared": [
+          "louis",
+          "xiv"
+        ]
+      },
+      {
+        "name": "versailles-construction",
+        "friendly_name": "Palace of Versailles Construction",
+        "year": 1661,
+        "year_end": 1715,
+        "description": "Louis XIV began transforming a hunting lodge into the Palace of Versailles, the grandest royal residence in Europe.",
+        "score": 2,
+        "shared": [
+          "louis",
+          "xiv"
+        ]
+      },
+      {
+        "name": "adil-shahi-dynasty",
+        "friendly_name": "Adil Shahi Dynasty Rules Bijapur",
+        "year": 1490,
+        "year_end": 1686,
+        "description": "Yusuf Adil Shah founded the Adil Shahi dynasty, ruling the Bijapur Sultanate in the Deccan region of India.",
+        "score": 1,
+        "shared": [
+          "rules"
+        ]
+      },
+      {
+        "name": "kangxi-emperor-begins-reign",
+        "friendly_name": "Kangxi Emperor Begins Reign",
+        "year": 1661,
+        "description": "The Kangxi Emperor began his 61-year reign, the longest in Chinese history, consolidating Qing rule and expanding the empire.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "swedish-banknotes-issued",
+        "friendly_name": "Europe's First Banknotes",
+        "year": 1661,
+        "description": "Stockholms Banco issued the first paper banknotes in Europe, an experiment that soon overstretched.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 8,
+    "year": 1774,
+    "title": "Flamenco First Appears in Writing",
+    "candidates": [
+      {
+        "name": "baret-completes-world-circuit",
+        "friendly_name": "Baret Completes World Circuit",
+        "year": 1775,
+        "description": "Botanist Jeanne Baret, who had sailed disguised as a man, returned home and became the first woman known to circle the globe.",
+        "score": 1,
+        "shared": [
+          "known"
+        ]
+      },
+      {
+        "name": "intolerable-acts",
+        "friendly_name": "Intolerable Acts Passed",
+        "year": 1774,
+        "description": "Britain passed the Coercive Acts to punish Massachusetts after the Boston Tea Party, pushing American colonies toward revolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-continental-congress",
+        "friendly_name": "First Continental Congress",
+        "year": 1774,
+        "description": "Delegates from twelve colonies met in Philadelphia to coordinate a response to British policies, establishing colonial unity.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "oxygen-discovered",
+        "friendly_name": "Oxygen Discovered",
+        "year": 1774,
+        "description": "Joseph Priestley and Carl Wilhelm Scheele independently discovered oxygen.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "boring-machine",
+        "friendly_name": "Boring Machine",
+        "year": 1774,
+        "description": "John Wilkinson's precision machine for boring cannon and engine cylinders with high accuracy.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "marie-antoinette-pouf",
+        "friendly_name": "Marie Antoinette's Pouf Hair",
+        "year": 1774,
+        "description": "French court fashion reached extremes with towering pouf hairstyles adorned with feathers, ribbons and models.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 9,
+    "year": 1815,
+    "title": "Waltz Sweeps the Vienna Congress",
+    "candidates": [
+      {
+        "name": "congress-vienna",
+        "friendly_name": "Congress of Vienna",
+        "year": 1815,
+        "description": "European powers redrew the map after Napoleon's defeat.",
+        "score": 2,
+        "shared": [
+          "vienna",
+          "congress"
+        ]
+      },
+      {
+        "name": "battle-new-orleans",
+        "friendly_name": "Battle of New Orleans",
+        "year": 1815,
+        "description": "Andrew Jackson's victory made him a national hero, though peace had already been signed.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "concert-europe",
+        "friendly_name": "Concert of Europe Established",
+        "year": 1815,
+        "description": "Great powers agreed to maintain stability and suppress revolution.",
+        "score": 1,
+        "shared": [
+          "great"
+        ]
+      },
+      {
+        "name": "second-treaty-of-paris",
+        "friendly_name": "Second Treaty of Paris",
+        "year": 1815,
+        "description": "Following the defeat at Waterloo, the allied powers imposed final peace terms on France, closing a long era of continental war.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "treaty-of-ghent",
+        "friendly_name": "Treaty of Ghent",
+        "year": 1814,
+        "description": "Peace treaty ending the Anglo-American War between the United States and Britain, restoring pre-war boundaries.",
+        "score": 1,
+        "shared": [
+          "peace"
+        ]
+      },
+      {
+        "name": "napoleon-escapes-elba",
+        "friendly_name": "Napoleon Escapes Elba",
+        "year": 1815,
+        "description": "Napoleon Bonaparte escaped from exile on the island of Elba.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 10,
+    "year": 1820,
+    "title": "Ka Mate Haka Composed",
+    "candidates": [
+      {
+        "name": "venus-de-milo-discovered",
+        "friendly_name": "Venus de Milo Discovered",
+        "year": 1820,
+        "description": "The famous ancient Greek statue Venus de Milo was discovered on the Aegean island of Milos.",
+        "score": 1,
+        "shared": [
+          "famous"
+        ]
+      },
+      {
+        "name": "birth-nightingale",
+        "friendly_name": "Birth of F. Nightingale",
+        "year": 1820,
+        "description": "The British nurse who reformed sanitation in the Crimean War and founded modern professional nursing.",
+        "score": 1,
+        "shared": [
+          "who"
+        ]
+      },
+      {
+        "name": "birth-susan-b-anthony",
+        "friendly_name": "Birth of Susan B. Anthony",
+        "year": 1820,
+        "description": "The American suffragist who led the decades-long campaign to win women the right to vote.",
+        "score": 1,
+        "shared": [
+          "who"
+        ]
+      },
+      {
+        "name": "birth-gustave-flaubert",
+        "friendly_name": "Birth of Gustave Flaubert",
+        "year": 1821,
+        "description": "The French novelist of Madame Bovary, celebrated for his pursuit of literary realism and precise prose.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "maori-musket-wars",
+        "friendly_name": "Maori Musket Wars Transform Warfare",
+        "year": 1818,
+        "year_end": 1840,
+        "description": "Maori tribes with European muskets launched devastating raids, reshaping New Zealand's tribal landscape.",
+        "score": 1,
+        "shared": [
+          "maori"
+        ]
+      },
+      {
+        "name": "paris-catacombs-created",
+        "friendly_name": "Paris Catacombs Created",
+        "year": 1786,
+        "year_end": 1859,
+        "description": "Paris began transferring remains to underground tunnels, creating the famous Catacombs.",
+        "score": 1,
+        "shared": [
+          "famous"
+        ]
+      },
+      {
+        "name": "ukiyo-e-art-development",
+        "friendly_name": "Ukiyo-e Woodblock Art Development",
+        "year": 1670,
+        "year_end": 1868,
+        "description": "Japanese ukiyo-e woodblock printing flourished in Edo, depicting actors, beauties, and landscapes of the floating world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 11,
+    "year": 1840,
+    "title": "Polka Craze Reaches Paris",
+    "candidates": [
+      {
+        "name": "birth-auguste-rodin",
+        "friendly_name": "Birth of Auguste Rodin",
+        "year": 1840,
+        "description": "The French sculptor of The Thinker and The Kiss, regarded as the father of modern sculpture.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "birth-claude-monet",
+        "friendly_name": "Birth of Claude Monet",
+        "year": 1840,
+        "description": "The French painter whose Impression, Sunrise gave Impressionism its name through studies of light.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "birth-paul-cezanne",
+        "friendly_name": "Birth of Paul Cezanne",
+        "year": 1839,
+        "description": "The French Post-Impressionist painter whose structured forms bridged Impressionism and Cubism.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "birth-renoir",
+        "friendly_name": "Birth of Renoir",
+        "year": 1841,
+        "description": "The French Impressionist painter celebrated for his luminous, joyful scenes of social life.",
+        "score": 1,
+        "shared": [
+          "french"
+        ]
+      },
+      {
+        "name": "giselle-premieres",
+        "friendly_name": "Giselle Premieres in Paris",
+        "year": 1841,
+        "description": "A ballet about a peasant girl who dies of heartbreak and returns as a spirit opened at the Paris Opera, becoming a Romantic ballet cornerstone.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      },
+      {
+        "name": "william-henry-harrison-inauguration",
+        "friendly_name": "William Henry Harrison Sworn In",
+        "year": 1841,
+        "description": "He gave the longest inaugural speech in history in freezing weather, then died of illness barely a month into his term.",
+        "score": 1,
+        "shared": [
+          "then"
+        ]
+      },
+      {
+        "name": "paris-catacombs-created",
+        "friendly_name": "Paris Catacombs Created",
+        "year": 1786,
+        "year_end": 1859,
+        "description": "Paris began transferring remains to underground tunnels, creating the famous Catacombs.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 12,
+    "year": 1883,
+    "title": "Hula Revived at a Royal Coronation",
+    "candidates": [
+      {
+        "name": "the-ashes-born-1882",
+        "friendly_name": "The Ashes Are Born",
+        "year": 1882,
+        "description": "After Australia's first Test win on English soil at The Oval, a mock obituary in the Sporting Times gave birth to the Ashes.",
+        "score": 1,
+        "shared": [
+          "after"
+        ]
+      },
+      {
+        "name": "jigoro-kano-founds-judo-1882",
+        "friendly_name": "Jigoro Kano Founds Judo",
+        "year": 1882,
+        "description": "Jigoro Kano founded Kodokan judo in Tokyo, opening his first dojo at Eishoji Temple with nine students.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "axel-paulsen-invents-axel-jump",
+        "friendly_name": "Axel Paulsen Invents the Axel",
+        "year": 1882,
+        "description": "Norwegian Axel Paulsen debuted his forward-takeoff jump in Vienna, creating the axel, figure skating's oldest jump.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "orient-express-first-run",
+        "friendly_name": "Orient Express First Run",
+        "year": 1883,
+        "description": "The famous luxury train made its first journey out of Paris, and its route to Constantinople came later.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "public-healthcare-system",
+        "friendly_name": "Healthcare System",
+        "year": 1883,
+        "description": "Bismarck's Health Insurance Act created the world's first national healthcare system, mandating employer-funded worker health insurance.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "krakatoa-eruption",
+        "friendly_name": "Krakatoa Erupts",
+        "year": 1883,
+        "description": "A catastrophic volcanic eruption in Indonesia killed over 36,000 people.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 13,
+    "year": 1889,
+    "title": "Can-Can at the New Moulin Rouge",
+    "candidates": [
+      {
+        "name": "eiffel-tower",
+        "friendly_name": "Eiffel Tower Completed",
+        "year": 1889,
+        "description": "Gustave Eiffel's iron tower became the symbol of Paris.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      },
+      {
+        "name": "birth-charlie-chaplin",
+        "friendly_name": "Birth of Charlie Chaplin",
+        "year": 1889,
+        "description": "The British actor and filmmaker whose Tramp character made him an icon of silent comedy cinema.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "ader-eole-liftoff",
+        "friendly_name": "Ader's Eole Leaves the Ground",
+        "year": 1890,
+        "description": "Clement Ader's bat-winged, steam-powered Eole briefly lifted off the ground near Paris under its own power.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      },
+      {
+        "name": "kodak-you-press-the-button",
+        "friendly_name": "Kodak: You Press the Button",
+        "year": 1888,
+        "description": "A camera maker promised that anyone could take pictures with a simple box, and the slogan made photography a mass hobby.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "van-gogh-starry-night",
+        "friendly_name": "Starry Night Painted",
+        "year": 1889,
+        "description": "Van Gogh painted his swirling masterpiece from an asylum window.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "hull-house-founded",
+        "friendly_name": "Hull House Founded",
+        "year": 1889,
+        "description": "Jane Addams opened the pioneering settlement house in Chicago.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 14,
+    "year": 1893,
+    "title": "Little Egypt Dances in Chicago",
+    "candidates": [
+      {
+        "name": "worlds-columbian-exposition",
+        "friendly_name": "World's Columbian Exposition",
+        "year": 1893,
+        "description": "Chicago hosted a world's fair celebrating Columbus, featuring the first Ferris wheel and White City.",
+        "score": 3,
+        "shared": [
+          "chicago",
+          "world",
+          "fair"
+        ]
+      },
+      {
+        "name": "urban-planning",
+        "friendly_name": "City Planning",
+        "year": 1893,
+        "description": "The Chicago World's Fair inspired the City Beautiful movement, launching modern urban planning in the United States.",
+        "score": 3,
+        "shared": [
+          "chicago",
+          "world",
+          "fair"
+        ]
+      },
+      {
+        "name": "ferris-wheel-invented",
+        "friendly_name": "First Ferris Wheel Built",
+        "year": 1893,
+        "description": "George Ferris built his wheel for the Chicago World's Fair.",
+        "score": 3,
+        "shared": [
+          "chicago",
+          "world",
+          "fair"
+        ]
+      },
+      {
+        "name": "cracker-jack-debuts",
+        "friendly_name": "Cracker Jack Debuts at the Fair",
+        "year": 1893,
+        "description": "A Chicago popcorn vendor sold molasses-coated popcorn and peanuts to crowds at a world's fair.",
+        "score": 3,
+        "shared": [
+          "chicago",
+          "world",
+          "fair"
+        ]
+      },
+      {
+        "name": "chicago-worlds-fair-ac-power",
+        "friendly_name": "AC Lights the Chicago World's Fair",
+        "year": 1893,
+        "description": "Westinghouse lit a vast Chicago exposition with alternating current, winning the argument in the War of the Currents.",
+        "score": 3,
+        "shared": [
+          "chicago",
+          "world",
+          "fair"
+        ]
+      },
+      {
+        "name": "vivekananda-chicago-address",
+        "friendly_name": "Vivekananda Speaks in Chicago",
+        "year": 1893,
+        "description": "A young Hindu monk opened with the words Sisters and Brothers of America and introduced Hindu thought to the West.",
+        "score": 2,
+        "shared": [
+          "chicago",
+          "introduced"
+        ]
+      },
+      {
+        "name": "dvorak-new-world",
+        "friendly_name": "New World Symphony Premiered",
+        "year": 1893,
+        "description": "Dvořák's symphony premiered in New York, inspired by American folk music.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "rubber-surgical-gloves",
+        "friendly_name": "Rubber Surgical Gloves",
+        "year": 1893,
+        "description": "William Halsted introduced sterile rubber gloves for surgery, greatly reducing infection rates.",
+        "score": 1,
+        "shared": [
+          "introduced"
+        ]
+      },
+      {
+        "name": "birth-aldous-huxley",
+        "friendly_name": "Birth of Aldous Huxley",
+        "year": 1894,
+        "description": "The English writer of Brave New World, a dystopian vision of a controlled future society.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-gloved-heavyweight-title-1892",
+        "friendly_name": "First Gloved Heavyweight Title",
+        "year": 1892,
+        "description": "James J. Corbett knocked out John L. Sullivan in New Orleans to win boxing's first gloved world heavyweight title.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "first-motor-race-paris-rouen-1894",
+        "friendly_name": "First Motor Race, Paris-Rouen",
+        "year": 1894,
+        "description": "Le Petit Journal's Paris-to-Rouen contest in France is widely regarded as the world's first competitive motor race.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 15,
+    "year": 1912,
+    "title": "Tango Arrives in Paris",
+    "candidates": [
+      {
+        "name": "buenos-aires-subte-opens",
+        "friendly_name": "Buenos Aires Subte Opens",
+        "year": 1913,
+        "description": "The first underground line in Latin America and the Southern Hemisphere began running beneath the Argentine capital.",
+        "score": 2,
+        "shared": [
+          "buenos",
+          "aires"
+        ]
+      },
+      {
+        "name": "oreo-introduced",
+        "friendly_name": "Oreo Is Introduced",
+        "year": 1912,
+        "description": "The National Biscuit Company launched a cream-filled chocolate sandwich cookie that became the best-selling in the world.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "rite-of-spring",
+        "friendly_name": "Rite of Spring Premiere Riot",
+        "year": 1913,
+        "description": "Stravinsky's revolutionary ballet caused a riot at its Paris premiere.",
+        "score": 1,
+        "shared": [
+          "paris"
+        ]
+      },
+      {
+        "name": "south-pole-reached",
+        "friendly_name": "South Pole Reached",
+        "year": 1911,
+        "description": "Roald Amundsen's expedition became the first to reach the South Pole.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "woolworth-building-opens",
+        "friendly_name": "Woolworth Building Opens",
+        "year": 1913,
+        "description": "Frank Woolworth's ornate Gothic tower opened in New York and became the tallest building on Earth, a title it held for the next seventeen years.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "wilson-first-inauguration",
+        "friendly_name": "Woodrow Wilson Inaugurated",
+        "year": 1913,
+        "description": "A former Princeton professor and governor became the first Democratic president in sixteen years, a day after a suffrage march filled the capital.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 16,
+    "year": 1914,
+    "title": "The Foxtrot Debuts",
+    "candidates": [
+      {
+        "name": "second-balkan-war",
+        "friendly_name": "Second Balkan War",
+        "year": 1913,
+        "description": "Former allies turned on Bulgaria over disputed Macedonian territory, resulting in Bulgaria's defeat and increased tensions leading to World War I.",
+        "score": 1,
+        "shared": [
+          "turned"
+        ]
+      },
+      {
+        "name": "birth-frank-sinatra",
+        "friendly_name": "Birth of Frank Sinatra",
+        "year": 1915,
+        "description": "The American singer and actor whose smooth voice made him one of the most popular entertainers ever.",
+        "score": 1,
+        "shared": [
+          "smooth"
+        ]
+      },
+      {
+        "name": "wwi-start",
+        "friendly_name": "World War I Begins",
+        "year": 1914,
+        "description": "The assassination of Archduke Franz Ferdinand sparked the Great War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "ludlow-massacre",
+        "friendly_name": "Ludlow Massacre",
+        "year": 1914,
+        "description": "Nineteen strikers including women and children were killed during the Colorado Coalfield War.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "archduke-franz-ferdinand-assassinated",
+        "friendly_name": "Franz Ferdinand Assassinated",
+        "year": 1914,
+        "description": "Serbian nationalist Gavrilo Princip shot the Austro-Hungarian heir in Sarajevo, triggering the chain of events that started World War I.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "first-battle-of-the-marne",
+        "friendly_name": "First Battle of the Marne",
+        "year": 1914,
+        "description": "French and British forces halted the German advance on Paris, ending hopes for a quick victory and beginning four years of trench warfare.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 17,
+    "year": 1923,
+    "title": "The Charleston Takes Off",
+    "candidates": [
+      {
+        "name": "mussolini-power",
+        "friendly_name": "Mussolini Takes Power",
+        "year": 1922,
+        "description": "The March on Rome brought Benito Mussolini to power as Italy's fascist leader.",
+        "score": 1,
+        "shared": [
+          "takes"
+        ]
+      },
+      {
+        "name": "ibm-founded",
+        "friendly_name": "IBM Founded",
+        "year": 1924,
+        "description": "Computing-Tabulating-Recording Company changed its name to International Business Machines Corporation.",
+        "score": 1,
+        "shared": [
+          "name"
+        ]
+      },
+      {
+        "name": "death-lenin",
+        "friendly_name": "Death of Lenin",
+        "year": 1924,
+        "description": "Vladimir Lenin died, setting off a power struggle that Stalin would ultimately win.",
+        "score": 1,
+        "shared": [
+          "off"
+        ]
+      },
+      {
+        "name": "rugby-football-league-named",
+        "friendly_name": "Rugby Football League Named",
+        "year": 1922,
+        "description": "The Northern Union renamed itself the Rugby Football League, giving the breakaway code its enduring name.",
+        "score": 1,
+        "shared": [
+          "name"
+        ]
+      },
+      {
+        "name": "funakoshi-brings-karate-to-japan",
+        "friendly_name": "Funakoshi Brings Karate to Japan",
+        "year": 1922,
+        "description": "Gichin Funakoshi gave the first public demonstration of Okinawan karate in mainland Japan, spreading the art nationwide.",
+        "score": 1,
+        "shared": [
+          "nationwide"
+        ]
+      },
+      {
+        "name": "roaring-twenties-era",
+        "friendly_name": "Roaring Twenties Begin",
+        "year": 1920,
+        "year_end": 1929,
+        "description": "Post-WWI prosperity fueled jazz, flappers, and cultural liberation across America and Europe.",
+        "score": 1,
+        "shared": [
+          "flappers"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 18,
+    "year": 1928,
+    "title": "Lindy Hop Named at a Dance Marathon",
+    "candidates": [
+      {
+        "name": "birth-andy-warhol",
+        "friendly_name": "Birth of Andy Warhol",
+        "year": 1928,
+        "description": "The American artist who led the Pop Art movement with works like his Campbell's Soup Cans.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "ravel-bolero-premiere",
+        "friendly_name": "Ravel's Bolero Premieres",
+        "year": 1928,
+        "description": "A French composer wrote a single hypnotic melody repeated over a snare drum rhythm as a ballet for a dancer.",
+        "score": 1,
+        "shared": [
+          "dancer"
+        ]
+      },
+      {
+        "name": "byrd-flies-over-south-pole",
+        "friendly_name": "Byrd Flies Over the South Pole",
+        "year": 1929,
+        "description": "Richard Byrd and his crew completed the first flight over the South Pole, a new way of reaching the bottom of the world.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "forssmann-heart-catheter",
+        "friendly_name": "Forssmann Catheterises His Heart",
+        "year": 1929,
+        "description": "A young German doctor pushed a tube through a vein in his own arm into his heart, then walked to get an X-ray.",
+        "score": 1,
+        "shared": [
+          "his"
+        ]
+      },
+      {
+        "name": "sumpah-pemuda-youth-pledge",
+        "friendly_name": "The Youth Pledge",
+        "year": 1928,
+        "description": "Indonesian delegates in Batavia declared one homeland, one nation and one language.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "mickey-mouse-debut",
+        "friendly_name": "Mickey Mouse Debuts",
+        "year": 1928,
+        "description": "Walt Disney's iconic character appeared in Steamboat Willie.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 19,
+    "year": 1937,
+    "title": "The Lambeth Walk Strut",
+    "candidates": [
+      {
+        "name": "edward-viii-abdicates",
+        "friendly_name": "Edward VIII Abdicates",
+        "year": 1936,
+        "description": "Edward VIII gave up the throne to marry the divorcee Wallis Simpson, and his shy younger brother became George VI.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "elsie-the-cow-mascot",
+        "friendly_name": "Elsie the Cow Appears",
+        "year": 1936,
+        "description": "A dairy company introduced a smiling cartoon cow as its spokes-character, who later became a living celebrity at fairs.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "spitfire-first-flight",
+        "friendly_name": "Spitfire Takes Its First Flight",
+        "year": 1936,
+        "description": "A graceful elliptical-winged British fighter made its maiden flight and became a symbol of resistance.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "jarrow-march",
+        "friendly_name": "Jarrow March",
+        "year": 1936,
+        "description": "Two hundred unemployed shipyard men walked from a northern English town to London carrying a petition for work.",
+        "score": 1,
+        "shared": [
+          "london"
+        ]
+      },
+      {
+        "name": "sino-japanese-war",
+        "friendly_name": "Second Sino-Japanese War",
+        "year": 1937,
+        "year_end": 1945,
+        "description": "Japan launched a full-scale invasion of China, killing millions of civilians.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "rape-nanking",
+        "friendly_name": "Nanjing Massacre",
+        "year": 1937,
+        "description": "Japanese troops committed mass atrocities after capturing the Chinese capital.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 20,
+    "year": 1953,
+    "title": "Cha-Cha-Cha Born in Havana",
+    "candidates": [
+      {
+        "name": "eisenhower-first-inauguration",
+        "friendly_name": "Eisenhower Takes Office",
+        "year": 1953,
+        "description": "The wartime Supreme Allied Commander opened his term with a prayer he had composed himself, ending a long Republican absence.",
+        "score": 1,
+        "shared": [
+          "composed"
+        ]
+      },
+      {
+        "name": "korean-war-armistice",
+        "friendly_name": "Korean War Armistice",
+        "year": 1953,
+        "description": "An armistice halted fighting on the Korean Peninsula, though no peace treaty was signed.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "cia-coup-in-iran",
+        "friendly_name": "CIA Coup in Iran",
+        "year": 1953,
+        "description": "The CIA and MI6 orchestrated a coup that overthrew democratically elected Prime Minister Mosaddegh, restoring Shah Pahlavi to power.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "east-german-uprising",
+        "friendly_name": "East German Uprising",
+        "year": 1953,
+        "description": "Workers in East Berlin and across East Germany rose up against the communist government before Soviet tanks crushed the rebellion.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "stalin-dies",
+        "friendly_name": "Stalin Dies",
+        "year": 1953,
+        "description": "Joseph Stalin died after ruling the Soviet Union for nearly three decades of terror and industrialization.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "north-sea-flood",
+        "friendly_name": "North Sea Flood",
+        "year": 1953,
+        "description": "A devastating storm surge killed over 2,500 people in the Netherlands and UK.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 21,
+    "year": 1957,
+    "title": "American Bandstand Goes National",
+    "candidates": [
+      {
+        "name": "mackinac-bridge",
+        "friendly_name": "Mackinac Bridge Opens",
+        "year": 1957,
+        "description": "A five-mile suspension bridge joined Michigan's upper and lower peninsulas across the storm-swept Straits.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "stellar-nucleosynthesis-b2fh",
+        "friendly_name": "Elements Forged Inside Stars",
+        "year": 1957,
+        "description": "Burbidge, Fowler and Hoyle showed stars build nearly every heavy element and scatter them as they die.",
+        "score": 1,
+        "shared": [
+          "every"
+        ]
+      },
+      {
+        "name": "helvetica-released",
+        "friendly_name": "Helvetica Released",
+        "year": 1957,
+        "description": "A Swiss foundry issued a neutral sans-serif typeface that spread across corporate logos and street signs worldwide.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "van-allen-belt-detected",
+        "friendly_name": "Van Allen Radiation Belt Detected",
+        "year": 1958,
+        "description": "The first successful American satellite detects the Van Allen radiation belt.",
+        "score": 1,
+        "shared": [
+          "american"
+        ]
+      },
+      {
+        "name": "hard-disk-drive",
+        "friendly_name": "Hard Disk Drive",
+        "year": 1956,
+        "description": "IBM introduced the first magnetic disk storage system for computers, weighing over a ton.",
+        "score": 1,
+        "shared": [
+          "introduced"
+        ]
+      },
+      {
+        "name": "interstate-highway-begins",
+        "friendly_name": "Interstate Highway System Begins",
+        "year": 1956,
+        "description": "Construction began on America's national highway network.",
+        "score": 1,
+        "shared": [
+          "national"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 22,
+    "year": 1960,
+    "title": "The Twist Takes Over",
+    "candidates": [
+      {
+        "name": "aral-sea-drying",
+        "friendly_name": "Aral Sea Begins Drying",
+        "year": 1960,
+        "description": "Soviet irrigation projects began diverting rivers, eventually shrinking the Aral Sea to 10% of its size.",
+        "score": 1,
+        "shared": [
+          "drying"
+        ]
+      },
+      {
+        "name": "groningen-gas-field-discovery",
+        "friendly_name": "Giant Gas Field Found in Groningen",
+        "year": 1959,
+        "description": "A Dutch exploration well hit one of the largest natural gas fields in the world, reshaping Europe's energy supply.",
+        "score": 1,
+        "shared": [
+          "hit"
+        ]
+      },
+      {
+        "name": "miles-davis-kind-of-blue",
+        "friendly_name": "Kind of Blue Recorded",
+        "year": 1959,
+        "description": "A modal jazz session with a sextet became the best-selling jazz record of all time and a touchstone for every genre.",
+        "score": 1,
+        "shared": [
+          "all"
+        ]
+      },
+      {
+        "name": "kitchen-debate-nixon-khrushchev",
+        "friendly_name": "The Kitchen Debate",
+        "year": 1959,
+        "description": "At a Moscow trade fair, a US vice president and the Soviet premier argued over rival ways of life beside a model home.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "congo-crisis",
+        "friendly_name": "Congo Crisis",
+        "year": 1960,
+        "year_end": 1965,
+        "description": "The newly independent Congo descended into chaos and Cold War proxy conflict.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "sharpeville-massacre",
+        "friendly_name": "Sharpeville Massacre",
+        "year": 1960,
+        "description": "South African police killed 69 Black protesters demonstrating against pass laws, galvanizing international opposition to apartheid.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 23,
+    "year": 1977,
+    "title": "Saturday Night Fever Hits Cinemas",
+    "candidates": [
+      {
+        "name": "voyager-1-launched",
+        "friendly_name": "Voyager 1 Launched",
+        "year": 1977,
+        "description": "NASA launched Voyager 1, now the farthest human-made object from Earth.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "carter-inauguration",
+        "friendly_name": "Jimmy Carter Inaugurated",
+        "year": 1977,
+        "description": "A Georgia peanut farmer and former governor walked much of the parade route to the White House rather than ride.",
+        "score": 1,
+        "shared": [
+          "white"
+        ]
+      },
+      {
+        "name": "first-mri-human-scan",
+        "friendly_name": "First MRI Scan of a Human",
+        "year": 1977,
+        "description": "A huge magnet and radio waves produced an image of a man's chest without any radiation.",
+        "score": 1,
+        "shared": [
+          "man"
+        ]
+      },
+      {
+        "name": "ben-jerrys-scoop-shop",
+        "friendly_name": "Ben and Jerry Open Their Scoop Shop",
+        "year": 1978,
+        "description": "Two friends sold hand-made ice cream from a renovated Vermont petrol station, starting a famous brand.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "star-wars",
+        "friendly_name": "Star Wars Released",
+        "year": 1977,
+        "description": "George Lucas's space opera became a cultural phenomenon.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "djibouti-independence",
+        "friendly_name": "Djibouti Independence",
+        "year": 1977,
+        "description": "Djibouti gained independence from France, becoming the last French colony in Africa to achieve sovereignty.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 24,
+    "year": 1978,
+    "title": "The Village People Teach Y-M-C-A",
+    "candidates": [
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "lufthansa-heist",
+        "friendly_name": "The Lufthansa Heist",
+        "year": 1978,
+        "description": "A crew of robbers raided a Lufthansa cargo terminal at JFK Airport and stole millions in cash and jewelry, still largely unsolved.",
+        "score": 1,
+        "shared": [
+          "still"
+        ]
+      },
+      {
+        "name": "walkman-released",
+        "friendly_name": "Sony Walkman Released",
+        "year": 1979,
+        "description": "Sony introduced the portable cassette player that changed how people listened to music.",
+        "score": 1,
+        "shared": [
+          "people"
+        ]
+      },
+      {
+        "name": "pompidou-center",
+        "friendly_name": "Centre Pompidou Opens",
+        "year": 1977,
+        "description": "The inside-out building with exposed pipes opened in Paris.",
+        "score": 1,
+        "shared": [
+          "out"
+        ]
+      },
+      {
+        "name": "i-love-new-york-campaign",
+        "friendly_name": "I Love New York Campaign",
+        "year": 1977,
+        "description": "A heart-shaped logo and jingle promoted tourism to a struggling city and state, and the design spread everywhere.",
+        "score": 1,
+        "shared": [
+          "shaped"
+        ]
+      },
+      {
+        "name": "pink-floyd-the-wall-album",
+        "friendly_name": "Pink Floyd's The Wall",
+        "year": 1979,
+        "description": "A double concept album about isolation, with a schoolyard chant and a towering story of a rock star, filled stadiums.",
+        "score": 1,
+        "shared": [
+          "stadiums"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 25,
+    "year": 1983,
+    "title": "Michael Jackson Moonwalks on TV",
+    "candidates": [
+      {
+        "name": "thriller-video",
+        "friendly_name": "Thriller Video Released",
+        "year": 1983,
+        "description": "Michael Jackson's 14-minute music video redefined the medium.",
+        "score": 2,
+        "shared": [
+          "michael",
+          "jackson"
+        ]
+      },
+      {
+        "name": "michael-jackson-thriller",
+        "friendly_name": "Thriller Album Released",
+        "year": 1982,
+        "description": "Michael Jackson released the best-selling album of all time.",
+        "score": 2,
+        "shared": [
+          "michael",
+          "jackson"
+        ]
+      },
+      {
+        "name": "prince-purple-rain-album",
+        "friendly_name": "Purple Rain Released",
+        "year": 1984,
+        "description": "A Minneapolis star's soundtrack to his own film blended funk, rock and pop and made him a global superstar.",
+        "score": 2,
+        "shared": [
+          "pop",
+          "star"
+        ]
+      },
+      {
+        "name": "korean-air-lines-007-shot-down",
+        "friendly_name": "Korean Air Lines 007 Shot Down",
+        "year": 1983,
+        "description": "Soviet fighters shot down a Korean passenger jet that strayed into Soviet airspace, killing all 269 aboard and escalating Cold War tensions.",
+        "score": 1,
+        "shared": [
+          "air"
+        ]
+      },
+      {
+        "name": "sdi-announced",
+        "friendly_name": "SDI Announced",
+        "year": 1983,
+        "description": "Reagan proposed the Strategic Defense Initiative to protect against nuclear missiles, dubbed Star Wars.",
+        "score": 1,
+        "shared": [
+          "star"
+        ]
+      },
+      {
+        "name": "india-world-cup-1983",
+        "friendly_name": "India Win the Cricket World Cup",
+        "year": 1983,
+        "description": "India stunned the West Indies at Lord's to win the World Cup, transforming cricket's popularity across India.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "classification-finite-simple-groups",
+        "friendly_name": "Finite Simple Groups Classified",
+        "year": 1983,
+        "description": "Gorenstein announced that the building blocks of finite symmetry had been listed, across thousands of pages.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "first-televised-147-break-1982",
+        "friendly_name": "First Televised 147 Break",
+        "year": 1982,
+        "description": "Steve Davis compiled snooker's first televised maximum 147 break at the Lada Classic, winning a car for the feat.",
+        "score": 1,
+        "shared": [
+          "televised"
+        ]
+      },
+      {
+        "name": "thames-barrier-completed",
+        "friendly_name": "Thames Barrier Completed",
+        "year": 1982,
+        "description": "London finished a row of rotating steel gates across its river that can seal the waterway against storm surges.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      },
+      {
+        "name": "vietnamese-boat-people",
+        "friendly_name": "Vietnamese Boat People",
+        "year": 1978,
+        "year_end": 1995,
+        "description": "Hundreds of thousands fled Vietnam by sea after the war, resettling across the world as refugees.",
+        "score": 1,
+        "shared": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 26,
+    "year": 1990,
+    "title": "Madonna Strikes a Pose with Vogue",
+    "candidates": [
+      {
+        "name": "nevermind-album",
+        "friendly_name": "Nevermind Album Released",
+        "year": 1991,
+        "description": "Nirvana's album brought grunge and alternative rock to the mainstream.",
+        "score": 2,
+        "shared": [
+          "brought",
+          "mainstream"
+        ]
+      },
+      {
+        "name": "madonna-like-a-prayer-album",
+        "friendly_name": "Like a Prayer Released",
+        "year": 1989,
+        "description": "A pop star's boldest album mixed gospel, funk and confession, and its provocative title song caused a storm of controversy.",
+        "score": 2,
+        "shared": [
+          "madonna",
+          "pop"
+        ]
+      },
+      {
+        "name": "human-genome-project",
+        "friendly_name": "Human Genome Project Begins",
+        "year": 1990,
+        "description": "Scientists began the massive effort to map all human genes.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nelson-mandela-freed",
+        "friendly_name": "Nelson Mandela Released",
+        "year": 1990,
+        "description": "The anti-apartheid leader was freed after 27 years in prison.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "german-reunification",
+        "friendly_name": "German Reunification",
+        "year": 1990,
+        "description": "East and West Germany united into a single nation after the fall of the Berlin Wall.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "iraq-invades-kuwait",
+        "friendly_name": "Iraq Invades Kuwait",
+        "year": 1990,
+        "description": "Saddam Hussein's forces invaded Kuwait, leading to international coalition and the Gulf War.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 27,
+    "year": 1994,
+    "title": "Riverdance Hits the Stage",
+    "candidates": [
+      {
+        "name": "settlers-of-catan-released",
+        "friendly_name": "Settlers of Catan Released",
+        "year": 1995,
+        "description": "Klaus Teuber's Settlers of Catan launched in Germany, sparking a global revival of modern board gaming.",
+        "score": 1,
+        "shared": [
+          "global"
+        ]
+      },
+      {
+        "name": "apartheid-ends",
+        "friendly_name": "Apartheid Ends in South Africa",
+        "year": 1994,
+        "description": "South Africa held its first democratic elections, ending racial segregation.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "rwandan-genocide",
+        "friendly_name": "Rwandan Genocide",
+        "year": 1994,
+        "description": "Hutu extremists killed approximately 800,000 Tutsis and moderate Hutus.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "pulp-fiction-released",
+        "friendly_name": "Pulp Fiction Released",
+        "year": 1994,
+        "description": "Tarantino's film revitalized independent cinema with its non-linear storytelling.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "amazon-founded",
+        "friendly_name": "Amazon Founded",
+        "year": 1994,
+        "description": "Jeff Bezos founded Amazon as an online bookstore that would become the world's largest retailer.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "northridge-earthquake",
+        "friendly_name": "Northridge Earthquake",
+        "year": 1994,
+        "description": "A powerful earthquake caused widespread damage in Los Angeles.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 28,
+    "year": 1996,
+    "title": "The Macarena Takes Over the World",
+    "candidates": [
+      {
+        "name": "taliban-takes-kabul",
+        "friendly_name": "Taliban Takes Kabul",
+        "year": 1996,
+        "description": "Taliban captured Kabul and established the Islamic Emirate of Afghanistan under strict sharia law.",
+        "score": 1,
+        "shared": [
+          "takes"
+        ]
+      },
+      {
+        "name": "srebrenica-massacre",
+        "friendly_name": "Srebrenica Massacre",
+        "year": 1995,
+        "description": "Bosnian Serb forces killed over 8,000 Bosniak Muslims in Europe's worst post-WWII atrocity.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "wto-founded",
+        "friendly_name": "World Trade Organization Founded",
+        "year": 1995,
+        "description": "The international organization for trade rules and negotiations was established.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "kobe-earthquake",
+        "friendly_name": "Great Hanshin Earthquake",
+        "year": 1995,
+        "description": "A devastating earthquake killed over 6,000 people in Kobe, Japan.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "princess-diana-death",
+        "friendly_name": "Princess Diana Dies",
+        "year": 1997,
+        "description": "Princess Diana was killed in a car crash in Paris, shocking the world.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "guggenheim-bilbao",
+        "friendly_name": "Guggenheim Bilbao Opens",
+        "year": 1997,
+        "description": "Frank Gehry's titanium-clad museum transformed the Spanish city.",
+        "score": 1,
+        "shared": [
+          "spanish"
+        ]
+      },
+      {
+        "name": "confederation-bridge",
+        "friendly_name": "Confederation Bridge Opens",
+        "year": 1997,
+        "description": "The longest bridge over ice-covered water connected PEI to mainland Canada.",
+        "score": 1,
+        "shared": [
+          "over"
+        ]
+      },
+      {
+        "name": "deep-blue-beats-kasparov",
+        "friendly_name": "Deep Blue Beats Kasparov",
+        "year": 1997,
+        "description": "IBM's Deep Blue defeated world champion Garry Kasparov, the first computer to beat a top human at chess.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      },
+      {
+        "name": "mandela-1995-springboks",
+        "friendly_name": "Mandela and the Springboks",
+        "year": 1995,
+        "description": "South Africa won the Rugby World Cup on home soil as Nelson Mandela donned a Springbok jersey to unite the nation.",
+        "score": 1,
+        "shared": [
+          "world"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 29,
+    "year": 2007,
+    "title": "Crank That Goes Viral",
+    "candidates": [
+      {
+        "name": "dove-evolution-film",
+        "friendly_name": "Dove's Evolution Film",
+        "year": 2006,
+        "description": "A short film showed an ordinary woman turned by makeup and digital retouching into a billboard model, going viral online.",
+        "score": 2,
+        "shared": [
+          "viral",
+          "online"
+        ]
+      },
+      {
+        "name": "subprime-mortgage-crisis",
+        "friendly_name": "Subprime Mortgage Crisis",
+        "year": 2007,
+        "description": "Defaults on risky US home loans triggered a banking meltdown and the global financial crisis.",
+        "score": 1,
+        "shared": [
+          "home"
+        ]
+      },
+      {
+        "name": "airbnb-founded",
+        "friendly_name": "Airbnb Founded",
+        "year": 2008,
+        "description": "Brian Chesky and Joe Gebbia launched Airbnb, disrupting the hospitality industry with home sharing.",
+        "score": 1,
+        "shared": [
+          "home"
+        ]
+      },
+      {
+        "name": "amy-winehouse-back-to-black-album",
+        "friendly_name": "Back to Black Released",
+        "year": 2006,
+        "description": "A British soul singer's second album, steeped in retro sound and raw heartbreak, made her a global star.",
+        "score": 1,
+        "shared": [
+          "made"
+        ]
+      },
+      {
+        "name": "iphone-released",
+        "friendly_name": "iPhone Released",
+        "year": 2007,
+        "description": "Apple's smartphone revolutionized mobile technology and communication.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "asean-charter",
+        "friendly_name": "ASEAN Charter",
+        "year": 2007,
+        "description": "Southeast Asian nations adopted a charter giving ASEAN legal status.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 30,
+    "year": 2012,
+    "title": "Gangnam Style Gallops Globally",
+    "candidates": [
+      {
+        "name": "death-nelson-mandela",
+        "friendly_name": "Death of Nelson Mandela",
+        "year": 2013,
+        "description": "The anti-apartheid leader who, after 27 years in prison, became South Africa's first Black president.",
+        "score": 2,
+        "shared": [
+          "south",
+          "became"
+        ]
+      },
+      {
+        "name": "hurricane-sandy",
+        "friendly_name": "Hurricane Sandy",
+        "year": 2012,
+        "description": "Hurricane Sandy devastated the northeastern U.S. coast, causing over $70 billion in damage and killing more than 230 people.",
+        "score": 1,
+        "shared": [
+          "billion"
+        ]
+      },
+      {
+        "name": "voyager-leaves-solar-system",
+        "friendly_name": "Voyager 1 Leaves Solar System",
+        "year": 2012,
+        "description": "Voyager 1 became the first spacecraft to enter interstellar space.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "tupac-hologram-coachella",
+        "friendly_name": "Tupac Hologram at Coachella",
+        "year": 2012,
+        "description": "A projected digital likeness of the late rapper performed alongside Dr. Dre and Snoop Dogg before a festival crowd.",
+        "score": 1,
+        "shared": [
+          "rapper"
+        ]
+      },
+      {
+        "name": "pope-benedict-resigns",
+        "friendly_name": "Pope Benedict Resigns",
+        "year": 2013,
+        "description": "Pope Benedict XVI became the first pope to resign in centuries, citing advanced age.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "rinderpest-eradicated",
+        "friendly_name": "Rinderpest Eradicated",
+        "year": 2011,
+        "description": "Rinderpest became the second disease (after smallpox) to be eradicated through vaccination.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "nyad-cuba-florida-2013",
+        "friendly_name": "Nyad Swims Cuba to Florida",
+        "year": 2013,
+        "description": "At 64, Diana Nyad became the first to swim from Cuba to Florida without a shark cage, a 53-hour crossing.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "lagarde-leads-the-imf",
+        "friendly_name": "Lagarde Takes Over the IMF",
+        "year": 2011,
+        "description": "Christine Lagarde became Managing Director of the International Monetary Fund, the first woman chosen to lead the institution.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      },
+      {
+        "name": "flag-south-sudan-raised",
+        "friendly_name": "South Sudan Raises Its Flag",
+        "year": 2011,
+        "description": "The world's newest country hoisted a black, red and green flag with a blue triangle and gold star at its birth ceremony.",
+        "score": 1,
+        "shared": [
+          "south"
+        ]
+      },
+      {
+        "name": "adele-21-album",
+        "friendly_name": "Adele's 21 Released",
+        "year": 2011,
+        "description": "A British singer's heartbreak album of big ballads became a worldwide best-seller and swept the Grammy Awards.",
+        "score": 1,
+        "shared": [
+          "became"
+        ]
+      }
+    ]
+  },
+  {
+    "beat": 31,
+    "year": 2013,
+    "title": "The Harlem Shake Meme",
+    "candidates": [
+      {
+        "name": "typhoon-haiyan",
+        "friendly_name": "Typhoon Haiyan",
+        "year": 2013,
+        "description": "One of the strongest tropical cyclones ever recorded killed over 6,000 in the Philippines.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "galbraith-cormoran-strike-debut",
+        "friendly_name": "Cormoran Strike Debuts",
+        "year": 2013,
+        "description": "J. K. Rowling, writing as Robert Galbraith, introduces a one-legged war veteran turned private eye in The Cuckoo's Calling.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "beyonce-surprise-album",
+        "friendly_name": "Beyonce's Surprise Album",
+        "year": 2013,
+        "description": "A pop star released a full album with videos for every song, with no warning, rewriting how records are launched.",
+        "score": 1,
+        "shared": [
+          "videos"
+        ]
+      },
+      {
+        "name": "one-world-trade",
+        "friendly_name": "One World Trade Center Completed",
+        "year": 2014,
+        "description": "The tallest building in the Western Hemisphere opened on the WTC site.",
+        "score": 1,
+        "shared": [
+          "one"
+        ]
+      },
+      {
+        "name": "cameron-challenger-deep",
+        "friendly_name": "Solo Dive to Challenger Deep",
+        "year": 2012,
+        "description": "James Cameron piloted a vertical torpedo-shaped submersible alone to the floor of the Mariana Trench.",
+        "score": 1,
+        "shared": [
+          "alone"
+        ]
+      },
+      {
+        "name": "boston-marathon-bombing",
+        "friendly_name": "Boston Marathon Bombing",
+        "year": 2013,
+        "description": "Brothers Tamerlan and Dzhokhar Tsarnaev detonated bombs near the Boston Marathon finish line, killing 3 and injuring over 260.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 32,
+    "year": 2019,
+    "title": "Renegade Dance Spreads on TikTok",
+    "candidates": [
+      {
+        "name": "tiktok-global-launch",
+        "friendly_name": "TikTok Launches Globally",
+        "year": 2018,
+        "description": "TikTok merged with Musical.ly and launched globally, becoming a dominant short-video platform.",
+        "score": 3,
+        "shared": [
+          "tiktok",
+          "short",
+          "video"
+        ]
+      },
+      {
+        "name": "dresden-green-vault-heist",
+        "friendly_name": "Dresden Green Vault Heist",
+        "year": 2019,
+        "description": "Thieves broke into a Dresden museum's historic jewel collection overnight and stole eighteenth century treasures worth tens of millions of euros.",
+        "score": 1,
+        "shared": [
+          "millions"
+        ]
+      },
+      {
+        "name": "covid-19-pandemic",
+        "friendly_name": "COVID-19 Pandemic Begins",
+        "year": 2020,
+        "description": "A novel coronavirus spread globally, causing millions of deaths worldwide.",
+        "score": 1,
+        "shared": [
+          "millions"
+        ]
+      },
+      {
+        "name": "var-world-cup-2018",
+        "friendly_name": "VAR at the World Cup",
+        "year": 2018,
+        "description": "Video Assistant Referee technology was used for the first time at a FIFA World Cup, held in Russia.",
+        "score": 1,
+        "shared": [
+          "video"
+        ]
+      },
+      {
+        "name": "mass-covid-testing",
+        "friendly_name": "Mass Testing for a New Virus",
+        "year": 2020,
+        "description": "Swab tests and rapid kits were used by millions to check for infection with a newly emerged virus.",
+        "score": 1,
+        "shared": [
+          "millions"
+        ]
+      },
+      {
+        "name": "boris-johnson-becomes-pm",
+        "friendly_name": "Boris Johnson Becomes PM",
+        "year": 2019,
+        "description": "Boris Johnson became Prime Minister pledging to deliver Brexit after Theresa May's resignation.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  },
+  {
+    "beat": 33,
+    "year": 2022,
+    "title": "Wednesday Dance Goes Viral",
+    "candidates": [
+      {
+        "name": "gamestop-short-squeeze",
+        "friendly_name": "GameStop Short Squeeze",
+        "year": 2021,
+        "description": "Small online investors bid up GameStop shares, inflicting huge losses on hedge funds betting against it.",
+        "score": 1,
+        "shared": [
+          "online"
+        ]
+      },
+      {
+        "name": "russia-ukraine-invasion",
+        "friendly_name": "Russia Invades Ukraine",
+        "year": 2022,
+        "description": "Russia launched a full-scale invasion of Ukraine, starting a major European war.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "chatgpt-released",
+        "friendly_name": "ChatGPT Released",
+        "year": 2022,
+        "description": "OpenAI launched the AI chatbot that sparked a technological revolution.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "queen-elizabeth-ii-dies",
+        "friendly_name": "Queen Elizabeth II Dies",
+        "year": 2022,
+        "description": "Queen Elizabeth II died after 70 years on the throne, the longest reign in British history.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "dart-asteroid-impact",
+        "friendly_name": "DART Asteroid Impact",
+        "year": 2022,
+        "description": "NASA successfully deflected an asteroid for the first time in history.",
+        "score": 0,
+        "shared": []
+      },
+      {
+        "name": "nuclear-fusion-ignition",
+        "friendly_name": "Nuclear Fusion Ignition Achieved",
+        "year": 2022,
+        "description": "Scientists achieved fusion ignition, producing more energy than was input.",
+        "score": 0,
+        "shared": []
+      }
+    ]
+  }
+]
