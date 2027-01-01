@@ -1,0 +1,42 @@
+{
+  "id": "atomic-age",
+  "name": "The Atomic Age",
+  "scope": "Yes if it is a nuclear bomb, reactor, treaty or accident",
+  "boundary": "The Atomic Age: all things nuclear, arms treaties, civil power and its accidents included; fission's discovery stays with Eureka Moments, particles go to Building Blocks, the Cuban Missile Crisis to Iron Curtain.",
+  "neighbours": [
+    "iron-curtain",
+    "building-blocks",
+    "eureka"
+  ],
+  "grid": {
+    "categories": [
+      "warfare",
+      "science",
+      "diplomacy"
+    ],
+    "eras": [
+      "worldWars",
+      "coldWar",
+      "modern"
+    ],
+    "regions": [
+      "Global",
+      "North America",
+      "Europe"
+    ]
+  },
+  "example_beats": [
+    "First chain reaction in Chicago (1942)",
+    "Hiroshima bombed (1945)",
+    "First Soviet atomic bomb (1949)",
+    "First hydrogen bomb tested (1952)",
+    "Obninsk, first grid nuclear plant (1954)",
+    "Partial Test Ban Treaty (1963)",
+    "Non-Proliferation Treaty (1968)",
+    "Three Mile Island accident (1979)",
+    "Chernobyl disaster (1986)",
+    "Fukushima disaster (2011)"
+  ],
+  "appeal": 3,
+  "status": "authoring"
+}
