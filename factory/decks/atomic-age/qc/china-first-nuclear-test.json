@@ -1,0 +1,15 @@
+{
+  "slug": "china-first-nuclear-test",
+  "description": "A large painterly mushroom cloud of fire and dark smoke rises over a flat desert under a dark, smoky sky. In the left foreground a twisted steel lattice tower lies broken among debris. At the lower right, low concrete bunkers with a dark doorway sit on the gravel. No people are visible. A tiny mark sits in the bottom-right corner. The painting fills the whole square with no border.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

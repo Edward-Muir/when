@@ -1,0 +1,20 @@
+{
+  "slug": "petrov-false-alarm",
+  "problems": [],
+  "width": 2048,
+  "height": 2048,
+  "sha256": "eb34e04828e1bcbdad3120e5f581933b4c4b6efa577879ef684a19b9c451b9fd",
+  "dhash": "a986c7e770e2ed27",
+  "nearest": {
+    "deck": {
+      "slug": "rainbow-warrior-sinking",
+      "distance": 24
+    },
+    "catalogue": {
+      "slug": "bank-of-england",
+      "distance": 19
+    }
+  },
+  "ok": true,
+  "attempt": 1
+}

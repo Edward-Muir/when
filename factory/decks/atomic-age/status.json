@@ -1,0 +1,129 @@
+{
+  "deck": "atomic-age",
+  "name": "The Atomic Age",
+  "stage": "pr-open",
+  "created_at": "2027-01-01T10:16:43.165Z",
+  "updated_at": "2027-01-01T17:09:36.988Z",
+  "stage_history": [
+    {
+      "stage": "authored",
+      "at": "2027-01-01T10:16:43.165Z"
+    },
+    {
+      "stage": "art-in-progress",
+      "at": "2027-01-01T11:11:35.721Z"
+    },
+    {
+      "stage": "ready-to-ship",
+      "at": "2027-01-01T16:07:59.824Z"
+    },
+    {
+      "stage": "uploaded",
+      "at": "2027-01-01T17:07:18.826Z"
+    },
+    {
+      "stage": "pr-open",
+      "at": "2027-01-01T17:09:36.988Z"
+    }
+  ],
+  "slugs": {
+    "einstein-szilard-letter": {
+      "state": "qc-pass",
+      "attempts": 2,
+      "reason": null,
+      "sha256": "cb052e35d8e8366b89c2503fb3db4c915cdc6015b7ae68b9436bfc8d6f75c5e0",
+      "updated_at": "2027-01-01T14:08:23.870Z"
+    },
+    "bikini-atoll-crossroads-tests": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "6e40dfb50170a440748a996c6aedaff33c85b837b5e2b6d8fb32801dc4edf65f",
+      "updated_at": "2027-01-01T12:09:24.242Z"
+    },
+    "castle-bravo-fallout": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "a5e2ab0039dc2f58c61a3124db8f8807a3001f01bdbbaff66dfa99b46db1e70f",
+      "updated_at": "2027-01-01T12:09:24.274Z"
+    },
+    "windscale-reactor-fire": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "11bfff20c6c3d691276c5c4125884119a5738c4465490b43e4ae25a38990628c",
+      "updated_at": "2027-01-01T12:09:24.304Z"
+    },
+    "tsar-bomba-detonated": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "88e255dbdea74dfc6614220c738d4d671e5ab0faf79293b9f9515fa8de1a96ba",
+      "updated_at": "2027-01-01T12:09:24.335Z"
+    },
+    "china-first-nuclear-test": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "83c65e695ecc632e5cf8e90f2b75eb2055a5b6ea86b7c68c3254b0bff7fbde9b",
+      "updated_at": "2027-01-01T12:09:24.364Z"
+    },
+    "smiling-buddha-test": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "5156c2f6f3d90d8ff64e57ff189293a4913bc7090c8e4d08e79385f4873d74ee",
+      "updated_at": "2027-01-01T12:09:24.394Z"
+    },
+    "osirak-reactor-raid": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "98d3ff68ac40b4613450c1f7d87ed9e2d1d24b64e083462a5871c6d6ef67cff2",
+      "updated_at": "2027-01-01T12:09:24.426Z"
+    },
+    "petrov-false-alarm": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "eb34e04828e1bcbdad3120e5f581933b4c4b6efa577879ef684a19b9c451b9fd",
+      "updated_at": "2027-01-01T12:09:24.459Z"
+    },
+    "rainbow-warrior-sinking": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "02d9f0b55dd7a912d8f234e43247a817dc7c963486586db08f075f6faa812653",
+      "updated_at": "2027-01-01T12:09:24.491Z"
+    },
+    "ctbt-opened-for-signature": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "21f54506c995a5fd476349c1fe19edbee9ecc774dd2043931c77c48eaaf0f0a9",
+      "updated_at": "2027-01-01T14:08:23.900Z"
+    },
+    "tokaimura-criticality-accident": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "72322a6247922bc46b2a5261a5e7cca3ff827ea0381771865a12287916599029",
+      "updated_at": "2027-01-01T16:07:59.824Z"
+    },
+    "new-start-signed-prague": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "f744890825d07ae8421432f22d0b97a8c1e39fd4dae09641a65a9efd5b082ab1",
+      "updated_at": "2027-01-01T14:08:23.930Z"
+    },
+    "nuclear-ban-treaty-adopted": {
+      "state": "qc-pass",
+      "attempts": 1,
+      "reason": null,
+      "sha256": "47d58c19c25c796e9e73cae0f30f45b3f9be0271ae7f311b876c70e7884fb2e7",
+      "updated_at": "2027-01-01T14:08:23.960Z"
+    }
+  }
+}

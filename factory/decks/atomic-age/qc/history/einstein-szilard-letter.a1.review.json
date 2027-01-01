@@ -1,0 +1,15 @@
+{
+  "slug": "einstein-szilard-letter",
+  "description": "A dim study with a worn wooden desk in raking sunlight from a window at left. On the desk are loose sheets: a typed letter with visible typed lines, and pages covered in handwritten equations. A black pipe and a black-and-gold fountain pen rest on the papers. Behind is a chalkboard with scribbled atomic-looking diagrams and wave sketches. No people are shown, and the painting fills the whole image with no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The typed letter and the equation sheets carry painted letters and numbers (the letter's typed lines are readable as text, and the equations are numerals and symbols). The scene asked for a typewritten letter and equations, so the artist should keep the objects but render their marks as abstract, illegible scribble with no readable letters or numbers."
+}

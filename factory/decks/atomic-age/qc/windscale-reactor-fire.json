@@ -1,0 +1,15 @@
+{
+  "slug": "windscale-reactor-fire",
+  "description": "A large concrete chimney tower with a smaller second stack stands beside a low, boxy concrete industrial building with a glazed strip along its base. Stormy dark clouds with a shaft of light sit above, a thin plume of smoke rises from the tall stack, and a green field with stone walls in the foreground holds grazing cows. The sea is visible at the left edge. No people, no visible text, no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "pass",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "pass",
+  "reason": ""
+}

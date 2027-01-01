@@ -27380,5 +27380,224 @@
     "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/taylor-swift-eras-tour-begins_1lj9eq?_a=BAMAMikS0",
     "color": "#26252c",
     "text_color": "light"
+  },
+  {
+    "name": "einstein-szilard-letter",
+    "friendly_name": "Einstein Letter Warns Roosevelt",
+    "year": 1939,
+    "category": "science",
+    "description": "Emigre physicists persuaded a famous scientist to warn the American president that a uranium bomb was possible.",
+    "difficulty": "easy",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/einstein-szilard-letter_zxy839?_a=BAMAMikS0",
+    "color": "#262019",
+    "text_color": "light"
+  },
+  {
+    "name": "bikini-atoll-crossroads-tests",
+    "friendly_name": "Bomb Tests at Bikini Atoll",
+    "year": 1946,
+    "category": "warfare",
+    "description": "Warships were anchored around a Pacific atoll as atomic bombs were detonated to test their effects on a fleet.",
+    "difficulty": "easy",
+    "regions": [
+      "Marshall Islands",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/bikini-atoll-crossroads-tests_1358i0?_a=BAMAMikS0",
+    "color": "#212120",
+    "text_color": "light"
+  },
+  {
+    "name": "castle-bravo-fallout",
+    "friendly_name": "Castle Bravo Fallout Disaster",
+    "year": 1954,
+    "category": "disasters",
+    "description": "A hydrogen bomb test yielded far more than predicted, dusting a Japanese fishing boat and islanders with fallout.",
+    "difficulty": "easy",
+    "regions": [
+      "Marshall Islands",
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/castle-bravo-fallout_pjemum?_a=BAMAMikS0",
+    "color": "#212121",
+    "text_color": "light"
+  },
+  {
+    "name": "windscale-reactor-fire",
+    "friendly_name": "Windscale Reactor Fire",
+    "year": 1957,
+    "category": "disasters",
+    "description": "A graphite reactor caught fire at a British plutonium plant, releasing radioactive iodine across the countryside.",
+    "difficulty": "medium",
+    "regions": [
+      "United Kingdom"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/windscale-reactor-fire_0otr9n?_a=BAMAMikS0",
+    "color": "#22211b",
+    "text_color": "light"
+  },
+  {
+    "name": "tsar-bomba-detonated",
+    "friendly_name": "Tsar Bomba Is Detonated",
+    "year": 1961,
+    "category": "warfare",
+    "description": "The Soviet Union exploded the largest bomb ever made over an Arctic island, its flash visible a thousand kilometres away.",
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/tsar-bomba-detonated_wxxpz6?_a=BAMAMikS0",
+    "color": "#483d37",
+    "text_color": "light"
+  },
+  {
+    "name": "china-first-nuclear-test",
+    "friendly_name": "China Tests Its First Bomb",
+    "year": 1964,
+    "category": "warfare",
+    "description": "A device exploded at Lop Nur in the Xinjiang desert made China the fifth nuclear-armed state.",
+    "difficulty": "easy",
+    "regions": [
+      "China"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/china-first-nuclear-test_f9hg7z?_a=BAMAMikS0",
+    "color": "#271f19",
+    "text_color": "light"
+  },
+  {
+    "name": "smiling-buddha-test",
+    "friendly_name": "India's Smiling Buddha Test",
+    "year": 1974,
+    "category": "warfare",
+    "description": "India detonated an underground device in the Rajasthan desert that it described as a peaceful explosion.",
+    "difficulty": "medium",
+    "regions": [
+      "India"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/smiling-buddha-test_9fnbpt?_a=BAMAMikS0",
+    "color": "#53371f",
+    "text_color": "light"
+  },
+  {
+    "name": "osirak-reactor-raid",
+    "friendly_name": "Israel Bombs Osirak Reactor",
+    "year": 1981,
+    "category": "warfare",
+    "description": "Warplanes destroyed Iraq's nearly complete French-built research reactor near Baghdad in a surprise raid.",
+    "difficulty": "medium",
+    "regions": [
+      "Iraq",
+      "Israel"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/osirak-reactor-raid_ytdi7c?_a=BAMAMikS0",
+    "color": "#272018",
+    "text_color": "light"
+  },
+  {
+    "name": "petrov-false-alarm",
+    "friendly_name": "Petrov and the False Alarm",
+    "year": 1983,
+    "category": "warfare",
+    "description": "A Soviet officer judged a satellite warning of incoming American missiles to be a malfunction and did not report an attack.",
+    "difficulty": "easy",
+    "regions": [
+      "Russia",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/petrov-false-alarm_1rmoco?_a=BAMAMikS0",
+    "color": "#252119",
+    "text_color": "light"
+  },
+  {
+    "name": "rainbow-warrior-sinking",
+    "friendly_name": "Rainbow Warrior Is Sunk",
+    "year": 1985,
+    "category": "disasters",
+    "description": "French agents bombed a Greenpeace ship in Auckland harbour as it prepared to protest against nuclear tests.",
+    "difficulty": "medium",
+    "regions": [
+      "France",
+      "New Zealand"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/rainbow-warrior-sinking_oyj9cx?_a=BAMAMikS0",
+    "color": "#1e2223",
+    "text_color": "light"
+  },
+  {
+    "name": "ctbt-opened-for-signature",
+    "friendly_name": "Test Ban Treaty Opens for Signing",
+    "year": 1996,
+    "category": "diplomacy",
+    "description": "A treaty banning all nuclear explosions was opened for signature at the United Nations, though it has never taken effect.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/ctbt-opened-for-signature_thkmwi?_a=BAMAMikS0",
+    "color": "#272017",
+    "text_color": "light"
+  },
+  {
+    "name": "tokaimura-criticality-accident",
+    "friendly_name": "Tokaimura Criticality Accident",
+    "year": 1999,
+    "category": "disasters",
+    "description": "Workers mixing uranium fuel by hand in buckets at a Japanese plant set off a chain reaction that killed two of them.",
+    "difficulty": "medium",
+    "regions": [
+      "Japan"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/tokaimura-criticality-accident_sjd0kz?_a=BAMAMikS0",
+    "color": "#23211a",
+    "text_color": "light"
+  },
+  {
+    "name": "new-start-signed-prague",
+    "friendly_name": "New START Signed in Prague",
+    "year": 2010,
+    "category": "diplomacy",
+    "description": "Two presidents signed a treaty cutting deployed strategic warheads, in a ceremony in the Czech capital.",
+    "difficulty": "medium",
+    "regions": [
+      "Czechia",
+      "Russia",
+      "United States",
+      "Europe"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/new-start-signed-prague_entgja?_a=BAMAMikS0",
+    "color": "#4e331e",
+    "text_color": "light"
+  },
+  {
+    "name": "nuclear-ban-treaty-adopted",
+    "friendly_name": "UN Adopts Nuclear Ban Treaty",
+    "year": 2017,
+    "category": "diplomacy",
+    "description": "A majority of UN member states approved a treaty prohibiting nuclear weapons outright, opposed by every nuclear-armed state.",
+    "difficulty": "medium",
+    "regions": [
+      "United States"
+    ],
+    "has_detail": true,
+    "image_url": "https://res.cloudinary.com/dscb8inz1/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good/nuclear-ban-treaty-adopted_dotb3t?_a=BAMAMikS0",
+    "color": "#23211a",
+    "text_color": "light"
   }
 ]

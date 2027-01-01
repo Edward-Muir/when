@@ -1,0 +1,15 @@
+{
+  "slug": "einstein-szilard-letter",
+  "description": "A worn wooden desk in a corner by a sunlit window, with loose papers: a typed letter with a salutation, paragraphs and a signature, and sheets of written equations with numerals. A pipe and a black-and-gold fountain pen lie on the papers. A chalkboard behind has atomic-style diagrams. No people; the painting fills the image with no frame.",
+  "checks": {
+    "subject": "pass",
+    "era": "pass",
+    "no_text": "fail",
+    "no_frame": "pass",
+    "not_graphic": "pass",
+    "birth_adult": "pass",
+    "scene_rules": "pass"
+  },
+  "verdict": "fail",
+  "reason": "The typed letter shows readable painted words (address lines, 'Dear ...', paragraphs, a signature) and the sheets carry numerals and equations. Keep the letter and papers but render the marks as illegible scribble or blank lines, with no readable letters or numbers."
+}
