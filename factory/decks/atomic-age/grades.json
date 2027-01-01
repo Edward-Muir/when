@@ -1,0 +1,16 @@
+{
+  "einstein-szilard-letter": {"recognition": "high", "inferability": "high", "anchors": ["Einstein", "uranium bomb", "Roosevelt"], "why": "Einstein and a president warning of a uranium bomb place it at the eve of WWII"},
+  "bikini-atoll-crossroads-tests": {"recognition": "medium", "inferability": "high", "anchors": ["atomic bombs", "warships", "Pacific atoll"], "why": "atomic bomb tests on a fleet point to the immediate postwar years"},
+  "castle-bravo-fallout": {"recognition": "medium", "inferability": "high", "anchors": ["hydrogen bomb", "fallout", "fishing boat"], "why": "hydrogen bomb testing places it in the early Cold War"},
+  "windscale-reactor-fire": {"recognition": "medium", "inferability": "medium", "anchors": ["graphite reactor", "plutonium plant", "British"], "why": "nuclear plant means post-1945, but decade is unclear"},
+  "tsar-bomba-detonated": {"recognition": "medium", "inferability": "high", "anchors": ["Soviet Union", "largest bomb"], "why": "Soviet Union and a giant bomb say Cold War"},
+  "china-first-nuclear-test": {"recognition": "medium", "inferability": "high", "anchors": ["fifth nuclear-armed state", "China"], "why": "fifth nuclear state implies the 1960s Cold War"},
+  "smiling-buddha-test": {"recognition": "medium", "inferability": "medium", "anchors": ["India", "underground device", "peaceful explosion"], "why": "a nuclear test in India could be 1970s or 1998"},
+  "osirak-reactor-raid": {"recognition": "low", "inferability": "medium", "anchors": ["Iraq", "French-built reactor", "Baghdad"], "why": "Iraq with a research reactor suggests late 20th century but not which decade"},
+  "petrov-false-alarm": {"recognition": "medium", "inferability": "high", "anchors": ["Soviet officer", "satellite warning", "American missiles"], "why": "Soviet and satellite missile warning mean the Cold War"},
+  "rainbow-warrior-sinking": {"recognition": "medium", "inferability": "medium", "anchors": ["Greenpeace", "French nuclear tests"], "why": "Greenpeace and nuclear tests narrow it to the late 20th century"},
+  "ctbt-opened-for-signature": {"recognition": "low", "inferability": "medium", "anchors": ["test ban treaty", "United Nations", "never taken effect"], "why": "nuclear era is clear but the decade is not"},
+  "tokaimura-criticality-accident": {"recognition": "low", "inferability": "medium", "anchors": ["uranium fuel", "Japanese plant"], "why": "a nuclear plant accident places it after 1945 but little else"},
+  "new-start-signed-prague": {"recognition": "low", "inferability": "medium", "anchors": ["strategic warheads", "Czech capital", "presidents"], "why": "arms treaty suggests late Cold War or after, and Czech capital implies post-1993"},
+  "nuclear-ban-treaty-adopted": {"recognition": "low", "inferability": "medium", "anchors": ["UN", "nuclear-armed state"], "why": "nuclear era is clear but the decade is not"}
+}
