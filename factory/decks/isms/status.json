@@ -3,7 +3,7 @@
   "name": "Isms",
   "stage": "art-in-progress",
   "created_at": "2027-01-01T00:18:58.555Z",
-  "updated_at": "2027-01-01T05:28:03.801Z",
+  "updated_at": "2027-01-01T05:30:55.500Z",
   "stage_history": [
     {
       "stage": "authored",
@@ -191,10 +191,11 @@
       "updated_at": "2027-01-01T05:28:03.801Z"
     },
     "murakami-superflat-exhibition": {
-      "state": "pending",
-      "attempts": 0,
+      "state": "downloaded",
+      "attempts": 1,
       "reason": null,
-      "sha256": null
+      "sha256": "fae60b8fba82b95341ef1e86f1a166cf9c70e098259cf044d18af8fa51abc701",
+      "updated_at": "2027-01-01T05:30:55.500Z"
     }
   }
 }
