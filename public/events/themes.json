@@ -27392,7 +27392,8 @@
       "Egypt",
       "Italy",
       "Sudan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "trung-sisters-revolt",
@@ -27404,7 +27405,8 @@
     "regions": [
       "China",
       "Vietnam"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "himiko-envoys-wei-china",
@@ -27416,7 +27418,8 @@
     "regions": [
       "China",
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "zenobia-palmyra-rebels",
@@ -27429,7 +27432,8 @@
       "Egypt",
       "Italy",
       "Syria"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "empress-suiko-takes-throne",
@@ -27440,7 +27444,8 @@
     "difficulty": "medium",
     "regions": [
       "Japan"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "seondeok-queen-of-silla",
@@ -27451,7 +27456,8 @@
     "difficulty": "medium",
     "regions": [
       "South Korea"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "dihya-defeats-arab-army",
@@ -27462,7 +27468,8 @@
     "difficulty": "easy",
     "regions": [
       "Algeria"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "melisende-crowned-jerusalem",
@@ -27474,7 +27481,8 @@
     "regions": [
       "Israel",
       "Palestine"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "tamar-crowned-king-georgia",
@@ -27487,7 +27495,8 @@
       "Georgia",
       "Europe",
       "Middle East & North Africa"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "razia-sultana-takes-delhi",
@@ -27498,7 +27507,8 @@
     "difficulty": "easy",
     "regions": [
       "India"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "rudrama-devi-rules-kakatiyas",
@@ -27509,7 +27519,8 @@
     "difficulty": "hard",
     "regions": [
       "India"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "jadwiga-crowned-king-poland",
@@ -27520,7 +27531,8 @@
     "difficulty": "medium",
     "regions": [
       "Poland"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "margaret-rules-denmark-norway",
@@ -27532,7 +27544,8 @@
     "regions": [
       "Denmark",
       "Norway"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "mary-stuart-queen-of-scots",
@@ -27543,7 +27556,8 @@
     "difficulty": "easy",
     "regions": [
       "United Kingdom"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "jeanne-dalbret-rules-navarre",
@@ -27555,7 +27569,8 @@
     "regions": [
       "France",
       "Spain"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "nzinga-rules-ndongo",
@@ -27567,7 +27582,8 @@
     "regions": [
       "Angola",
       "Portugal"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "christina-sweden-crowned",
@@ -27578,7 +27594,8 @@
     "difficulty": "medium",
     "regions": [
       "Sweden"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "maria-theresa-inherits-habsburgs",
@@ -27589,7 +27606,8 @@
     "difficulty": "easy",
     "regions": [
       "Austria"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "maria-i-queen-of-portugal",
@@ -27600,7 +27618,8 @@
     "difficulty": "easy",
     "regions": [
       "Portugal"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ranavalona-i-seizes-madagascar",
@@ -27611,7 +27630,8 @@
     "difficulty": "medium",
     "regions": [
       "Madagascar"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "isabella-ii-queen-of-spain",
@@ -27622,7 +27642,8 @@
     "difficulty": "medium",
     "regions": [
       "Spain"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "ranavalona-iii-crowned",
@@ -27633,7 +27654,8 @@
     "difficulty": "easy",
     "regions": [
       "Madagascar"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "wilhelmina-becomes-dutch-queen",
@@ -27644,7 +27666,8 @@
     "difficulty": "easy",
     "regions": [
       "Netherlands"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "liliuokalani-queen-of-hawaii",
@@ -27655,7 +27678,8 @@
     "difficulty": "medium",
     "regions": [
       "United States"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "salote-queen-of-tonga",
@@ -27666,7 +27690,8 @@
     "difficulty": "easy",
     "regions": [
       "Tonga"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "juliana-becomes-dutch-queen",
@@ -27677,7 +27702,8 @@
     "difficulty": "easy",
     "regions": [
       "Netherlands"
-    ]
+    ],
+    "has_detail": true
   },
   {
     "name": "margrethe-ii-danish-queen",
@@ -27688,6 +27714,7 @@
     "difficulty": "medium",
     "regions": [
       "Denmark"
-    ]
+    ],
+    "has_detail": true
   }
 ]
