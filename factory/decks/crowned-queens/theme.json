@@ -1,0 +1,39 @@
+{
+  "id": "crowned-queens",
+  "name": "Crowned Queens",
+  "scope": "Yes if it is a woman ruling a country in her own right",
+  "boundary": "Crowned Queens owns women who ruled, Razia Sultana and Nzinga included; English and British queens go to Kings of England, Egypt's to Pharaohs, Catherine the Great to The Romanovs, other women's firsts to The First Woman.",
+  "neighbours": [
+    "kings-of-england",
+    "pharaohs",
+    "first-women"
+  ],
+  "grid": {
+    "categories": [
+      "empires",
+      "figures"
+    ],
+    "eras": [
+      "medieval",
+      "earlyModern",
+      "industrial"
+    ],
+    "regions": [
+      "Global"
+    ]
+  },
+  "example_beats": [
+    "Zenobia of Palmyra rebels (270)",
+    "Empress Suiko crowned (593)",
+    "Irene becomes sole ruler of Byzantium (797)",
+    "Tamar crowned King of Georgia (1184)",
+    "Razia Sultana takes the Delhi throne (1236)",
+    "Isabella of Castile crowned (1474)",
+    "Nzinga becomes ruler of Ndongo (1624)",
+    "Maria Theresa inherits the Habsburg lands (1740)",
+    "Wilhelmina becomes Queen of the Netherlands (1890)",
+    "Liliuokalani becomes Hawaii's queen (1891)"
+  ],
+  "appeal": 2,
+  "status": "authoring"
+}
